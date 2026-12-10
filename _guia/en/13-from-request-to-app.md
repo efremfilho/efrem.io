@@ -9,7 +9,7 @@ part: 3
 permalink: /ai/from-request-to-app/
 interactive: "what happens when you don't say it?"
 piece: "daily list and aggregate dashboard, reviewed by the people using them"
-last_modified: 2026-11-16
+last_modified: 2026-12-10
 ---
 
 <div class="g-lia" markdown="1">
@@ -99,6 +99,8 @@ They insisted so much that I ended up building the dashboard. Almost nobody open
 I keep two things from that story. The first: **what a person asks for is a solution; what they have is a problem** — and the two rarely match. The second: I only found out because the thing was in use.
 
 That's why the order I follow is **first the right thing, then the right way**. The first version can be ugly, have steps done by hand, cost more than it should. People who know how to code look at it and say it's junk. Sometimes it is — and it was enough to find out what I needed to find out. Once the thing proves itself, that junk becomes debt, and debt is a great reason to redo it properly.
+
+The right way doesn't only come later; it just isn't the focus. When the debt shows up, we fix it. Some people do it differently. Matt Pocock, whom I discuss in [chapter 7](/ai/computational-thinking/), points out that the code is the environment the agent works in: letting the mess grow puts the agent to work in a house on fire. So he improves his code a little every day: an automated routine looks for the most important improvement and proposes the change. It's a defensible approach. I still prefer my order.
 
 **If I haven't operated it, I haven't done anything.** And operating isn't publishing: it's putting it in someone's hands and watching. In an old product of mine, the screen for redeeming a prize had a single colored button. To us it was obvious. People got there and didn't know what to do; some said it was a scam. What's in our heads and a product that works are very different things.
 
@@ -207,7 +209,8 @@ A person from another pair gets the app and a task ("log a visit"). The people w
 - Maranhão Filho, É. (2025, November 27). *The webmaster era of vibe coding*. efrem.io. <https://efrem.io/blog/en/the-webmaster-era-of-vibe-coding/>
 - Maranhão Filho, É. (2026, March 26). *Code is not the hard part*. efrem.io. <https://efrem.io/blog/en/code-is-not-the-hard-part/>
 - Maranhão Filho, É. (2026, October 27). *Product and UX have never mattered more*. efrem.io. <https://efrem.io/blog/en/product-and-ux-have-never-mattered-more/>
+- Pocock, M. (2026, November 20). *How to actually code with AI* [Video interview]. NetworkChuck. <https://www.youtube.com/watch?v=mU8WKII1gpk>
 
-*Notes:* The cases are the author's accounts; names of people, clients, and companies were omitted. The building-series posts document learning phases, dated in the references. The diagnostic request suggested in the chapter is a teaching example, not a literal transcript of those episodes.
+*Notes:* The cases are the author's accounts; names of people, clients, and companies were omitted. The building-series posts document learning phases, dated in the references. The diagnostic request suggested in the chapter is a teaching example, not a literal transcript of those episodes. Matt Pocock's continuous-improvement approach comes from the interview cited in chapter 7 (Pocock, 2026, minutes 7–8 and 1:02).
 
 </div>

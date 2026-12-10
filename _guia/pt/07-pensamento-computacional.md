@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/pensamento-computacional/
 interactive: "monte o algoritmo + camadas + loop"
 piece: "o fluxo da busca ativa e um mini-PRD"
-last_modified: 2026-11-16
+last_modified: 2026-12-10
 ---
 
 <div class="g-lia" markdown="1">
@@ -41,6 +41,25 @@ No Brasil, a ideia chegou até às diretrizes de um curso que não é de computa
 "Um agente de processamento de informações." Quando foi escrita, era uma expressão abstrata. Hoje é literal: é o agente de IA aberto na sua tela, esperando você formular o problema.
 
 É o foco da disciplina que eu dou na FGV EPPG: entender que dá para automatizar com código, de forma determinística, e que a IA precisa ser usada de um jeito que [forme o nosso pensamento crítico](/blog/pt/how-to-teach-critical-use-of-ai/), não que o substitua.
+
+## Se o agente resolve a tarefa de hoje, quem cuida do longo prazo?
+
+Quem deu nome a essa divisão foi Matt Pocock, que ensina programação com IA e vende cursos e ferramentas sobre isso; é parte interessada. [Numa entrevista de duas horas](https://www.youtube.com/watch?v=mU8WKII1gpk), ele retoma uma distinção que credita a John Ousterhout, no livro *A Philosophy of Software Design*: programar de forma **tática** ou **estratégica**. A tática resolve o problema de hoje: fazer esta tela funcionar, corrigir este erro. A estratégica pergunta se esta mudança deixa o sistema mais fácil ou mais difícil de mudar da próxima vez. Quem lidera uma secretaria, uma organização sem fins lucrativos ou uma empresa conhece as duas: dar conta da urgência do dia e decidir como a organização vai funcionar no ano que vem.
+
+Para ele, a IA é muito boa no tático e péssima no estratégico. Não é defeito de caráter: ela é treinada e avaliada tarefa por tarefa, e um erro de estratégia só cobra a conta meses depois. Como dar nota para isso? Há ainda um detalhe que me pegou: **o código é o ambiente em que o agente trabalha**. Se cada pedido resolve o problema do dia e bagunça um pouco o resto, o ambiente piora, e o agente piora junto. Pocock lembra o meme do cachorro sentado na sala em chamas: o agente segue fazendo a tarefa enquanto a casa queima. Alguém precisa manter a casa em ordem. Por enquanto, diz ele, esse alguém é você.
+
+Quando ele conta que a parte estratégica sempre foi a que mais o interessou, eu me reconheci. É a parte que ficou comigo quando os agentes assumiram a precisão.
+
+Até aqui, concordo. A diferença está no que cada um faz com isso. Pocock é um bom técnico: escolhe o padrão do código, as regras que o agente segue, as ferramentas que conferem o trabalho. Eu não sou. Como diz Karim Lakhani, o [custo da expertise está caindo](/ia/generalista-responsavel/), e por isso prefiro deixar com a IA as decisões técnicas em que não sou especialista; só decido quando o projeto tem um pré-requisito. Para quem está começando, vale o mesmo: não adianta tentar decidir o que você ainda não sabe avaliar.
+
+Isso não dispensa ninguém da parte estratégica. Pocock resume numa palavra: **se importar**. Boa parte da programação estratégica, diz ele, é se importar um pouco mais do que a pessoa ao lado com a qualidade do que está saindo. Para mim, é o mesmo que ir virando técnico com o tempo: querer cuidar do produto e fazer o melhor. Esse caminho é real e vale a pena. Só não é pré-requisito para começar.
+
+Na prática, o que é cuidar do longo prazo para quem não escreve o código? Do que Pocock mostra, quatro coisas cabem em qualquer projeto:
+
+- **Uma língua só.** O mesmo nome para a mesma coisa na conversa, na tela, no código e no banco de dados. Ele chama isso de a primeira coisa estratégica a fazer: um glossário que cresce a partir das partes em que você está mexendo. Na cena da Lia, uma linha marcada era "contato tentado" ou "família atendida"? Eu não mantenho glossário; o que tenho é a pasta `docs/` do [capítulo 11](/ia/repositorio-e-memoria/).
+- **Decisões registradas.** O código mostra só o presente, lembra ele. Sem o registro do porquê, o agente repete os mesmos erros.
+- **Conferência determinística.** Testes e regras automáticas que avisam o agente, rápido, que ele errou. Eu quero os testes o mais determinísticos possível: uma conferência que roda do mesmo jeito toda vez e dá a mesma resposta para a mesma entrada. Pocock vai além: quando escreve um comentário numa revisão, pergunta o que mudar para nunca mais precisar escrevê-lo e, se der, transforma aquilo numa conferência automática. "Se você pode escolher entre determinismo e não determinismo, por que escolheria o segundo?"
+- **Fronteiras claras.** Partes com uma entrada estreita, testadas por fora. A ideia ganha nome mais abaixo, quando chegarmos à modularização.
 
 ## O que fica mais claro depois de uma primeira tentativa?
 
@@ -84,9 +103,11 @@ Desenhar fluxo não depende de ferramenta de arrastar caixinha. É pensar algori
 
 ## Então eu não preciso aprender a programar?
 
-É a pergunta que sempre aparece. Escrever código, provavelmente não. Ler, sim — e ler código, hoje, é em boa parte ler inglês com paciência. O processo que eu peço a qualquer turma é este: **peça em linguagem natural, deixe o agente gerar e depois entenda o que o código está fazendo.** Não entendeu um trecho? Eu também não entendo vários. Copio, colo num assistente e pergunto.
+É a pergunta que sempre aparece. Escrever código, provavelmente não. Ler, sim — mas ler, para mim, é saber como se lê, não necessariamente ler cada linha. Muitas vezes eu peço que a IA me explique em linguagem natural o que um trecho faz. E ler código, hoje, é em boa parte ler inglês com paciência. O processo que eu peço a qualquer turma é este: **peça em linguagem natural, deixe o agente gerar e depois entenda o que o código está fazendo.** Não entendeu um trecho? Eu também não entendo vários. Copio, colo num assistente e pergunto.
 
 Eu [escrevi que estava aprendendo código como efeito colateral](/blog/pt/chapter-7-learning-code-as-a-side-effect/). Meu objetivo continuava sendo melhorar em produto e conseguir pedir a implementação. Mas ler a resposta me fazia querer entender o que estava acontecendo. Não precisei decidir "vou virar da área técnica" antes de começar a aprender.
+
+Pocock, que programa há anos, responde parecido. Perguntado se alguém ainda precisa aprender uma linguagem de programação específica, disse que não: isso é a parte tática. O que vale é ler o suficiente para entender onde ficam as fronteiras entre as partes, e aprender as palavras. "São só palavras", diz ele: você aprende, pede ao agente, e o agente passa a cuidar daquilo. Ele, aliás, se formou em teatro e aprendeu a programar sozinho.
 
 Para começar a ler, cinco ideias ajudam. No quadro da sala eu desenho todas na parte de baixo, voltando àquela mesma equação `f(x, y) = 3x + 2y` do [capítulo 2](/ia/como-a-maquina-aprende/) — e quem usa planilha já esbarrou em várias delas:
 
@@ -180,6 +201,8 @@ Entre as camadas, e entre o seu sistema e o resto do mundo, ficam as **APIs**. N
 
 Saber disso muda a conversa com um agente ou com uma ferramenta que gera aplicativos. "Ficou feio" é pedido de frente. "Está contando errado" é pedido de regra. "Sumiu o que eu cadastrei ontem" é problema de dados. Quem aponta a camada certa resolve em uma mensagem o que levaria dez.
 
+Pocock dá um exemplo do mesmo tipo. Quem programa pede: "corrija o deslocamento do layout na página inicial". Quem não programa precisa explicar que a página carrega e depois tudo pula de lugar. Por isso, diz ele, quem programa ainda faz produtos melhores com agentes: sabe o nome do que quer. Isso não impede ninguém de construir. É vocabulário, e vocabulário se aprende com o tempo.
+
 A outra ideia que desenho no alto do quadro — duas vezes, porque ela funciona em duas escalas — é **modularizar**: fazer cada pedaço cuidar de uma coisa só.
 
 <div class="g-board-grid">
@@ -197,7 +220,15 @@ A outra ideia que desenho no alto do quadro — duas vezes, porque ela funciona 
 </div>
 </div>
 
-Uma regra de bolso que uso com o meu time: **se você precisou desenhar uma caixinha ou escrever um comentário dizendo "este pedaço faz tal coisa", aquilo deveria ser uma função ou módulo separado** — senão o código vira uma tripona impossível de manter. A contagem de faltas não deveria saber nada sobre a cor do botão. Pedaços pequenos e independentes são mais fáceis de testar, de trocar e de entregar a um agente sem medo de ele quebrar o resto. É o básico técnico que eu vejo gente de operações [pegar rápido](/blog/pt/product-led-ops-the-ops-crowd-flying-with-genai/): modularizar, cada passo fazendo uma coisa só, chave que não fica exposta e versionamento.
+Uma regra de bolso que uso com o meu time: se você precisou desenhar uma caixinha ou escrever um comentário dizendo "este pedaço faz tal coisa", aquilo deveria ser uma função ou módulo separado — senão o código vira uma tripona impossível de manter. Só que essa regra é para gente. A IA, hoje, consegue lidar com tripona.
+
+Para os agentes, o que pesa é outra coisa: onde cortar. Toda caixa desse quadro tem uma **fronteira**: o que entra, o que sai e o que fica escondido lá dentro. A API do restaurante é a fronteira entre dois sistemas, mas toda função e todo módulo têm a sua. A contagem de faltas recebe a lista de frequência e devolve quem procurar; a tela não precisa saber como a conta é feita, e a contagem não precisa saber de que cor é o botão.
+
+Pocock, de novo apoiado em Ousterhout, chama de **módulo profundo** a parte que faz muita coisa por trás de uma entrada estreita, como o *Cadastrar cliente* do segundo cartão, que várias telas chamam do mesmo jeito. O contrário é o módulo raso: uma porção de peças finas, cada uma fazendo pouco. Os agentes, diz ele, precisam ser empurrados o tempo todo para o lado profundo. Pedaço pequeno não é a meta; fronteira clara é. Num módulo profundo, o teste confere pela entrada, sem olhar o miolo, e dá para mudar tudo lá dentro sem reescrever o teste. Com um bom teste na porta, dá até para apagar a luz do cômodo: ninguém precisa entrar lá para saber que funciona.
+
+Uma pergunta ajuda a saber se o corte está bom, e Pocock usa para ela o nome **localidade**: quando eu mudo uma coisa, as mudanças ficam no mesmo lugar? Se trocar o limite de cinco faltas obriga a mexer na tela, no relatório e na mensagem, a regra está espalhada, e cada pedido ao agente vai custar mais e quebrar mais.
+
+Modularizar, cada passo fazendo uma coisa só, chave que não fica exposta e versionamento: é o básico técnico que eu vejo gente de operações [pegar rápido](/blog/pt/product-led-ops-the-ops-crowd-flying-with-genai/).
 
 ## Como pedir?
 
@@ -259,7 +290,9 @@ Quem quer mudar alguma coisa construindo com tecnologia precisa de duas pernas: 
 - **Decompor e abstrair:** separar o problema em partes e escolher o que importa para aquela tarefa.
 - **Variável e função:** dar nome a um valor e a um trabalho que pode ser chamado de novo.
 - **Condicional e loop:** decidir conforme uma regra e repetir uma ação. O fluxo ajuda a enxergar os dois.
-- **Camadas, API e modularização:** separar tela (frente), regras (back) e dados, definir como as partes conversam por APIs e fatiar o projeto por domínios e funções pequenas.
+- **Camadas, API e modularização:** separar tela (frente), regras (back) e dados, definir como as partes conversam por APIs e fatiar o projeto por domínios.
+- **Fronteira e localidade:** cada parte tem o que entra, o que sai e o que fica escondido; um bom corte faz cada mudança ficar num lugar só.
+- **Tático e estratégico:** o agente resolve a tarefa do dia; cuidar de como o sistema vai mudar depois (uma língua só, decisões registradas, testes determinísticos) continua sendo de quem constrói.
 
 Se a tela mostra um total errado, como essas distinções ajudam a formular um pedido melhor que "conserte tudo"?
 
@@ -269,7 +302,7 @@ Se a tela mostra um total errado, como essas distinções ajudam a formular um p
 
 ## E no seu projeto?
 
-Desenhe o caminho de uma entrada até uma entrega do seu projeto. Onde existe uma condição, uma repetição ou uma troca com outro serviço? Peça ao agente que explique como isso aparece na versão que você já fez. Escolha uma parte para mudar e confira o efeito: o desenho ajudou a prever o que aconteceria?
+Desenhe o caminho de uma entrada até uma entrega do seu projeto. Onde existe uma condição, uma repetição ou uma troca com outro serviço? Peça ao agente que explique como isso aparece na versão que você já fez. Escolha uma parte para mudar e confira o efeito: o desenho ajudou a prever o que aconteceria? Quantos lugares a mudança tocou?
 
 </div>
 
@@ -293,6 +326,7 @@ Mostre um script curto, gerado por um assistente. Antes de executar, cada pessoa
 - No fluxo da Lia, quem deveria decidir o número de faltas que dispara o contato? Com base em quê?
 - Dê um exemplo de permissão que mora só na "frente" de um sistema que você usa. O que pode dar errado?
 - O que é mais difícil de escrever no mini-PRD do seu trabalho: o que entra, as regras ou o que o sistema **não** faz? Por quê?
+- Pocock diz que quem programa ainda faz produtos melhores com agentes porque sabe o nome do que quer. Na sua área, que palavras fazem esse papel? Como alguém de fora as aprenderia?
 
 </details>
 
@@ -303,6 +337,7 @@ Mostre um script curto, gerado por um assistente. Antes de executar, cada pessoa
 - BRASIL. Ministério da Educação. Conselho Nacional de Educação. Câmara de Educação Superior. **Resolução nº 5, de 14 de outubro de 2021**. Institui as Diretrizes Curriculares Nacionais do Curso de Graduação em Administração. Brasília, DF: MEC, 2021. Disponível em: <https://portal.ufrrj.br/wp-content/uploads/2016/10/rces005_21.pdf>. Acesso em: 13 nov. 2026.
 - BRENNAN, Karen; RESNICK, Mitchel. **New frameworks for studying and assessing the development of computational thinking**. Trabalho apresentado na reunião anual da American Educational Research Association, Vancouver, 2012. Disponível em: <http://scratched.gse.harvard.edu/ct/files/AERA2012.pdf>. Acesso em: 15 nov. 2026.
 - DENNY, Paul *et al.* **Computing education in the era of generative AI**. [*S. l.*]: arXiv, 2023. DOI: <https://doi.org/10.48550/arXiv.2306.02608>. Acesso em: 15 nov. 2026.
+- LAKHANI, Karim R. **Harvard AI professor**: the people most at risk from AI aren't who you think. Entrevista ao canal Silicon Valley Girl. [*S. l.*], 30 out. 2026. 1 vídeo (52 min). Disponível em: <https://www.youtube.com/watch?v=vFOnDsy58NU>. Acesso em: 13 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Capítulo 3: a autonomia é o diferencial, não a velocidade**. [*S. l.*]: efrem.io, 1 abr. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/chapter-3-autonomy-not-speed/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Capítulo 7: aprendendo código como efeito secundário**. [*S. l.*]: efrem.io, 2 maio 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/chapter-7-learning-code-as-a-side-effect/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Como ensinar a usar IA criticamente? Um pedido de ajuda**. [*S. l.*]: efrem.io, 13 jul. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/how-to-teach-critical-use-of-ai/>. Acesso em: 17 nov. 2026.
@@ -312,6 +347,7 @@ Mostre um script curto, gerado por um assistente. Antes de executar, cada pessoa
 - MARANHÃO FILHO, Éfrem. **mvp.without.dev**: how-to for MVPs without a need of developers. [*S. l.*], 2020. Repositório no GitHub. Disponível em: <https://github.com/efremfilho/mvp.without.dev>. Acesso em: 13 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **O problema é ser uma mera proxy para a IA**. [*S. l.*]: efrem.io, 15 jul. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/the-problem-is-being-a-mere-proxy-for-ai/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Product-Led Ops: a turma de ops que está voando com GenAI**. [*S. l.*]: efrem.io, 13 mar. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/product-led-ops-the-ops-crowd-flying-with-genai/>. Acesso em: 17 nov. 2026.
+- POCOCK, Matt. **How to actually code with AI**. Entrevista ao canal NetworkChuck. [*S. l.*], 20 nov. 2026. 1 vídeo (122 min). Disponível em: <https://www.youtube.com/watch?v=mU8WKII1gpk>. Acesso em: 9 dez. 2026.
 - PRATHER, James *et al.* **The widening gap**: the benefits and harms of generative AI for novice programmers. [*S. l.*]: arXiv, 2024. DOI: <https://doi.org/10.48550/arXiv.2405.17739>. Acesso em: 15 nov. 2026.
 - SARKAR, Advait *et al.* **What is it like to program with artificial intelligence?** [*S. l.*]: arXiv, 2022. DOI: <https://doi.org/10.48550/arXiv.2208.06213>. Acesso em: 15 nov. 2026.
 - WING, Jeannette M. Computational thinking. **Communications of the ACM**, New York, v. 49, n. 3, p. 33-35, mar. 2006. DOI: <https://doi.org/10.1145/1118178.1118215>. Acesso em: 13 nov. 2026.
@@ -319,5 +355,7 @@ Mostre um script curto, gerado por um assistente. Antes de executar, cada pessoa
 *Notas:* Os trechos usados na seção de pesquisa, no original. Brennan e Resnick (2012): conceitos "sequences, loops, parallelism, events, conditionals, operators, and data"; práticas "being incremental and iterative, testing and debugging, reusing and remixing, and abstracting and modularizing". Denny *et al.* (2023, seção 4; versão final publicada em *Communications of the ACM*, 2024): "Without the skills to read, test and verify that code does what is intended, users risk becoming mere consumers of the generated content". Prather *et al.* (2024, resumo): estudo com 21 estudantes; quem teve dificuldade "thought they performed better than they did, and finished with an illusion of competence". Sarkar *et al.* (2022): "End-user programmers often lack computational thinking skills [...], such as the ability to decompose problems into subproblems [...]. However, effective use of LLMs such as Codex requires such skills."
 
 O exemplo do workshop foi conferido nas páginas 27–31 e 38 de *Mão na massa com IA: criando apps e automações*. O texto descreve a proposta dos exercícios, sem afirmar resultados da turma. As ferramentas citadas nos slides foram omitidas do corpo: o exemplo enfatiza análise, fluxo, tela e revisão das partes.
+
+A fonte sobre programação tática e estratégica é uma entrevista de Matt Pocock ao canal NetworkChuck (Pocock, 2026). Pocock vende cursos e ferramentas de programação com IA e divulga um curso na própria entrevista (minutos 1:43–1:44); é parte interessada. Trechos usados: a distinção entre tático e estratégico, que ele credita a John Ousterhout, e por que a IA fica no tático (minutos 5–6); o código como ambiente do agente e a casa em chamas (7–8); a parte estratégica como a que mais o interessava (9) e como se importar (10–11); a língua comum e o glossário (14–24; "a primeira coisa estratégica" em 23–24); o registro de decisões (20–21); o comentário de revisão que vira conferência automática (41–42 e 51); módulos profundos testados por fora (55–57) e o esforço constante para levar o código até eles (1:02); localidade (1:10); quem programa pede melhor, com o exemplo do deslocamento de layout (1:11–1:12); a escolha pelo determinismo (1:25); a linguagem de programação como parte tática e a leitura para ver fronteiras (1:36); "são só palavras" (1:39); a formação em teatro (1:39–1:40). Traduções e paráfrases são minhas. O livro de Ousterhout não foi consultado: a distinção e o conceito de módulo profundo aparecem aqui como Pocock os apresenta. A tese de Lakhani sobre o custo da expertise é discutida no capítulo 17.
 
 </div>
