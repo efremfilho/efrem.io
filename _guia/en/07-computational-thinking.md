@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/computational-thinking/
 interactive: "assemble the algorithm + layers + loop"
 piece: "the outreach flow and a mini-PRD"
-last_modified: 2026-11-16
+last_modified: 2026-12-10
 ---
 
 <div class="g-lia" markdown="1">
@@ -41,6 +41,25 @@ In Brazil, the idea made it all the way into the guidelines of a program that ha
 "An information-processing agent." When it was written, that was an abstract expression. Today it's literal: it's the AI agent open on your screen, waiting for you to formulate the problem.
 
 That's the focus of the course I teach at FGV EPPG, a school of public policy in Brasília: understanding that you can automate with code, deterministically, and that AI has to be used in a way that [builds our critical thinking](/blog/en/how-to-teach-critical-use-of-ai/) instead of replacing it.
+
+## If the agent solves today's task, who looks after the long run?
+
+Matt Pocock gave this split a name. He teaches programming with AI and sells courses and tools about it, so he's an interested party. [In a two-hour interview](https://www.youtube.com/watch?v=mU8WKII1gpk), he picks up a distinction he credits to John Ousterhout, in the book *A Philosophy of Software Design*: **tactical** versus **strategic** programming. Tactical solves today's problem: make this screen work, fix this bug. Strategic asks whether this change makes the system easier or harder to change next time. Anyone who leads a government department, a nonprofit, or a company knows both: handling the day's urgent matters and deciding how the organization will work next year.
+
+In his view, AI is very good at tactical work and terrible at strategic work. It isn't a character flaw: it's trained and graded task by task, and a strategic mistake only sends the bill months later. How would you grade that? There's one more detail that got me: **the code is the environment the agent works in**. If each request solves the problem of the day and messes up the rest a little, the environment gets worse, and the agent gets worse with it. Pocock brings up the meme of the dog sitting in a room on fire: the agent keeps doing its task while the house burns. Someone has to keep the house in order. For now, he says, that someone is you.
+
+When he says the strategic part was always what interested him most, I recognized myself. It's the part that stayed with me when agents took over the precision.
+
+Up to here, I agree. The difference is in what each of us does with it. Pocock is a good technologist: he picks the code standards, the rules the agent follows, the tools that check the work. I'm not. As Karim Lakhani puts it, the [cost of expertise is falling](/ai/responsible-generalist/), so I'd rather leave to AI the technical decisions I'm not an expert in; I only decide when the project has a prerequisite. If you're starting out, the same holds: there's no point trying to decide what you can't yet evaluate.
+
+That doesn't excuse anyone from the strategic part. Pocock sums it up in one word: **caring**. A big part of strategic programming, he says, is caring a bit more than the person next to you about the quality of what you're putting out. To me, that's the same as gradually becoming technical: wanting to look after the product and do your best. That path is real and worth it. It just isn't a prerequisite to start.
+
+So in practice, what does looking after the long run mean for someone who doesn't write the code? From what Pocock shows, four things fit any project:
+
+- **One language.** The same name for the same thing in conversation, on the screen, in the code, and in the database. He calls it the first strategic thing to do: a glossary that grows from the parts you're working on. In Lia's scene, did a marked row mean "contact attempted" or "family reached"? I don't keep a glossary; what I have is the `docs/` folder from [chapter 11](/ai/repository-as-memory/).
+- **Recorded decisions.** Code only shows the present, he reminds us. Without a record of the why, the agent repeats the same mistakes.
+- **Deterministic checks.** Tests and automated rules that tell the agent, quickly, that it got something wrong. I want tests as deterministic as possible: a check that runs the same way every time and gives the same answer for the same input. Pocock goes further: when he writes a comment in a review, he asks what to change so he never has to write it again and, where possible, turns it into an automated check. "If you have a choice between determinism and non-determinism, why would you ever pick non-determinism?"
+- **Clear boundaries.** Parts with a narrow entry point, tested from the outside. The idea gets a name further down, when we get to modularization.
 
 ## What becomes clearer after a first attempt?
 
@@ -84,9 +103,11 @@ Drawing a flow doesn't depend on a drag-and-drop tool. It's thinking algorithmic
 
 ## So I don't need to learn to code?
 
-It's the question that always comes up. Writing code, probably not. Reading it, yes — and reading code, today, is in large part reading English with patience. The process I ask of any class is this: **ask in natural language, let the agent generate, and then understand what the code is doing.** Didn't understand a passage? There are plenty I don't understand either. I copy it, paste it into an assistant, and ask.
+It's the question that always comes up. Writing code, probably not. Reading it, yes — but reading, to me, means knowing how to read, not necessarily reading every line. I often ask AI to explain in natural language what a passage does. And reading code, today, is in large part reading English with patience. The process I ask of any class is this: **ask in natural language, let the agent generate, and then understand what the code is doing.** Didn't understand a passage? There are plenty I don't understand either. I copy it, paste it into an assistant, and ask.
 
 I [wrote that I was learning code as a side effect](/blog/en/chapter-7-learning-code-as-a-side-effect/). My goal was still to get better at product and be able to ask for implementation. But reading the answer made me want to understand what was happening. I didn't have to decide "I'm becoming a technical person" before I started learning.
+
+Pocock, who has been programming for years, answers in a similar way. Asked whether anyone still needs to learn a specific programming language, he said no: that's the tactical part. What matters is reading enough to understand where the boundaries between parts are, and learning the words. "All of those are just words," he says: you learn them, you prompt the agent, and the agent can care about it. He has a drama degree, by the way, and taught himself to code.
 
 Five ideas help you start reading. On the classroom board I draw all of them along the bottom, returning to that same equation `f(x, y) = 3x + 2y` from [chapter 2](/ai/how-machines-learn/) — and if you use spreadsheets, you've already encountered several of them:
 
@@ -180,6 +201,8 @@ Between the layers, and between your system and the rest of the world, sit the *
 
 Knowing this changes the conversation with an agent or with a tool that generates apps. "It looks ugly" is a front request. "It's counting wrong" is a rules request. "What I entered yesterday disappeared" is a data problem. Whoever points to the right layer solves in one message what would have taken ten.
 
+Pocock gives an example of the same kind. Someone who codes asks: "fix the layout shift on the homepage." Someone who doesn't has to explain that the page loads and then everything jumps around. That's why, he says, people who code still build better products with agents: they know the name of what they want. That doesn't stop anyone from building. It's vocabulary, and vocabulary is learned over time.
+
 The other idea I draw at the top of the board — twice, because it operates at two scales — is **modularizing**: making each piece take care of one thing only.
 
 <div class="g-board-grid">
@@ -197,7 +220,15 @@ The other idea I draw at the top of the board — twice, because it operates at 
 </div>
 </div>
 
-One rule of thumb I use with my team: **if you had to draw a box or write a comment saying "this part does X," that part should be a separate function or module** — otherwise the code turns into one long sausage that's impossible to maintain. The absence count shouldn't know anything about the color of the button. Small, independent pieces are easier to test, easier to swap out, and easier to hand to an agent without worrying that it will break the rest. It's the tech basics I see operations people [pick up quickly](/blog/en/product-led-ops-the-ops-crowd-flying-with-genai/): modularizing, each step doing one thing only, keys that don't stay exposed, and versioning.
+One rule of thumb I use with my team: if you had to draw a box or write a comment saying "this part does X," that part should be a separate function or module — otherwise the code turns into one long sausage that's impossible to maintain. But that rule is for people. AI today can handle a long sausage.
+
+For agents, what matters is something else: where to cut. Every box on that board has a **boundary**: what goes in, what comes out, and what stays hidden inside. The restaurant's API is the boundary between two systems, but every function and every module has its own. The absence count receives the attendance list and returns who to reach out to; the screen doesn't need to know how the count is done, and the count doesn't need to know what color the button is.
+
+Pocock, again drawing on Ousterhout, calls a part that does a lot behind a narrow entry point a **deep module**, like the *Register client* in the second card, which several screens call the same way. The opposite is a shallow module: a bunch of thin pieces, each doing little. Agents, he says, have to be pushed toward the deep side all the time. Small pieces aren't the goal; a clear boundary is. In a deep module, the test checks through the entry point without looking at the insides, and you can change everything inside without rewriting the test. With a good test at the door, you can even turn off the light in that room: nobody needs to go in to know it works.
+
+One question helps you tell whether the cut is good, and Pocock calls it **locality**: when I change one thing, do the changes stay in the same place? If changing the five-absence threshold forces you to touch the screen, the report, and the message, the rule is scattered, and every request to the agent will cost more and break more.
+
+Modularizing, each step doing one thing only, keys that don't stay exposed, and versioning: those are the tech basics I see operations people [pick up quickly](/blog/en/product-led-ops-the-ops-crowd-flying-with-genai/).
 
 ## How do you ask?
 
@@ -259,7 +290,9 @@ Anyone who wants to change something by building with technology needs two legs:
 - **Decompose and abstract:** separate the problem into parts and choose what matters for the task.
 - **Variable and function:** name a value and a piece of work that can be called again.
 - **Conditional and loop:** decide according to a rule and repeat an action. The flow helps reveal both.
-- **Layers, API, and modularization:** separate screen (front), rules (back), and data, define how the parts talk through APIs, and slice the project into domains and small functions.
+- **Layers, API, and modularization:** separate screen (front), rules (back), and data, define how the parts talk through APIs, and slice the project into domains.
+- **Boundary and locality:** each part has what goes in, what comes out, and what stays hidden; a good cut keeps each change in one place.
+- **Tactical and strategic:** the agent solves the task of the day; looking after how the system will change later (one language, recorded decisions, deterministic tests) still belongs to whoever builds.
 
 If the screen shows a wrong total, how do these distinctions help formulate a better request than "fix everything"?
 
@@ -269,7 +302,7 @@ If the screen shows a wrong total, how do these distinctions help formulate a be
 
 ## What about your project?
 
-Draw the path from one input to a delivery in your project. Where is there a condition, a repetition, or an exchange with another service? Ask the agent to explain how that appears in the version you already built. Choose one part to change and check the effect: did the drawing help you predict what would happen?
+Draw the path from one input to a delivery in your project. Where is there a condition, a repetition, or an exchange with another service? Ask the agent to explain how that appears in the version you already built. Choose one part to change and check the effect: did the drawing help you predict what would happen? How many places did the change touch?
 
 </div>
 
@@ -293,6 +326,7 @@ Show a short script, generated by an assistant. Before running it, each person w
 - In Lia's flow, who should decide the number of absences that triggers the contact? Based on what?
 - Give an example of a permission that lives only in the "front" of a system you use. What can go wrong?
 - What's hardest to write in the mini-PRD for your own work: what goes in, the rules, or what the system does **not** do? Why?
+- Pocock says people who code still build better products with agents because they know the name of what they want. In your field, which words play that role? How would an outsider learn them?
 
 </details>
 
@@ -303,6 +337,7 @@ Show a short script, generated by an assistant. Before running it, each person w
 - Brazil, Ministry of Education, National Council of Education. (2021). *Resolução CNE/CES nº 5, de 14 de outubro de 2021* [National Curriculum Guidelines for undergraduate programs in Administration]. <https://portal.ufrrj.br/wp-content/uploads/2016/10/rces005_21.pdf>
 - Brennan, K., & Resnick, M. (2012). *New frameworks for studying and assessing the development of computational thinking* [Paper presentation]. Annual Meeting of the American Educational Research Association, Vancouver, Canada. <http://scratched.gse.harvard.edu/ct/files/AERA2012.pdf>
 - Denny, P., Prather, J., Becker, B. A., et al. (2023). *Computing education in the era of generative AI*. arXiv. <https://doi.org/10.48550/arXiv.2306.02608>
+- Lakhani, K. R. (2026, October 30). *Harvard AI professor: The people most at risk from AI aren't who you think* [Video interview]. Silicon Valley Girl. <https://www.youtube.com/watch?v=vFOnDsy58NU>
 - Maranhão Filho, É. (2020). *mvp.without.dev: How-to for MVPs without a need of developers* [GitHub repository]. <https://github.com/efremfilho/mvp.without.dev>
 - Maranhão Filho, É. (2025, April 1). *Chapter 3: autonomy is the differentiator, not speed*. efrem.io. <https://efrem.io/blog/en/chapter-3-autonomy-not-speed/>
 - Maranhão Filho, É. (2025, May 2). *Chapter 7: learning code as a side effect*. efrem.io. <https://efrem.io/blog/en/chapter-7-learning-code-as-a-side-effect/>
@@ -312,6 +347,7 @@ Show a short script, generated by an assistant. Before running it, each person w
 - Maranhão Filho, É. (2026, May 13). *What I give up with low-code, and why that's changing*. efrem.io. <https://efrem.io/blog/en/what-i-give-up-with-low-code/>
 - Maranhão Filho, É. (2026, October 28). *My BB Digital Week talk on experimentation with GenAI*. efrem.io. <https://efrem.io/blog/en/my-bb-digital-week-talk-on-experimentation-with-genai/>
 - Maranhão Filho, É. (n.d.). *Mão na massa com IA: Criando apps e automações* [Presentation slides]. <https://efrem.io/jazida/>
+- Pocock, M. (2026, November 20). *How to actually code with AI* [Video interview]. NetworkChuck. <https://www.youtube.com/watch?v=mU8WKII1gpk>
 - Prather, J., Reeves, B., Leinonen, J., MacNeil, S., et al. (2024). *The widening gap: The benefits and harms of generative AI for novice programmers*. arXiv. <https://doi.org/10.48550/arXiv.2405.17739>
 - Sarkar, A., Gordon, A. D., Negreanu, C., Poelitz, C., et al. (2022). *What is it like to program with artificial intelligence?* arXiv. <https://doi.org/10.48550/arXiv.2208.06213>
 - Wing, J. M. (2006). Computational thinking. *Communications of the ACM, 49*(3), 33–35. <https://doi.org/10.1145/1118178.1118215>
@@ -319,5 +355,7 @@ Show a short script, generated by an assistant. Before running it, each person w
 *Notes:* The passages used in the research section. Brennan and Resnick (2012): concepts "sequences, loops, parallelism, events, conditionals, operators, and data"; practices "being incremental and iterative, testing and debugging, reusing and remixing, and abstracting and modularizing". Denny et al. (2023, section 4; final version published in *Communications of the ACM*, 2024): "Without the skills to read, test and verify that code does what is intended, users risk becoming mere consumers of the generated content". Prather et al. (2024, abstract): a study with 21 students; those who struggled "thought they performed better than they did, and finished with an illusion of competence". Sarkar et al. (2022): "End-user programmers often lack computational thinking skills [...], such as the ability to decompose problems into subproblems [...]. However, effective use of LLMs such as Codex requires such skills."
 
 The workshop example was checked against pages 27–31 and 38 of *Mão na massa com IA: criando apps e automações*. The text describes the proposed exercises without claiming participant outcomes. Tool names from the slides were omitted from the body: the example emphasizes analysis, flow, screen, and review of the parts.
+
+The source on tactical and strategic programming is an interview Matt Pocock gave to the NetworkChuck channel (Pocock, 2026). Pocock sells AI programming courses and tools and promotes a course in the interview itself (1:43–1:44); he is an interested party. Passages used: the distinction between tactical and strategic, which he credits to John Ousterhout, and why AI stays tactical (minutes 5–6); code as the agent's environment and the house on fire (7–8); the strategic part as what interested him most (9) and as caring (10–11); shared language and the glossary (14–24; "the first strategic thing" at 23–24); recording decisions (20–21); the review comment that becomes an automated check (41–42 and 51); deep modules tested from the outside (55–57) and the constant push to bring code toward them (1:02); locality (1:10); people who code ask better, with the layout shift example (1:11–1:12); choosing determinism (1:25); the programming language as the tactical part and reading to see boundaries (1:36); "all of those are just words" (1:39); his drama degree (1:39–1:40). Ousterhout's book was not consulted: the distinction and the deep module concept appear here as Pocock presents them. Lakhani's thesis on the cost of expertise is discussed in chapter 17.
 
 </div>

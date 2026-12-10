@@ -9,7 +9,7 @@ part: 3
 permalink: /ia/generalista-responsavel/
 interactive: "autoavaliação"
 piece: "o serviço continua; a próxima aposta está em disputa"
-last_modified: 2026-11-16
+last_modified: 2026-12-10
 ---
 
 <div class="g-lia" markdown="1">
@@ -169,9 +169,9 @@ Se você chegou até aqui — seguindo em ordem ou pulando pelo problema que apa
 | Etapa do ciclo | O que fazer em Pensamento Computacional | O que fazer em IA Generativa | O que decidir em Produto e Operação |
 |---|---|---|---|
 | **1. Perguntar e descobrir** *(Ato 1)* | Separar entrada, regra escrita e saída; ver o que cabe em coluna e o que ficou de fora | Testar com o modelo mais capaz; desconfiar do plausível sem fonte; usar dados fictícios | Definir que trabalho queremos entregar, quem fica esperando na fila e o que o sistema **não** faz |
-| **2. Fatiar e construir** *(Ato 2)* | Desenhar o fluxo; fatiar por **domínios** e por **camadas** (*frente, regras, dados* e *APIs*); quebrar funções grandes | Dar contexto na altitude certa; buscar nas fontes vigentes; chamar IA só onde há ambiguidade e usar script determinístico nas contas | Escrever o mini-PRD; guardar código, decisões, invariantes e script de auditoria no repositório; isolar chaves e ambientes |
+| **2. Fatiar e construir** *(Ato 2)* | Desenhar o fluxo; fatiar por **domínios** e por **camadas** (*frente, regras, dados* e *APIs*); definir **fronteiras** e conferir a **localidade** | Dar contexto na altitude certa; buscar nas fontes vigentes; chamar IA só onde há ambiguidade e usar script determinístico nas contas | Escrever o mini-PRD; guardar código, decisões, invariantes e script de auditoria no repositório; isolar chaves e ambientes |
 | **3. Operar com rédea** *(Ato 3)* | Garantir que o fluxo essencial não pare se a IA falhar; registrar logs passo a passo | Em voz, imagem e vídeo, separar o que foi capturado do que o modelo deduziu; cercar o acesso dos agentes | Pôr na mão de quem usa e observar sem explicar; muitos pedem, poucos aprovam ações sem volta; criar caminho para contestar erros |
-| **4. Revisar e decidir a próxima volta** | Revalidar scripts e testes quando os dados mudarem; pagar a dívida técnica do que se provou útil | Comparar modelos mais baratos para o que já está provado; revisar planos e saídas ("construir lendo") | Medir se resolveu o problema real (não métrica de vaidade) e escolher entre melhorar, mudar a aposta, contratar suporte ou parar |
+| **4. Revisar e decidir a próxima volta** | Revalidar scripts e testes (o mais determinísticos possível) quando os dados mudarem; pagar a dívida técnica do que se provou útil | Comparar modelos mais baratos para o que já está provado; revisar planos e saídas ("construir lendo") | Medir se resolveu o problema real (não métrica de vaidade) e escolher entre melhorar, mudar a aposta, contratar suporte ou parar |
 
 
 <div class="g-lia g-lia-diario" markdown="1">

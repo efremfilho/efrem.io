@@ -9,7 +9,7 @@ part: 3
 permalink: /ia/do-pedido-ao-aplicativo/
 interactive: "o que acontece quando você não diz?"
 piece: "lista do dia e painel agregado, com revisão de quem usa"
-last_modified: 2026-11-16
+last_modified: 2026-12-10
 ---
 
 <div class="g-lia" markdown="1">
@@ -99,6 +99,8 @@ De tanto insistirem, acabei fazendo o painel. Quase ninguém abria. Quem abria i
 Guardo duas coisas dessa história. A primeira: **o que a pessoa pede é uma solução; o que ela tem é um problema** — e os dois raramente coincidem. A segunda: eu só descobri porque a coisa estava em uso.
 
 Por isso a ordem que eu sigo é **primeiro a coisa certa, depois da forma certa**. A primeira versão pode ser feia, ter passo feito à mão, custar mais do que deveria. Quem sabe programar olha e diz que ficou uma porcaria. Às vezes ficou — e serviu para descobrir o que eu precisava descobrir. Quando a coisa se prova, aquela porcaria vira dívida, e dívida é um ótimo motivo para refazer direito.
+
+A forma não fica só para depois; ela só não é o foco. Quando o débito aparece, a gente corrige. Há quem faça diferente. Matt Pocock, de quem falo no [capítulo 7](/ia/pensamento-computacional/), lembra que o código é o ambiente em que o agente trabalha: deixar a bagunça crescer é pôr o agente para trabalhar numa casa pegando fogo. Por isso ele melhora o código um pouco todo dia: uma rotina automática procura a melhoria mais importante e propõe a mudança. É uma abordagem defensável. Eu ainda prefiro a minha ordem.
 
 **Se eu não operei, eu não fiz nada.** E operar não é publicar: é pôr na mão de alguém e olhar. Num produto antigo meu, a tela de resgatar um prêmio tinha um único botão colorido. Para nós era óbvio. As pessoas chegavam ali e não sabiam o que fazer; teve gente dizendo que era golpe. É muito diferente o que está na nossa cabeça e o produto que funciona.
 
@@ -207,7 +209,8 @@ Uma pessoa de outra dupla recebe o aplicativo e uma tarefa ("cadastre uma visita
 - MARANHÃO FILHO, Éfrem. **O código não é a parte difícil**. [*S. l.*]: efrem.io, 26 mar. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/code-is-not-the-hard-part/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Pessoas não técnicas estão melhor no Lovable do que em ferramenta de dev**. [*S. l.*]: efrem.io, 25 abr. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/non-technical-people-are-better-off-in-lovable/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Produto e UX nunca foram tão importantes**. [*S. l.*]: efrem.io, 27 out. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/product-and-ux-have-never-mattered-more/>. Acesso em: 17 nov. 2026.
+- POCOCK, Matt. **How to actually code with AI**. Entrevista ao canal NetworkChuck. [*S. l.*], 20 nov. 2026. 1 vídeo (122 min). Disponível em: <https://www.youtube.com/watch?v=mU8WKII1gpk>. Acesso em: 9 dez. 2026.
 
-*Notas:* Os casos são relatos do autor; nomes de pessoas, clientes e empresas foram omitidos. Os posts da série de construção documentam fases de aprendizagem, identificadas pelas datas nas referências. O pedido de diagnóstico sugerido no capítulo é um exemplo didático, não uma transcrição literal daqueles episódios.
+*Notas:* Os casos são relatos do autor; nomes de pessoas, clientes e empresas foram omitidos. Os posts da série de construção documentam fases de aprendizagem, identificadas pelas datas nas referências. O pedido de diagnóstico sugerido no capítulo é um exemplo didático, não uma transcrição literal daqueles episódios. A abordagem de melhoria contínua de Matt Pocock está na entrevista citada no capítulo 7 (Pocock, 2026, minutos 7–8 e 1:02).
 
 </div>

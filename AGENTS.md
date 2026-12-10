@@ -59,6 +59,8 @@ node _tools/guia/pdf.js <url> <saida.pdf>          # PDF da versão livro (preci
 
 **Linguagem.** Sem masculino genérico: "estudante", "a pessoa", "o time", "quem usa". Nada de neolinguagem.
 
+**Analogias.** Exemplos e analogias vêm de organizações públicas e privadas: lideranças de governo, de organizações sem fins lucrativos e de empresas.
+
 **Jornada da Lia.** Contada como um caso, com prazo, conflito e mais de um caminho defensável. Lia, Bia e Caio constroem: discutem a estratégia, dividem o trabalho, cada pessoa implementa com os seus agentes e uma revisa o que a outra fez. Iara coordena a parceria pela secretaria de educação; Aída é da área de tecnologia. As cenas mostram pedidos a agentes e a leitura do que voltou. Cada capítulo tem cena (termina em pergunta), provocação e diário de bordo: o que ficou em disputa, os caminhos na mesa (um por personagem, com o custo) e o que o time fez, por enquanto. Personagem nova leva nome que brinque com "IA" ou "AI".
 
 **O alerta.** Quando o autor opina fora da área dele (arte, design, direito, estatística, educação), o texto diz isso com todas as letras, na voz dele, e o conceito é conferido em fonte antes de publicar. Tom humano, sim; erro de fato, dado ou conceito, não.
@@ -76,7 +78,13 @@ node _tools/guia/pdf.js <url> <saida.pdf>          # PDF da versão livro (preci
 - Vontade de fazer pesa mais do que acertar de primeira.
 - Ele não programa, mas faz desenvolvimento: diz o que quer resolver, e agentes implementam.
 - Teste conforme o contexto: às vezes com dado inventado, às vezes em uso real com volta atrás.
-- Vale entender o essencial de tecnologia: função, variável, condicional, loop, API, modularização e camadas.
+- Vale entender o essencial de tecnologia: função, variável, condicional, loop, API, modularização, camadas, fronteira e localidade.
+- Saber ler código é saber como se lê, não necessariamente ler cada linha: dá para pedir à IA que explique em linguagem natural.
+- Quebrar o código em pedaços pequenos é regra para gente; a IA lida bem com código longo. Para agentes, pesam a fronteira e a localidade.
+- A IA cuida do tático; o estratégico (cuidar de como o sistema vai mudar) fica com quem constrói. Ir virando técnico com o tempo é o mesmo que querer cuidar do produto, e não é pré-requisito.
+- Deixa com a IA as decisões técnicas em que não é especialista; só decide quando o projeto tem pré-requisito.
+- Primeiro a coisa certa, depois a forma certa: a forma não é o foco, e o débito se corrige quando aparece. Melhorar um pouco todo dia é outra abordagem, defensável, mas não a dele.
+- Testes o mais determinísticos possível.
 - Começa pelo modelo mais capaz e desce quando a tarefa está provada. Menor não quer dizer mais barato.
 - Prefere ser muito bom em uma ferramenta. O conhecimento mora no repositório, para poder trocar.
 - Desenhar fluxo continua valendo, como jeito de pensar; ferramentas de pouco código perderam valor.

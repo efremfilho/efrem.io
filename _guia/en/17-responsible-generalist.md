@@ -9,7 +9,7 @@ part: 3
 permalink: /ai/responsible-generalist/
 interactive: "self-assessment"
 piece: "the service continues; the next bet is in dispute"
-last_modified: 2026-11-16
+last_modified: 2026-12-10
 ---
 
 <div class="g-lia" markdown="1">
@@ -169,9 +169,9 @@ If you've made it this far — reading in order or jumping straight to whatever 
 | Stage of the cycle | What to do in Computational Thinking | What to do in Generative AI | What to decide in Product & Operations |
 |---|---|---|---|
 | **1. Ask and discover** *(Act 1)* | Separate input, written rule, and output; see what fits in a column and what was left out | Test with the most capable model; distrust plausibility without a source; use fictional data | Define what work we are promising to deliver, who waits in the queue, and what the system does **not** do |
-| **2. Slice and build** *(Act 2)* | Draw the flow; slice by **domains** and **layers** (*front, rules, data*, and *APIs*); break up large functions | Supply context at the right altitude; retrieve from current sources; call AI only where there is ambiguity and use deterministic scripts for math | Write the mini-PRD; keep code, decisions, invariants, and the audit script in the repository; isolate keys and environments |
+| **2. Slice and build** *(Act 2)* | Draw the flow; slice by **domains** and **layers** (*front, rules, data*, and *APIs*); define **boundaries** and check **locality** | Supply context at the right altitude; retrieve from current sources; call AI only where there is ambiguity and use deterministic scripts for math | Write the mini-PRD; keep code, decisions, invariants, and the audit script in the repository; isolate keys and environments |
 | **3. Operate on a leash** *(Act 3)* | Ensure the core flow doesn't halt if AI fails; log every step | In voice, image, and video, separate what was captured from what the model deduced; fence agent access | Put it in users' hands and watch without explaining; many ask, few approve irreversible actions; create a path to challenge errors |
-| **4. Review and decide the next round** | Revalidate scripts and tests when data changes; pay down technical debt on what proved useful | Compare cheaper models once a task is proven; review plans and outputs ("building by reading") | Measure whether it solved the real problem (not vanity metrics) and choose whether to improve, change the bet, buy support, or stop |
+| **4. Review and decide the next round** | Revalidate scripts and tests (as deterministic as possible) when data changes; pay down technical debt on what proved useful | Compare cheaper models once a task is proven; review plans and outputs ("building by reading") | Measure whether it solved the real problem (not vanity metrics) and choose whether to improve, change the bet, buy support, or stop |
 
 
 <div class="g-lia g-lia-diario" markdown="1">
