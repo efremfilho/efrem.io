@@ -82,7 +82,7 @@ You can follow Lia's story in order or follow the thread of your own project:
 
 Every chapter revisits concepts in **What is worth keeping from this round?**, with a question to connect them. Then comes **What about your project?**: a question and an attempt to bring to what you are building. Return to your notes: what changed, what did you decide, and what do you still want to investigate? Lia's story accompanies that investigation; your project may call for a different path.
 
-This material grew out of recordings of my classes at FGV EPPG, a school of public policy in Brasília, of workshops for product people, of conversations where I walk people through my process, and of what I've been writing since 2025. The text was generated with AI from that material and edited by me. It was written in Portuguese first; this is the English edition. It is a living guide: I come back, fix and expand it.
+This material grew out of recordings of my classes at FGV EPPG, a school of public policy in Brasília, of workshops for product people, of conversations where I walk people through my process, and of what I've been writing since 2025. The text was generated with AI from that material, in conversation with me, and then edited by me. It was written in Portuguese first; this is the English edition. It is a living guide: I come back, fix and expand it.
 
 **A warning.** At several points I step outside my field: law, statistics, design, education. Where that happens, I say so and cite the people who study the subject. Found a mistake? Tell me, and I will fix it.
 

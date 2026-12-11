@@ -9,7 +9,7 @@ part: 3
 permalink: /ia/generalista-responsavel/
 interactive: "autoavaliação"
 piece: "o serviço continua; a próxima aposta está em disputa"
-last_modified: 2026-12-10
+last_modified: 2026-12-11
 ---
 
 <div class="g-lia" markdown="1">
@@ -172,6 +172,8 @@ Se você chegou até aqui — seguindo em ordem ou pulando pelo problema que apa
 | **2. Fatiar e construir** *(Ato 2)* | Desenhar o fluxo; fatiar por **domínios** e por **camadas** (*frente, regras, dados* e *APIs*); definir **fronteiras** e conferir a **localidade** | Dar contexto na altitude certa; buscar nas fontes vigentes; chamar IA só onde há ambiguidade e usar script determinístico nas contas | Escrever o mini-PRD; guardar código, decisões, invariantes e script de auditoria no repositório; isolar chaves e ambientes |
 | **3. Operar com rédea** *(Ato 3)* | Garantir que o fluxo essencial não pare se a IA falhar; registrar logs passo a passo | Em voz, imagem e vídeo, separar o que foi capturado do que o modelo deduziu; cercar o acesso dos agentes | Pôr na mão de quem usa e observar sem explicar; muitos pedem, poucos aprovam ações sem volta; criar caminho para contestar erros |
 | **4. Revisar e decidir a próxima volta** | Revalidar scripts e testes (o mais determinísticos possível) quando os dados mudarem; pagar a dívida técnica do que se provou útil | Comparar modelos mais baratos para o que já está provado; revisar planos e saídas ("construir lendo") | Medir se resolveu o problema real (não métrica de vaidade) e escolher entre melhorar, mudar a aposta, contratar suporte ou parar |
+
+No [capítulo 8](/ia/contexto/) eu disse que, se tivesse de escolher uma única ideia deste guia, seria dar contexto. Chegando ao fim, acrescento uma coisa: o que eu quero também é contexto. Chego dizendo o objetivo, dali desce o resto, e a conversa me ajuda a ver se aquela é mesmo a pergunta. Este guia foi escrito assim, comigo falando e um agente ajudando a definir o que escrever. Vale para cada volta da tabela: leve a situação inteira, não a solução pronta. Depois, leia o que voltou.
 
 
 <div class="g-lia g-lia-diario" markdown="1">

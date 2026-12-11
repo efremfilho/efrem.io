@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/repositorio-e-memoria/
 interactive: "linha do tempo de branches + anatomia do repositório"
 piece: "o repositório com as decisões registradas"
-last_modified: 2026-11-17
+last_modified: 2026-12-11
 ---
 
 <div class="g-lia" markdown="1">
@@ -143,7 +143,7 @@ Sim. O [projeto deste site e deste guia](https://github.com/efremfilho/efrem.io)
 
 A estrutura de `docs/` acima é um exemplo de organização, não uma receita de pastas obrigatórias. Aqui, parte do material de trabalho está em `temp/`. **Estar na pasta do projeto não significa estar publicado.** As regras deste projeto deixam essa diferença explícita; o nome da pasta sozinho não faz isso.
 
-Uma decisão editorial concreta: português primeiro, inglês como espelho. Isso está nas instruções, em vez de depender de eu lembrar de repetir a cada pedido. Outra: referências são geradas a partir de uma base comum. O agente pode trabalhar no texto e executar os scripts de conferência no mesmo projeto. É desenvolvimento a serviço de um livro.
+Uma decisão editorial concreta: português primeiro, inglês como espelho. Isso está nas instruções, em vez de depender de eu lembrar de repetir a cada pedido. Outra: referências são geradas a partir de uma base comum. O agente pode trabalhar no texto e executar os scripts de conferência no mesmo projeto. É desenvolvimento a serviço de um livro. O texto também nasce em conversa: eu vou falando, e o agente me ajuda a definir o que escrever, quase como um biógrafo ([capítulo 8](/ia/contexto/)).
 
 E tem um limite importante: documento guardado não é documento lido. O agente precisa localizar o registro pertinente e trazê-lo para a tarefa. O repositório conserva o caminho; o contexto põe a parte necessária desse caminho na mesa.
 
