@@ -76,6 +76,7 @@ node _tools/guia/pdf.js <url> <saida.pdf>          # PDF da versão livro (preci
 - O diferencial é autonomia, não velocidade: fazer e não travar.
 - Os modelos aguentam pedidos grandes. O trabalho é organizar a solução, e saber pedir e ler o que voltou.
 - Dá à IA a situação inteira, mais do que a solução. O que ele quer já é contexto; a conversa ajuda a ver se a pergunta escrita é a que ele quer fazer.
+- Chama esse contexto de situação problemática, como Peter Checkland (estudado no doutorado dele): problema e solução chegam misturados, e problemas humanos não acabam, evoluem.
 - Vontade de fazer pesa mais do que acertar de primeira.
 - Ele não programa, mas faz desenvolvimento: diz o que quer resolver, e agentes implementam.
 - Teste conforme o contexto: às vezes com dado inventado, às vezes em uso real com volta atrás.

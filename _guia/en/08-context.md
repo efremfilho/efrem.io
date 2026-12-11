@@ -153,11 +153,15 @@ And asking is half of it. The other half is reading what came back to decide the
 
 ## Do I bring the solution or the situation?
 
-Sherif Mansour, who leads AI and product craft at a company that sells tools for teams to organize their work (an interested party, then), says the most important part of a product manager's job is [filling context](https://www.youtube.com/watch?v=hRtmV1mCBSE). It isn't making all the decisions; it's building a "shared brain" with the team, across three kinds of context: customer, product and market, and the business. A product manager is always closing context gaps, with the team and also with the people who lead the company. He talks mostly about people; agents come up in passing. I kept thinking about how I actually do this, and I see it happening much more with AI.
+Sherif Mansour, who leads AI and the product area at a company that sells tools for teams to organize their work (an interested party, then), says the most important part of a product manager's job is [filling context](https://www.youtube.com/watch?v=hRtmV1mCBSE). It isn't making all the decisions; it's building a "shared brain" with the team, across three kinds of context: customer, product and market, and the business. A product manager is always closing context gaps, with the team and also with the people who lead the company. He talks mostly about people; agents come up in passing. I kept thinking about how I actually do this, and I see it happening much more with AI.
 
 I pass along much more context than solution. I come in saying what I want, and all the context needed flows down from there: the whole situation, the problem as a whole. I hand over the tools too, but what weighs most is the context.
 
 Then we talk about what the problem is and what the possible solutions are. The assistants help me think about whether that's really the question I want to ask, because sometimes what I want isn't what I manage to write. AI, especially coding agents, helps me a lot to define the problem and think through the solution. It's the dashboard story from [chapter 13](/ai/from-request-to-app/) turned on me: what I ask for is a solution; what I have is a problem.
+
+Mansour himself offers a counterpoint: sometimes starting with the solution is the best path. I agree, and that's why I call all of this context. Often what I have in my head is a solution, not a problem separate from it. That's where the assistants help: thinking through problem and solution together. So I call this context a **problematic situation**: problem and solution, all mixed together.
+
+The term comes from Peter Checkland, whom I studied in my doctorate. The methodology he created doesn't start from a given problem waiting for a solution; it starts from a [problematic situation](https://www.theorsociety.com/ORS/ORS/Publications/Magazines/IOR/July-2025/SSM_Checkland.aspx), and the aim is to improve it and learn from it, not to "solve" it. Once you act, the situation is already different, and the learning cycle starts again. This is how I sum up what I learned from him: human problems don't end, they evolve. People from the startup world will recognize the idea in what Eric Ries, building on Steve Blank's work, calls [validated learning](https://www.startuplessonslearned.com/2009/04/validated-learning-about-customers.html) about customers: that's how a startup measures its own progress. In both cases, problem and solution don't arrive separately; they get worked out together as we learn.
 
 I do this all the time. [I record the meeting, take the transcript](/blog/en/recording-calls-to-think-with-claude/) and bring it into the conversation, to discuss what I need to do. This guide is another example: I use the agent almost like a biographer. I keep talking, and it helps me write, define what needs to be written, and think through solutions for what isn't settled yet.
 
@@ -204,6 +208,7 @@ And teachers aren't immune. In a training session for colleagues, I set an exerc
 - **Project memory:** stored decisions only help if they are found and brought into the current work.
 - **Instruction:** goals, examples, and limits guide the task. Fitting in the window does not guarantee everything will be used well.
 - **Goal:** it's context too. The conversation can help you see whether the question you wrote is the one you want to ask.
+- **Problematic situation:** the context in which problem and solution arrive mixed together; acting changes the situation, and learning starts again.
 
 How can two agents using the same model produce different responses for the same project?
 
@@ -246,6 +251,8 @@ Each pair picks a real task from their work. First they write the request the wa
 - Maranhão Filho, É. (2025, May 5). *Chapter 8: building with my AI team*. efrem.io. <https://efrem.io/blog/en/chapter-8-building-with-an-ai-team/>
 - Maranhão Filho, É. (2026, August 18). *Recording calls to think things through with Claude*. efrem.io. <https://efrem.io/blog/en/recording-calls-to-think-with-claude/>
 - Maranhão Filho, É. (2026, February 12). *Knowing how to write is an underrated skill*. efrem.io. <https://efrem.io/blog/en/knowing-how-to-write-is-an-underrated-skill/>
+- Paucar-Caceres, A. (2025, July). Half century of Peter Checkland's soft systems methodology. *Inside OR*. The OR Society. <https://www.theorsociety.com/ORS/ORS/Publications/Magazines/IOR/July-2025/SSM_Checkland.aspx>
+- Ries, E. (2009, April 14). *Validated learning about customers*. Startup Lessons Learned. <https://www.startuplessonslearned.com/2009/04/validated-learning-about-customers.html>
 - Rosala, M., & Moran, K. (2024, June 21). *Synthetic users: If, when, and how to use AI-generated "research"*. Nielsen Norman Group. <https://www.nngroup.com/articles/synthetic-users/>
 - Sanderson, G. (2024, August 31). *How might LLMs store facts* [Illustrated lesson; text adaptation by Justin Sun]. 3Blue1Brown. <https://www.3blue1brown.com/lessons/mlp/>
 
@@ -254,5 +261,7 @@ Each pair picks a real task from their work. First they write the request the wa
 The persona rehearsal case is the author’s account; the original idea came from a designer he worked with. Rosala and Moran (2024) discuss limits of synthetic research. In the interview, Alves (2026) discusses risk reduction (minute 4), limits for critical decisions (17), and complementing real people (52). He co-founded a company selling this research.
 
 Mansour is Head of AI and Product Craft at Atlassian, which sells tools such as Jira, Confluence, and Rovo; he is an interested party, and the episode has sponsors. In the interview: filling context as the most important part of the job, the shared brain, and the three kinds of context (minutes 2 to 4); filling context with humans "and I guess these days with agents too" (2:29); product managers don't own decision-making, they own decision-making velocity (29:29); using AI to help the team close a context gap (29:44 to 30:45); closing the context gap with company leaders (1:05:47 to 1:06:11); open-by-default context, for people and for AI (1:18:06 to 1:18:32). He also argues that in some cases starting with the solution is the best path (46:05 to 51:58). Mansour talks mostly about the team; the move to AI is the author's.
+
+"Problematic situation" is the term of Peter Checkland, creator of Soft Systems Methodology, whom the author studied in his doctorate. The description of the method as a never-ending learning cycle that seeks to improve the situation rather than "solve" it is in Paucar-Caceres (2025); Checkland's own works were not consulted for this passage. "Human problems don't end, they evolve" is the author's summary, not a literal quote. Ries (2009) calls validated learning about customers the measure of a startup's progress and notes that Steve Blank calls this customer validation.
 
 </div>
