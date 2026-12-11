@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/context/
 interactive: "build a context window + three prompts"
 piece: "the project's instructions file"
-last_modified: 2026-11-16
+last_modified: 2026-12-11
 ---
 
 <div class="g-lia" markdown="1">
@@ -139,7 +139,7 @@ And when I talk about innovation here, I include bringing something to market, g
 
 If I had to rank what goes into a request:
 
-1. **What I want.** The goal, spelled out. It's what weighs the most, by far.
+1. **What I want.** The goal, spelled out. It's what weighs the most, by far, and it's already part of the context: it's where I come in, and the rest flows down from it.
 2. **Context.** The story behind it, the documents, what a person on the other side would already know.
 3. **Examples.** A few good ones, of the kind of answer I expect.
 4. **How to think about the problem.** The steps, when the order matters.
@@ -150,6 +150,18 @@ That order changes as the models change. Giving the model a role ("you are an ex
 A case of missing context. One semester I told the class that the assignments would be graded with AI. The class quickly figured out you could hand in the previous week's assignment and get full marks: the AI only checked whether it was correct. Nobody had told it what week we were in.
 
 And asking is half of it. The other half is reading what came back to decide the next request.
+
+## Do I bring the solution or the situation?
+
+Sherif Mansour, who leads AI and product craft at a company that sells tools for teams to organize their work (an interested party, then), says the most important part of a product manager's job is [filling context](https://www.youtube.com/watch?v=hRtmV1mCBSE). It isn't making all the decisions; it's building a "shared brain" with the team, across three kinds of context: customer, product and market, and the business. A product manager is always closing context gaps, with the team and also with the people who lead the company. He talks mostly about people; agents come up in passing. I kept thinking about how I actually do this, and I see it happening much more with AI.
+
+I pass along much more context than solution. I come in saying what I want, and all the context needed flows down from there: the whole situation, the problem as a whole. I hand over the tools too, but what weighs most is the context.
+
+Then we talk about what the problem is and what the possible solutions are. The assistants help me think about whether that's really the question I want to ask, because sometimes what I want isn't what I manage to write. AI, especially coding agents, helps me a lot to define the problem and think through the solution. It's the dashboard story from [chapter 13](/ai/from-request-to-app/) turned on me: what I ask for is a solution; what I have is a problem.
+
+I do this all the time. [I record the meeting, take the transcript](/blog/en/recording-calls-to-think-with-claude/) and bring it into the conversation, to discuss what I need to do. This guide is another example: I use the agent almost like a biographer. I keep talking, and it helps me write, define what needs to be written, and think through solutions for what isn't settled yet.
+
+The care to take is not to turn the conversation into a search for confirmation. Rephrasing the question until I hear what I wanted is not finding the right question ([chapter 17](/ai/responsible-generalist/)).
 
 ## Can you rehearse a conversation with someone who isn't in the room?
 
@@ -191,6 +203,7 @@ And teachers aren't immune. In a training session for colleagues, I set an exerc
 - **Context:** the material available for that response; it differs from what the model learned during training.
 - **Project memory:** stored decisions only help if they are found and brought into the current work.
 - **Instruction:** goals, examples, and limits guide the task. Fitting in the window does not guarantee everything will be used well.
+- **Goal:** it's context too. The conversation can help you see whether the question you wrote is the one you want to ask.
 
 How can two agents using the same model produce different responses for the same project?
 
@@ -216,6 +229,7 @@ Each pair picks a real task from their work. First they write the request the wa
 - What was "obvious" in your head and wasn't on paper?
 - In the widget, why does the whole manual make the answer worse if the right information is in there?
 - What is the difference between giving a rule and giving a criterion?
+- In a recent request, was what you wrote the question you wanted to ask? How did you find out?
 
 </details>
 
@@ -227,8 +241,10 @@ Each pair picks a real task from their work. First they write the request the wa
 - Anthropic. (2025, September 29). *Effective context engineering for AI agents*. <https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents>
 - Chroma. (2025, July 14). *Context rot: How increasing input tokens impacts LLM performance* [Technical report]. <https://research.trychroma.com/context-rot>
 - Karpathy, A. (2025, June 18). *Software is changing (again)* [Video]. Y Combinator. <https://www.youtube.com/watch?v=LCEmiRjPEtQ>
+- Mansour, S. (2026, November 22). *First principles: What it takes to be a great product manager in the AI era* [Video]. Interview by L. Rachitsky. Lenny's Podcast. <https://www.youtube.com/watch?v=hRtmV1mCBSE>
 - Maranhão Filho, É. (2025, July 3). *Context engineering: do we need another concept?*. efrem.io. <https://efrem.io/blog/en/context-engineering-do-we-need-another-concept/>
 - Maranhão Filho, É. (2025, May 5). *Chapter 8: building with my AI team*. efrem.io. <https://efrem.io/blog/en/chapter-8-building-with-an-ai-team/>
+- Maranhão Filho, É. (2026, August 18). *Recording calls to think things through with Claude*. efrem.io. <https://efrem.io/blog/en/recording-calls-to-think-with-claude/>
 - Maranhão Filho, É. (2026, February 12). *Knowing how to write is an underrated skill*. efrem.io. <https://efrem.io/blog/en/knowing-how-to-write-is-an-underrated-skill/>
 - Rosala, M., & Moran, K. (2024, June 21). *Synthetic users: If, when, and how to use AI-generated "research"*. Nielsen Norman Group. <https://www.nngroup.com/articles/synthetic-users/>
 - Sanderson, G. (2024, August 31). *How might LLMs store facts* [Illustrated lesson; text adaptation by Justin Sun]. 3Blue1Brown. <https://www.3blue1brown.com/lessons/mlp/>
@@ -236,5 +252,7 @@ Each pair picks a real task from their work. First they write the request the wa
 *Notes:* The CPU-and-memory line paraphrases the passage where Karpathy compares LLMs to an operating system. Anthropic (2025) is the source for "attention budget", the "right altitude", and the principle of the smallest set of high-signal tokens. The context rot measurement is from Chroma (2025). The distinction between contextualized representations and patterns learned in parameters also draws on Sanderson (2024), in the MLP lesson. The "attention budget" is treated here as practical guidance; the Chroma study does not establish a fixed loss per token for every model or task.
 
 The persona rehearsal case is the author’s account; the original idea came from a designer he worked with. Rosala and Moran (2024) discuss limits of synthetic research. In the interview, Alves (2026) discusses risk reduction (minute 4), limits for critical decisions (17), and complementing real people (52). He co-founded a company selling this research.
+
+Mansour is Head of AI and Product Craft at Atlassian, which sells tools such as Jira, Confluence, and Rovo; he is an interested party, and the episode has sponsors. In the interview: filling context as the most important part of the job, the shared brain, and the three kinds of context (minutes 2 to 4); filling context with humans "and I guess these days with agents too" (2:29); product managers don't own decision-making, they own decision-making velocity (29:29); using AI to help the team close a context gap (29:44 to 30:45); closing the context gap with company leaders (1:05:47 to 1:06:11); open-by-default context, for people and for AI (1:18:06 to 1:18:32). He also argues that in some cases starting with the solution is the best path (46:05 to 51:58). Mansour talks mostly about the team; the move to AI is the author's.
 
 </div>

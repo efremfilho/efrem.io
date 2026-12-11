@@ -82,7 +82,7 @@ Você pode acompanhar a história da Lia em sequência ou puxar o fio do seu pr�
 
 Cada capítulo retoma os conceitos em **O que vale guardar desta volta?**, com uma pergunta para relacioná-los. Depois vem **E no seu projeto?**: uma pergunta e uma tentativa para levar ao que você está construindo. Volte às suas notas: o que mudou, o que você decidiu e o que ainda quer investigar? A história da Lia é uma companhia para essa investigação; o seu projeto pode pedir outro caminho.
 
-Este material nasceu das gravações das minhas aulas na FGV EPPG, em Brasília, de workshops para pessoas de produto, de conversas em que explico meu processo e do que venho escrevendo desde 2025. O texto foi gerado com IA a partir desse material e editado por mim. É um guia vivo: eu volto, corrijo e aumento.
+Este material nasceu das gravações das minhas aulas na FGV EPPG, em Brasília, de workshops para pessoas de produto, de conversas em que explico meu processo e do que venho escrevendo desde 2025. O texto foi gerado com IA a partir desse material, em conversa comigo, e editado por mim. É um guia vivo: eu volto, corrijo e aumento.
 
 **Um alerta.** Em vários pontos eu saio da minha área: direito, estatística, design, educação. Onde isso acontece, eu aviso e cito quem estuda o assunto. Achou um erro? Me avise, que eu corrijo.
 

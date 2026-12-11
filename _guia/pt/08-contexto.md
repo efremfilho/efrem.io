@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/contexto/
 interactive: "monte uma janela de contexto + três prompts"
 piece: "o arquivo de instruções do projeto"
-last_modified: 2026-11-16
+last_modified: 2026-12-11
 ---
 
 <div class="g-lia" markdown="1">
@@ -139,7 +139,7 @@ E quando falo de inovação aqui, incluo levar ao mercado, fazer chegar a quem v
 
 Se eu tivesse de pôr em ordem o que entra num pedido:
 
-1. **O que eu quero.** O objetivo, com todas as letras. É o que mais pesa, disparado.
+1. **O que eu quero.** O objetivo, com todas as letras. É o que mais pesa, disparado, e já é parte do contexto: é por onde eu chego, e dali desce o resto.
 2. **Contexto.** A história por trás, os documentos, o que a pessoa do outro lado já saberia.
 3. **Exemplos.** Poucos e bons, do tipo de resposta que eu espero.
 4. **Como pensar no problema.** Os passos, quando a ordem importa.
@@ -150,6 +150,18 @@ Essa ordem muda conforme os modelos mudam. Dar um papel ao modelo ("você é esp
 Um caso de contexto faltando. Num semestre avisei à turma que as atividades seriam corrigidas com IA. A turma descobriu rápido que dava para entregar a atividade da semana anterior e tirar dez: a IA só conferia se estava certa. Ninguém tinha contado a ela em que semana estávamos.
 
 E pedir é metade. A outra metade é ler o que voltou para decidir o próximo pedido.
+
+## Eu levo a solução ou a situação?
+
+Sherif Mansour, que lidera IA e o ofício de produto numa empresa que vende ferramentas para times organizarem o trabalho (parte interessada, portanto), diz que a parte mais importante do trabalho de quem faz produto é [preencher contexto](https://www.youtube.com/watch?v=hRtmV1mCBSE). Não é tomar todas as decisões; é construir um "cérebro compartilhado" com o time, em três contextos: o dos clientes, o do produto e do mercado, e o do negócio. Quem faz produto vive fechando lacunas de contexto, com o time e também com quem lidera a empresa. Ele fala sobretudo de gente; os agentes aparecem de passagem. Fiquei pensando em como eu faço isso de verdade, e vejo acontecer muito mais com a IA.
+
+Eu passo muito mais contexto do que solução. Chego dizendo o que eu quero, e dali desce todo o contexto necessário: a situação inteira, o problema como um todo. Dou as ferramentas também, mas o que mais pesa é o contexto.
+
+Aí a gente conversa sobre qual é o problema e quais são as soluções possíveis. Os assistentes me ajudam a pensar se aquela é mesmo a pergunta que eu quero fazer, porque às vezes o que eu quero não é o que eu estou sabendo escrever. A IA, principalmente os agentes que programam, me ajuda bastante a definir o problema e a pensar a solução. É a história do painel do [capítulo 13](/ia/do-pedido-ao-aplicativo/) virada para mim: o que eu peço é uma solução; o que eu tenho é um problema.
+
+Faço isso o tempo todo. [Gravo a reunião, pego a transcrição](/blog/pt/recording-calls-to-think-with-claude/) e levo para a conversa, para discutir o que preciso fazer. Este guia é outro exemplo: uso o agente quase como um biógrafo. Eu vou falando, e ele me ajuda a escrever, a definir o que precisa ser escrito e a pensar soluções para o que ainda não está resolvido.
+
+O cuidado é não transformar a conversa em procura por confirmação. Reformular a pergunta até ouvir o que eu queria não é achar a pergunta certa ([capítulo 17](/ia/generalista-responsavel/)).
 
 ## Dá para ensaiar uma conversa com quem não está na sala?
 
@@ -191,6 +203,7 @@ E docente não está imune. Numa formação para colegas, pedi um exercício. A 
 - **Contexto:** o material disponível para aquela resposta; é diferente do que o modelo aprendeu no treino.
 - **Memória do projeto:** decisões guardadas só ajudam se forem encontradas e trazidas para o trabalho atual.
 - **Instrução:** objetivo, exemplos e limites orientam a tarefa. Caber na janela não garante que tudo será bem usado.
+- **Objetivo:** também é contexto. A conversa pode ajudar a ver se a pergunta escrita é a que se quer fazer.
 
 Como dois agentes com o mesmo modelo podem produzir respostas diferentes para o mesmo projeto?
 
@@ -216,6 +229,7 @@ Cada dupla escolhe uma tarefa real do seu trabalho. Primeiro escrevem o pedido c
 - O que estava "óbvio" na sua cabeça e não estava no papel?
 - No widget, por que o manual inteiro piora a resposta se a informação certa está lá dentro?
 - Qual é a diferença entre dar uma regra e dar um critério?
+- Num pedido recente, o que você escreveu era a pergunta que queria fazer? Como você descobriu?
 
 </details>
 
@@ -227,8 +241,10 @@ Cada dupla escolhe uma tarefa real do seu trabalho. Primeiro escrevem o pedido c
 - ANTHROPIC. **Effective context engineering for AI agents**. [*S. l.*], 29 set. 2025. Disponível em: <https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents>. Acesso em: 13 nov. 2026.
 - CHROMA. **Context rot**: how increasing input tokens impacts LLM performance. [*S. l.*], 14 jul. 2025. Relatório técnico. Disponível em: <https://research.trychroma.com/context-rot>. Acesso em: 13 nov. 2026.
 - KARPATHY, Andrej. **Software is changing (again)**. [*S. l.*]: Y Combinator, 18 jun. 2025. 1 vídeo. Disponível em: <https://www.youtube.com/watch?v=LCEmiRjPEtQ>. Acesso em: 13 nov. 2026.
+- MANSOUR, Sherif. **First principles**: what it takes to be a great product manager in the AI era. Entrevista a Lenny Rachitsky. [*S. l.*]: Lenny's Podcast, 22 nov. 2026. 1 vídeo (82 min). Disponível em: <https://www.youtube.com/watch?v=hRtmV1mCBSE>. Acesso em: 11 dez. 2026.
 - MARANHÃO FILHO, Éfrem. **Capítulo 8: construindo com meu time de IA**. [*S. l.*]: efrem.io, 5 maio 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/chapter-8-building-with-an-ai-team/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Engenharia de contexto: precisamos de mais um conceito?**. [*S. l.*]: efrem.io, 3 jul. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/context-engineering-do-we-need-another-concept/>. Acesso em: 17 nov. 2026.
+- MARANHÃO FILHO, Éfrem. **Gravar a call para pensar junto com o Claude**. [*S. l.*]: efrem.io, 18 ago. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/recording-calls-to-think-with-claude/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Saber escrever é uma habilidade subestimada**. [*S. l.*]: efrem.io, 12 fev. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/knowing-how-to-write-is-an-underrated-skill/>. Acesso em: 17 nov. 2026.
 - ROSALA, Maria; MORAN, Kate. **Synthetic users**: if, when, and how to use AI-generated "research". [*S. l.*]: Nielsen Norman Group, 21 jun. 2024. Disponível em: <https://www.nngroup.com/articles/synthetic-users/>. Acesso em: 15 nov. 2026.
 - SANDERSON, Grant. **How might LLMs store facts**. Adaptação textual de Justin Sun. [*S. l.*]: 3Blue1Brown, 31 ago. 2024. Lição ilustrada. Disponível em: <https://www.3blue1brown.com/lessons/mlp/>. Acesso em: 15 nov. 2026.
@@ -236,5 +252,7 @@ Cada dupla escolhe uma tarefa real do seu trabalho. Primeiro escrevem o pedido c
 *Notas:* A frase sobre CPU e memória é uma paráfrase do trecho em que Karpathy compara LLMs a um sistema operacional. De Anthropic (2025) vêm "orçamento de atenção", a "altitude certa" e o princípio do menor conjunto de tokens de alto sinal. A medição do *context rot* é de Chroma (2025). A distinção entre representações contextualizadas e padrões aprendidos nos parâmetros também se apoia em Sanderson (2024), na lição sobre MLPs. "Orçamento de atenção" é tratado aqui como orientação prática; o estudo de Chroma não estabelece uma perda fixa por token para qualquer modelo ou tarefa.
 
 O caso de ensaio com personas é um relato do autor; a ideia inicial foi de uma designer com quem trabalhou. Rosala e Moran (2024) discutem limites da pesquisa sintética. Na entrevista, Alves (2026) discute redução de risco (minuto 4), limites para decisões críticas (17) e complementaridade com pessoas reais (52). Ele é cofundador de uma empresa que vende essa pesquisa.
+
+Mansour é chefe de IA e do ofício de produto na Atlassian, que vende ferramentas como Jira, Confluence e Rovo; é parte interessada, e o episódio tem patrocinadores. Na entrevista: preencher contexto como a parte mais importante do trabalho, o cérebro compartilhado e os três contextos (minutos 2 a 4); preencher contexto com pessoas "e, imagino, hoje em dia com agentes também" (2:29); quem faz produto não é dono das decisões, e sim da velocidade com que o time decide (29:29); usar IA para ajudar o time a fechar uma lacuna de contexto (29:44 a 30:45); fechar a lacuna de contexto com quem lidera a empresa (1:05:47 a 1:06:11); contexto aberto por padrão, para pessoas e para a IA (1:18:06 a 1:18:32). Ele também defende que, em alguns casos, começar pela solução é o melhor caminho (46:05 a 51:58). Traduções e paráfrases são minhas. Mansour fala sobretudo do time; a passagem para a IA é do autor.
 
 </div>

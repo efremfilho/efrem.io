@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/repository-as-memory/
 interactive: "branch timeline + repository anatomy"
 piece: "the repository with the decisions on record"
-last_modified: 2026-11-17
+last_modified: 2026-12-11
 ---
 
 <div class="g-lia" markdown="1">
@@ -143,7 +143,7 @@ Yes. The [project for this site and guide](https://github.com/efremfilho/efrem.i
 
 The `docs/` structure above is an example of organization, not a recipe of required folders. Here, some working material lives in `temp/`. **Being in the project folder doesn't mean being published.** This project's rules make the distinction explicit; the folder name alone doesn't do that.
 
-One concrete editorial decision: Portuguese first, English as its mirror. That's in the instructions instead of depending on me remembering to repeat it with each request. Another: references are generated from a shared source list. The agent can work on the text and run the checking scripts in the same project. It's development in service of a book.
+One concrete editorial decision: Portuguese first, English as its mirror. That's in the instructions instead of depending on me remembering to repeat it with each request. Another: references are generated from a shared source list. The agent can work on the text and run the checking scripts in the same project. It's development in service of a book. The text is born in conversation too: I keep talking, and the agent helps me define what to write, almost like a biographer ([chapter 8](/ai/context/)).
 
 And there's an important limit: a stored document isn't necessarily a read document. The agent needs to locate the relevant record and bring it into the task. The repository preserves the path; context puts the necessary part of that path on the desk.
 
