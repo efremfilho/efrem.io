@@ -78,8 +78,11 @@ Dados + Regra explícita  ──►  Saída</code>
 			<code class="g-board-math">Aprendizado (treino):
 Dados + Saída esperada   ──►  Pesos (modelo)
 Uso (inferência):
-Dados novos + Pesos      ──►  Estimativa / Geração</code>
-			<p>Se errar, investigue os exemplos do treino, o que ficou de fora das colunas e o contexto da pergunta.</p>
+Dados novos + Pesos      ──►  Estimativa</code>
+			<p>Se errar, investigue os exemplos do treino e o que ficou de fora das colunas.</p>
+			<code class="g-board-math">IA generativa (pedido aberto):
+Pedido + Contexto + Modelo geral  ──►  Texto, análise, código</code>
+			<p>Ninguém escreveu a regra daquela tarefa: o pedido diz o que fazer. Se errar, confira nas fontes e veja que contexto faltou no pedido.</p>
 		</div>
 	</div>
 	<figcaption><strong>Fontes do quadro:</strong> adaptado do diagrama de camadas das aulas de <em>Intro IA</em> do autor (Maranhão Filho, 2025), da distinção entre autonomia e adaptatividade do curso <em>Elements of AI</em> (University of Helsinki; MinnaLearn, 2018) e do marco conceitual de sistemas de IA da OCDE (OECD, 2024).</figcaption>

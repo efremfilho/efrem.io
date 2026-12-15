@@ -78,8 +78,11 @@ Data + Explicit rule     ──►  Output</code>
 			<code class="g-board-math">Learning (training):
 Data + Expected output   ──►  Weights (model)
 In use (inference):
-New data + Weights       ──►  Estimate / Generation</code>
-			<p>When it fails, investigate the training examples, what was left out of the columns, and the prompt context.</p>
+New data + Weights       ──►  Estimate</code>
+			<p>When it fails, investigate the training examples and what was left out of the columns.</p>
+			<code class="g-board-math">Generative AI (open request):
+Request + Context + General model  ──►  Text, analysis, code</code>
+			<p>Nobody wrote the rule for that task: the request says what to do. When it fails, check against the sources and see what context the request was missing.</p>
 		</div>
 	</div>
 	<figcaption><strong>Board sources:</strong> adapted from the author's <em>Intro IA</em> lecture board (Maranhão Filho, 2025), the autonomy/adaptivity distinction in <em>Elements of AI</em> (University of Helsinki; MinnaLearn, 2018), and the OECD AI system framework (OECD, 2024).</figcaption>
