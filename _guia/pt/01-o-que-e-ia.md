@@ -34,16 +34,23 @@ E nenhuma dessas capacidades prova consciência, intenção ou vontade. Para que
 
 Uma calculadora de bolso executa operações definidas. Uma planilha pode aplicar fórmulas a milhares de linhas sem que alguém aperte uma tecla para cada conta. Fazer muitos passos automaticamente, portanto, não basta para distinguir IA.
 
-Para começar a investigar, compare duas maneiras de construir uma solução:
+Para começar a investigar, compare três maneiras de construir uma solução:
 
-| | Regras escritas diretamente | Comportamento aprendido com exemplos |
-|---|---|---|
-| **Exemplo** | Avisar quando alguém acumula cinco faltas | Estimar abandono a partir de registros históricos |
-| **De onde vem a regra** | Alguém escolheu o limite e escreveu a condição | O treino ajustou relações nos dados segundo um objetivo |
-| **O que perguntar** | Por que esse limite? A conta implementa o combinado? | Que exemplos entraram? Em que situações a estimativa falha? |
-| **Em uso** | Pode executar sem intervenção a cada passo | Pode usar um modelo fixo, sem novo aprendizado naquele momento |
+| | Regras criadas por pessoas | Comportamento aprendido com exemplos | IA generativa, com pedidos abertos |
+|---|---|---|---|
+| **Exemplo** | Avisar quando alguém acumula cinco faltas | Estimar abandono a partir de registros históricos | Pedir: "pensando nas boas práticas de busca ativa, o que você olharia nesta lista antes de cada visita?" |
+| **De onde vem o comportamento** | Alguém que entende do assunto escolheu o limite e escreveu a condição | O treino ajustou relações nos dados segundo um objetivo | Também do treino, com uma massa enorme de dados e um objetivo geral; no uso, do contexto que vai no pedido |
+| **O que exige antes** | Alguém que já saiba o assunto e transforme o que sabe em regra | Exemplos com o resultado conhecido e uma tarefa bem delimitada | Saber pedir, dar contexto e conferir; a tarefa não precisa estar escrita antes |
+| **O que perguntar** | Por que esse limite? A conta implementa o combinado? | Que exemplos entraram? Em que situações a estimativa falha? | Isso confere com as fontes e com o caso? O pedido tinha o contexto necessário? |
+| **Em uso** | Pode executar sem intervenção a cada passo | Pode usar um modelo fixo, sem novo aprendizado naquele momento | Atende pedidos que ninguém previu; o mesmo pedido pode voltar diferente |
 
-As duas maneiras podem aparecer no mesmo produto. Este quadro compara maneiras de construir, não separa toda a história da computação em "com IA" e "sem IA".
+A primeira é a mais comum. Quem cria a regra costuma ser uma pessoa especialista, que entende do assunto e decide meio pela intuição, meio pelos muitos casos que já viu na vida. A inferência é feita por gente; a máquina só executa. Para escrever "cinco faltas", alguém precisou saber antes por que cinco.
+
+A segunda é o aprendizado de máquina: em vez de alguém escrever o limite, o treino ajusta o modelo a partir de exemplos, para uma tarefa delimitada.
+
+A terceira também nasce do aprendizado, mas numa escala que muda o uso. Treinado com uma massa enorme de dados, o modelo vira uma máquina geral, e dá para pedir coisas abertas: "pense nas melhores práticas", "traga o que você acha disso". Em vez de ter de aprender tudo antes, eu posso fazer perguntas e pedidos mais inteligentes, que ela dá conta de atender. O que continua comigo é ler o que voltou e conferir.
+
+As três maneiras podem aparecer no mesmo produto. Este quadro compara maneiras de construir, não separa toda a história da computação em "com IA" e "sem IA".
 
 <figure class="g-board">
 	<div class="g-board-title">Quadro de conceito · Onde mora cada peça <span>Do guarda-chuva da IA à escolha de engenharia</span></div>
@@ -142,7 +149,7 @@ Paro a linha do tempo aí. O resto é o presente — e o trabalho deste guia é 
 
 ## O que vale guardar desta volta?
 
-- **Regra escrita e aprendizado:** o comportamento pode vir de instruções definidas, de relações aprendidas com dados ou de uma combinação.
+- **Três maneiras de construir:** o comportamento pode vir de regras criadas por quem entende do assunto, de relações aprendidas com exemplos, de um modelo geral que atende pedidos abertos ou de uma combinação.
 - **Autonomia:** executar sem alguém guiar cada passo não significa aprender a cada execução.
 - **Treino e uso:** um modelo pode usar o que aprendeu sem alterar seus pesos naquela conversa.
 

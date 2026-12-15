@@ -34,16 +34,23 @@ And none of those capabilities proves consciousness, intention, or will. For som
 
 A pocket calculator executes defined operations. A spreadsheet can apply formulas to thousands of rows without someone pressing a key for each calculation. Automating many steps is therefore not enough to distinguish AI.
 
-To begin investigating, compare two ways of building a solution:
+To begin investigating, compare three ways of building a solution:
 
-| | Directly written rules | Behavior learned from examples |
-|---|---|---|
-| **Example** | Alert when someone reaches five absences | Estimate dropout from historical records |
-| **Where the rule comes from** | Someone chose the threshold and wrote the condition | Training adjusted relationships in data according to an objective |
-| **What to ask** | Why this threshold? Does the calculation implement the agreement? | Which examples were used? Where does the estimate fail? |
-| **In use** | Can run without intervention at each step | Can use a fixed model, without new learning at that moment |
+| | Rules created by people | Behavior learned from examples | Generative AI, with open requests |
+|---|---|---|---|
+| **Example** | Alert when someone reaches five absences | Estimate dropout from historical records | Ask: "thinking about good practices in student outreach, what would you look at in this list before each visit?" |
+| **Where the behavior comes from** | Someone who knows the subject chose the threshold and wrote the condition | Training adjusted relationships in data according to an objective | Also from training, on a huge mass of data with a general objective; in use, from the context in the request |
+| **What it takes beforehand** | Someone who already knows the subject and turns what they know into a rule | Examples with known outcomes and a well-defined task | Knowing how to ask, give context, and check; the task doesn't have to be written down beforehand |
+| **What to ask** | Why this threshold? Does the calculation implement the agreement? | Which examples were used? Where does the estimate fail? | Does this match the sources and the case? Did the request carry the context it needed? |
+| **In use** | Can run without intervention at each step | Can use a fixed model, without new learning at that moment | Handles requests nobody anticipated; the same request can come back different |
 
-Both ways can appear in the same product. This table compares ways of building; it doesn't divide the whole history of computing into "with AI" and "without AI."
+The first is the most common. Whoever creates the rule is usually an expert, someone who knows the subject and decides partly by intuition, partly from the many cases they've seen over a lifetime. The inference is made by people; the machine only executes. To write "five absences," someone had to know beforehand why five.
+
+The second is machine learning: instead of someone writing the threshold, training adjusts the model from examples, for a well-defined task.
+
+The third also comes from learning, but at a scale that changes how it's used. Trained on a huge mass of data, the model becomes a general machine, and you can ask for open-ended things: "think about the best practices," "tell me what you make of this." Instead of having to learn everything beforehand, I can ask smarter questions and make smarter requests, ones it can handle. What stays with me is reading what came back and checking it.
+
+All three ways can appear in the same product. This table compares ways of building; it doesn't divide the whole history of computing into "with AI" and "without AI."
 
 <figure class="g-board">
 	<div class="g-board-title">Concept board · Where each piece lives <span>From the AI umbrella to the engineering choice</span></div>
@@ -142,7 +149,7 @@ I'll stop the timeline there. The rest is the present — and this guide's job i
 
 ## What is worth keeping from this round?
 
-- **Written rules and learning:** behavior can come from defined instructions, relationships learned from data, or a combination.
+- **Three ways of building:** behavior can come from rules created by people who know the subject, from relationships learned from examples, from a general model that handles open requests, or from a combination.
 - **Autonomy:** running without someone guiding each step does not mean learning with every run.
 - **Training and use:** a model can use what it learned without changing its weights during that conversation.
 
