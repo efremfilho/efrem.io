@@ -1,5 +1,5 @@
 {
-  "_leia": "Base de referências do guia. \"fontes\": chave -> texto pronto em ABNT (pt) e APA (en); \"capitulos\": campo ref do capítulo -> chaves, em qualquer ordem (a lista sai em ordem alfabética); \"notas\": trecho que vai depois da lista, por idioma. Posts do blog citados no texto entram sozinhos. Depois de editar, rode: python3 _tools/guia/refs.py",
+  "_leia": "Base de referências do guia. \"fontes\": chave -> texto pronto em ABNT (pt) e APA (en); \"capitulos\": campo ref do capítulo -> chaves, em qualquer ordem (a lista sai em ordem alfabética); \"notas\": trecho que vai antes da lista, sob o título Notas, por idioma. Posts do blog citados no texto entram sozinhos. Depois de editar, rode: python3 _tools/guia/refs.py",
   "acesso_posts_pt": "17 nov. 2026",
   "fontes": {
     "aclu": {

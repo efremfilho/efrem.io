@@ -149,6 +149,10 @@ Distribua um regulamento de quatro ou cinco páginas (o da própria instituiçã
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+O exercício de escrita com fontes foi proposto pelo autor em 2014, inspirado em Goldsmith (2011). O documento original descreve identificação por cores, fontes múltiplas e discussão da confiabilidade.
+
 #### Referências
 
 - GOLDSMITH, Kenneth. **Uncreative writing**: managing language in the digital age. New York: Columbia University Press, 2011.
@@ -156,7 +160,5 @@ Distribua um regulamento de quatro ou cinco páginas (o da própria instituiçã
 - MARANHÃO FILHO, Éfrem. **Antes de RAG e MCP, aprenda o básico**. [*S. l.*]: efrem.io, 30 jun. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/before-rag-and-mcp-learn-the-basics/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Meu compromisso público de estudar IA até o fim do ano**. [*S. l.*]: efrem.io, 24 set. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/my-public-commitment-to-study-ai/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Trabalhos com plágio**. [*S. l.*], 2014. Instrução de atividade para estudantes. Disponível em: <https://docs.google.com/document/d/1MFKLA7-5aMS9MI32p3sNLCqLCmIFeQ_NFAfvylH2nzY/edit?usp=sharing>. Acesso em: 15 nov. 2026.
-
-*Notas:* O exercício de escrita com fontes foi proposto pelo autor em 2014, inspirado em Goldsmith (2011). O documento original descreve identificação por cores, fontes múltiplas e discussão da confiabilidade.
 
 </div>

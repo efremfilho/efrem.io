@@ -199,6 +199,10 @@ A person from another pair gets the app and a task ("log a visit"). The people w
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The cases are the author's accounts; names of people, clients, and companies were omitted. The building-series posts document learning phases, dated in the references. The diagnostic request suggested in the chapter is a teaching example, not a literal transcript of those episodes. Matt Pocock's continuous-improvement approach comes from the interview cited in chapter 7 (Pocock, 2026, minutes 7–8 and 1:02).
+
 #### References
 
 - Maranhão Filho, É. (2025, April 1). *Chapter 3: autonomy is the differentiator, not speed*. efrem.io. <https://efrem.io/blog/en/chapter-3-autonomy-not-speed/>
@@ -210,7 +214,5 @@ A person from another pair gets the app and a task ("log a visit"). The people w
 - Maranhão Filho, É. (2026, March 26). *Code is not the hard part*. efrem.io. <https://efrem.io/blog/en/code-is-not-the-hard-part/>
 - Maranhão Filho, É. (2026, October 27). *Product and UX have never mattered more*. efrem.io. <https://efrem.io/blog/en/product-and-ux-have-never-mattered-more/>
 - Pocock, M. (2026, November 20). *How to actually code with AI* [Video interview]. NetworkChuck. <https://www.youtube.com/watch?v=mU8WKII1gpk>
-
-*Notes:* The cases are the author's accounts; names of people, clients, and companies were omitted. The building-series posts document learning phases, dated in the references. The diagnostic request suggested in the chapter is a teaching example, not a literal transcript of those episodes. Matt Pocock's continuous-improvement approach comes from the interview cited in chapter 7 (Pocock, 2026, minutes 7–8 and 1:02).
 
 </div>

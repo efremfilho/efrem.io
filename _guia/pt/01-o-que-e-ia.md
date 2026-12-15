@@ -175,6 +175,12 @@ Peça para cada pessoa listar cinco tecnologias que usou hoje antes do almoço. 
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+As definições originais do curso: autonomia é "a capacidade de executar tarefas em ambientes complexos sem orientação constante de quem usa"; adaptatividade é "a capacidade de melhorar o desempenho aprendendo com a experiência" (tradução minha).
+
+A linha do tempo retoma a apresentação *Intro IA* do autor e usa o vídeo de Built From Nothing (2026) como fio narrativo, conferido com as fontes históricas: Turing (1950); encontro de Dartmouth (1956); Deep Blue contra Kasparov (1997); AlexNet (2012); AlphaGo contra Lee Sedol (2016); *Attention is all you need* (2017); ChatGPT, lançado em 30 de novembro de 2022. O recorte termina nesse lançamento, antes dos conflitos de direção posteriores. BERT entrou na busca do Google em 2019 (Nayak, 2019). Na entrevista de Dean e Shazeer (2025), o trecho sobre a demora para lançar um chatbot está em 2h06min–2h09min; é um relato de participantes, não prova de uma causa única. As fontes consultadas não sustentam que o Google tenha abandonado o investimento em IA por considerá-lo caro demais. Autonomia e adaptatividade são tratadas como dimensões, não como condições obrigatórias simultâneas. A OCDE (2024) distingue adaptação durante o desenvolvimento e após a entrada em uso. O quiz compara regras escritas e comportamentos aprendidos em exemplos simplificados.
+
 #### Referências
 
 - BUILT FROM NOTHING. **The ENTIRE history of AI: the 8 researchers who built modern AI (and why they left)**. [*S. l.*]: YouTube, 9 nov. 2026. 1 vídeo (16 min). Disponível em: <https://www.youtube.com/watch?v=YovHdlRN7VM>. Acesso em: 15 nov. 2026.
@@ -190,9 +196,5 @@ Peça para cada pessoa listar cinco tecnologias que usou hoje antes do almoço. 
 - TURING, A. M. Computing machinery and intelligence. **Mind**, [*s. l.*], v. 59, n. 236, p. 433–460, 1950. Disponível em: <https://www2.cs.sfu.ca/~vaughan/teaching/415/papers/turing1950.html>. Acesso em: 15 nov. 2026.
 - UNIVERSITY OF HELSINKI; MINNALEARN. **Elements of AI**: how should we define AI? [*S. l.*], [2018?]. Curso on-line. Disponível em: <https://course.elementsofai.com/1/1>. Acesso em: 13 nov. 2026.
 - VASWANI, Ashish *et al.* **Attention is all you need**. [*S. l.*]: arXiv, 2017. DOI: <https://doi.org/10.48550/arXiv.1706.03762>. Acesso em: 13 nov. 2026.
-
-*Notas:* As definições originais do curso: autonomia é "a capacidade de executar tarefas em ambientes complexos sem orientação constante de quem usa"; adaptatividade é "a capacidade de melhorar o desempenho aprendendo com a experiência" (tradução minha).
-
-A linha do tempo retoma a apresentação *Intro IA* do autor e usa o vídeo de Built From Nothing (2026) como fio narrativo, conferido com as fontes históricas: Turing (1950); encontro de Dartmouth (1956); Deep Blue contra Kasparov (1997); AlexNet (2012); AlphaGo contra Lee Sedol (2016); *Attention is all you need* (2017); ChatGPT, lançado em 30 de novembro de 2022. O recorte termina nesse lançamento, antes dos conflitos de direção posteriores. BERT entrou na busca do Google em 2019 (Nayak, 2019). Na entrevista de Dean e Shazeer (2025), o trecho sobre a demora para lançar um chatbot está em 2h06min–2h09min; é um relato de participantes, não prova de uma causa única. As fontes consultadas não sustentam que o Google tenha abandonado o investimento em IA por considerá-lo caro demais. Autonomia e adaptatividade são tratadas como dimensões, não como condições obrigatórias simultâneas. A OCDE (2024) distingue adaptação durante o desenvolvimento e após a entrada em uso. O quiz compara regras escritas e comportamentos aprendidos em exemplos simplificados.
 
 </div>

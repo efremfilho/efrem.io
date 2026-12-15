@@ -149,6 +149,10 @@ Hand out a four- or five-page set of regulations (your own institution's will do
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The source-based writing exercise was assigned by the author in 2014, inspired by Goldsmith (2011). The original document describes color identification, multiple sources, and discussion of reliability.
+
 #### References
 
 - Goldsmith, K. (2011). *Uncreative writing: Managing language in the digital age*. Columbia University Press.
@@ -156,7 +160,5 @@ Hand out a four- or five-page set of regulations (your own institution's will do
 - Maranhão Filho, É. (2014). *Trabalhos com plágio* [Assignment instructions, in Portuguese]. <https://docs.google.com/document/d/1MFKLA7-5aMS9MI32p3sNLCqLCmIFeQ_NFAfvylH2nzY/edit?usp=sharing>
 - Maranhão Filho, É. (2025, June 30). *Before RAG and MCP, learn the basics*. efrem.io. <https://efrem.io/blog/en/before-rag-and-mcp-learn-the-basics/>
 - Maranhão Filho, É. (2025, September 24). *My public commitment to study AI by the end of the year*. efrem.io. <https://efrem.io/blog/en/my-public-commitment-to-study-ai/>
-
-*Notes:* The source-based writing exercise was assigned by the author in 2014, inspired by Goldsmith (2011). The original document describes color identification, multiple sources, and discussion of reliability.
 
 </div>

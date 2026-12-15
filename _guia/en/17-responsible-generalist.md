@@ -242,6 +242,12 @@ Each person writes three personal commitments for using AI, one sentence each: o
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The source is an interview with Karim R. Lakhani, a professor at Harvard Business School. Passages used: marginal cost of expertise (minutes 34 and 47), the three ways of working with AI (2 to 4; in the interview, about 60% cyborgs, 14% centaurs and 27% self-automators), "I never take the first answer" (9), accountability and the "meat interface" (3 and 14), the required MBA course, with about 900 students (20 to 22), and who is most at risk (44 and 45). The experiment with consultants is Dell'Acqua et al. (2023).
+
+From Harari's conversation with Robert Guest (2026), the passages used are the Stone Age visitor and abundance (minutes 14–15), the plane and risk discussion (28–31), and digital vassal states (59–61). The visitor is a thought experiment, not a claim about Neanderthals. Harari attributes a 10% to 20% estimate of catastrophic risk to Elon Musk; this is an attribution made in the interview, not a directly verified Musk quotation or a measured probability. The reply that we are already aboard is part of the provocation Harari challenges. The guide revisits it to discuss responsibility and the capacity to act, without concluding that political choices have become impossible. The applications to Lia's case are teaching scenarios created for this guide. The categories and proportions reported in the interview are attributed to Lakhani; the chapter uses the images for reflection without extrapolating percentages to AI users in general.
+
 #### References
 
 - Dell'Acqua, F., McFowland, E., III, Mollick, E., Lifshitz-Assaf, H., Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R. (2023). *Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality* (Working Paper No. 24-013). Harvard Business School. <https://www.hbs.edu/faculty/Pages/item.aspx?num=64700>
@@ -256,9 +262,5 @@ Each person writes three personal commitments for using AI, one sentence each: o
 - Maranhão Filho, É. (2026, March 2). *I want to be in the last 1% to be replaced*. efrem.io. <https://efrem.io/blog/en/i-want-to-be-in-the-last-1-percent-to-be-replaced/>
 - Maranhão Filho, É. (2026, November 13). *As the cost of expertise drops, what counts is the will to build*. efrem.io. <https://efrem.io/blog/en/the-cost-of-expertise-and-the-will-to-build/>
 - Maranhão Filho, É. (2026, September 8). *The responsibility is still yours*. efrem.io. <https://efrem.io/blog/en/the-responsibility-is-still-yours/>
-
-*Notes:* The source is an interview with Karim R. Lakhani, a professor at Harvard Business School. Passages used: marginal cost of expertise (minutes 34 and 47), the three ways of working with AI (2 to 4; in the interview, about 60% cyborgs, 14% centaurs and 27% self-automators), "I never take the first answer" (9), accountability and the "meat interface" (3 and 14), the required MBA course, with about 900 students (20 to 22), and who is most at risk (44 and 45). The experiment with consultants is Dell'Acqua et al. (2023).
-
-From Harari's conversation with Robert Guest (2026), the passages used are the Stone Age visitor and abundance (minutes 14–15), the plane and risk discussion (28–31), and digital vassal states (59–61). The visitor is a thought experiment, not a claim about Neanderthals. Harari attributes a 10% to 20% estimate of catastrophic risk to Elon Musk; this is an attribution made in the interview, not a directly verified Musk quotation or a measured probability. The reply that we are already aboard is part of the provocation Harari challenges. The guide revisits it to discuss responsibility and the capacity to act, without concluding that political choices have become impossible. The applications to Lia's case are teaching scenarios created for this guide. The categories and proportions reported in the interview are attributed to Lakhani; the chapter uses the images for reflection without extrapolating percentages to AI users in general.
 
 </div>

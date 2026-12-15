@@ -190,6 +190,29 @@ Escreva no quadro o começo de uma frase ("O maior problema da nossa cidade é�
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+As explicações de Sanderson sobre LLMs, Transformer, atenção e MLPs são referências para a intuição do mecanismo. O roteiro por completar vem do vídeo curto; o mapa de relações adapta a explicação de embeddings; os exemplos com "banco" e a pasta da Lia são adaptações didáticas do guia. As abas não executam um modelo nem exibem pesos medidos. Na versão em inglês, o sentido de assento dá lugar à margem de rio, preservando a ambiguidade de *bank*. Atenção troca informação entre posições permitidas; no modelo de geração causal, cada posição não pode consultar tokens futuros. Esse limite não impede cálculos em paralelo durante o treino. As camadas intermediárias também transformam as representações; atenção não é a rede inteira. O anúncio original do ChatGPT documenta etapas posteriores ao pré-treino; Anthropic (2025), parte interessada, descreve o uso de ferramentas e informações recuperadas no contexto de agentes.
+
+Para ver o mecanismo, a ordem sugerida é: [visão breve](https://www.youtube.com/watch?v=LPZh9BOjkQs), [Transformer e embeddings](https://www.youtube.com/watch?v=wjZofJX0v4M), [atenção](https://www.3blue1brown.com/lessons/attention/) e [camadas intermediárias](https://www.3blue1brown.com/lessons/mlp/). O [Transformer Explainer](https://poloclub.github.io/transformer-explainer/) permite explorar um modelo pequeno por dentro. São aprofundamentos opcionais: nenhuma fórmula é pré-requisito para continuar o guia.
+
+O artigo de Vaswani *et al.* foi apresentado no arXiv em 12 de junho de 2017. A explicação de Uszkoreit (2017) complementa o artigo; a analogia da fila é uma simplificação didática.
+
+#### Para onde foram as oito pessoas do artigo?
+
+Recorte das trajetórias documentadas nas fontes consultadas em 15 de novembro de 2026. As datas dos comunicados e das notícias importam: uma biografia antiga não garante um vínculo atual. Páginas institucionais e perfis pessoais são fontes de partes interessadas; aqui sustentam vínculos e propostas declaradas, não atestados de qualidade das empresas.
+
+| Pessoa | Trajetória depois do trabalho no Google |
+|---|---|
+| Ashish Vaswani | Cofundou a [Adept](https://www.adept.ai/blog/introducing-adept/) e a [Essential AI](https://www.linkedin.com/posts/essentialai_essential-ai-linkedin-activity-7140477733100281856-m5Mc). Sua contratação pela [Nvidia foi noticiada em junho de 2026](https://www.groundlevel-ai.com/p/nvidia-quietly-acquihires-essential) por Sharon Goldman. |
+| Noam Shazeer | Cofundou a Character.AI e [voltou ao Google DeepMind em 2024](https://www.investing.com/news/economy-news/google-inks-licensing-deal-with-characterai-hires-its-cofounders-3552866). Depois: [OpenAI, em junho de 2026](https://www.axios.com/2026/06/18/noam-shazeer-google-openai-characterai). |
+| Niki Parmar | Cofundou a [Adept](https://www.adept.ai/blog/introducing-adept/) e a [Essential AI](https://www.linkedin.com/posts/essentialai_essential-ai-linkedin-activity-7140477733100281856-m5Mc). Seu [perfil profissional público](https://www.linkedin.com/in/nikiparmar) registra a Anthropic. |
+| Jakob Uszkoreit | Cofundou a [Inceptive](https://inceptive.com/blog/alnylam-ai-rnai-therapeutics-partnership), que aplica modelos à pesquisa de moléculas e medicamentos; o comunicado de 2026 o apresenta como CEO. |
+| Llion Jones | Cofundou a [Sakana AI](https://sakana.ai/company-info/), laboratório de pesquisa em IA sediado em Tóquio. |
+| Aidan N. Gomez | Cofundou a [Cohere](https://cohere.com/about), voltada a IA para organizações; a página institucional o apresenta como CEO. |
+| Łukasz Kaiser | Foi para a [OpenAI](https://forum.openai.com/public/events/virtual-event-learning-powerful-models-from-transformers-to-reasoners-and-beyond-dxm2qrm1au), onde a biografia do evento de 2025 o apresenta como pesquisador de aprendizado profundo. |
+| Illia Polosukhin | Cofundou o projeto de blockchain NEAR e a [NEAR AI](https://near.ai/company), cuja proposta é uma IA controlada por quem usa. |
+
 #### Referências
 
 - 3BLUE1BROWN. **Neural networks**. [*S. l.*], [2017-]. Série de vídeos. Disponível em: <https://www.3blue1brown.com/topics/neural-networks>. Acesso em: 13 nov. 2026.
@@ -216,26 +239,5 @@ Escreva no quadro o começo de uma frase ("O maior problema da nossa cidade é�
 - SANDERSON, Grant. **Transformers, the tech behind LLMs**. Adaptação textual de Justin Sun. [*S. l.*]: 3Blue1Brown, 1 abr. 2024. Lição ilustrada. Disponível em: <https://www.3blue1brown.com/lessons/gpt/>. Vídeo correspondente: <https://www.youtube.com/watch?v=wjZofJX0v4M>. Acesso em: 15 nov. 2026.
 - USZKOREIT, Jakob. **Transformer: a novel neural network architecture for language understanding**. [*S. l.*]: Google Research, 31 ago. 2017. Disponível em: <https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/>. Acesso em: 15 nov. 2026.
 - VASWANI, Ashish *et al.* **Attention is all you need**. [*S. l.*]: arXiv, 2017. DOI: <https://doi.org/10.48550/arXiv.1706.03762>. Acesso em: 13 nov. 2026.
-
-*Notas:* As explicações de Sanderson sobre LLMs, Transformer, atenção e MLPs são referências para a intuição do mecanismo. O roteiro por completar vem do vídeo curto; o mapa de relações adapta a explicação de embeddings; os exemplos com "banco" e a pasta da Lia são adaptações didáticas do guia. As abas não executam um modelo nem exibem pesos medidos. Na versão em inglês, o sentido de assento dá lugar à margem de rio, preservando a ambiguidade de *bank*. Atenção troca informação entre posições permitidas; no modelo de geração causal, cada posição não pode consultar tokens futuros. Esse limite não impede cálculos em paralelo durante o treino. As camadas intermediárias também transformam as representações; atenção não é a rede inteira. O anúncio original do ChatGPT documenta etapas posteriores ao pré-treino; Anthropic (2025), parte interessada, descreve o uso de ferramentas e informações recuperadas no contexto de agentes.
-
-Para ver o mecanismo, a ordem sugerida é: [visão breve](https://www.youtube.com/watch?v=LPZh9BOjkQs), [Transformer e embeddings](https://www.youtube.com/watch?v=wjZofJX0v4M), [atenção](https://www.3blue1brown.com/lessons/attention/) e [camadas intermediárias](https://www.3blue1brown.com/lessons/mlp/). O [Transformer Explainer](https://poloclub.github.io/transformer-explainer/) permite explorar um modelo pequeno por dentro. São aprofundamentos opcionais: nenhuma fórmula é pré-requisito para continuar o guia.
-
-O artigo de Vaswani *et al.* foi apresentado no arXiv em 12 de junho de 2017. A explicação de Uszkoreit (2017) complementa o artigo; a analogia da fila é uma simplificação didática.
-
-#### Para onde foram as oito pessoas do artigo?
-
-Recorte das trajetórias documentadas nas fontes consultadas em 15 de novembro de 2026. As datas dos comunicados e das notícias importam: uma biografia antiga não garante um vínculo atual. Páginas institucionais e perfis pessoais são fontes de partes interessadas; aqui sustentam vínculos e propostas declaradas, não atestados de qualidade das empresas.
-
-| Pessoa | Trajetória depois do trabalho no Google |
-|---|---|
-| Ashish Vaswani | Cofundou a [Adept](https://www.adept.ai/blog/introducing-adept/) e a [Essential AI](https://www.linkedin.com/posts/essentialai_essential-ai-linkedin-activity-7140477733100281856-m5Mc). Sua contratação pela [Nvidia foi noticiada em junho de 2026](https://www.groundlevel-ai.com/p/nvidia-quietly-acquihires-essential) por Sharon Goldman. |
-| Noam Shazeer | Cofundou a Character.AI e [voltou ao Google DeepMind em 2024](https://www.investing.com/news/economy-news/google-inks-licensing-deal-with-characterai-hires-its-cofounders-3552866). Depois: [OpenAI, em junho de 2026](https://www.axios.com/2026/06/18/noam-shazeer-google-openai-characterai). |
-| Niki Parmar | Cofundou a [Adept](https://www.adept.ai/blog/introducing-adept/) e a [Essential AI](https://www.linkedin.com/posts/essentialai_essential-ai-linkedin-activity-7140477733100281856-m5Mc). Seu [perfil profissional público](https://www.linkedin.com/in/nikiparmar) registra a Anthropic. |
-| Jakob Uszkoreit | Cofundou a [Inceptive](https://inceptive.com/blog/alnylam-ai-rnai-therapeutics-partnership), que aplica modelos à pesquisa de moléculas e medicamentos; o comunicado de 2026 o apresenta como CEO. |
-| Llion Jones | Cofundou a [Sakana AI](https://sakana.ai/company-info/), laboratório de pesquisa em IA sediado em Tóquio. |
-| Aidan N. Gomez | Cofundou a [Cohere](https://cohere.com/about), voltada a IA para organizações; a página institucional o apresenta como CEO. |
-| Łukasz Kaiser | Foi para a [OpenAI](https://forum.openai.com/public/events/virtual-event-learning-powerful-models-from-transformers-to-reasoners-and-beyond-dxm2qrm1au), onde a biografia do evento de 2025 o apresenta como pesquisador de aprendizado profundo. |
-| Illia Polosukhin | Cofundou o projeto de blockchain NEAR e a [NEAR AI](https://near.ai/company), cuja proposta é uma IA controlada por quem usa. |
 
 </div>

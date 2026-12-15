@@ -693,6 +693,7 @@ main { animation-fill-mode: backwards; }
 .g-fontes ul { margin: 0; padding-left: 0; list-style: none; }
 .g-fontes li { margin: .6rem 0; }
 .g-fontes p { margin: .8rem 0 0; }
+.g-fontes p + h4, .g-fontes p + h5 { margin-top: 1.6rem; }
 .g-fontes a { overflow-wrap: anywhere; }
 
 /* Nota que substitui o widget na impressão */

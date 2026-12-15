@@ -175,6 +175,12 @@ Ask each person to list five technologies they used today before lunch. In pairs
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The course's original definitions: autonomy is "the ability to perform tasks in complex environments without constant guidance by a user"; adaptivity is "the ability to improve performance by learning from experience."
+
+The timeline revisits the author's *Intro IA* slides and uses the Built From Nothing video (2026) as a narrative thread, checked against historical sources: Turing (1950); the Dartmouth meeting (1956); Deep Blue against Kasparov (1997); AlexNet (2012); AlphaGo against Lee Sedol (2016); *Attention is all you need* (2017); ChatGPT, launched on November 30, 2022. The account stops at that launch, before the later leadership conflicts. BERT entered Google Search in 2019 (Nayak, 2019). In the Dean and Shazeer interview (2025), the discussion of the delay in launching a chatbot is at 2:06–2:09; it is a participant account, not proof of a single cause. The consulted sources do not support the claim that Google abandoned investment in AI because it considered it too expensive. Autonomy and adaptivity are treated as dimensions, not as two simultaneously mandatory conditions. OECD (2024) distinguishes adaptation during development and after deployment. The quiz compares written rules and learned behavior in simplified examples.
+
 #### References
 
 - Built From Nothing. (2026, November 9). *The ENTIRE history of AI: the 8 researchers who built modern AI (and why they left)* [Video]. YouTube. <https://www.youtube.com/watch?v=YovHdlRN7VM>
@@ -190,9 +196,5 @@ Ask each person to list five technologies they used today before lunch. In pairs
 - Turing, A. M. (1950). Computing machinery and intelligence. *Mind, 59*(236), 433–460. <https://www2.cs.sfu.ca/~vaughan/teaching/415/papers/turing1950.html>
 - University of Helsinki & MinnaLearn. (n.d.). *How should we define AI?* Elements of AI. <https://course.elementsofai.com/1/1>
 - Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., & Polosukhin, I. (2017). *Attention is all you need*. arXiv. <https://doi.org/10.48550/arXiv.1706.03762>
-
-*Notes:* The course's original definitions: autonomy is "the ability to perform tasks in complex environments without constant guidance by a user"; adaptivity is "the ability to improve performance by learning from experience."
-
-The timeline revisits the author's *Intro IA* slides and uses the Built From Nothing video (2026) as a narrative thread, checked against historical sources: Turing (1950); the Dartmouth meeting (1956); Deep Blue against Kasparov (1997); AlexNet (2012); AlphaGo against Lee Sedol (2016); *Attention is all you need* (2017); ChatGPT, launched on November 30, 2022. The account stops at that launch, before the later leadership conflicts. BERT entered Google Search in 2019 (Nayak, 2019). In the Dean and Shazeer interview (2025), the discussion of the delay in launching a chatbot is at 2:06–2:09; it is a participant account, not proof of a single cause. The consulted sources do not support the claim that Google abandoned investment in AI because it considered it too expensive. Autonomy and adaptivity are treated as dimensions, not as two simultaneously mandatory conditions. OECD (2024) distinguishes adaptation during development and after deployment. The quiz compares written rules and learned behavior in simplified examples.
 
 </div>

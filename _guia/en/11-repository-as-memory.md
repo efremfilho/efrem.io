@@ -208,6 +208,10 @@ Each person creates a GitHub account and a private repository for a project of t
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The preference for creating GitHub projects even when the deliverable is not code, using AGENTS.md and docs/ folders for decisions, paths taken, and meeting notes, is the author's account. The website and book case describes the repository structure: README.md, AGENTS.md, chapters, tools, and exclusion rules in .gitignore and _config.yml. The temp/ folder is local and private; its contents are not reproduced in this example. Git preserves recorded history for tracked files, not an automatic copy of everything in the working folder (Chacon & Straub, 2014, Section 2.2).
+
 #### References
 
 - *AGENTS.md*. (n.d.). <https://agents.md/>
@@ -218,7 +222,5 @@ Each person creates a GitHub account and a private repository for a project of t
 - Maranhão Filho, É. (2026, July 28). *Processes and guardrails for product builders and devs working together*. efrem.io. <https://efrem.io/blog/en/processes-and-guardrails-for-product-builders-and-devs/>
 - Maranhão Filho, É. (2026, November 17). *Coding agents are becoming a commodity*. efrem.io. <https://efrem.io/blog/en/coding-agents-are-becoming-a-commodity/>
 - Maranhão Filho, É. (n.d.). *efrem.io* [Repository for the website and AI Without the Magic guide]. GitHub. <https://github.com/efremfilho/efrem.io>
-
-*Notes:* The preference for creating GitHub projects even when the deliverable is not code, using AGENTS.md and docs/ folders for decisions, paths taken, and meeting notes, is the author's account. The website and book case describes the repository structure: README.md, AGENTS.md, chapters, tools, and exclusion rules in .gitignore and _config.yml. The temp/ folder is local and private; its contents are not reproduced in this example. Git preserves recorded history for tracked files, not an automatic copy of everything in the working folder (Chacon & Straub, 2014, Section 2.2).
 
 </div>

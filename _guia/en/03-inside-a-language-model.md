@@ -190,6 +190,29 @@ Write the beginning of a sentence on the board ("The biggest problem in our city
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+Sanderson's lessons on LLMs, Transformers, attention, and MLPs support the intuition for the mechanism. The script awaiting completion comes from the brief video; the relationship map adapts the embedding explanation; the bank examples and Lia's folder are teaching adaptations created for this guide. The tabs do not run a model or display measured weights. In English, a riverbank replaces the Portuguese bench meaning, preserving the ambiguity of the word. Attention exchanges information between permitted positions; in a causal generation model, each position cannot consult future tokens. This limit does not prevent parallel calculation during training. Intermediate layers also transform representations; attention is not the whole network. The original ChatGPT announcement documents stages after pre-training; Anthropic (2025), an interested party, describes tools and retrieved information in agent contexts.
+
+To see the mechanism, the suggested order is: [brief overview](https://www.youtube.com/watch?v=LPZh9BOjkQs), [Transformers and embeddings](https://www.youtube.com/watch?v=wjZofJX0v4M), [attention](https://www.3blue1brown.com/lessons/attention/), and [intermediate layers](https://www.3blue1brown.com/lessons/mlp/). The [Transformer Explainer](https://poloclub.github.io/transformer-explainer/) lets you explore a small model from inside. These are optional deeper readings: no formula is a prerequisite for continuing the guide.
+
+The paper by Vaswani et al. was submitted to arXiv on June 12, 2017. Uszkoreit's explanation (2017) complements the paper; the line-of-people analogy is a teaching simplification.
+
+#### Where did the eight people behind the paper go?
+
+A selection of career paths documented in sources consulted on November 15, 2026. The dates of announcements and reports matter: an old biography does not guarantee a current affiliation. Company pages and personal profiles come from interested parties; here they support affiliations and stated aims, not endorsements of company quality.
+
+| Person | Path after their work at Google |
+|---|---|
+| Ashish Vaswani | Co-founded [Adept](https://www.adept.ai/blog/introducing-adept/) and [Essential AI](https://www.linkedin.com/posts/essentialai_essential-ai-linkedin-activity-7140477733100281856-m5Mc). Sharon Goldman [reported his hiring by Nvidia in June 2026](https://www.groundlevel-ai.com/p/nvidia-quietly-acquihires-essential). |
+| Noam Shazeer | Co-founded Character.AI and [returned to Google DeepMind in 2024](https://www.investing.com/news/economy-news/google-inks-licensing-deal-with-characterai-hires-its-cofounders-3552866). Then: [OpenAI, June 2026](https://www.axios.com/2026/06/18/noam-shazeer-google-openai-characterai). |
+| Niki Parmar | Co-founded [Adept](https://www.adept.ai/blog/introducing-adept/) and [Essential AI](https://www.linkedin.com/posts/essentialai_essential-ai-linkedin-activity-7140477733100281856-m5Mc). Her [public professional profile](https://www.linkedin.com/in/nikiparmar) lists Anthropic. |
+| Jakob Uszkoreit | Co-founded [Inceptive](https://inceptive.com/blog/alnylam-ai-rnai-therapeutics-partnership), which applies models to molecular and drug research; the 2026 announcement identifies him as CEO. |
+| Llion Jones | Co-founded [Sakana AI](https://sakana.ai/company-info/), an AI research lab based in Tokyo. |
+| Aidan N. Gomez | Co-founded [Cohere](https://cohere.com/about), focused on AI for organizations; its company page identifies him as CEO. |
+| Łukasz Kaiser | Moved to [OpenAI](https://forum.openai.com/public/events/virtual-event-learning-powerful-models-from-transformers-to-reasoners-and-beyond-dxm2qrm1au), where the 2025 event biography identifies him as a deep learning researcher. |
+| Illia Polosukhin | Co-founded the NEAR blockchain project and [NEAR AI](https://near.ai/company), whose stated aim is user-owned AI. |
+
 #### References
 
 - 3Blue1Brown. (n.d.). *Neural networks* [Video series]. <https://www.3blue1brown.com/topics/neural-networks>
@@ -216,26 +239,5 @@ Write the beginning of a sentence on the board ("The biggest problem in our city
 - Sanderson, G. (2024, November 20). *Large language models explained briefly* [Illustrated lesson; text adaptation by Justin Sun]. 3Blue1Brown. <https://www.3blue1brown.com/lessons/mini-llm/> Companion video: <https://www.youtube.com/watch?v=LPZh9BOjkQs>
 - Uszkoreit, J.. (2017, August 31). *Transformer: a novel neural network architecture for language understanding*. Google Research. <https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/>
 - Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., & Polosukhin, I. (2017). *Attention is all you need*. arXiv. <https://doi.org/10.48550/arXiv.1706.03762>
-
-*Notes:* Sanderson's lessons on LLMs, Transformers, attention, and MLPs support the intuition for the mechanism. The script awaiting completion comes from the brief video; the relationship map adapts the embedding explanation; the bank examples and Lia's folder are teaching adaptations created for this guide. The tabs do not run a model or display measured weights. In English, a riverbank replaces the Portuguese bench meaning, preserving the ambiguity of the word. Attention exchanges information between permitted positions; in a causal generation model, each position cannot consult future tokens. This limit does not prevent parallel calculation during training. Intermediate layers also transform representations; attention is not the whole network. The original ChatGPT announcement documents stages after pre-training; Anthropic (2025), an interested party, describes tools and retrieved information in agent contexts.
-
-To see the mechanism, the suggested order is: [brief overview](https://www.youtube.com/watch?v=LPZh9BOjkQs), [Transformers and embeddings](https://www.youtube.com/watch?v=wjZofJX0v4M), [attention](https://www.3blue1brown.com/lessons/attention/), and [intermediate layers](https://www.3blue1brown.com/lessons/mlp/). The [Transformer Explainer](https://poloclub.github.io/transformer-explainer/) lets you explore a small model from inside. These are optional deeper readings: no formula is a prerequisite for continuing the guide.
-
-The paper by Vaswani et al. was submitted to arXiv on June 12, 2017. Uszkoreit's explanation (2017) complements the paper; the line-of-people analogy is a teaching simplification.
-
-#### Where did the eight people behind the paper go?
-
-A selection of career paths documented in sources consulted on November 15, 2026. The dates of announcements and reports matter: an old biography does not guarantee a current affiliation. Company pages and personal profiles come from interested parties; here they support affiliations and stated aims, not endorsements of company quality.
-
-| Person | Path after their work at Google |
-|---|---|
-| Ashish Vaswani | Co-founded [Adept](https://www.adept.ai/blog/introducing-adept/) and [Essential AI](https://www.linkedin.com/posts/essentialai_essential-ai-linkedin-activity-7140477733100281856-m5Mc). Sharon Goldman [reported his hiring by Nvidia in June 2026](https://www.groundlevel-ai.com/p/nvidia-quietly-acquihires-essential). |
-| Noam Shazeer | Co-founded Character.AI and [returned to Google DeepMind in 2024](https://www.investing.com/news/economy-news/google-inks-licensing-deal-with-characterai-hires-its-cofounders-3552866). Then: [OpenAI, June 2026](https://www.axios.com/2026/06/18/noam-shazeer-google-openai-characterai). |
-| Niki Parmar | Co-founded [Adept](https://www.adept.ai/blog/introducing-adept/) and [Essential AI](https://www.linkedin.com/posts/essentialai_essential-ai-linkedin-activity-7140477733100281856-m5Mc). Her [public professional profile](https://www.linkedin.com/in/nikiparmar) lists Anthropic. |
-| Jakob Uszkoreit | Co-founded [Inceptive](https://inceptive.com/blog/alnylam-ai-rnai-therapeutics-partnership), which applies models to molecular and drug research; the 2026 announcement identifies him as CEO. |
-| Llion Jones | Co-founded [Sakana AI](https://sakana.ai/company-info/), an AI research lab based in Tokyo. |
-| Aidan N. Gomez | Co-founded [Cohere](https://cohere.com/about), focused on AI for organizations; its company page identifies him as CEO. |
-| Łukasz Kaiser | Moved to [OpenAI](https://forum.openai.com/public/events/virtual-event-learning-powerful-models-from-transformers-to-reasoners-and-beyond-dxm2qrm1au), where the 2025 event biography identifies him as a deep learning researcher. |
-| Illia Polosukhin | Co-founded the NEAR blockchain project and [NEAR AI](https://near.ai/company), whose stated aim is user-owned AI. |
 
 </div>

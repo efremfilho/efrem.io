@@ -206,6 +206,14 @@ Distribua 10 cartões com frutas desenhadas (ou projete fotos). Peça que a turm
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+As lições de Grant Sanderson, do 3Blue1Brown, dão a base visual: algarismos manuscritos e redes em camadas (*But what is a neural network?*); ajuste pelo erro e teste com exemplos separados (*Gradient descent*); contribuição de cada parâmetro para o erro (*Backpropagation*). A combinação de traços e curvas é uma motivação para a arquitetura, não uma descrição garantida do que cada neurônio aprendeu. O painel de ajustes é uma analogia didática para parâmetros. O experimento da reta ilustra uma regressão simples, não uma rede neural completa. O relato da iniciação científica é do autor.
+
+Para continuar pela [série completa](https://www.3blue1brown.com/topics/neural-networks), vale acompanhar primeiro as imagens e as perguntas; as contas podem ficar para outra leitura. Aqui o percurso vai da representação ao treino e, no capítulo seguinte, ao contexto e à geração de linguagem. As datas das referências são as das lições escritas, que também apontam para os vídeos correspondentes.
+
+A divisão em supervisionado, não supervisionado e por reforço vem do resumo de estudos do autor, citado no texto. A votação dos vizinhos, o sobreajuste, o k-means e suas suposições seguem a documentação do scikit-learn; a definição de aprendizado por reforço segue Achiam (2018). Os trechos dessas documentações foram conferidos nos arquivos-fonte das páginas, nos repositórios públicos dos projetos. Os três experimentos de tipos de aprendizado são ilustrações didáticas com dados sorteados. No de vizinhos, a prova usa 30% dos pontos e os rótulos trocados atingem só o treino; o modelo de retas é uma regressão logística ajustada por descida do gradiente. O gabarito do k-means existe só porque o próprio experimento gerou os grupos. A grade usa *Q-learning* em tabela, com taxa de aprendizado 0,5 e desconto 0,95, e a moedinha paga toda vez que o agente entra na casa dela.
+
 #### Referências
 
 - 3BLUE1BROWN. **Neural networks**. [*S. l.*], [2017-]. Série de vídeos. Disponível em: <https://www.3blue1brown.com/topics/neural-networks>. Acesso em: 13 nov. 2026.
@@ -219,11 +227,5 @@ Distribua 10 cartões com frutas desenhadas (ou projete fotos). Peça que a turm
 - SCIKIT-LEARN DEVELOPERS. **Demonstration of k-means assumptions**. [*S. l.*], [s. d.]. Exemplo da documentação. Disponível em: <https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_assumptions.html>. Acesso em: 20 nov. 2026.
 - SCIKIT-LEARN DEVELOPERS. **K-means**. *In*: SCIKIT-LEARN DEVELOPERS. **scikit-learn User Guide**: Clustering. [*S. l.*], [s. d.]. Disponível em: <https://scikit-learn.org/stable/modules/clustering.html#k-means>. Acesso em: 20 nov. 2026.
 - SCIKIT-LEARN DEVELOPERS. **Nearest Neighbors Classification**. *In*: SCIKIT-LEARN DEVELOPERS. **scikit-learn User Guide**. [*S. l.*], [s. d.]. Disponível em: <https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification>. Acesso em: 20 nov. 2026.
-
-*Notas:* As lições de Grant Sanderson, do 3Blue1Brown, dão a base visual: algarismos manuscritos e redes em camadas (*But what is a neural network?*); ajuste pelo erro e teste com exemplos separados (*Gradient descent*); contribuição de cada parâmetro para o erro (*Backpropagation*). A combinação de traços e curvas é uma motivação para a arquitetura, não uma descrição garantida do que cada neurônio aprendeu. O painel de ajustes é uma analogia didática para parâmetros. O experimento da reta ilustra uma regressão simples, não uma rede neural completa. O relato da iniciação científica é do autor.
-
-Para continuar pela [série completa](https://www.3blue1brown.com/topics/neural-networks), vale acompanhar primeiro as imagens e as perguntas; as contas podem ficar para outra leitura. Aqui o percurso vai da representação ao treino e, no capítulo seguinte, ao contexto e à geração de linguagem. As datas das referências são as das lições escritas, que também apontam para os vídeos correspondentes.
-
-A divisão em supervisionado, não supervisionado e por reforço vem do resumo de estudos do autor, citado no texto. A votação dos vizinhos, o sobreajuste, o k-means e suas suposições seguem a documentação do scikit-learn; a definição de aprendizado por reforço segue Achiam (2018). Os trechos dessas documentações foram conferidos nos arquivos-fonte das páginas, nos repositórios públicos dos projetos. Os três experimentos de tipos de aprendizado são ilustrações didáticas com dados sorteados. No de vizinhos, a prova usa 30% dos pontos e os rótulos trocados atingem só o treino; o modelo de retas é uma regressão logística ajustada por descida do gradiente. O gabarito do k-means existe só porque o próprio experimento gerou os grupos. A grade usa *Q-learning* em tabela, com taxa de aprendizado 0,5 e desconto 0,95, e a moedinha paga toda vez que o agente entra na casa dela.
 
 </div>

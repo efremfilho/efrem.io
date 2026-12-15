@@ -206,6 +206,14 @@ Hand out 10 cards with drawings of fruit (or project photos). Ask the class to c
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+Grant Sanderson's 3Blue1Brown lessons provide the visual foundation: handwritten digits and layered networks (*But what is a neural network?*); error-based adjustment and testing on held-out examples (*Gradient descent*); each parameter's contribution to error (*Backpropagation*). Combining strokes and curves motivates the architecture; it is not a guaranteed description of what each neuron learned. The adjustment panel is a teaching analogy for parameters. The line experiment illustrates simple regression, not a complete neural network. The undergraduate research account is the author's.
+
+To continue through the [full series](https://www.3blue1brown.com/topics/neural-networks), follow the images and questions first; the calculations can wait for another reading. Here the path runs from representation to training and, in the next chapter, to context and language generation. Reference dates are those of the written lessons, which also link to their companion videos.
+
+The split into supervised, unsupervised and reinforcement learning comes from the author's study summary, cited in the text. The neighbor vote, overfitting, k-means and its assumptions follow the scikit-learn documentation; the definition of reinforcement learning follows Achiam (2018). The passages from these documentation pages were checked against the pages' source files in the projects' public repositories. The three experiments on kinds of learning are teaching illustrations with randomly generated data. In the neighbors experiment, the test uses 30% of the points and swapped labels affect training only; the lines model is a logistic regression fitted by gradient descent. The k-means answer key exists only because the experiment itself generated the groups. The grid uses tabular *Q-learning*, with a learning rate of 0.5 and a discount of 0.95, and the coin pays every time the agent enters its square.
+
 #### References
 
 - 3Blue1Brown. (n.d.). *Neural networks* [Video series]. <https://www.3blue1brown.com/topics/neural-networks>
@@ -219,11 +227,5 @@ Hand out 10 cards with drawings of fruit (or project photos). Ask the class to c
 - scikit-learn developers. (n.d.). *Demonstration of k-means assumptions* [Documentation example]. <https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_assumptions.html>
 - scikit-learn developers. (n.d.). K-means. In *scikit-learn user guide: Clustering*. <https://scikit-learn.org/stable/modules/clustering.html#k-means>
 - scikit-learn developers. (n.d.). Nearest neighbors classification. In *scikit-learn user guide*. <https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification>
-
-*Notes:* Grant Sanderson's 3Blue1Brown lessons provide the visual foundation: handwritten digits and layered networks (*But what is a neural network?*); error-based adjustment and testing on held-out examples (*Gradient descent*); each parameter's contribution to error (*Backpropagation*). Combining strokes and curves motivates the architecture; it is not a guaranteed description of what each neuron learned. The adjustment panel is a teaching analogy for parameters. The line experiment illustrates simple regression, not a complete neural network. The undergraduate research account is the author's.
-
-To continue through the [full series](https://www.3blue1brown.com/topics/neural-networks), follow the images and questions first; the calculations can wait for another reading. Here the path runs from representation to training and, in the next chapter, to context and language generation. Reference dates are those of the written lessons, which also link to their companion videos.
-
-The split into supervised, unsupervised and reinforcement learning comes from the author's study summary, cited in the text. The neighbor vote, overfitting, k-means and its assumptions follow the scikit-learn documentation; the definition of reinforcement learning follows Achiam (2018). The passages from these documentation pages were checked against the pages' source files in the projects' public repositories. The three experiments on kinds of learning are teaching illustrations with randomly generated data. In the neighbors experiment, the test uses 30% of the points and swapped labels affect training only; the lines model is a logistic regression fitted by gradient descent. The k-means answer key exists only because the experiment itself generated the groups. The grid uses tabular *Q-learning*, with a learning rate of 0.5 and a discount of 0.95, and the coin pays every time the agent enters its square.
 
 </div>

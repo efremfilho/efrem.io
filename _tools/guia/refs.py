@@ -9,7 +9,7 @@ anterior e escreve de novo, então pode rodar quantas vezes for preciso.
 
 De onde vêm as entradas:
   - referencias.json (nesta pasta): as fontes externas, a lista de fontes de cada capítulo
-    (pelo campo `ref` do front matter) e as notas que vão depois da lista;
+    (pelo campo `ref` do front matter) e as notas, que vêm antes da lista, para dar contexto a ela;
   - posts do próprio blog: entram sozinhos quando o capítulo tem um link /blog/pt|en/<slug>/.
 
 Antes de acrescentar uma fonte, abra a fonte e confira o que o texto afirma sobre ela.
@@ -73,12 +73,12 @@ def bloco(ref, lang, corpo):
     if not itens:
         return ''
     itens.sort(key=ordem)
-    titulo = 'Referências' if lang == 'pt' else 'References'
-    saida = '<div class="g-fontes" markdown="1">\n\n#### ' + titulo + '\n\n' + '\n'.join('- ' + i for i in itens) + '\n'
+    saida = '<div class="g-fontes" markdown="1">\n\n'
     nota = DADOS['notas'][lang].get(ref)
     if nota:
-        saida += '\n' + ('*Notas:* ' if lang == 'pt' else '*Notes:* ') + nota + '\n'
-    return saida + '\n</div>\n'
+        saida += '#### ' + ('Notas' if lang == 'pt' else 'Notes') + '\n\n' + nota + '\n\n'
+    saida += '#### ' + ('Referências' if lang == 'pt' else 'References') + '\n\n'
+    return saida + '\n'.join('- ' + i for i in itens) + '\n\n</div>\n'
 
 
 def main():

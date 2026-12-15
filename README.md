@@ -39,7 +39,7 @@ A abertura oferece uma primeira volta curta: vontade ou hipótese, pedido, uso e
 
 ### Como o guia conecta história e conceitos
 
-A abertura traz um TL;DR dos dois letramentos e dos usos de IA como assistência e como parte da operação. Os títulos dos capítulos são perguntas da jornada; o campo `subtitle` explicita os conceitos no índice, no capítulo e no sumário do livro. Os atos agrupam os capítulos 1–6, 7–12 e 13–17. O primeiro já entrega uma lista utilizável; o segundo acompanha a construção coletiva; o terceiro retoma o serviço em uso e a próxima decisão, sem encerrar o projeto da Lia.
+A abertura traz um TL;DR dos dois letramentos e dos usos de IA como assistência e como parte da operação. Na versão livro, o quadro do TL;DR (até o marcador `<!-- guia-fim-tldr -->` em `ia/index.md` e `ai/index.md`) sai da Apresentação e vem antes dela, em seção própria. Os títulos dos capítulos são perguntas da jornada; o campo `subtitle` explicita os conceitos no índice, no capítulo e no sumário do livro. Os atos agrupam os capítulos 1–6, 7–12 e 13–17. O primeiro já entrega uma lista utilizável; o segundo acompanha a construção coletiva; o terceiro retoma o serviço em uso e a próxima decisão, sem encerrar o projeto da Lia.
 
 Os casos pessoais aparecem junto dos conceitos que ajudam a discutir. O capítulo 16 trata da promessa do serviço, do uso observado e de serviço como software; suas referências de mercado são apresentadas como teses de partes interessadas. Assistência, automação e presença de IA durante a execução são escolhas relacionadas, mas diferentes.
 

@@ -139,6 +139,10 @@ Ask each person to open their phone's photo gallery, pick a photo taken on the s
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The app mentioned is Ever; the authority is the U.S. Federal Trade Commission. ANPD clarifies that consent has no priority over other legal grounds. The applicable basis depends on the purpose and conditions of processing; sensitive data has specific grounds.
+
 #### References
 
 - Agência Nacional de Proteção de Dados. (2026). *Perguntas frequentes* [Frequently asked questions], sections 2.5–2.6. <https://www.gov.br/anpd/pt-br/acesso-a-informacao/perguntas-frequentes>
@@ -146,7 +150,5 @@ Ask each person to open their phone's photo gallery, pick a photo taken on the s
 - Brazil. (2018). *Lei nº 13.709, de 14 de agosto de 2018: Lei Geral de Proteção de Dados Pessoais (LGPD)* [General Data Protection Law]. <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>
 - Federal Trade Commission. (2021a, January). *California company settles FTC allegations it deceived consumers about use of facial recognition in photo storage app*. <https://www.ftc.gov/news-events/news/press-releases/2021/01/california-company-settles-ftc-allegations-it-deceived-consumers-about-use-facial-recognition-photo>
 - Federal Trade Commission. (2021b, May). *FTC finalizes settlement with photo app developer related to misuse of facial recognition technology*. <https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-finalizes-settlement-photo-app-developer-related-misuse-facial-recognition-technology>
-
-*Notes:* The app mentioned is Ever; the authority is the U.S. Federal Trade Commission. ANPD clarifies that consent has no priority over other legal grounds. The applicable basis depends on the purpose and conditions of processing; sensitive data has specific grounds.
 
 </div>

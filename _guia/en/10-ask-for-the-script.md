@@ -180,6 +180,10 @@ Everyone in the class pastes the same small table (20 rows) into an assistant an
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The contracts spreadsheet exercise appears on page 21 of *Panorama da IA*. The presentation proposes generating code to analyze a file and building a dashboard from the data. Questions about repetition, criteria, and use are the educational extension in this guide, not an account of participant outcomes.
+
 #### References
 
 - Maranhão Filho, É. (2025, December 4). *When I brought a bazooka to kill a fly*. efrem.io. <https://efrem.io/blog/en/a-bazooka-to-kill-a-fly/>
@@ -187,7 +191,5 @@ Everyone in the class pastes the same small table (20 rows) into an assistant an
 - Maranhão Filho, É. (2025, January 2). *Multi-agent systems and the math of compounding errors*. efrem.io. <https://efrem.io/blog/en/multi-agent-systems-and-compounding-errors/>
 - Maranhão Filho, É. (2025, October 28). *Testing a new format: deterministic vs. probabilistic agentic processes*. efrem.io. <https://efrem.io/blog/en/deterministic-vs-probabilistic-agentic-processes/>
 - Maranhão Filho, É. (n.d.). *Panorama da IA* [Presentation slides]. <https://efrem.io/panorama/>
-
-*Notes:* The contracts spreadsheet exercise appears on page 21 of *Panorama da IA*. The presentation proposes generating code to analyze a file and building a dashboard from the data. Questions about repetition, criteria, and use are the educational extension in this guide, not an account of participant outcomes.
 
 </div>

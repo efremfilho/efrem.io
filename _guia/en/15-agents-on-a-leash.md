@@ -177,6 +177,12 @@ In groups, pick a hypothetical agent for your organization (customer service, fi
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The risk list is OWASP's; the "lethal trifecta" is Simon Willison's (2025). The support-channel design (who asks, who approves) describes an agent in production at the company where I work.
+
+The invoice and course-track cases are the author’s accounts. The legislative change mentioned in the former is Brazil’s tax reform (Brazil, 2025); the accountant’s check is part of the account, not tax-filing guidance.
+
 #### References
 
 - Brazil. (2025). *Lei Complementar nº 214, de 16 de janeiro de 2025* [Complementary law creating the IBS, the CBS and the Selective Tax]. <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>
@@ -184,9 +190,5 @@ In groups, pick a hypothetical agent for your organization (customer service, fi
 - Maranhão Filho, É. (2026, July 28). *Processes and guardrails for product builders and devs working together*. efrem.io. <https://efrem.io/blog/en/processes-and-guardrails-for-product-builders-and-devs/>
 - OWASP Gen AI Security Project. (2025). *LLM01:2025 prompt injection*. OWASP Foundation. <https://genai.owasp.org/llmrisk/llm01-prompt-injection/>
 - Willison, S. (2025, June 16). *The lethal trifecta for AI agents: Private data, untrusted content, and external communication*. Simon Willison's Weblog. <https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/>
-
-*Notes:* The risk list is OWASP's; the "lethal trifecta" is Simon Willison's (2025). The support-channel design (who asks, who approves) describes an agent in production at the company where I work.
-
-The invoice and course-track cases are the author’s accounts. The legislative change mentioned in the former is Brazil’s tax reform (Brazil, 2025); the accountant’s check is part of the account, not tax-filing guidance.
 
 </div>

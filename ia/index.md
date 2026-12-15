@@ -23,6 +23,8 @@ Peça, construa, use, analise. O que aconteceu muda a pergunta seguinte. **Não 
 
 </div>
 
+<!-- guia-fim-tldr -->
+
 Eu faço uma piada que dói um pouco: antes eu culpava o time por atraso, implementação ruim, experiência ruim. Agora, construindo com agentes, ficou mais difícil escapar da minha parte: [eu também sou ruim de definir o produto](/blog/pt/the-cost-of-expertise-and-the-will-to-build/). Não parei de construir por causa disso. Ganhei autonomia para fazer — e para encontrar os meus erros no que fiz.
 
 Eu aprendo fazendo. Nunca gostei de aprender um monte de coisa antes de tentar aplicar; é o que defendo também nas minhas disciplinas. Já saí de um pedido curto para um texto grande e passei [muito mais tempo editando do que pedindo](/blog/pt/15-minutes-of-prompting-5-hours-of-editing/). Fazer revelou o que eu ainda precisava entender. É por aí que quero começar este guia.
@@ -37,11 +39,13 @@ IA não é mágica: é matemática aplicada, guiada por escolhas humanas. Entend
 
 Pode ser um produto, um serviço, uma rotina ou uma coisa que você quer ver existir. Comece com uma vontade: "quero tentar isto". A hipótese pode ganhar forma na tentativa. Se ajudar, escreva: "acho que isto vai mudar aquilo". O que faria você rever essa aposta?
 
-Se ainda não tem um projeto, pegue uma lista de pendências. A primeira entrega pode ser **um quadro de próximos passos que você consiga usar e modificar**. Um pedido possível a um agente que constrói aplicativos:
+Se ainda não sabe o que tentar, comece pelo que você quer melhorar no mundo. O que você melhoraria no seu governo, na sua cidade, na organização em que trabalha? Em que tipo de negócio quer trabalhar? Que empresa gostaria de criar, que projeto gostaria de tocar? Escolha uma dessas vontades e pense numa primeira entrega pequena, que você consiga usar e modificar.
 
-> Quero acompanhar os próximos passos de um projeto. Crie uma página simples com tarefa, situação e próximo passo. Preciso filtrar as pendências e mudar a situação de uma tarefa. Use exemplos inventados de contatos com escolas. Quero abrir e experimentar, sem criar contas. Me explique como abrir e onde as mudanças ficam guardadas. Por enquanto, só eu vou usar.
+Um exemplo: numa secretaria, as solicitações da população chegam por e-mail, telefone e balcão, e algumas se perdem; numa empresa, podem ser os orçamentos que ficam sem resposta. A primeira entrega pode ser **uma página simples para acompanhar essas solicitações**. Um pedido possível a um agente que constrói aplicativos:
 
-Quando voltar, use: marque uma tarefa como concluída, filtre o que falta, recarregue a página. A mudança ficou? Se desapareceu, você encontrou uma diferença entre mostrar algo na tela e guardar o que aconteceu. Peça ao agente que explique e ajuste. Depois mude uma coisa que faria diferença para você. Confira de novo.
+> Trabalho numa secretaria e quero que nenhuma solicitação da população se perca: hoje elas chegam por e-mail, telefone e balcão. Crie uma página simples para registrar cada solicitação, com assunto, situação e próximo passo. Preciso ver o que está parado e mudar a situação de uma solicitação. Use exemplos inventados, sem dados de pessoas reais. Quero abrir e experimentar, sem criar contas. Me explique como abrir e onde as mudanças ficam guardadas. Por enquanto, só eu vou usar.
+
+Quando voltar, use: registre uma solicitação, marque outra como resolvida, veja o que está parado, recarregue a página. A mudança ficou? Se desapareceu, você encontrou uma diferença entre mostrar algo na tela e guardar o que aconteceu. Peça ao agente que explique e ajuste. Depois mude uma coisa que faria diferença para você. Confira de novo.
 
 Se a ferramenta só devolver texto, peça o arquivo e as instruções para abrir. Se emperrar, leve a mensagem de erro de volta ao agente. Se a sua planilha já resolve, compare: o que a nova versão melhora, piora ou só muda de lugar?
 
@@ -53,7 +57,7 @@ Guarde a tentativa e uma nota curta: **o que eu esperava, o que aconteceu e qual
 
 O mínimo para começar cabe na própria tentativa. **Usar IA** foi explicar o que queria, ler o que voltou e conferir no uso. Uma explicação convincente ainda precisa bater com o que aconteceu; o [capítulo 3](/ia/por-dentro-do-modelo/) ajuda a investigar por quê.
 
-**Pensar computacionalmente** começa quando você separa o que entra, o que deve acontecer e o que sai. No quadro: entram tarefas e situações; uma regra escolhe as pendentes; a tela mostra o resultado. Onde a mudança fica guardada? Quem precisa receber essa saída? Funções, condições, repetições, camadas e conexões com outros serviços ganham nome no [capítulo 7](/ia/pensamento-computacional/), a partir de perguntas assim.
+**Pensar computacionalmente** começa quando você separa o que entra, o que deve acontecer e o que sai. Na página de solicitações: entram solicitações e situações; uma regra separa as que estão paradas; a tela mostra o resultado. Onde a mudança fica guardada? Quem precisa receber essa saída? Funções, condições, repetições, camadas e conexões com outros serviços ganham nome no [capítulo 7](/ia/pensamento-computacional/), a partir de perguntas assim.
 
 **Replicar** é conseguir executar de novo um procedimento e conferir o resultado nas mesmas condições. No [capítulo 10](/ia/pedir-o-script/), a regra vira script que se pode guardar e revisar. **Operar** começa quando você usa a entrega e observa o que acontece — mesmo que parte do serviço seja manual. O [capítulo 13](/ia/do-pedido-ao-aplicativo/) volta a isso. Você pode ir lá agora.
 
@@ -92,6 +96,12 @@ Este material nasceu das gravações das minhas aulas na FGV EPPG, em Brasília,
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+Lia é uma personagem inventada. Os dados do problema que ela enfrenta são reais: em 2025, 7,7 milhões de jovens de 14 a 29 anos não tinham concluído o ensino médio, e 43% apontaram a necessidade de trabalhar (IBGE, 2026); a Busca Ativa Escolar ajudou mais de 300 mil crianças e adolescentes a voltar à escola entre 2017 e 2025 (UNICEF, 2025).
+
+A referência narrativa escolhida pelo autor é The Phoenix Project (Kim; Behr; Spafford, 2024): pressão de prazo, trabalho entre áreas e consequências de decisões. Lia e o time são personagens próprios deste guia; não representam um caso real nem reproduzem o enredo do romance. A jornada permanece aberta depois do último capítulo.
+
 #### Referências
 
 - IBGE. **Pesquisa Nacional por Amostra de Domicílios Contínua**: educação 2025. Rio de Janeiro: IBGE, 2026. ISBN 978-85-240-4713-8. Disponível em: <https://biblioteca.ibge.gov.br/visualizacao/livros/liv102286_informativo.pdf>. Acesso em: 13 nov. 2026.
@@ -100,9 +110,5 @@ Este material nasceu das gravações das minhas aulas na FGV EPPG, em Brasília,
 - MARANHÃO FILHO, Éfrem. **Com o custo da expertise caindo, o que conta é a vontade de fazer**. [*S. l.*]: efrem.io, 13 nov. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/the-cost-of-expertise-and-the-will-to-build/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Ser AI savvy não é mais opção, é obrigatório**. [*S. l.*]: efrem.io, 19 jun. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/being-ai-savvy-is-no-longer-optional/>. Acesso em: 17 nov. 2026.
 - UNICEF. **Com ajuda da Busca Ativa Escolar, 300 mil crianças e adolescentes voltaram à escola no Brasil**. Brasília, DF, 28 jul. 2025. Disponível em: <https://www.unicef.org/brazil/comunicados-de-imprensa/com-ajuda-da-busca-ativa-escolar-300-mil-criancas-e-adolescentes-voltaram-a-escola-no-brasil>. Acesso em: 13 nov. 2026.
-
-*Notas:* Lia é uma personagem inventada. Os dados do problema que ela enfrenta são reais: em 2025, 7,7 milhões de jovens de 14 a 29 anos não tinham concluído o ensino médio, e 43% apontaram a necessidade de trabalhar (IBGE, 2026); a Busca Ativa Escolar ajudou mais de 300 mil crianças e adolescentes a voltar à escola entre 2017 e 2025 (UNICEF, 2025).
-
-A referência narrativa escolhida pelo autor é The Phoenix Project (Kim; Behr; Spafford, 2024): pressão de prazo, trabalho entre áreas e consequências de decisões. Lia e o time são personagens próprios deste guia; não representam um caso real nem reproduzem o enredo do romance. A jornada permanece aberta depois do último capítulo.
 
 </div>

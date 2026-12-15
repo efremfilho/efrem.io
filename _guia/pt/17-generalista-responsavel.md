@@ -242,6 +242,12 @@ Cada pessoa escreve três compromissos pessoais de uso de IA, em uma frase cada:
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+A fonte é uma entrevista de Karim R. Lakhani, professor da Harvard Business School. Trechos usados: custo marginal da expertise (minutos 34 e 47), os três jeitos de trabalhar com IA (2 a 4; na entrevista, cerca de 60% de ciborgues, 14% de centauros e 27% de autoautomatizadores), "nunca aceito a primeira resposta" (9), responsabilidade e "interface de carne" (3 e 14), o curso obrigatório do MBA, com cerca de 900 estudantes (20 a 22), e quem corre mais risco (44 e 45). Traduções e paráfrases são minhas. O trabalho de Dell'Acqua et al. (2023) é a referência de pesquisa mencionada nessa discussão. As categorias e proporções relatadas na entrevista são atribuídas a Lakhani; o corpo do guia as utiliza como imagens para reflexão, sem extrapolar percentuais para quem usa IA em geral.
+
+Da conversa de Harari com Robert Guest (2026), foram usados o visitante da Idade da Pedra e a abundância (minutos 14–15), a discussão do avião e do risco (28–31) e os estados vassalos digitais (59–61). O visitante é um experimento de imaginação, não uma afirmação sobre neandertais. Harari atribui a Elon Musk uma estimativa de 10% a 20% de risco catastrófico; esta é uma atribuição feita na entrevista, não uma citação direta conferida de Musk nem uma probabilidade medida. A resposta de que já estamos a bordo é parte da provocação que Harari contesta. O guia a retoma para discutir responsabilidade e capacidade de agir, sem concluir que decisões políticas ficaram impossíveis. As aplicações ao caso da Lia são construções didáticas deste guia.
+
 #### Referências
 
 - DELL'ACQUA, Fabrizio *et al.* **Navigating the jagged technological frontier**: field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality. Boston: Harvard Business School, 2023. (Working Paper, n. 24-013). Disponível em: <https://www.hbs.edu/faculty/Pages/item.aspx?num=64700>. Acesso em: 13 nov. 2026.
@@ -256,9 +262,5 @@ Cada pessoa escreve três compromissos pessoais de uso de IA, em uma frase cada:
 - MARANHÃO FILHO, Éfrem. **Os melhores hacks para uma pessoa de produto usar um agente de código**. [*S. l.*]: efrem.io, 5 ago. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/the-best-hacks-for-a-product-person-using-a-coding-agent/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Quero estar no último 1% a ser substituído**. [*S. l.*]: efrem.io, 2 mar. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/i-want-to-be-in-the-last-1-percent-to-be-replaced/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Virando uma pessoa 'full-service' em tech**. [*S. l.*]: efrem.io, 12 fev. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/becoming-a-full-service-person-in-tech/>. Acesso em: 17 nov. 2026.
-
-*Notas:* A fonte é uma entrevista de Karim R. Lakhani, professor da Harvard Business School. Trechos usados: custo marginal da expertise (minutos 34 e 47), os três jeitos de trabalhar com IA (2 a 4; na entrevista, cerca de 60% de ciborgues, 14% de centauros e 27% de autoautomatizadores), "nunca aceito a primeira resposta" (9), responsabilidade e "interface de carne" (3 e 14), o curso obrigatório do MBA, com cerca de 900 estudantes (20 a 22), e quem corre mais risco (44 e 45). Traduções e paráfrases são minhas. O trabalho de Dell'Acqua et al. (2023) é a referência de pesquisa mencionada nessa discussão. As categorias e proporções relatadas na entrevista são atribuídas a Lakhani; o corpo do guia as utiliza como imagens para reflexão, sem extrapolar percentuais para quem usa IA em geral.
-
-Da conversa de Harari com Robert Guest (2026), foram usados o visitante da Idade da Pedra e a abundância (minutos 14–15), a discussão do avião e do risco (28–31) e os estados vassalos digitais (59–61). O visitante é um experimento de imaginação, não uma afirmação sobre neandertais. Harari atribui a Elon Musk uma estimativa de 10% a 20% de risco catastrófico; esta é uma atribuição feita na entrevista, não uma citação direta conferida de Musk nem uma probabilidade medida. A resposta de que já estamos a bordo é parte da provocação que Harari contesta. O guia a retoma para discutir responsabilidade e capacidade de agir, sem concluir que decisões políticas ficaram impossíveis. As aplicações ao caso da Lia são construções didáticas deste guia.
 
 </div>
