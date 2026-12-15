@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/what-is-ai/
 interactive: "quiz: written or learned rule?"
 piece: "the team's tool list: follows a rule or learns?"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -20,7 +20,7 @@ Lia, Bia, and Caio work at an organization that seeks out teenagers who have sto
 
 One convention before we start: in this guide, when I write "AI" with no adjective, I mean generative AI — the models that produce text, images, code. When it's something else, like the machine learning in the next chapter, I'll say so.
 
-And a warning about the word. I've watched, from the inside, an automation that had been around for ages turn into an "agents team" overnight. Extra value delivered: zero. Effect on the market: huge. So, before we talk about tools, it pays to distrust the label — and sentences like "the AI decided," "the AI wanted," "the AI understood." Anyone who thinks the machine *wanted* something stops looking for the person who made the choice. The opposite mistake bothers me too: nobody leaves a class of mine saying AI is dumb. It's a tool, and we have to know how to use it.
+And a warning about the word. I've seen it from inside a company: the automation team, which had been around for ages, became the "agents team" overnight. Extra value delivered: zero. Effect on the market: huge. So, before we talk about tools, it pays to distrust the label — and sentences like "the AI decided," "the AI wanted," "the AI understood." Anyone who thinks the machine *wanted* something stops looking for the person who made the choice. The opposite mistake bothers me too: nobody leaves a class of mine saying AI is dumb. It's a tool, and we have to know how to use it.
 
 ## Can you define AI in two words?
 
