@@ -44,7 +44,7 @@ To begin investigating, compare three ways of building a solution:
 | **What to ask** | Why this threshold? Does the calculation implement the agreement? | Which examples were used? Where does the estimate fail? | Does this match the sources and the case? Did the request carry the context it needed? |
 | **In use** | Can run without intervention at each step | Can use a fixed model, without new learning at that moment | Handles requests nobody anticipated; the same request can come back different |
 
-The first is the most common. Whoever creates the rule is usually an expert, someone who knows the subject and decides partly by intuition, partly from the many cases they've seen over a lifetime. The person draws the conclusion from the cases; the machine only executes. To write "five absences," someone had to know beforehand why five.
+The first is the most common. Whoever creates the rule is usually a subject-matter expert: someone who has seen so many cases that they have developed a gut feeling. Even when the rule isn't so straightforward, that person says: "I know the rule, it's this one, put it in." Saying five absences is enough is knowledge built up on the job. In a way, they also learned from examples; the difference is that the conclusion lives in their head, and the machine only runs the rule they wrote.
 
 The second is machine learning: instead of someone writing the threshold, training adjusts the model from examples, for a well-defined task.
 

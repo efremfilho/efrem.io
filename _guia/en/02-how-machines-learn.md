@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/how-machines-learn/
 interactive: "draw pixels, train a model, group points, and reward an agent"
 piece: "what the spreadsheet has × what the team knows"
-last_modified: 2026-11-20
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -97,7 +97,7 @@ How do you work out which dials to turn across an entire network? [Backpropagati
 
 No secret step called "now understand the world" appears. But that doesn't make what was learned trivial either. The result depends on the data, the operations we can combine, and what we choose to call an error.
 
-In the experiment, the panel has just two adjustments: one tilts the line; the other moves it up or down. The formula on screen records these movements. You can follow the idea without solving the equation.
+In the experiment, the panel has just two adjustments: one tilts the line; the other moves it up or down. The formula on screen records these movements. Each step is one turn of the cycle above: prediction, error, adjustment. The curve under the chart shows the *loss* at each turn, and that is what training tries to bring down: the lower it goes, the shorter the dashed lines get, on average. When the curve flattens, train 50 more steps and see how much still changes. You can follow the idea without solving the equation.
 
 <div data-widget="treino"></div>
 
@@ -113,7 +113,7 @@ In the line experiment, every example came with its answer: the study hours and 
 
 - **Supervised:** the examples come with the answer, the answer key. The model looks for a "formula" to predict or classify new cases. The line above is this kind.
 - **Unsupervised:** there is no answer key. The algorithm looks for hidden patterns in the data, such as groups.
-- **Reinforcement:** there is no ready answer, only reward or punishment after each attempt. In that summary, I admitted it was the one I knew least about and remembered least from my undergrad days.
+- **Reinforcement:** there is no ready answer. An agent tries something, gets a reward or a punishment for the result and, attempt after attempt, starts repeating what earned the most points. It is like a team judged only by a target: nobody says what to do in each case, and behavior drifts toward whatever the target rewards. The third experiment below shows this on a grid.
 
 <div class="g-lia g-lia-missao" markdown="1">
 **Provocation:** in the three experiments below, look for the moment when the algorithm is wrong with total confidence. Who noticed the mistake: it or you? And what did you know that it didn't?
@@ -121,7 +121,7 @@ In the line experiment, every example came with its answer: the study hours and 
 
 ## What if the examples already carry the answer?
 
-Classifying is predicting a category instead of a number. One of the simplest ways is **k nearest neighbors**: to answer at a new spot, the model finds the k closest training examples and [goes with the majority answer](https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification). There is no equation to adjust. The model stores the examples and asks the neighbors.
+Classifying is predicting a category instead of a number. One of the simplest ways is **k nearest neighbors**: to answer at a new spot, the model finds the k closest training examples and [goes with the majority answer](https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification). There is no equation to adjust. The model stores the examples and asks the neighbors. Here, k is how many neighbors vote; in the next section, k-means uses the same letter for something else, the number of groups.
 
 The experiment holds back part of the points for the test, as the previous section asked. Start with k = 1: each training point is its own nearest neighbor, so training accuracy comes out perfect, even on the wrong labels. A model that just [repeats the answers it has just seen gets a perfect score and predicts nothing useful on new data](https://scikit-learn.org/stable/modules/cross_validation.html). That is **overfitting**, the "memorizing the answer key" of the exam analogy. Raise k: [more neighbors damp the noise but make the border less distinct](https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification). Then, on the moons, switch to the lines model.
 
@@ -132,6 +132,16 @@ The experiment holds back part of the points for the test, as the previous secti
 Take the colors off the points. Positions remain, and the question changes: are there groups here? **K-means** is a classic algorithm for that. You say how many groups you want, and now k is something else: not the number of neighbors, but the number of groups. The algorithm [picks k starting points, sends each point to the nearest center, moves each center to the mean of its points, and repeats until the centers stop moving](https://scikit-learn.org/stable/modules/clustering.html#k-means).
 
 It always delivers k groups. It doesn't say whether k makes sense: [in a real setting there is no single true number of groups; it has to be decided from data-based criteria and knowledge of the goal](https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_assumptions.html). Because it measures distance to a center, k-means assumes the groups are compact and roughly round, and it [responds poorly to elongated or irregularly shaped groups](https://scikit-learn.org/stable/modules/clustering.html#k-means). The random start matters too: it [always converges, but it may stop at a worse solution](https://scikit-learn.org/stable/modules/clustering.html#k-means), which is why it is usually run several times.
+
+Side by side with the previous experiment, the difference is who brings the answer:
+
+| | k nearest neighbors | k-means |
+|---|---|---|
+| Family | Supervised: with an answer key | Unsupervised: no answer key |
+| The data arrive with | position and answer (the color) | position only |
+| What the algorithm does | gives a new case the majority answer of its neighbors | gathers the points into groups |
+| What k is | how many neighbors vote | how many groups you ask for |
+| How to tell if it got it right | a test on cases held out of training | there is no ready-made test: someone judges whether the groups make sense |
 
 <div data-widget="kmeans"></div>
 

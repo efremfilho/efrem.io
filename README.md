@@ -77,7 +77,7 @@ slides: "https://..."
 | Notas para aula | `<details class="g-aula" markdown="1"><summary>Para levar para a aula</summary> ... </details>` |
 | Referências do capítulo | `<div class="g-fontes" markdown="1">` com `#### Referências` e uma lista em ABNT (em inglês, `#### References` em APA); fica no fim do arquivo |
 
-**Impressão:** qualquer capítulo (e a versão livro) pode ser impresso direto do navegador. Os widgets feitos em JavaScript viram uma nota com o endereço do capítulo; abas e checklists imprimem o conteúdo inteiro; as notas de aula abrem sozinhas. Quadros, tabelas, consolidações e atividades ficam inteiros na página; nas abas, cada painel imprime como um quadro separado.
+**Impressão:** qualquer capítulo (e a versão livro) pode ser impresso direto do navegador. Os widgets feitos em JavaScript viram uma nota com um link clicável direto para o experimento e uma captura de tela dele (em `assets/img/guia/experimentos/`, geradas por `capturar-experimentos.js`); abas e checklists imprimem o conteúdo inteiro; as notas de aula abrem sozinhas. Quadros, tabelas, consolidações e atividades ficam inteiros na página; nas abas, cada painel imprime como um quadro separado.
 
 **Citações:** todo número ou fato externo tem link no texto e entrada formal em "Referências" (ABNT em português, APA em inglês), incluindo os posts do próprio blog citados no capítulo. Antes de publicar um dado novo, abra a fonte e confira o valor.
 
@@ -93,6 +93,8 @@ slides: "https://..."
 
 Os textos dos widgets ficam em `assets/js/guia.js`, em PT e EN lado a lado; o idioma é escolhido pelo `lang` da página. Para criar um widget novo, adicione uma função em `W` nesse arquivo.
 
+**Link direto para um experimento:** cada widget ganha a âncora `#experimento-<nome>` (em inglês, `#experiment-<nome>`), com `-2`, `-3`… quando o mesmo widget aparece mais de uma vez no capítulo. Exemplo: `/ia/como-a-maquina-aprende/#experimento-pixels`.
+
 ### Ferramentas do guia
 
 Ficam em `_tools/guia/`. O Jekyll ignora pastas que começam com sublinhado, então nada disso vai para o site.
@@ -104,6 +106,7 @@ Ficam em `_tools/guia/`. O Jekyll ignora pastas que começam com sublinhado, ent
 | `build.sh` | Gera o site com a mesma imagem que o GitHub Pages usa. Precisa de Docker | `_tools/guia/build.sh` — ao terminar, informa a pasta do site |
 | `conferir.py` | Paridade PT/EN, formato do diário de bordo, sobras e links internos | `python3 _tools/guia/conferir.py <pasta do site>` |
 | `testar-widgets.js` | Abre cada página gerada e exercita os experimentos | `npm install` em `_tools/guia`, depois `node _tools/guia/testar-widgets.js <pasta do site> ia ai` |
+| `capturar-experimentos.js` | Tira uma captura de cada experimento para a versão impressa e o PDF, e chama `otimizar-capturas.py` (reduz as imagens a 128 cores; precisa de Pillow). Rode de novo quando um experimento mudar de aparência | Sirva o site (`python3 -m http.server 4173 -d <pasta do site>`) e rode `node _tools/guia/capturar-experimentos.js http://localhost:4173` (com `CHROMIUM_PATH=<navegador>` se o Chromium instalado não for o da versão do Playwright) |
 | `pdf.js` | Gera o PDF da versão livro pelo CSS de impressão | Sirva o site (`python3 -m http.server 4173 -d <pasta do site>`), rode `npx playwright install chromium` uma vez e depois `node _tools/guia/pdf.js http://localhost:4173/ia/livro/ ia-sem-magica.pdf` |
 
 Roteiro antes de publicar uma mudança no guia: `refs.py`, `build.sh`, `conferir.py` e `testar-widgets.js`. Os quatro precisam passar.

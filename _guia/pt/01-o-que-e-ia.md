@@ -44,7 +44,7 @@ Para começar a investigar, compare três maneiras de construir uma solução:
 | **O que perguntar** | Por que esse limite? A conta implementa o combinado? | Que exemplos entraram? Em que situações a estimativa falha? | Isso confere com as fontes e com o caso? O pedido tinha o contexto necessário? |
 | **Em uso** | Pode executar sem intervenção a cada passo | Pode usar um modelo fixo, sem novo aprendizado naquele momento | Atende pedidos que ninguém previu; o mesmo pedido pode voltar diferente |
 
-A primeira é a mais comum. Quem cria a regra costuma ser uma pessoa especialista, que entende do assunto e decide meio pela intuição, meio pelos muitos casos que já viu na vida. Quem tira a conclusão dos casos é a pessoa; a máquina só executa. Para escrever "cinco faltas", alguém precisou saber antes por que cinco.
+A primeira é a mais comum. Quem cria a regra costuma ser uma pessoa especialista no assunto: alguém que viu tantos casos que desenvolveu faro. Mesmo quando a regra não é tão direta, essa pessoa diz: "eu sei a regra, é esta, pode pôr". Dizer que cinco faltas bastam é conhecimento acumulado naquele trabalho. De certo modo, ela também aprendeu com exemplos; a diferença é que a conclusão fica na cabeça dela, e a máquina só executa a regra que ela escreveu.
 
 A segunda é o aprendizado de máquina: em vez de alguém escrever o limite, o treino ajusta o modelo a partir de exemplos, para uma tarefa delimitada.
 

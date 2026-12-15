@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/como-a-maquina-aprende/
 interactive: "desenhe pixels, treine um modelo, agrupe pontos e recompense um agente"
 piece: "o que a planilha tem × o que a equipe sabe"
-last_modified: 2026-11-20
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -97,7 +97,7 @@ Como descobrir que botões mexer numa rede inteira? A [retropropagação](https:
 
 Não aparece um passo secreto chamado "agora entenda o mundo". Mas isso também não torna o que foi aprendido trivial. O resultado depende dos dados, das operações que conseguimos combinar e do que escolhemos chamar de erro.
 
-No experimento, o painel tem só dois ajustes: um inclina a reta; o outro a sobe ou desce. A fórmula na tela registra esses movimentos. Dá para acompanhar a ideia sem resolver a equação.
+No experimento, o painel tem só dois ajustes: um inclina a reta; o outro a sobe ou desce. A fórmula na tela registra esses movimentos. Cada passo é uma volta do ciclo acima: palpite, erro, ajuste. A curva embaixo do gráfico mostra a *loss* a cada volta, e é ela que o treino tenta derrubar: quanto mais desce, mais curtas ficam, em média, as linhas tracejadas. Quando a curva deitar, treine mais 50 passos e veja quanto ainda muda. Dá para acompanhar a ideia sem resolver a equação.
 
 <div data-widget="treino"></div>
 
@@ -113,7 +113,7 @@ No experimento da reta, cada exemplo trazia a resposta: as horas de estudo e a n
 
 - **Supervisionado:** os exemplos chegam com a resposta, o gabarito. O modelo procura uma "fórmula" para prever ou classificar casos novos. A reta acima é desse tipo.
 - **Não supervisionado:** não há gabarito. O algoritmo procura padrões escondidos nos dados, como grupos.
-- **Por reforço:** não há resposta pronta, só recompensa ou punição depois de cada tentativa. Naquele resumo, admiti que era o que eu menos sabia e menos lembrava da graduação.
+- **Por reforço:** não há resposta pronta. Um agente tenta, recebe recompensa ou punição pelo resultado e, tentativa após tentativa, passa a repetir o que rendeu mais pontos. Lembra uma equipe avaliada só por uma meta: ninguém diz o que fazer em cada caso, e o comportamento vai se ajustando ao que a meta premia. O terceiro experimento abaixo mostra isso numa grade.
 
 <div class="g-lia g-lia-missao" markdown="1">
 **Provocação:** nos três experimentos abaixo, procure o momento em que o algoritmo erra com toda a confiança. Quem percebeu o erro: ele ou você? E o que você sabia que ele não sabia?
@@ -121,7 +121,7 @@ No experimento da reta, cada exemplo trazia a resposta: as horas de estudo e a n
 
 ## E quando os exemplos já trazem a resposta?
 
-Classificar é prever uma categoria em vez de um número. Um dos jeitos mais simples é o dos **k vizinhos mais próximos**: para responder num lugar novo, o modelo procura os k exemplos de treino mais perto e [fica com a resposta da maioria](https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification). Não há equação para ajustar. O modelo guarda os exemplos e pergunta aos vizinhos.
+Classificar é prever uma categoria em vez de um número. Um dos jeitos mais simples é o dos **k vizinhos mais próximos**: para responder num lugar novo, o modelo procura os k exemplos de treino mais perto e [fica com a resposta da maioria](https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification). Não há equação para ajustar. O modelo guarda os exemplos e pergunta aos vizinhos. Aqui, o k é quantos vizinhos votam; na próxima seção, o k-means usa a mesma letra para outra coisa, o número de grupos.
 
 O experimento guarda parte dos pontos para a prova, como pedia a seção anterior. Comece com k = 1: cada ponto de treino é o seu próprio vizinho mais próximo, então o acerto no treino sai perfeito, inclusive nos rótulos errados. Um modelo que só [repete as respostas que acabou de ver tira nota máxima e não prevê nada útil em dados novos](https://scikit-learn.org/stable/modules/cross_validation.html). É o **sobreajuste** (*overfitting*), o "decorar o gabarito" da analogia da prova. Aumente o k: [mais vizinhos abafam o ruído, mas deixam a fronteira menos nítida](https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification). Depois, nas luas, troque para o modelo de retas.
 
@@ -132,6 +132,16 @@ O experimento guarda parte dos pontos para a prova, como pedia a seção anterio
 Tire as cores dos pontos. Sobram posições, e a pergunta muda: existem grupos aqui? O **k-means** é um algoritmo clássico para isso. Você diz quantos grupos quer, e agora o k é outro: não é o número de vizinhos, é o número de grupos. O algoritmo [escolhe k pontos de partida, leva cada ponto ao centro mais próximo, move cada centro para a média dos seus pontos e repete até os centros pararem de se mexer](https://scikit-learn.org/stable/modules/clustering.html#k-means).
 
 Ele sempre entrega k grupos. Não diz se o k faz sentido: [num caso real, não existe um número verdadeiro de grupos; ele precisa ser decidido com critérios dos dados e com o conhecimento do objetivo](https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_assumptions.html). Como mede distância até um centro, o k-means parte do princípio de que os grupos são compactos e mais ou menos redondos, e [responde mal a grupos alongados ou de formato irregular](https://scikit-learn.org/stable/modules/clustering.html#k-means). O começo sorteado também pesa: ele [sempre termina, mas pode parar numa solução pior](https://scikit-learn.org/stable/modules/clustering.html#k-means), e por isso costuma rodar várias vezes.
+
+Lado a lado com o experimento anterior, a diferença é quem traz a resposta:
+
+| | k vizinhos mais próximos | k-means |
+|---|---|---|
+| Família | Supervisionado: com gabarito | Não supervisionado: sem gabarito |
+| Os dados chegam com | posição e resposta (a cor) | só posição |
+| O que o algoritmo faz | dá a um caso novo a resposta da maioria dos vizinhos | junta os pontos em grupos |
+| O que é o k | quantos vizinhos votam | quantos grupos você pede |
+| Como saber se acertou | prova com casos que ficaram fora do treino | não há prova pronta: alguém julga se os grupos fazem sentido |
 
 <div data-widget="kmeans"></div>
 
