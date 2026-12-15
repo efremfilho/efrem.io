@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/pensamento-computacional/
 interactive: "monte o algoritmo + camadas + loop"
 piece: "o fluxo da busca ativa e um mini-PRD"
-last_modified: 2026-12-10
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -275,6 +275,7 @@ Quem quer mudar alguma coisa construindo com tecnologia precisa de duas pernas: 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** saiu a primeira entrega útil: uma lista de próximos contatos, que Bia aplicava à rotina com atualização manual. Parte do orçamento foi para o teste dela, a geração em massa foi cortada, e Caio passou a medir o custo por tarefa concluída. Iara aceitou acompanhar o teste, sem tirar da mesa a proposta da fornecedora.
 - **Em disputa:** O fluxo precisa caber no prazo e no dia de quem atende. Que decisão o desenho está escondendo quando diz apenas "revisar"?
 - **Caminhos na mesa:**
   - *Caio:* simular filas com limites diferentes antes de escolher. Torna a carga visível, mas consome tempo e não mede a urgência de cada vida.

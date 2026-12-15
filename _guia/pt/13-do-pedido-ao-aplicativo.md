@@ -9,7 +9,7 @@ part: 3
 permalink: /ia/do-pedido-ao-aplicativo/
 interactive: "o que acontece quando você não diz?"
 piece: "lista do dia e painel agregado, com revisão de quem usa"
-last_modified: 2026-12-10
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -148,6 +148,7 @@ E chamo cedo. Numa empresa em que trabalhei, levamos anos para enxergar um padr�
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o time separou as pastas e trocou a chave compartilhada por acessos por projeto. Caio fazia um teste limitado, com dados fictícios, de uma ferramenta que funciona sem conexão; Bia seguia apoiando a atual. As novas cidades receberam uma demonstração, sem promessa de atendimento imediato.
 - **Em disputa:** Uma tela pode servir a uma decisão legítima e ainda não servir a quem está na rua. Quem usa, quem alimenta e quem fica sem atendimento se a entrega crescer?
 - **Caminhos na mesa:**
   - *Iara:* um painel agregado para acompanhar a parceria e justificar recursos. Sustenta a operação, mas não resolve sozinho o dia de quem visita.

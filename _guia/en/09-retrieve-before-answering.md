@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/retrieve-before-answering/
 interactive: "which excerpts would you bring?"
 piece: "the ten most repeated questions, with the page that answers each one"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -103,6 +103,7 @@ If you can answer all five, the technical part is the smallest part. If you can'
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the team now had a shared instructions file for its agents. Lia's short version, tested by Caio, was already in use, although Bia had asked to keep track of where each rule came from and that review had not finished.
 - **In dispute:** Does finding a document settle the question or reveal conflicting versions? Who has the authority to say which one applies?
 - **Paths on the table:**
   - *Caio:* index all versions, clearly identified, to locate disagreements. That helps investigation, but an answer may still mix incompatible rules.

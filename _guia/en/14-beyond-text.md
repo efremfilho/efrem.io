@@ -9,7 +9,7 @@ part: 3
 permalink: /ai/beyond-text/
 interactive: "four conversions and what to ask each one"
 piece: "the rule for what can be recorded and how long it's kept"
-last_modified: 2026-11-17
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -118,6 +118,7 @@ A question I'm leaving unanswered on purpose: is transcribing everything a bette
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the delivery became the day's list and a minimal aggregate dashboard, as Caio proposed. Bia tested the list with two people, using fictional data, and Iara reviewed the dashboard. Offline work was left out, and that field problem remained unsolved.
 - **In dispute:** Talking saves recording time, but listening again and checking also occupies someone. When does an interpretation start to look like a statement from the family?
 - **Paths on the table:**
   - *Bia:* keep the voice notes and consult them when questions arise. That preserves details, but accumulates information about families and requires later listening.

@@ -70,7 +70,7 @@ slides: "https://..."
 | O que | Como escrever |
 |---|---|
 | Widget interativo | `<div data-widget="nome"></div>` — nomes: `quiz-ia`, `pixels`, `treino`, `tokens`, `proxima`, `vies`, `privacidade`, `energia`, `fluxo`, `camadas`, `loop`, `contexto`, `busca`, `dado`, `git`, `pedido`, `acesso` |
-| Jornada da Lia | `<div class="g-lia" markdown="1">` (cena, no topo, termina em pergunta), `<div class="g-lia g-lia-missao" markdown="1">` (provocação, antes do experimento) e `<div class="g-lia g-lia-diario" markdown="1">` (diário de bordo: o que ficou em disputa, os caminhos na mesa — um por personagem, com o custo de cada — e o que o time fez, por enquanto) |
+| Jornada da Lia | `<div class="g-lia" markdown="1">` (cena, no topo, termina em pergunta), `<div class="g-lia g-lia-missao" markdown="1">` (provocação, antes do experimento) e `<div class="g-lia g-lia-diario" markdown="1">` (diário de bordo: a partir do capítulo 2, abre com "Onde estávamos", o que o time tinha decidido no capítulo anterior; depois, o que ficou em disputa, os caminhos na mesa — um por personagem, com o custo de cada — e o que o time fez, por enquanto) |
 | Abas a partir do texto | `<div data-widget="tabs" data-title="..." markdown="1">` com um `#### Título` por aba (`data-layout="tree"` para o formato de árvore de arquivos) |
 | Checklist com memória | `<div data-widget="checklist" data-key="chave-unica" data-title="..." markdown="1">` com itens `- [ ] ...` |
 | Caixa de destaque | `<div class="g-box g-key" markdown="1">` (`g-key` = para guardar, `g-warn` = atenção, `g-mine` = como eu faço) |

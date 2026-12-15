@@ -9,7 +9,7 @@ part: 3
 permalink: /ia/agentes-com-redea/
 interactive: "escada de acesso"
 piece: "as regras de acesso e de quem responde pelo quê"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -133,6 +133,7 @@ Achei excelente, por dois motivos. Primeiro, a empresa do outro lado foi esperta
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o time testou em dez notas a proposta de Lia: transcrever as notas de voz e ligar cada resumo ao trecho de origem, com revisão de quem fez a visita. Bia corrigiu a atribuição de uma fala, Caio marcou a mudança de turno como hipótese, e ficaram definidos acesso e prazo de guarda. Conferir tomou parte da tarde, e o que não foi conferido não entrou como fato.
 - **Em disputa:** Revisar o texto basta quando o caso muda depois? Qual espera o time consegue reduzir, e qual decisão não cabe delegar com as informações que tem?
 - **Caminhos na mesa:**
   - *Bia:* suspender o envio automático e voltar à confirmação por uma pessoa. Evita repetir o erro pelo mesmo caminho, mas devolve o atraso que a fez pedir autonomia.

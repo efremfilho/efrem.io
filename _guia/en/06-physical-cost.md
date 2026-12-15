@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/physical-cost/
 interactive: "energy calculator"
 piece: "the monthly bill, with an owner: step up to discover, step down to run"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -82,6 +82,7 @@ It's not the only defensible answer. Someone who runs the same task thousands of
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** after the spreadsheet with real data ended up in a free assistant, the team stopped using it and took the case to Aída. It kept building with Caio's fictional copy; the reduced spreadsheet awaited review, and Iara would get a demo with made-up examples.
 - **In dispute:** Cost appears in credits, checking work, time in the field, and physical resources. Which of those bills does the budget leave invisible?
 - **Paths on the table:**
   - *Caio:* keep the capable model for uncertain work and compare alternatives on proven tasks. That preserves capability, but requires spending to measure before saving.

@@ -9,7 +9,7 @@ part: 3
 permalink: /ai/from-request-to-app/
 interactive: "what happens when you don't say it?"
 piece: "daily list and aggregate dashboard, reviewed by the people using them"
-last_modified: 2026-12-10
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -148,6 +148,7 @@ And I call early. At a company where I worked, it took us years to see a pattern
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the team separated the folders and replaced the shared key with per-project access. Caio was running a limited test, with fictional data, of a tool that works offline; Bia kept supporting the current one. The new cities got a demo, with no promise of immediate service.
 - **In dispute:** A screen can serve a legitimate decision and still not help people in the field. Who uses it, who supplies the data, and who goes without help if the scope grows?
 - **Paths on the table:**
   - *Iara:* an aggregate dashboard to monitor the partnership and justify resources. That supports the operation, but does not by itself help visitors through their day.

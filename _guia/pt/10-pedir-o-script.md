@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/pedir-o-script/
 interactive: "mesma pergunta, dez vezes"
 piece: "o script de contagem, com dez casos de teste"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -135,6 +135,7 @@ Nos projetos que construo, esse desenho costuma seguir quatro etapas:
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** havia uma consulta às perguntas frequentes que mostrava página e versão. Quando os documentos se contradiziam, o time suspendia a orientação e pedia decisão a Iara; uma escola ficou esperando retorno por isso.
 - **Em disputa:** O que significa contar uma pessoa nessa lista? Quem decide a regra antes de discutir qual conta está certa?
 - **Caminhos na mesa:**
   - *Caio:* pedir o script e testar a regra com casos conhecidos. Dá um procedimento para conferir e repetir, mas o time ainda precisa decidir o que ele deve contar.

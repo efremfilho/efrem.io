@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/data-and-privacy/
 interactive: "what to blur in the photo + checklist"
 piece: "working spreadsheet with codes, and a fictional copy for testing"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -94,6 +94,7 @@ Builders can add **filters** before the model, for example to block patterns res
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the team wrote rule no. 1, no "risk" label on any student, kept the score out of the queue, and held on, for now, to the five-absence trigger. A student with four absences depended on someone asking for an exception.
 - **In dispute:** who authorized each column in this spreadsheet? If a mother asked to see what's in there about her child, would anyone be able to show it — and explain it? Can what already went out be taken back?
 - **Paths on the table:**
   - *Aída:* suspend use of the data and investigate the upload. That limits new exposure, but interrupts testing with the real situation.

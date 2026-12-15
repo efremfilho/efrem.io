@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/repositorio-e-memoria/
 interactive: "linha do tempo de branches + anatomia do repositório"
 piece: "o repositório com as decisões registradas"
-last_modified: 2026-12-11
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -163,6 +163,7 @@ Vale para gente também. Entrou uma pessoa nova no time? Libera o acesso ao repo
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** um número levado a uma reunião estava errado. O time avisou, adotou o script de contagem proposto por Caio e montou com Bia dez casos de teste, incluindo transferência; Lia registrou o que a contagem incluía. A correção chegou depois da reunião, e Iara teve de voltar ao assunto.
 - **Em disputa:** Centralizar evita algumas colisões e cria espera. Dividir permite avançar, mas exige combinar como as partes se encontram. Onde ficam os porquês?
 - **Caminhos na mesa:**
   - *Lia:* uma pessoa mantém a versão que vai ao ar. Simplifica a coordenação, mas concentra trabalho e dependência nela.

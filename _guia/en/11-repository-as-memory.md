@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/repository-as-memory/
 interactive: "branch timeline + repository anatomy"
 piece: "the repository with the decisions on record"
-last_modified: 2026-12-11
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -163,6 +163,7 @@ The same goes for people. Someone new joined the team? Give them access to the r
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** a number taken to a meeting was wrong. The team said so, adopted the counting script Caio proposed, and built ten test cases with Bia, including a transfer; Lia wrote down what the count included. The fix arrived after the meeting, and Iara had to bring the subject up again.
 - **In dispute:** Centralizing avoids some collisions and creates waiting. Dividing work lets people advance, but requires agreement on how the pieces meet. Where do the reasons live?
 - **Paths on the table:**
   - *Lia:* one person maintains the version that goes live. That simplifies coordination, but concentrates work and dependence on that person.

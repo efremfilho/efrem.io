@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/bias/
 interactive: "build the training set and watch bias appear"
 piece: "rule no. 1: no \"risk\" label on any student"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -83,6 +83,7 @@ There's no such thing as eliminating bias. Every dataset is a slice of the world
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the report had lost a paragraph that treated a hypothesis as fact. Bia moved the questions into a hypotheses section, Caio reviewed the line between account and assumption, and Lia still had to rewrite the passage before the meeting.
 - **In dispute:** A score can reproduce an inequality; a simple rule also leaves people out. Who notices an error when it takes the form of support never received?
 - **Paths on the table:**
   - *Caio:* use scores to suggest visits, subject to team review. That may bring support earlier, but also repeat distortions in the records.

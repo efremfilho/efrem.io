@@ -9,7 +9,7 @@ part: 3
 permalink: /ai/agents-on-a-leash/
 interactive: "access ladder"
 piece: "the rules for access and for who answers for what"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -131,6 +131,7 @@ I thought it was excellent, for two reasons. First, the company on the other sid
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the team tried Lia's proposal on ten notes: transcribe the voice notes and tie each summary to its source passage, reviewed by whoever made the visit. Bia corrected who had said what, Caio marked the shift change as a hypothesis, and access and retention period were defined. Checking took part of the afternoon, and what was not checked did not go in as fact.
 - **In dispute:** Is reviewing the text enough when a case changes afterwards? Which delays can the team reduce, and which decisions cannot be delegated with the information it has?
 - **Paths on the table:**
   - *Bia:* pause automatic sending and return to confirmation by a person. That avoids repeating the error through the same route, but brings back the delay that made her request autonomy.

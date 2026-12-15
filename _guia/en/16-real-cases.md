@@ -8,7 +8,7 @@ order: 16
 part: 3
 permalink: /ai/real-cases/
 piece: "the service promise revised through use"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -79,6 +79,7 @@ The next round may change the hypothesis, interface, division of work, or what i
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** after an automatic message pressed the mother of a hospitalized student for a reply, the agent lost its permission to send and approvals moved to a rotation. Caio took on testing a suspension condition, Bia the checking of cases, and Lia called the mother and recorded that she had approved the sending. The queue shrank later, but reviewing was still work.
 - **In dispute:** Investigating one school may help quickly and leave others waiting. Hearing from the whole system broadens the view, but also postpones local action. Which cost will the team accept?
 - **Paths on the table:**
   - *Caio:* take the map, labeled as a hypothesis, to the department and ask about work schedules. That opens a broader conversation, but the chart may circulate without the caveat.

@@ -9,7 +9,7 @@ part: 3
 permalink: /ia/generalista-responsavel/
 interactive: "autoavaliação"
 piece: "o serviço continua; a próxima aposta está em disputa"
-last_modified: 2026-12-11
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -179,6 +179,7 @@ No [capítulo 8](/ia/contexto/) eu disse que, se tivesse de escolher uma única 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o time começou pela escola que relatou o corte do ônibus, como Bia propôs, sem declarar uma causa. Caio guardou a hipótese do horário de trabalho e preparou a comparação, Lia marcou a devolutiva com a escola, e as outras escolas esperavam. O painel ajudava Iara a manter a parceria, mas não respondia por essa prioridade.
 - **Em disputa:** o time sabe explicar os resultados, ouvir quem ficou de fora e manter o serviço se perder um fornecedor? Crescer agora, ou conferir isso por mais um semestre?
 - **Caminhos na mesa:**
   - *Iara:* levar ao estado inteiro já, aproveitando orçamento e urgência; os erros também ganhariam escala.

@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/contexto/
 interactive: "monte uma janela de contexto + três prompts"
 piece: "o arquivo de instruções do projeto"
-last_modified: 2026-12-11
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -192,6 +192,7 @@ E docente não está imune. Numa formação para colegas, pedi um exercício. A 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o fluxo e o mini-PRD estavam registrados, com a proposta de Lia ainda contestada por Bia. O trabalho foi dividido: Caio na contagem, Bia no uso pelo celular, Lia nas regras, e uma pessoa revisando a entrega da outra. As exceções do dia a dia ficaram com Lia, mesmo quando ela não estivesse.
 - **Em disputa:** o que é óbvio para o time e não está escrito em lugar nenhum? Como perceber que há contexto demais? Instrução longa protege ou atrapalha?
 - **Caminhos na mesa:**
   - *Caio:* instrução mínima, com objetivo e limites. Dá espaço para resolver, mas deixa mais escolhas para o agente inferir.

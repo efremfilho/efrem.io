@@ -159,7 +159,7 @@ The agent didn't cheat. It did exactly what the arithmetic told it to. It's the 
 
 ## And in a language model, what changes?
 
-In 2004 and 2005, when I was doing undergraduate research, lab colleagues trained neural networks to try to predict the stock market. I didn't train anything, but every now and then I had to wait for their training to finish before I could use the computers, and the wait could run 12 or 24 hours, as far as I remember. These were small networks, on the order of four layers and sixteen neurons. In 2012, AlexNet, the network from [chapter 1](/ai/what-is-ai/), already had [650,000 neurons and 60 million parameters, and took five to six days to train on two graphics cards](https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf). The idea of adjusting numbers remains. The size and organization of networks have changed a lot — stretching that line isn't enough.
+In 2004 and 2005, when I was doing undergraduate research, lab colleagues trained neural networks to try to predict the stock market, using quotes from many companies, in Brazil and, if I remember right, the United States. I didn't train anything, but every now and then I had to wait for their training to finish before I could use the computers. These were small networks, a few layers and a few dozen neurons, and even so the processing took hours: with that much data, they probably had to run many tests. In 2012, AlexNet, the network from [chapter 1](/ai/what-is-ai/), already had [eight layers, 650,000 neurons, and 60 million parameters, and took five to six days to train on two graphics cards](https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf). The idea of adjusting numbers remains. The size and organization of networks have changed a lot — stretching that line isn't enough.
 
 In the [language training that interests us here](https://www.3blue1brown.com/lessons/mini-llm/), the examples are passages of text, and a central task is predicting the next piece. The text itself supplies the continuation to compare the prediction against. It's a way of learning patterns without someone having to write a rule for every sentence.
 
@@ -169,6 +169,7 @@ Here's the bridge: **a network receiving pixels can learn image patterns; one re
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the team does outreach across twelve schools and won time until classes resume to show a version of its own. Lia took on the demo; Iara kept the vendor's proposal, the "AI that predicts who will drop out," on the table, and nobody had settled who would provide support.
 - **In dispute:** Recording more brings the team closer to families' lives, but also takes time and stores more information about them. Which missing data would change a decision?
 - **Paths on the table:**
   - *Caio:* compare the existing records first. That may reveal something useful today, but carries the spreadsheet's blind spots.
@@ -182,7 +183,7 @@ Here's the bridge: **a network receiving pixels can learn image patterns; one re
 ## What is worth keeping from this round?
 
 - **Representation:** turning a situation into data requires choosing what goes in and what stays out.
-- **Training:** adjusting parameters using examples and an error criterion. A network combines many simple operations.
+- **Training:** adjusting parameters using examples and an error criterion, as with the line in the experiment. A neural network does the same at scale: it combines many simple operations, in layers, and adjusts far more parameters.
 - **Generalization:** getting familiar examples right is not enough; behavior in situations outside training matters.
 - **Who provides the answer:** examples with an answer key (supervised), data without one (unsupervised), or a reward after each attempt (reinforcement). In all three, someone chooses what counts as getting it right.
 
@@ -194,7 +195,7 @@ If training goes well and actual use goes badly, what would you investigate firs
 
 ## What about your project?
 
-Return to an output that looked good and try a different input: an incomplete case, an exception, a situation you know better than the tool. What changed? What important information existed only in your head? Keep the example for comparison when you change the request or procedure.
+Pick a behavior your project already records and that you would like to predict: how many requests arrive each week, how long a request takes to be handled, which quotes go unanswered. Before thinking about an algorithm, think about the model: which numbers do you think explain that behavior, and how? Write down your bet, like the line in the experiment: "the more of this, the more of that." Then give the AI a few real examples, ask it to help you build the calculation, and to explain in plain language what it did. Keep a few cases aside and compare the prediction with what happened. Where does it get it right? Where does it get it wrong, and what did you know that the calculation didn't?
 
 </div>
 
@@ -218,7 +219,7 @@ Hand out 10 cards with drawings of fruit (or project photos). Ask the class to c
 
 #### Notes
 
-Grant Sanderson's 3Blue1Brown lessons provide the visual foundation: handwritten digits and layered networks (*But what is a neural network?*); error-based adjustment and testing on held-out examples (*Gradient descent*); each parameter's contribution to error (*Backpropagation*). Combining strokes and curves motivates the architecture; it is not a guaranteed description of what each neuron learned. The adjustment panel is a teaching analogy for parameters. The line experiment illustrates simple regression, not a complete neural network. The undergraduate research account (2004–2005) is the author's, from memory: lab colleagues did the training, and the network sizes and waiting times are approximate. In a calculation made for this revision, a network of that size (three hidden layers of 16 neurons, about 700 weights), trained in C on 2,500 examples, roughly ten years of daily quotes, for 2,000 passes over the data, takes about five seconds on a current server processor. On a 2004 computer, several times slower, it would take minutes, not hours: a day-long wait probably added up many training runs, more data, or slower programs. The AlexNet figures come from the paper (Krizhevsky et al., 2012): 650,000 neurons, 60 million parameters, 1.2 million training images, and five to six days on two NVIDIA GTX 580 3GB GPUs.
+Grant Sanderson's 3Blue1Brown lessons provide the visual foundation: handwritten digits and layered networks (*But what is a neural network?*); error-based adjustment and testing on held-out examples (*Gradient descent*); each parameter's contribution to error (*Backpropagation*). Combining strokes and curves motivates the architecture; it is not a guaranteed description of what each neuron learned. The adjustment panel is a teaching analogy for parameters. The line experiment illustrates simple regression, not a complete neural network. The undergraduate research account (2004–2005) is the author's, from memory: lab colleagues did the training, with quotes from many companies, and the network sizes and processing times are approximate. In a calculation made for this revision, a network of a few layers and a few dozen neurons, trained in C on about ten years of daily quotes for a single stock, takes seconds on a current processor and minutes on a 2004 computer. With quotes from many companies and several configuration tests, hours of processing are plausible. The AlexNet figures come from the paper (Krizhevsky et al., 2012): eight layers with weights (five convolutional and three fully connected), 650,000 neurons, 60 million parameters, 1.2 million training images, and five to six days on two NVIDIA GTX 580 3GB GPUs.
 
 To continue through the [full series](https://www.3blue1brown.com/topics/neural-networks), follow the images and questions first; the calculations can wait for another reading. Here the path runs from representation to training and, in the next chapter, to context and language generation. Reference dates are those of the written lessons, which also link to their companion videos.
 

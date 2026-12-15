@@ -9,7 +9,7 @@ part: 3
 permalink: /ia/alem-do-texto/
 interactive: "quatro conversões e o que perguntar a cada uma"
 piece: "a regra do que pode ser gravado e por quanto tempo fica guardado"
-last_modified: 2026-11-17
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -118,6 +118,7 @@ Uma pergunta que eu deixo sem resposta de propósito: transcrever tudo é regist
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** a entrega virou a lista do dia e um painel agregado mínimo, como Caio propôs. Bia testou a lista com duas pessoas, com dados fictícios, e Iara revisou o painel. O trabalho sem conexão ficou de fora, e essa dor de campo seguia sem solução.
 - **Em disputa:** Falar poupa tempo de registro, mas ouvir de novo e conferir também ocupa alguém. Quando uma interpretação passa a parecer uma declaração da família?
 - **Caminhos na mesa:**
   - *Bia:* guardar as notas de voz e consultar quando houver dúvida. Preserva detalhes, mas acumula informações sobre famílias e exige escuta posterior.

@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/por-dentro-do-modelo/
 interactive: "tokens + significado em contexto + a próxima palavra"
 piece: "as perguntas que nunca vão sem a fonte junto"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -144,6 +144,7 @@ Quatro perguntas passam a acompanhar qualquer uso:
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o modelo de previsão foi para a gaveta. Em algumas visitas, o time testava o registro de motivos proposto por Bia, e Caio guardou a comparação entre turnos para revisão. Ouvir melhor tinha custado um contato remarcado.
 - **Em disputa:** Uma hipótese útil pode virar um fato inventado na próxima cópia. Como manter a pergunta sem transformar uma pessoa em personagem da resposta?
 - **Caminhos na mesa:**
   - *Lia:* tirar a IA da redação do relatório por enquanto. Reduz esse caminho para o erro, mas devolve toda a escrita ao time.

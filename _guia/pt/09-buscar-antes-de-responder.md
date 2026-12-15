@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/buscar-antes-de-responder/
 interactive: "que trechos você levaria?"
 piece: "as dez perguntas mais repetidas, com a página que responde cada uma"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -103,6 +103,7 @@ Se você consegue responder às cinco, a parte técnica é a menor. Se não cons
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o time passou a ter um arquivo de instruções compartilhado para os agentes. A versão curta de Lia, testada por Caio, já estava em uso, embora Bia tivesse pedido para preservar a origem das regras e essa revisão não tivesse terminado.
 - **Em disputa:** Encontrar um documento resolve a dúvida ou só revela versões em conflito? Quem tem autoridade para dizer qual vale?
 - **Caminhos na mesa:**
   - *Caio:* indexar todas as versões, identificadas, para localizar divergências. Ajuda a investigar, mas uma resposta ainda pode misturar regras incompatíveis.

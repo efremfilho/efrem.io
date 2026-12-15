@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/vies/
 interactive: "monte o treino e veja o viés aparecer"
 piece: "regra nº 1: nenhum rótulo de \"risco\" em estudante"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -83,6 +83,7 @@ Eliminar viés não existe — todo conjunto de dados é um recorte. O que exist
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o relatório tinha perdido um parágrafo que tratava hipótese como fato. Bia passou as perguntas para uma seção de hipóteses, Caio revisou a separação entre relato e suposição, e Lia ainda precisava reescrever o trecho antes da reunião.
 - **Em disputa:** A pontuação pode reproduzir uma desigualdade; uma regra simples também deixa gente de fora. Quem percebe o erro quando ele aparece como ausência de atendimento?
 - **Caminhos na mesa:**
   - *Caio:* usar a pontuação para sugerir visitas, com revisão do time. Pode antecipar apoio, mas também repetir as distorções dos registros.

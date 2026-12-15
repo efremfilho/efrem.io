@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/como-organizo/
 interactive: "anatomia de um ambiente de trabalho"
 piece: "pastas por município e chaves em ordem"
-last_modified: 2026-11-17
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -151,6 +151,7 @@ Sobre chaves de API, que você vai encontrar quando montar um agente próprio:
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** script, testes, instruções dos agentes e decisões passaram a morar num repositório, como Bia propôs. Caio reunia as correções e Bia revisava. Sobre as cinco faltas, ficou registrado: "não sabemos; herdamos".
 - **Em disputa:** A ferramenta atual atrapalha em campo; a nova pode atrapalhar quem precisa aprender e dar suporte. Quem tem tempo para pagar essa transição?
 - **Caminhos na mesa:**
   - *Caio:* testar a alternativa sem conexão em um projeto isolado. Ataca uma dificuldade real, mas divide a atenção entre duas ferramentas.

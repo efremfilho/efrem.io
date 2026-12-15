@@ -159,7 +159,7 @@ O agente não trapaceou. Fez exatamente o que a conta mandava. É a mesma pergun
 
 ## E em um modelo de linguagem, o que muda?
 
-Em 2004 e 2005, quando eu fazia iniciação científica, colegas do laboratório treinavam redes neurais para tentar prever a bolsa de valores. Eu não treinava nada, mas de vez em quando precisava esperar o treino da turma acabar para usar os computadores, e a espera chegava a 12 ou 24 horas, pelo que lembro. Eram redes pequenas, na casa de quatro camadas e dezesseis neurônios. Em 2012, a AlexNet, a rede do [capítulo 1](/ia/o-que-e-ia/), já tinha [650 mil neurônios e 60 milhões de parâmetros, e levou de cinco a seis dias para treinar em duas placas de vídeo](https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf). A ideia de ajustar números continua. O tamanho e a organização das redes mudaram muito — não basta esticar aquela reta.
+Em 2004 e 2005, quando eu fazia iniciação científica, colegas do laboratório treinavam redes neurais para tentar prever a bolsa de valores, com cotações de muitas empresas, do Brasil e, se bem lembro, dos Estados Unidos. Eu não treinava nada, mas de vez em quando precisava esperar o treino da turma acabar para usar os computadores. Eram redes pequenas, de poucas camadas e algumas dezenas de neurônios, e mesmo assim o processamento levava horas: com tantos dados, devia ser preciso fazer vários testes. Em 2012, a AlexNet, a rede do [capítulo 1](/ia/o-que-e-ia/), já tinha [oito camadas, 650 mil neurônios e 60 milhões de parâmetros, e levou de cinco a seis dias para treinar em duas placas de vídeo](https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf). A ideia de ajustar números continua. O tamanho e a organização das redes mudaram muito — não basta esticar aquela reta.
 
 No [treino de linguagem que nos interessa aqui](https://www.3blue1brown.com/lessons/mini-llm/), os exemplos são trechos de texto, e uma tarefa central é prever o próximo pedaço. O próprio texto fornece a continuação com que comparar o palpite. É uma maneira de aprender padrões sem alguém precisar escrever uma regra para cada frase.
 
@@ -169,6 +169,7 @@ Daí vem a ponte: **a rede que recebe pixels pode aprender padrões de imagem; a
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o time faz busca ativa em doze escolas e ganhou prazo até a volta às aulas para mostrar uma versão própria. Lia ficou com a demonstração; Iara manteve na mesa a proposta da fornecedora, a "IA que prevê quem vai evadir", e ninguém tinha resolvido quem daria suporte.
 - **Em disputa:** Registrar mais aproxima o time da vida das famílias, mas também ocupa tempo e guarda mais informação sobre elas. Qual ausência de dado muda uma decisão?
 - **Caminhos na mesa:**
   - *Caio:* comparar primeiro os registros que já existem. Pode encontrar algo útil hoje, mas carrega os pontos cegos da planilha.
@@ -182,7 +183,7 @@ Daí vem a ponte: **a rede que recebe pixels pode aprender padrões de imagem; a
 ## O que vale guardar desta volta?
 
 - **Representação:** transformar uma situação em dados exige escolher o que entra e o que fica de fora.
-- **Treino:** ajustar parâmetros com exemplos e um critério de erro. Uma rede combina muitas operações simples.
+- **Treino:** ajustar parâmetros com exemplos e um critério de erro, como na reta do experimento. Uma rede neural faz o mesmo em escala: combina muitas operações simples, em camadas, e ajusta muito mais parâmetros.
 - **Generalização:** acertar exemplos conhecidos não basta; importa o comportamento em situações que não estavam no treino.
 - **Quem dá a resposta:** exemplos com gabarito (supervisionado), dados sem gabarito (não supervisionado) ou recompensa depois de cada tentativa (reforço). Nos três, alguém escolhe o que conta como acerto.
 
@@ -194,7 +195,7 @@ Se o treino vai bem e o uso vai mal, que parte você investigaria primeiro — e
 
 ## E no seu projeto?
 
-Retome uma saída que pareceu boa e experimente uma entrada diferente: um caso incompleto, uma exceção, uma situação que você conhece melhor que a ferramenta. O que mudou? Que informação importante só existia na sua cabeça? Guarde o exemplo para comparar quando mudar o pedido ou o procedimento.
+Escolha um comportamento que o seu projeto já registra e que você gostaria de prever: quantas solicitações chegam por semana, quanto tempo um pedido leva para ser atendido, quais orçamentos ficam sem resposta. Antes de pensar em algoritmo, pense no modelo: que números você acha que explicam esse comportamento, e de que jeito? Escreva a sua aposta, como a reta do experimento: "quanto mais isto, mais aquilo". Depois dê à IA alguns exemplos reais, peça que ela ajude a montar a conta e que explique em linguagem simples o que fez. Guarde alguns casos de fora e compare a previsão com o que aconteceu. Onde ela acerta? Onde erra, e o que você sabia que a conta não sabia?
 
 </div>
 
@@ -218,7 +219,7 @@ Distribua 10 cartões com frutas desenhadas (ou projete fotos). Peça que a turm
 
 #### Notas
 
-As lições de Grant Sanderson, do 3Blue1Brown, dão a base visual: algarismos manuscritos e redes em camadas (*But what is a neural network?*); ajuste pelo erro e teste com exemplos separados (*Gradient descent*); contribuição de cada parâmetro para o erro (*Backpropagation*). A combinação de traços e curvas é uma motivação para a arquitetura, não uma descrição garantida do que cada neurônio aprendeu. O painel de ajustes é uma analogia didática para parâmetros. O experimento da reta ilustra uma regressão simples, não uma rede neural completa. O relato da iniciação científica (2004–2005) é de memória do autor: quem treinava eram colegas de laboratório, e o tamanho das redes e o tempo de espera são aproximados. Numa conta feita para esta revisão, uma rede desse porte (três camadas ocultas de 16 neurônios, cerca de 700 pesos), treinada em C com 2.500 exemplos, como uns dez anos de cotações diárias, e 2.000 passagens pelos dados, leva cerca de cinco segundos num processador de servidor atual. Num computador de 2004, várias vezes mais lento, seriam minutos, não horas: a espera de um dia devia somar muitas rodadas de treino, mais dados ou programas mais lentos. Os números da AlexNet estão no artigo (Krizhevsky; Sutskever; Hinton, 2012): 650 mil neurônios, 60 milhões de parâmetros, 1,2 milhão de imagens de treino e de cinco a seis dias em duas GPUs NVIDIA GTX 580 de 3 GB.
+As lições de Grant Sanderson, do 3Blue1Brown, dão a base visual: algarismos manuscritos e redes em camadas (*But what is a neural network?*); ajuste pelo erro e teste com exemplos separados (*Gradient descent*); contribuição de cada parâmetro para o erro (*Backpropagation*). A combinação de traços e curvas é uma motivação para a arquitetura, não uma descrição garantida do que cada neurônio aprendeu. O painel de ajustes é uma analogia didática para parâmetros. O experimento da reta ilustra uma regressão simples, não uma rede neural completa. O relato da iniciação científica (2004–2005) é de memória do autor: quem treinava eram colegas de laboratório, com cotações de muitas empresas, e o tamanho das redes e o tempo de processamento são aproximados. Numa conta feita para esta revisão, uma rede de poucas camadas e algumas dezenas de neurônios, treinada em C com uns dez anos de cotações diárias de uma única ação, leva segundos num processador atual e minutos num computador de 2004. Com as cotações de muitas empresas e vários testes de configuração, horas de processamento são plausíveis. Os números da AlexNet estão no artigo (Krizhevsky; Sutskever; Hinton, 2012): oito camadas com pesos (cinco convolucionais e três totalmente conectadas), 650 mil neurônios, 60 milhões de parâmetros, 1,2 milhão de imagens de treino e de cinco a seis dias em duas GPUs NVIDIA GTX 580 de 3 GB.
 
 Para continuar pela [série completa](https://www.3blue1brown.com/topics/neural-networks), vale acompanhar primeiro as imagens e as perguntas; as contas podem ficar para outra leitura. Aqui o percurso vai da representação ao treino e, no capítulo seguinte, ao contexto e à geração de linguagem. As datas das referências são as das lições escritas, que também apontam para os vídeos correspondentes.
 

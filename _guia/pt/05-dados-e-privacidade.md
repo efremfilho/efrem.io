@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/dados-e-privacidade/
 interactive: "o que borrar na foto + checklist"
 piece: "planilha de trabalho com códigos, e uma cópia fictícia para testar"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -94,6 +94,7 @@ Quem constrói pode acrescentar **filtros** antes do modelo, por exemplo para ba
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o time escreveu a regra nº 1, nenhum rótulo de "risco" em estudante, deixou a pontuação fora da fila e manteve, por ora, o gatilho das cinco faltas. Quem tinha quatro faltas dependia de alguém pedir uma exceção.
 - **Em disputa:** quem autorizou cada coluna dessa planilha? Se uma mãe pedisse para ver o que há sobre o filho, alguém conseguiria mostrar — e explicar? O que já saiu tem volta?
 - **Caminhos na mesa:**
   - *Aída:* suspender o uso dos dados e apurar o envio. Limita novas exposições, mas interrompe testes com a situação real.

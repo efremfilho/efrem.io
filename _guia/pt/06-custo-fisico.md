@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/custo-fisico/
 interactive: "calculadora de energia"
 piece: "a conta do mês, com dono: sobe para descobrir, desce para rodar"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -82,6 +82,7 @@ Não é a única resposta defensável. Quem roda a mesma tarefa milhares de veze
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** depois que a planilha com dados reais foi parar num assistente gratuito, o time parou de usá-lo e levou o caso a Aída. Seguiu construindo com a cópia fictícia de Caio; a planilha reduzida esperava revisão, e Iara receberia uma demonstração com exemplos inventados.
 - **Em disputa:** O custo aparece nos créditos, no trabalho de conferir, no tempo em campo e nos recursos físicos. Qual dessas contas o orçamento está deixando invisível?
 - **Caminhos na mesa:**
   - *Caio:* manter o modelo capaz na parte ainda incerta e comparar alternativas nas tarefas já provadas. Preserva capacidade, mas exige gastar para medir antes de economizar.

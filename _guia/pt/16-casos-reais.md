@@ -8,7 +8,7 @@ order: 16
 part: 3
 permalink: /ia/casos-reais/
 piece: "a promessa do serviço revista à luz do uso"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -79,6 +79,7 @@ A próxima volta pode mudar a hipótese, a interface, a divisão do trabalho ou 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** depois de uma mensagem automática que cobrou retorno da mãe de um estudante internado, o agente perdeu o acesso de envio e as autorizações passaram a um rodízio. Caio ficou com o teste de uma condição de suspensão, Bia com a conferência dos casos, e Lia ligou para a mãe e registrou que tinha autorizado o envio. A fila diminuiu depois, mas revisar continuou dando trabalho.
 - **Em disputa:** Investigar em uma escola pode ajudar logo e deixar outras esperando. Ouvir toda a rede amplia a visão, mas também adia uma ação local. Qual custo o time aceita?
 - **Caminhos na mesa:**
   - *Caio:* levar o mapa, identificado como hipótese, à secretaria e perguntar sobre os horários de trabalho. Abre uma conversa maior, mas o gráfico pode circular sem a ressalva.

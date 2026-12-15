@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/context/
 interactive: "build a context window + three prompts"
 piece: "the project's instructions file"
-last_modified: 2026-12-11
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -192,6 +192,7 @@ And teachers aren't immune. In a training session for colleagues, I set an exerc
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the flow and the mini-PRD were on record, with Lia's proposal still contested by Bia. The work was split: Caio on the count, Bia on phone use, Lia on the rules, with each person reviewing another's work. Day-to-day exceptions stayed with Lia, even when she was not around.
 - **In dispute:** what is obvious to the team and isn't written down anywhere? How do you notice there's too much context? Do long instructions protect or get in the way?
 - **Paths on the table:**
   - *Caio:* minimal instructions, with a goal and limits. That leaves room to solve the problem, but more choices for the agent to infer.

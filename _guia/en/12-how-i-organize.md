@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/how-i-organize/
 interactive: "anatomy of a work environment"
 piece: "folders by city and keys in order"
-last_modified: 2026-11-17
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -151,6 +151,7 @@ About API keys, which you'll run into when you build your own agent:
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** script, tests, agent instructions, and decisions moved into a repository, as Bia proposed. Caio gathered the fixes and Bia reviewed them. About the five absences, the record said: "we don't know; we inherited it."
 - **In dispute:** The current tool gets in the way in the field; the new one may get in the way of people who must learn and support it. Who has the time to pay for that transition?
 - **Paths on the table:**
   - *Caio:* test the offline alternative in an isolated project. That tackles a real difficulty, but splits attention between two tools.

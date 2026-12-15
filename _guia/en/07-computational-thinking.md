@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/computational-thinking/
 interactive: "assemble the algorithm + layers + loop"
 piece: "the outreach flow and a mini-PRD"
-last_modified: 2026-12-10
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -275,6 +275,7 @@ Anyone who wants to change something by building with technology needs two legs:
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the first useful delivery came out: a list of next contacts, which Bia applied to the routine with manual updates. Part of the budget went to her test, mass generation was cut, and Caio began measuring cost per completed task. Iara agreed to follow the test, without taking the vendor's proposal off the table.
 - **In dispute:** The workflow must fit both the deadline and the working day. What decision does a diagram hide when it simply says "review"?
 - **Paths on the table:**
   - *Caio:* simulate queues with different thresholds before choosing. That makes workload visible, but takes time and does not measure the urgency of each life.

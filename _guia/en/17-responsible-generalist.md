@@ -9,7 +9,7 @@ part: 3
 permalink: /ai/responsible-generalist/
 interactive: "self-assessment"
 piece: "the service continues; the next bet is in dispute"
-last_modified: 2026-12-11
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -179,6 +179,7 @@ In [chapter 8](/ai/context/) I said that if I had to pick a single idea from thi
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the team started with the school that reported the bus cut, as Bia proposed, without declaring a cause. Caio kept the work-hours hypothesis and prepared the comparison, Lia scheduled the follow-up with the school, and the other schools waited. The dashboard helped Iara keep the partnership going, but it did not answer for that priority.
 - **In dispute:** can the team explain the results, hear those left out, and keep the service running if it loses a vendor? Grow now, or check that for one more semester?
 - **Paths on the table:**
   - *Iara:* take it to the whole state right away, using the available budget and urgency; errors would scale too.

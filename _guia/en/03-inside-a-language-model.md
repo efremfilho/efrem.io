@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/inside-a-language-model/
 interactive: "tokens + meaning in context + the next word"
 piece: "the questions that never go out without the source attached"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -144,6 +144,7 @@ It's what I repeat in every training session: [before any sophisticated techniqu
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the prediction model went into the drawer. On some visits, the team was trying out the record of reasons Bia proposed, and Caio set the comparison between school shifts aside for review. Listening better had cost a rescheduled contact.
 - **In dispute:** A useful hypothesis can become an invented fact the next time it is copied. How can they keep the question without turning a person into a character in the answer?
 - **Paths on the table:**
   - *Lia:* stop using AI to draft the report for now. That reduces this route to error, but returns all the writing to the team.
