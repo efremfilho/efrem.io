@@ -53,7 +53,7 @@ node _tools/guia/pdf.js <url> <saida.pdf>          # PDF da versão livro (preci
 
 **Só entra em primeira pessoa o que o autor disse ou escreveu.** Não invente rotina, hábito, número ou opinião em nome dele. Na dúvida, pergunte ou deixe de fora.
 
-**Socrático e atemporal.** Títulos de seção em forma de pergunta; provocação no lugar de gabarito. No corpo do texto não entram nomes de produto, versões, preços nem datas: o nome e o número exatos ficam nas referências e nas notas.
+**Socrático e atemporal.** Títulos de seção em forma de pergunta; provocação no lugar de gabarito. No corpo do texto não entram nomes de produto, versões, preços nem datas: o nome e o número exatos ficam nas referências e nas notas. A exceção são os marcos históricos: numa passagem de história, o ano e o nome do marco ficam no texto, porque a ordem importa. O que é recente, perto do presente, continua nas referências e nas notas.
 
 **Convenção.** "IA", sem adjetivo, é IA generativa. Quando for outra coisa, o texto avisa.
 

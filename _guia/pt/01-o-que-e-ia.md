@@ -20,7 +20,7 @@ Lia, Bia e Caio trabalham numa organização que faz busca ativa: ir atrás de a
 
 Uma convenção antes de começar: neste guia, quando eu escrevo "IA" sem adjetivo, estou falando de IA generativa — os modelos que produzem texto, imagem, código. Quando for outra coisa, como o aprendizado de máquina do próximo capítulo, eu aviso.
 
-E um aviso sobre a palavra. Eu já vi isso por dentro de uma empresa: a área de automação, que existia havia tempos, virou "área de agentes" de um dia para o outro. Valor a mais entregue: zero. Efeito no mercado: enorme. Então, antes de falar de ferramenta, vale desconfiar do rótulo — e de frases como "a IA decidiu", "a IA quis", "a IA entendeu". Quem acha que a máquina *quis* alguma coisa para de procurar a pessoa que escolheu. O erro contrário também me incomoda: ninguém sai de uma aula minha dizendo que a IA é burra. É uma ferramenta, e a gente tem que saber usar.
+E um aviso sobre a palavra. Eu já vi, por dentro de uma empresa, a área de automação, que existia havia tempos, virar "área de agentes" de um dia para o outro. Valor a mais entregue: zero. Efeito no mercado: enorme. Então, antes de falar de ferramenta, vale desconfiar do rótulo — e de frases como "a IA decidiu", "a IA quis", "a IA entendeu". Quem acha que a máquina *quis* alguma coisa para de procurar a pessoa que escolheu. O erro contrário também me incomoda: ninguém sai de uma aula minha dizendo que a IA é burra. É uma ferramenta, e a gente tem que saber usar.
 
 ## Dá para definir IA em duas palavras?
 
@@ -44,7 +44,7 @@ Para começar a investigar, compare três maneiras de construir uma solução:
 | **O que perguntar** | Por que esse limite? A conta implementa o combinado? | Que exemplos entraram? Em que situações a estimativa falha? | Isso confere com as fontes e com o caso? O pedido tinha o contexto necessário? |
 | **Em uso** | Pode executar sem intervenção a cada passo | Pode usar um modelo fixo, sem novo aprendizado naquele momento | Atende pedidos que ninguém previu; o mesmo pedido pode voltar diferente |
 
-A primeira é a mais comum. Quem cria a regra costuma ser uma pessoa especialista, que entende do assunto e decide meio pela intuição, meio pelos muitos casos que já viu na vida. A inferência é feita por gente; a máquina só executa. Para escrever "cinco faltas", alguém precisou saber antes por que cinco.
+A primeira é a mais comum. Quem cria a regra costuma ser uma pessoa especialista, que entende do assunto e decide meio pela intuição, meio pelos muitos casos que já viu na vida. Quem tira a conclusão dos casos é a pessoa; a máquina só executa. Para escrever "cinco faltas", alguém precisou saber antes por que cinco.
 
 A segunda é o aprendizado de máquina: em vez de alguém escrever o limite, o treino ajusta o modelo a partir de exemplos, para uma tarefa delimitada.
 
@@ -98,14 +98,14 @@ Pedido + Contexto + Modelo geral  ──►  Texto, análise, código</code>
 
 Porque ela muda a pergunta que você faz quando algo dá errado.
 
-Numa fórmula, posso inspecionar a regra escrita. Num modelo aprendido, preciso investigar também os exemplos e o treino: nem sempre o comportamento que quero mudar corresponde a uma instrução localizada. E os dois podem falhar por entrada errada ou por um problema na integração. É a ponte para [como o aprendizado funciona](/ia/como-a-maquina-aprende/), [de onde vem o viés](/ia/vies/) e [quem responde pelo resultado](/ia/generalista-responsavel/).
+Numa fórmula, posso inspecionar a regra escrita. Num modelo aprendido, preciso investigar também os exemplos e o treino: nem sempre o comportamento que quero mudar corresponde a uma instrução localizada. Num modelo generalista, o treino também pesa, mas há uma alavanca a mais: o pedido e o contexto que foram junto. Mudar o pedido muda a resposta, sem mexer no modelo. E os três podem falhar por entrada errada ou por um problema na integração. É a ponte para [como o aprendizado funciona](/ia/como-a-maquina-aprende/), [de onde vem o viés](/ia/vies/) e [quem responde pelo resultado](/ia/generalista-responsavel/).
 
 Também muda a expectativa: acertar exemplos conhecidos não prova que a solução funcionará na próxima situação. O que seria uma diferença pequena para você pode mudar muito a entrada da máquina. É isso que vale experimentar no capítulo seguinte.
 
 
 ## E os assistentes de conversa?
 
-O comportamento deles depende de aprendizado com dados, mas isso não significa aprender de novo a cada mensagem. Boa parte dessa adaptação aconteceu **no treino**. Na conversa, o modelo usa o que aprendeu junto com o contexto disponível; responder de outro jeito não significa que seus pesos foram alterados naquele instante. O produto pode guardar informações e trazê-las de volta depois. Separar essas coisas importa tanto que ganhou um capítulo inteiro: [Contexto é tudo](/ia/contexto/).
+São a terceira coluna da tabela. O comportamento deles vem de aprendizado com dados, mas não de aprender de novo a cada mensagem: boa parte da adaptação aconteceu **no treino**. Na conversa, o modelo usa o que aprendeu junto com o contexto disponível; responder de outro jeito não significa que seus pesos mudaram naquele instante. Outra coisa é o produto guardar informações e trazê-las de volta depois: é memória do produto, não aprendizado do modelo. Separar essas coisas importa tanto que ganhou um capítulo inteiro: [Contexto é tudo](/ia/contexto/).
 
 ## A IA nasceu numa caixinha de conversa?
 
@@ -115,7 +115,9 @@ Em 1950, Alan Turing começou com uma pergunta incômoda: [uma máquina pode pen
 
 Seis anos depois, em 1956, John McCarthy organizou [um encontro de pesquisa em Dartmouth](https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth), que a própria universidade apresenta como o nascimento da área. A proposta tratava a inteligência como algo que uma máquina poderia simular, e a ambição era enorme. Nas décadas seguintes vieram promessas que não se cumpriram e períodos de retração, os chamados *invernos da IA*, retomados no vídeo: a pesquisa continuou avançando, mas a expectativa tinha corrido muito na frente da entrega.
 
-Uma das apostas era escrever o conhecimento como regras: se acontecer isto, faça aquilo. Os sistemas especialistas pertencem a essa história; é a primeira coluna da tabela lá de cima. Outra era fazer a máquina aprender com exemplos, usando redes neurais artificiais. Nessa aposta está [Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton). Em 1986, com David Rumelhart e Ronald Williams, ele assinou o artigo que popularizou a [retropropagação](/ia/como-a-maquina-aprende/), o jeito de treinar redes de várias camadas que o próximo capítulo explica. Durante o inverno da IA, o grupo de pesquisa em que ele estava defendia as redes neurais. Pelo trabalho com aprendizado profundo, Hinton dividiu com Yoshua Bengio e Yann LeCun o Prêmio Turing de 2018; em 2024, dividiu com John Hopfield o Nobel de Física, por descobertas e invenções que tornam possível o aprendizado de máquina com redes neurais artificiais. É chamado de padrinho da IA. Na prática, uma solução hoje combina regras, aprendizado e busca — e você vai fazer escolhas assim neste guia.
+Uma das apostas era escrever o conhecimento como regras: se acontecer isto, faça aquilo. Os sistemas especialistas pertencem a essa história; é a primeira coluna da tabela lá de cima. Outra era fazer a máquina aprender com exemplos, usando redes neurais artificiais. Na prática, uma solução hoje combina regras, aprendizado e busca — e você vai fazer escolhas assim neste guia.
+
+Na aposta das redes neurais está [Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton). Em 1986, com David Rumelhart e Ronald Williams, ele assinou o artigo que popularizou a [retropropagação](/ia/como-a-maquina-aprende/), o jeito de treinar redes de várias camadas que o próximo capítulo explica. Durante o inverno da IA, o grupo de pesquisa em que ele estava defendia as redes neurais. Pelo trabalho com aprendizado profundo, Hinton dividiu com Yoshua Bengio e Yann LeCun o Prêmio Turing de 2018; em 2024, dividiu com John Hopfield o Nobel de Física, por descobertas e invenções que tornam possível o aprendizado de máquina com redes neurais artificiais. É chamado de padrinho da IA.
 
 ## O que mudou entre ganhar um jogo e aprender com exemplos?
 
@@ -155,7 +157,7 @@ Paro a linha do tempo aí. O resto é o presente — e o trabalho deste guia é 
 - **Regras escritas:** alguém que entende do assunto escreve a regra, literalmente, e a máquina executa sempre do mesmo jeito.
 - **Modelos que aprendem com exemplos:** o treino ajusta os pesos a partir de exemplos, para uma tarefa delimitada.
 - **Modelos generalistas:** já aprenderam com uma massa enorme de exemplos; no uso, aplicam esses pesos sem mudá-los, e o pedido e o contexto dizem o que fazer.
-- **Autonomia e adaptatividade:** agir sem alguém guiar cada passo e se ajustar à situação não quer dizer estar sempre aprendendo. O sistema pode chegar preparado: na IA generativa, o aprendizado aconteceu no treino, e a resposta se adapta ao contexto de cada pedido sem mudar os pesos.
+- **Autonomia e adaptatividade:** agir sem alguém guiar cada passo não quer dizer estar sempre aprendendo. Adaptatividade é melhorar com a experiência, e o sistema pode chegar preparado: na IA generativa, essa experiência veio no treino, e na conversa a resposta se ajusta ao contexto de cada pedido sem mudar os pesos.
 
 Como uma ferramenta pode agir sozinha e continuar seguindo a mesma regra?
 
@@ -174,7 +176,7 @@ Escolha algo que seu projeto precisa fazer e peça uma primeira versão, mesmo p
 
 #### Atividade (15 min)
 
-Peça para cada pessoa listar cinco tecnologias que usou hoje antes do almoço. Em duplas, investiguem: o que executa sem intervenção a cada passo? O comportamento veio de regras escritas, de aprendizado com dados ou dos dois? O que vocês sabem e o que estão supondo? Escolham uma dúvida e procurem uma explicação de como aquela ferramenta funciona. "Ainda não sei" também cabe no quadro.
+Peça para cada pessoa listar cinco tecnologias que usou hoje antes do almoço. Em duplas, investiguem: o que executa sem intervenção a cada passo? O comportamento veio de regras escritas, de um modelo treinado para uma tarefa, de um modelo generalista ou de uma combinação? O que vocês sabem e o que estão supondo? Escolham uma dúvida e procurem uma explicação de como aquela ferramenta funciona. "Ainda não sei" também cabe no quadro.
 
 #### Perguntas de discussão
 

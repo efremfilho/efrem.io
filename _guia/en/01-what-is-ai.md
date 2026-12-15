@@ -20,7 +20,7 @@ Lia, Bia, and Caio work at an organization that seeks out teenagers who have sto
 
 One convention before we start: in this guide, when I write "AI" with no adjective, I mean generative AI — the models that produce text, images, code. When it's something else, like the machine learning in the next chapter, I'll say so.
 
-And a warning about the word. I've seen it from inside a company: the automation team, which had been around for ages, became the "agents team" overnight. Extra value delivered: zero. Effect on the market: huge. So, before we talk about tools, it pays to distrust the label — and sentences like "the AI decided," "the AI wanted," "the AI understood." Anyone who thinks the machine *wanted* something stops looking for the person who made the choice. The opposite mistake bothers me too: nobody leaves a class of mine saying AI is dumb. It's a tool, and we have to know how to use it.
+And a warning about the word. I've seen, from inside a company, the automation team, which had been around for ages, become the "agents team" overnight. Extra value delivered: zero. Effect on the market: huge. So, before we talk about tools, it pays to distrust the label — and sentences like "the AI decided," "the AI wanted," "the AI understood." Anyone who thinks the machine *wanted* something stops looking for the person who made the choice. The opposite mistake bothers me too: nobody leaves a class of mine saying AI is dumb. It's a tool, and we have to know how to use it.
 
 ## Can you define AI in two words?
 
@@ -44,7 +44,7 @@ To begin investigating, compare three ways of building a solution:
 | **What to ask** | Why this threshold? Does the calculation implement the agreement? | Which examples were used? Where does the estimate fail? | Does this match the sources and the case? Did the request carry the context it needed? |
 | **In use** | Can run without intervention at each step | Can use a fixed model, without new learning at that moment | Handles requests nobody anticipated; the same request can come back different |
 
-The first is the most common. Whoever creates the rule is usually an expert, someone who knows the subject and decides partly by intuition, partly from the many cases they've seen over a lifetime. The inference is made by people; the machine only executes. To write "five absences," someone had to know beforehand why five.
+The first is the most common. Whoever creates the rule is usually an expert, someone who knows the subject and decides partly by intuition, partly from the many cases they've seen over a lifetime. The person draws the conclusion from the cases; the machine only executes. To write "five absences," someone had to know beforehand why five.
 
 The second is machine learning: instead of someone writing the threshold, training adjusts the model from examples, for a well-defined task.
 
@@ -98,14 +98,14 @@ Request + Context + General model  ──►  Text, analysis, code</code>
 
 Because it changes the question you ask when something goes wrong.
 
-With a formula, I can inspect the written rule. With a learned model, I also need to investigate the examples and training: the behavior I want to change may not correspond to one local instruction. Both can also fail because of incorrect input or an integration problem. That leads to [how learning works](/ai/how-machines-learn/), [where bias comes from](/ai/bias/), and [who answers for the result](/ai/responsible-generalist/).
+With a formula, I can inspect the written rule. With a learned model, I also need to investigate the examples and training: the behavior I want to change may not correspond to one local instruction. With a generalist model, training matters too, but there is one more lever: the request and the context that went with it. Changing the request changes the answer, without touching the model. All three can also fail because of incorrect input or an integration problem. That leads to [how learning works](/ai/how-machines-learn/), [where bias comes from](/ai/bias/), and [who answers for the result](/ai/responsible-generalist/).
 
 It also changes expectations: getting familiar examples right does not prove the solution will work in the next situation. What seems like a small difference to you may greatly change the machine's input. That is worth experimenting with in the next chapter.
 
 
 ## What about conversation assistants?
 
-Their behavior depends on learning from data, but that does not mean learning again with every message. Much of that adaptation happened **during training**. In conversation, the model uses what it learned together with the available context; responding differently doesn't mean its weights changed at that moment. The product can store information and bring it back later. Separating these things matters enough to have its own chapter: [Context is everything](/ai/context/).
+They are the third column of the table. Their behavior comes from learning from data, but not from learning again with every message: much of the adaptation happened **during training**. In conversation, the model uses what it learned together with the available context; responding differently doesn't mean its weights changed at that moment. The product storing information and bringing it back later is something else: that's the product's memory, not the model learning. Separating these things matters enough to have its own chapter: [Context is everything](/ai/context/).
 
 ## Was AI born in a chat box?
 
@@ -115,7 +115,9 @@ In 1950, Alan Turing began with an uncomfortable question: [can a machine think?
 
 Six years later, in 1956, John McCarthy organized [a research meeting at Dartmouth](https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth), which the university itself presents as the birth of the field. The proposal treated intelligence as something a machine could simulate, and the ambition was huge. In the following decades came unfulfilled promises and periods of retrenchment, the *AI winters* revisited in the video: research kept moving, but expectations had run far ahead of delivery.
 
-One approach was to write knowledge as rules: if this happens, do that. Expert systems belong to that history; they are the first column of the table above. Another was to have machines learn from examples, using artificial neural networks. [Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton) belongs to that bet. In 1986, with David Rumelhart and Ronald Williams, he co-authored the paper that popularized [backpropagation](/ai/how-machines-learn/), the way of training multi-layer networks that the next chapter explains. During the AI winter, the research group he was part of championed neural networks. For his work on deep learning, Hinton shared the 2018 Turing Award with Yoshua Bengio and Yann LeCun; in 2024, he shared the Nobel Prize in Physics with John Hopfield, for foundational discoveries and inventions that enable machine learning with artificial neural networks. He is called the godfather of AI. In practice, a solution today combines rules, learning, and search — and you'll make choices like that in this guide.
+One approach was to write knowledge as rules: if this happens, do that. Expert systems belong to that history; they are the first column of the table above. Another was to have machines learn from examples, using artificial neural networks. In practice, a solution today combines rules, learning, and search — and you'll make choices like that in this guide.
+
+[Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton) belongs to the neural network bet. In 1986, with David Rumelhart and Ronald Williams, he co-authored the paper that popularized [backpropagation](/ai/how-machines-learn/), the way of training multi-layer networks that the next chapter explains. During the AI winter, the research group he was part of championed neural networks. For his work on deep learning, Hinton shared the 2018 Turing Award with Yoshua Bengio and Yann LeCun; in 2024, he shared the Nobel Prize in Physics with John Hopfield, for foundational discoveries and inventions that enable machine learning with artificial neural networks. He is called the godfather of AI.
 
 ## What changed between winning a game and learning from examples?
 
@@ -155,7 +157,7 @@ I'll stop the timeline there. The rest is the present — and this guide's job i
 - **Written rules:** someone who knows the subject writes the rule, literally, and the machine runs it the same way every time.
 - **Models that learn from examples:** training adjusts the weights from examples, for a well-defined task.
 - **Generalist models:** they have already learned from a huge mass of examples; in use, they apply those weights without changing them, and the request and context say what to do.
-- **Autonomy and adaptivity:** acting without someone guiding each step and adjusting to the situation don't mean always learning. A system can arrive prepared: in generative AI, the learning happened in training, and the answer adapts to each request's context without changing the weights.
+- **Autonomy and adaptivity:** acting without someone guiding each step doesn't mean always learning. Adaptivity is improving with experience, and a system can arrive prepared: in generative AI, that experience came in training, and in conversation the answer adjusts to each request's context without changing the weights.
 
 How can a tool act on its own while still following the same rule?
 
@@ -174,7 +176,7 @@ Choose something your project needs to do and ask for a first version, however s
 
 #### Activity (15 min)
 
-Ask each person to list five technologies they used today before lunch. In pairs, investigate: what runs without intervention at every step? Did its behavior come from written rules, learning from data, or both? What do you know and what are you assuming? Choose one uncertainty and look for an explanation of how that tool works. "I don't know yet" belongs in the table too.
+Ask each person to list five technologies they used today before lunch. In pairs, investigate: what runs without intervention at every step? Did its behavior come from written rules, a model trained for one task, a generalist model, or a combination? What do you know and what are you assuming? Choose one uncertainty and look for an explanation of how that tool works. "I don't know yet" belongs in the table too.
 
 #### Discussion questions
 
