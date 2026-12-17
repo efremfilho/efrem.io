@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/what-is-ai/
 interactive: "quiz: written or learned rule?"
 piece: "the team's tool list: follows a rule or learns?"
-last_modified: 2026-12-15
+last_modified: 2026-12-17
 ---
 
 <div class="g-lia" markdown="1">
@@ -20,7 +20,7 @@ Lia, Bia, and Caio work at an organization that seeks out teenagers who have sto
 
 One convention before we start: in this guide, when I write "AI" with no adjective, I mean generative AI — the models that produce text, images, code. When it's something else, like the machine learning in the next chapter, I'll say so.
 
-And a warning about the word. I've seen, from inside a company, the automation team, which had been around for ages, become the "agents team" overnight. Extra value delivered: zero. Effect on the market: huge. So, before we talk about tools, it pays to distrust the label — and sentences like "the AI decided," "the AI wanted," "the AI understood." Anyone who thinks the machine *wanted* something stops looking for the person who made the choice. The opposite mistake bothers me too: nobody leaves a class of mine saying AI is dumb. It's a tool, and we have to know how to use it.
+And a warning about the word. I've seen, from inside a company, the automation team, which had been around for ages, become the "agents team" overnight. Extra value delivered: zero. Effect on the market: huge. Today people are putting AI into everything, more because of market pressure than because the product needs it. It has reached the point where software has become a synonym for AI. So, before we talk about tools, it pays to distrust the label — and sentences like "the AI decided," "the AI wanted," "the AI understood." Anyone who thinks the machine *wanted* something stops looking for the person who made the choice. The opposite mistake bothers me too: nobody leaves a class of mine saying AI is dumb. It's a tool, and we have to know how to use it.
 
 ## Can you define AI in two words?
 
@@ -147,7 +147,7 @@ I'll stop the timeline there. The rest is the present — and this guide's job i
   - *Iara:* hire the vendor, with training and support. That buys service capacity, but accepts dependence and rules she has not been able to examine.
   - *Caio:* build with agents. The team gains room to change the solution, but takes on maintenance and diverts hours from other work.
   - *Bia:* keep the spreadsheet and request a demonstration using a familiar case. That protects visits now, but postpones a possible improvement.
-- **What the team did, for now:** got time until classes resumed and began investigating which parts of its tools follow written rules, which use learning, and what it still cannot distinguish. Lia took responsibility for the demonstration. Iara kept the vendor proposal on the table; nobody had settled who would provide support.
+- **What the team did, for now:** got time until classes resumed and began investigating which parts of its tools follow written rules, which use learning, and what it still cannot distinguish. Lia took responsibility for the demonstration. Caio wanted to open a repository before the first request; Bia thought it would be one more tool to learn while the visits waited, and each person kept their own files. Iara kept the vendor proposal on the table; nobody had settled who would provide support.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -168,6 +168,23 @@ How can a tool act on its own while still following the same rule?
 ## What about your project?
 
 Choose something your project needs to do and ask for a first version, however small. What came ready to use? What depended on your decision? Mark where there is an explicit rule, a generated response, or something you still cannot distinguish. What question to the agent would help investigate that difference?
+
+</div>
+
+<div class="g-box" markdown="1">
+
+## What if that first version is going to continue?
+
+If the idea is to keep going with the project, before the next request I set up its home. That's what I did in the first conversation with a friend who is reading this guide with me:
+
+1. **A private repository**, with a short name, lowercase, no accents. It's the project folder, with the history of every change; [chapter 11](/ai/repository-as-memory/) explains it at leisure.
+2. **An agent working from that repository**, with the most capable model I have. It knows the project, and only the project; that's different from a personal assistant connected to everything.
+3. **Talk before writing.** Microphone on, tell the situation however it comes out. In that conversation, my friend told his agent about the project and I kept adding to it in the same agent. It worked very well.
+4. **Read the first document that comes back.** Did the agent understand? If not, you can delete it and start over.
+5. **Stop and ask for criticism:** "now stop, critique this, and tell me what could go wrong". Some people hit the create button and never stop. That one question alone changes the game.
+6. **Ask the agent to record decisions in a documents folder** (`docs/`): what we decided, what was left open, the path we already tried. Every so often, I call another agent into the same repository to critique what was done.
+
+Which of these steps would you skip in your project, and what would you lose?
 
 </div>
 

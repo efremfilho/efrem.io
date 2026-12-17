@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/repository-as-memory/
 interactive: "branch timeline + repository anatomy"
 piece: "the repository with the decisions on record"
-last_modified: 2026-12-15
+last_modified: 2026-12-17
 ---
 
 <div class="g-lia" markdown="1">
@@ -18,7 +18,7 @@ last_modified: 2026-12-15
 On Monday, transfers were being counted twice again. Lia had sent the department a copy of the script from before Bia's review. Caio had corrected another part over the weekend; both changes were right separately, but they weren't together. "Then only one person edits," Lia suggested. Bia disagreed: if everything waited for one person, they would keep losing visits. She asked the agent to compare the copies; Caio reviewed the differences and found the missing fix. In the middle of it, Iara asked where the five-absence threshold came from. Lia had documented how to count, not why that threshold existed. How could they keep both what changed and what nobody could yet explain?
 </div>
 
-The first thing I recommend to anyone starting to build anything with AI — a product, an automation, a book, even a personal agent — isn't an AI tool. It's creating a repository.
+The first thing I recommend to anyone starting to build anything with AI — a product, an automation, a book, even a personal agent — isn't an AI tool. It's creating a repository. It's the first step on the list in [chapter 1](/ai/what-is-ai/), for when the first version is going to continue.
 
 It sounds like advice from one programmer to another. It isn't. If [chapter 8](/ai/context/) said project decisions need to reach the window, this one answers the next question: **where do you keep everything that needs to go back into the window tomorrow?**
 
@@ -168,7 +168,7 @@ The same goes for people. Someone new joined the team? Give them access to the r
 - **Paths on the table:**
   - *Lia:* one person maintains the version that goes live. That simplifies coordination, but concentrates work and dependence on that person.
   - *Caio:* separate components and schedule integration. That preserves autonomy, but shared rules can still conflict.
-  - *Bia:* use a repository with proposed changes and review by someone else. That lets them compare and recover saved versions, but requires learning a routine and setting aside review time.
+  - *Bia:* use the repository Caio had suggested at the start, with proposed changes and review by someone else. That lets them compare and recover saved versions, but requires learning the routine she had put off and setting aside review time.
 - **What the team did, for now:** adopted Bia's proposal. It put the script, tests, agent instructions, and decisions in the repository. Caio combined the fixes; Bia reviewed them; Lia replaced the copy she had sent. For five absences, they recorded "we don't know; we inherited it." The history began there, with that gap.
 </div>
 

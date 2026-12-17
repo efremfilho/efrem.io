@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/o-que-e-ia/
 interactive: "quiz: regra escrita ou aprendida?"
 piece: "lista de ferramentas da equipe: regra ou aprende?"
-last_modified: 2026-12-15
+last_modified: 2026-12-17
 ---
 
 <div class="g-lia" markdown="1">
@@ -20,7 +20,7 @@ Lia, Bia e Caio trabalham numa organização que faz busca ativa: ir atrás de a
 
 Uma convenção antes de começar: neste guia, quando eu escrevo "IA" sem adjetivo, estou falando de IA generativa — os modelos que produzem texto, imagem, código. Quando for outra coisa, como o aprendizado de máquina do próximo capítulo, eu aviso.
 
-E um aviso sobre a palavra. Eu já vi, por dentro de uma empresa, a área de automação, que existia havia tempos, virar "área de agentes" de um dia para o outro. Valor a mais entregue: zero. Efeito no mercado: enorme. Então, antes de falar de ferramenta, vale desconfiar do rótulo — e de frases como "a IA decidiu", "a IA quis", "a IA entendeu". Quem acha que a máquina *quis* alguma coisa para de procurar a pessoa que escolheu. O erro contrário também me incomoda: ninguém sai de uma aula minha dizendo que a IA é burra. É uma ferramenta, e a gente tem que saber usar.
+E um aviso sobre a palavra. Eu já vi, por dentro de uma empresa, a área de automação, que existia havia tempos, virar "área de agentes" de um dia para o outro. Valor a mais entregue: zero. Efeito no mercado: enorme. Hoje estão pondo IA em tudo, mais por pressão de mercado do que porque o produto precisa. Chegou ao ponto de software virar sinônimo de IA. Então, antes de falar de ferramenta, vale desconfiar do rótulo — e de frases como "a IA decidiu", "a IA quis", "a IA entendeu". Quem acha que a máquina *quis* alguma coisa para de procurar a pessoa que escolheu. O erro contrário também me incomoda: ninguém sai de uma aula minha dizendo que a IA é burra. É uma ferramenta, e a gente tem que saber usar.
 
 ## Dá para definir IA em duas palavras?
 
@@ -147,7 +147,7 @@ Paro a linha do tempo aí. O resto é o presente — e o trabalho deste guia é 
   - *Iara:* contratar a fornecedora, com treinamento e suporte. Compra capacidade de atendimento, mas aceita dependência e regras que ainda não conseguiu examinar.
   - *Caio:* construir com agentes. O time ganha espaço para mudar a solução, mas assume manutenção e tira horas de outras tarefas.
   - *Bia:* continuar com a planilha e pedir uma demonstração com um caso conhecido. Preserva as visitas agora, mas adia uma possível melhora.
-- **O que o time fez, por enquanto:** conseguiu prazo até a volta às aulas e começou a investigar quais partes das ferramentas seguem regras escritas, quais usam aprendizado e o que ainda não sabe distinguir. Lia assumiu a demonstração. Iara manteve a proposta da fornecedora na mesa; ninguém tinha resolvido quem daria suporte.
+- **O que o time fez, por enquanto:** conseguiu prazo até a volta às aulas e começou a investigar quais partes das ferramentas seguem regras escritas, quais usam aprendizado e o que ainda não sabe distinguir. Lia assumiu a demonstração. Caio quis abrir um repositório antes do primeiro pedido; Bia achou que seria mais uma ferramenta para aprender enquanto as visitas esperavam, e cada pessoa seguiu com os próprios arquivos. Iara manteve a proposta da fornecedora na mesa; ninguém tinha resolvido quem daria suporte.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -168,6 +168,23 @@ Como uma ferramenta pode agir sozinha e continuar seguindo a mesma regra?
 ## E no seu projeto?
 
 Escolha algo que seu projeto precisa fazer e peça uma primeira versão, mesmo pequena. O que veio pronto? O que dependeu de uma decisão sua? Marque onde há uma regra explícita, onde há uma resposta gerada e onde você ainda não sabe distinguir. Que pergunta ao agente ajudaria a investigar essa diferença?
+
+</div>
+
+<div class="g-box" markdown="1">
+
+## E se essa primeira versão vai continuar?
+
+Se a ideia é seguir com o projeto, antes do próximo pedido eu monto a casa dele. Foi o que fiz na primeira conversa com um amigo que está lendo este guia comigo:
+
+1. **Um repositório privado**, com nome curto, em minúsculas e sem acento. É a pasta do projeto, com o histórico de cada mudança; o [capítulo 11](/ia/repositorio-e-memoria/) explica com calma.
+2. **Um agente trabalhando a partir desse repositório**, com o modelo mais capaz que eu tiver. Ele conhece o projeto, e só o projeto; é diferente de um assistente pessoal ligado a tudo.
+3. **Falar antes de escrever.** Microfone ligado, contar a situação do jeito que vier. Nessa conversa, meu amigo contava o projeto ao agente dele e eu ia complementando no mesmo agente. Funcionou muito bem.
+4. **Ler o primeiro documento que volta.** O agente entendeu? Se não entendeu, dá para apagar e começar de novo.
+5. **Parar e pedir crítica:** "agora pare, critique e diga o que pode dar errado". Tem gente que aperta o botão de criar e não para mais. Só essa pergunta já muda o jogo.
+6. **Pedir que o agente registre as decisões numa pasta de documentos** (`docs/`): o que decidimos, o que ficou em aberto, o caminho que já tentamos. De vez em quando, chamo outro agente no mesmo repositório para criticar o que foi feito.
+
+Qual desses passos você pularia no seu projeto, e o que perderia com isso?
 
 </div>
 

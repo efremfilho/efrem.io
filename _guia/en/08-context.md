@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/context/
 interactive: "build a context window + three prompts"
 piece: "the project's instructions file"
-last_modified: 2026-12-15
+last_modified: 2026-12-17
 ---
 
 <div class="g-lia" markdown="1">
@@ -145,7 +145,7 @@ If I had to rank what goes into a request:
 4. **How to think about the problem.** The steps, when the order matters.
 5. **Output format.** When what comes back goes to another program, and not to my eyes.
 
-That order changes as the models change. Giving the model a role ("you are an expert in...") used to weigh a lot and today weighs little. And instructions written for an older model, full of caution and step-by-step, now get in the way: it's tying a better model to what the previous one needed. I've been using fewer and fewer ready-made instructions.
+That order changes as the models change. Giving the model a role ("you are an expert in...") used to weigh a lot and today weighs little. And instructions written for an older model, full of caution and step-by-step, now get in the way: it's tying a better model to what the previous one needed. I've been using fewer and fewer ready-made instructions. The same goes for the instruction packages you install in an agent: I don't install what someone else decided is good for me. When a new model arrives, a package written for the previous one can make it dumber than it is; some people turn them all off, some ask the new model to rewrite them. I'd rather ask the agent to build the tool I need. It isn't right or wrong; it's a way of working. Some people build a personal assistant with hundreds of them.
 
 A case of missing context. One semester I told the class that the assignments would be graded with AI. The class quickly figured out you could hand in the previous week's assignment and get full marks: the AI only checked whether it was correct. Nobody had told it what week we were in.
 

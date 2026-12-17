@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/repositorio-e-memoria/
 interactive: "linha do tempo de branches + anatomia do repositório"
 piece: "o repositório com as decisões registradas"
-last_modified: 2026-12-15
+last_modified: 2026-12-17
 ---
 
 <div class="g-lia" markdown="1">
@@ -18,7 +18,7 @@ last_modified: 2026-12-15
 Na segunda-feira, as transferências voltaram a ser contadas em dobro. Lia tinha enviado à secretaria uma cópia do script anterior à revisão de Bia. Caio corrigira outra parte no fim de semana; as duas mudanças estavam certas separadamente, mas não estavam juntas. "Então só uma pessoa mexe", sugeriu Lia. Bia discordou: se tudo esperasse uma pessoa, continuariam perdendo visitas. Pediu ao agente que comparasse as cópias; Caio revisou as diferenças e encontrou a correção perdida. No meio disso, Iara perguntou de onde vinha o limite de cinco faltas. Lia tinha documentado como contar, não por que aquele limite existia. Como guardar tanto o que mudou quanto o que ninguém ainda sabe explicar?
 </div>
 
-A primeira coisa que eu recomendo para quem começa a construir qualquer coisa com IA — produto, automação, um livro, até um agente pessoal — não é uma ferramenta de IA. É criar um repositório.
+A primeira coisa que eu recomendo para quem começa a construir qualquer coisa com IA — produto, automação, um livro, até um agente pessoal — não é uma ferramenta de IA. É criar um repositório. É o primeiro passo da lista do [capítulo 1](/ia/o-que-e-ia/), para quando a primeira versão vai continuar.
 
 Parece conselho de programador para programador. Não é. Se o [capítulo 8](/ia/contexto/) disse que as decisões do projeto precisam chegar à janela, este responde à pergunta seguinte: **onde fica guardado tudo o que precisa voltar para a janela amanhã?**
 
@@ -168,7 +168,7 @@ Vale para gente também. Entrou uma pessoa nova no time? Libera o acesso ao repo
 - **Caminhos na mesa:**
   - *Lia:* uma pessoa mantém a versão que vai ao ar. Simplifica a coordenação, mas concentra trabalho e dependência nela.
   - *Caio:* separar as partes e combinar horários de integração. Preserva autonomia, mas as regras compartilhadas ainda podem entrar em conflito.
-  - *Bia:* usar um repositório com propostas de mudança e revisão de outra pessoa. Permite comparar e recuperar versões salvas, mas exige aprender uma rotina e reservar tempo para revisar.
+  - *Bia:* usar o repositório que Caio sugerira no começo, com propostas de mudança e revisão de outra pessoa. Permite comparar e recuperar versões salvas, mas exige aprender a rotina que ela tinha adiado e reservar tempo para revisar.
 - **O que o time fez, por enquanto:** adotou a proposta de Bia. Guardou o script, os testes, as instruções dos agentes e as decisões no repositório. Caio reuniu as correções; Bia revisou; Lia substituiu a cópia enviada. Sobre as cinco faltas, registraram "não sabemos; herdamos". O histórico começava ali, com essa lacuna.
 </div>
 

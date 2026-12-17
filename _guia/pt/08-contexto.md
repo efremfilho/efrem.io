@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/contexto/
 interactive: "monte uma janela de contexto + três prompts"
 piece: "o arquivo de instruções do projeto"
-last_modified: 2026-12-15
+last_modified: 2026-12-17
 ---
 
 <div class="g-lia" markdown="1">
@@ -145,7 +145,7 @@ Se eu tivesse de pôr em ordem o que entra num pedido:
 4. **Como pensar no problema.** Os passos, quando a ordem importa.
 5. **Formato de saída.** Quando o que volta vai para outro programa, e não para os meus olhos.
 
-Essa ordem muda conforme os modelos mudam. Dar um papel ao modelo ("você é especialista em...") já pesou muito e hoje pesa pouco. E instrução escrita para modelo antigo, cheia de cuidado e passo a passo, passou a atrapalhar: é amarrar um modelo melhor ao que o anterior precisava. Tenho usado cada vez menos instrução pronta.
+Essa ordem muda conforme os modelos mudam. Dar um papel ao modelo ("você é especialista em...") já pesou muito e hoje pesa pouco. E instrução escrita para modelo antigo, cheia de cuidado e passo a passo, passou a atrapalhar: é amarrar um modelo melhor ao que o anterior precisava. Tenho usado cada vez menos instrução pronta. O mesmo vale para os pacotes de instruções que se instalam no agente: não instalo o que outra pessoa decidiu que é bom para mim. Quando chega um modelo novo, um pacote escrito para o anterior pode deixá-lo mais burro do que ele é; tem gente que desliga todos, tem gente que pede ao modelo novo para reescrevê-los. Eu prefiro pedir ao agente que construa a ferramenta de que preciso. Não é certo ou errado; é jeito. Há quem monte um assistente pessoal com centenas deles.
 
 Um caso de contexto faltando. Num semestre avisei à turma que as atividades seriam corrigidas com IA. A turma descobriu rápido que dava para entregar a atividade da semana anterior e tirar dez: a IA só conferia se estava certa. Ninguém tinha contado a ela em que semana estávamos.
 
