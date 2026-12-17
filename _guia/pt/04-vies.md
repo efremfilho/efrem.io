@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/vies/
 interactive: "monte o treino e veja o viés aparecer"
 piece: "regra nº 1: nenhum rótulo de \"risco\" em estudante"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -83,6 +83,7 @@ Eliminar viés não existe — todo conjunto de dados é um recorte. O que exist
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o relatório tinha perdido um parágrafo que tratava hipótese como fato. Bia passou as perguntas para uma seção de hipóteses, Caio revisou a separação entre relato e suposição, e Lia ainda precisava reescrever o trecho antes da reunião.
 - **Em disputa:** A pontuação pode reproduzir uma desigualdade; uma regra simples também deixa gente de fora. Quem percebe o erro quando ele aparece como ausência de atendimento?
 - **Caminhos na mesa:**
   - *Caio:* usar a pontuação para sugerir visitas, com revisão do time. Pode antecipar apoio, mas também repetir as distorções dos registros.
@@ -128,6 +129,12 @@ Em grupos, escolham um sistema automatizado que afeta a vida da turma (seleção
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+Os detalhes que o texto deixa de fora estão nas fontes. Dermatologia: queda de 27% a 36% no desempenho (Daneshjou *et al.*, 2022). Classificação de gênero: até 34,7% de erro para mulheres de pele escura e no máximo 0,8% para homens de pele clara, calculados a partir das acurácias publicadas (Buolamwini; Gebru, 2018). Reconhecimento facial: falsos positivos de 10 a 100 vezes maiores (NIST, 2019). A prisão é a de Robert Williams, em Detroit (ACLU, 2024). O sistema de alerta precoce é o do estado de Wisconsin, com 42 pontos percentuais de diferença no alarme falso (Feathers, 2023). O erro de tradução ocorreu no Facebook (Hern, 2017).
+
+A analogia da primeira página aparece na conversa de Harari com Robert Guest (2026), aproximadamente nos minutos 32–33. O texto aproveita a comparação editorial para discutir responsabilidade ética. Não reproduz como conclusão jurídica a descrição que o entrevistado faz da legislação de plataformas.
+
 #### Referências
 
 - AMERICAN CIVIL LIBERTIES UNION. **Williams v. City of Detroit**. [*S. l.*], atualizado em 28 jun. 2024. Disponível em: <https://www.aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest>. Acesso em: 13 nov. 2026.
@@ -137,9 +144,5 @@ Em grupos, escolham um sistema automatizado que afeta a vida da turma (seleção
 - HARARI, Yuval Noah. **AI will create digital vassal states**. [*S. l.*]: YouTube, 8 nov. 2026. Conversa com Robert Guest no Forum 2000, em outubro de 2026. 1 vídeo (62 min). Disponível em: <https://www.youtube.com/watch?v=kziBrxxE0U0>. Acesso em: 15 nov. 2026.
 - HERN, Alex. Facebook translates 'good morning' into 'attack them', leading to arrest. **The Guardian**, Londres, 24 out. 2017. Disponível em: <https://www.theguardian.com/technology/2017/oct/24/facebook-palestine-israel-translates-good-morning-attack-them-arrest>. Acesso em: 13 nov. 2026.
 - NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY. **NIST study evaluates effects of race, age, sex on face recognition software**. Gaithersburg, 19 dez. 2019. Disponível em: <https://www.nist.gov/news-events/news/2019/12/nist-study-evaluates-effects-race-age-sex-face-recognition-software>. Acesso em: 13 nov. 2026.
-
-*Notas:* Os detalhes que o texto deixa de fora estão nas fontes. Dermatologia: queda de 27% a 36% no desempenho (Daneshjou *et al.*, 2022). Classificação de gênero: até 34,7% de erro para mulheres de pele escura e no máximo 0,8% para homens de pele clara, calculados a partir das acurácias publicadas (Buolamwini; Gebru, 2018). Reconhecimento facial: falsos positivos de 10 a 100 vezes maiores (NIST, 2019). A prisão é a de Robert Williams, em Detroit (ACLU, 2024). O sistema de alerta precoce é o do estado de Wisconsin, com 42 pontos percentuais de diferença no alarme falso (Feathers, 2023). O erro de tradução ocorreu no Facebook (Hern, 2017).
-
-A analogia da primeira página aparece na conversa de Harari com Robert Guest (2026), aproximadamente nos minutos 32–33. O texto aproveita a comparação editorial para discutir responsabilidade ética. Não reproduz como conclusão jurídica a descrição que o entrevistado faz da legislação de plataformas.
 
 </div>

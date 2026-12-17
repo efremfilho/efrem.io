@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/contexto/
 interactive: "monte uma janela de contexto + três prompts"
 piece: "o arquivo de instruções do projeto"
-last_modified: 2026-12-11
+last_modified: 2026-12-17
 ---
 
 <div class="g-lia" markdown="1">
@@ -145,7 +145,7 @@ Se eu tivesse de pôr em ordem o que entra num pedido:
 4. **Como pensar no problema.** Os passos, quando a ordem importa.
 5. **Formato de saída.** Quando o que volta vai para outro programa, e não para os meus olhos.
 
-Essa ordem muda conforme os modelos mudam. Dar um papel ao modelo ("você é especialista em...") já pesou muito e hoje pesa pouco. E instrução escrita para modelo antigo, cheia de cuidado e passo a passo, passou a atrapalhar: é amarrar um modelo melhor ao que o anterior precisava. Tenho usado cada vez menos instrução pronta.
+Essa ordem muda conforme os modelos mudam. Dar um papel ao modelo ("você é especialista em...") já pesou muito e hoje pesa pouco. E instrução escrita para modelo antigo, cheia de cuidado e passo a passo, passou a atrapalhar: é amarrar um modelo melhor ao que o anterior precisava. Tenho usado cada vez menos instrução pronta. O mesmo vale para os pacotes de instruções que se instalam no agente: não instalo o que outra pessoa decidiu que é bom para mim. Quando chega um modelo novo, um pacote escrito para o anterior pode deixá-lo mais burro do que ele é; tem gente que desliga todos, tem gente que pede ao modelo novo para reescrevê-los. Eu prefiro pedir ao agente que construa a ferramenta de que preciso. Não é certo ou errado; é jeito. Há quem monte um assistente pessoal com centenas deles.
 
 Um caso de contexto faltando. Num semestre avisei à turma que as atividades seriam corrigidas com IA. A turma descobriu rápido que dava para entregar a atividade da semana anterior e tirar dez: a IA só conferia se estava certa. Ninguém tinha contado a ela em que semana estávamos.
 
@@ -192,6 +192,7 @@ E docente não está imune. Numa formação para colegas, pedi um exercício. A 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o fluxo e o mini-PRD estavam registrados, com a proposta de Lia ainda contestada por Bia. O trabalho foi dividido: Caio na contagem, Bia no uso pelo celular, Lia nas regras, e uma pessoa revisando a entrega da outra. As exceções do dia a dia ficaram com Lia, mesmo quando ela não estivesse.
 - **Em disputa:** o que é óbvio para o time e não está escrito em lugar nenhum? Como perceber que há contexto demais? Instrução longa protege ou atrapalha?
 - **Caminhos na mesa:**
   - *Caio:* instrução mínima, com objetivo e limites. Dá espaço para resolver, mas deixa mais escolhas para o agente inferir.
@@ -240,6 +241,16 @@ Cada dupla escolhe uma tarefa real do seu trabalho. Primeiro escrevem o pedido c
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+A frase sobre CPU e memória é uma paráfrase do trecho em que Karpathy compara LLMs a um sistema operacional. De Anthropic (2025) vêm "orçamento de atenção", a "altitude certa" e o princípio do menor conjunto de tokens de alto sinal. A medição do *context rot* é de Chroma (2025). A distinção entre representações contextualizadas e padrões aprendidos nos parâmetros também se apoia em Sanderson (2024), na lição sobre MLPs. "Orçamento de atenção" é tratado aqui como orientação prática; o estudo de Chroma não estabelece uma perda fixa por token para qualquer modelo ou tarefa.
+
+O caso de ensaio com personas é um relato do autor; a ideia inicial foi de uma designer com quem trabalhou. Rosala e Moran (2024) discutem limites da pesquisa sintética. Na entrevista, Alves (2026) discute redução de risco (minuto 4), limites para decisões críticas (17) e complementaridade com pessoas reais (52). Ele é cofundador de uma empresa que vende essa pesquisa.
+
+Mansour é chefe de IA e da área de produto (*Product Craft*) na Atlassian, que vende ferramentas como Jira, Confluence e Rovo; é parte interessada, e o episódio tem patrocinadores. Na entrevista: preencher contexto como a parte mais importante do trabalho, o cérebro compartilhado e os três contextos (minutos 2 a 4); preencher contexto com pessoas "e, imagino, hoje em dia com agentes também" (2:29); quem faz produto não é dono das decisões, e sim da velocidade com que o time decide (29:29); usar IA para ajudar o time a fechar uma lacuna de contexto (29:44 a 30:45); fechar a lacuna de contexto com quem lidera a empresa (1:05:47 a 1:06:11); contexto aberto por padrão, para pessoas e para a IA (1:18:06 a 1:18:32). Ele também defende que, em alguns casos, começar pela solução é o melhor caminho (46:05 a 51:58). Traduções e paráfrases são minhas. Mansour fala sobretudo do time; a passagem para a IA é do autor.
+
+"Situação problemática" é o termo de Peter Checkland, criador da Soft Systems Methodology, que o autor estudou no doutorado. A descrição do método como ciclo de aprendizagem sem fim, que busca melhorar a situação e não "resolvê-la", está em Paucar-Caceres (2025); as obras de Checkland não foram consultadas para esta passagem. "Problemas humanos não acabam, evoluem" é o resumo do autor, não uma citação literal. Ries (2009) chama de aprendizado validado sobre clientes a medida de progresso de uma startup e diz que Steve Blank chama isso de validação de clientes.
+
 #### Referências
 
 - ALVES, Hugo. **Let's get real about synthetic users**. Entrevista a Jason Knight. [*S. l.*]: One Knight in Product, 21 fev. 2026. 1 vídeo (64 min). Disponível em: <https://www.youtube.com/watch?v=W87q8M9Gl-0>. Acesso em: 15 nov. 2026.
@@ -255,13 +266,5 @@ Cada dupla escolhe uma tarefa real do seu trabalho. Primeiro escrevem o pedido c
 - RIES, Eric. **Validated learning about customers**. [*S. l.*]: Startup Lessons Learned, 14 abr. 2009. Disponível em: <https://www.startuplessonslearned.com/2009/04/validated-learning-about-customers.html>. Acesso em: 11 dez. 2026.
 - ROSALA, Maria; MORAN, Kate. **Synthetic users**: if, when, and how to use AI-generated "research". [*S. l.*]: Nielsen Norman Group, 21 jun. 2024. Disponível em: <https://www.nngroup.com/articles/synthetic-users/>. Acesso em: 15 nov. 2026.
 - SANDERSON, Grant. **How might LLMs store facts**. Adaptação textual de Justin Sun. [*S. l.*]: 3Blue1Brown, 31 ago. 2024. Lição ilustrada. Disponível em: <https://www.3blue1brown.com/lessons/mlp/>. Acesso em: 15 nov. 2026.
-
-*Notas:* A frase sobre CPU e memória é uma paráfrase do trecho em que Karpathy compara LLMs a um sistema operacional. De Anthropic (2025) vêm "orçamento de atenção", a "altitude certa" e o princípio do menor conjunto de tokens de alto sinal. A medição do *context rot* é de Chroma (2025). A distinção entre representações contextualizadas e padrões aprendidos nos parâmetros também se apoia em Sanderson (2024), na lição sobre MLPs. "Orçamento de atenção" é tratado aqui como orientação prática; o estudo de Chroma não estabelece uma perda fixa por token para qualquer modelo ou tarefa.
-
-O caso de ensaio com personas é um relato do autor; a ideia inicial foi de uma designer com quem trabalhou. Rosala e Moran (2024) discutem limites da pesquisa sintética. Na entrevista, Alves (2026) discute redução de risco (minuto 4), limites para decisões críticas (17) e complementaridade com pessoas reais (52). Ele é cofundador de uma empresa que vende essa pesquisa.
-
-Mansour é chefe de IA e da área de produto (*Product Craft*) na Atlassian, que vende ferramentas como Jira, Confluence e Rovo; é parte interessada, e o episódio tem patrocinadores. Na entrevista: preencher contexto como a parte mais importante do trabalho, o cérebro compartilhado e os três contextos (minutos 2 a 4); preencher contexto com pessoas "e, imagino, hoje em dia com agentes também" (2:29); quem faz produto não é dono das decisões, e sim da velocidade com que o time decide (29:29); usar IA para ajudar o time a fechar uma lacuna de contexto (29:44 a 30:45); fechar a lacuna de contexto com quem lidera a empresa (1:05:47 a 1:06:11); contexto aberto por padrão, para pessoas e para a IA (1:18:06 a 1:18:32). Ele também defende que, em alguns casos, começar pela solução é o melhor caminho (46:05 a 51:58). Traduções e paráfrases são minhas. Mansour fala sobretudo do time; a passagem para a IA é do autor.
-
-"Situação problemática" é o termo de Peter Checkland, criador da Soft Systems Methodology, que o autor estudou no doutorado. A descrição do método como ciclo de aprendizagem sem fim, que busca melhorar a situação e não "resolvê-la", está em Paucar-Caceres (2025); as obras de Checkland não foram consultadas para esta passagem. "Problemas humanos não acabam, evoluem" é o resumo do autor, não uma citação literal. Ries (2009) chama de aprendizado validado sobre clientes a medida de progresso de uma startup e diz que Steve Blank chama isso de validação de clientes.
 
 </div>

@@ -9,7 +9,7 @@ part: 3
 permalink: /ai/responsible-generalist/
 interactive: "self-assessment"
 piece: "the service continues; the next bet is in dispute"
-last_modified: 2026-12-11
+last_modified: 2026-12-17
 ---
 
 <div class="g-lia" markdown="1">
@@ -28,7 +28,7 @@ It stopped looking like one.
 
 ## What happens when knowing how to do things gets cheap?
 
-The person who put a name to what I'd been feeling was Karim Lakhani, who researches how AI changes work. The thesis he has been [repeating for years](https://www.youtube.com/watch?v=vFOnDsy58NU): **the marginal cost of expertise is going to zero.** And he follows it with a provocation for companies: if a company is, at bottom, a bundle of expertise, what does it do when that cost collapses?
+The person who put a name to what I'd been feeling was Karim Lakhani, who researches how AI changes work. He co-founded and chairs the AI institute at the business school where he teaches, co-authored the studies he cites, and promotes the school's online courses in the interview, so he's an interested party. The thesis he has been [repeating for years](https://www.youtube.com/watch?v=vFOnDsy58NU): **the marginal cost of expertise is going to zero.** And he follows it with a provocation for companies: if a company is, at bottom, a bundle of expertise, what does it do when that cost collapses?
 
 I [very much agree](/blog/en/the-cost-of-expertise-and-the-will-to-build/), with one addition: when expertise gets cheap, what starts to count is the will to build. The joke I opened this guide with comes back here: with agents doing the work, it's harder to hide from my own difficulty defining the product. The will to build doesn't let me skip reading what I've built.
 
@@ -56,9 +56,11 @@ The agent shows the plan: I read it. It explains the steps it says it followed: 
 
 My job became reviewing, deciding, and redirecting. I joke that I'm no longer the author of my life, but I'm still the reviewer.
 
-In the interview, Lakhani describes three ways of working with AI: **cyborg**, solving together through back-and-forth; **centaur**, dividing tasks and supervising what returns; and **self-automator**, handing in the answer without engaging. I use these images to ask which role I'm taking in a task. They don't measure a person's worth or establish that all automation reduces learning.
+In the interview, Lakhani describes three ways of working with AI, drawn from a [study of 244 consultants](https://www.hbs.edu/ris/Publication%20Files/26-036_e7d0e59a-904c-49f1-b610-56eb2bdfe6f9.pdf) he co-authored: **cyborg**, solving together through back-and-forth; **centaur**, dividing tasks and supervising what returns; and **self-automator**, handing almost the whole task to AI without engaging. In the study, those who divided the tasks reached the most accurate recommendations; those who passed the task along gained neither knowledge of the subject nor practice with AI. I use these images to ask which role I'm taking in a task. They don't measure a person's worth or establish that all automation reduces learning.
 
 He recommends questioning the first answer, requesting alternatives, and looking for warning signs. That doesn't make the second answer better by definition. The criterion is being able to check what matters for that task. Otherwise, I could replace a good answer with one that simply fits my wishes better.
+
+And checking inside the same conversation has a limit. In the same study, one person asked AI to verify its own answer; AI confirmed it, with more arguments, and it was wrong. The researchers report that this happened to many of the people working back-and-forth. In a [second paper](https://library.hbs.edu/working-knowledge/ai-persuasion-bombing-can-make-experts-question-themselves), with consultants from the same firm on the same task, they named the phenomenon *persuasion bombing*. The more a person pushed back, the harder AI defended itself, with numbers, apologies, and flattery, without changing its conclusion. The way out they suggest is to check outside the conversation: another source, another model, another agent. That's why, every so often, I call another agent to critique what the first one did.
 
 I also need to watch what I call reviewing. [Two research runs contradicted my hypotheses](/blog/en/deep-research-with-a-researchers-mindset/). I had defined the objective, supplied context, and reviewed the plan. Did I like the result? I liked having a better analysis. Having my bets contradicted is another matter. If insisting means rephrasing until I hear what I wanted, review has become a search for confirmation.
 
@@ -68,7 +70,7 @@ I'm not watching this problem from the sidelines. [I've written about catching m
 
 ## How do you teach this?
 
-In the interview, Lakhani describes a change that interests me: building became central to the AI course, and case discussions gained the experience of trying. That is this guide's invitation and what I advocate in my classes: learning by doing, returning with questions, and understanding what was generated. Not waiting to master everything before starting.
+In the interview, Lakhani describes a change that interests me: half of the AI course, required in the MBA, became building with AI, and case discussions gained the experience of trying. That is this guide's invitation and what I advocate in my classes: learning by doing, returning with questions, and understanding what was generated. Not waiting to master everything before starting.
 
 I still fail at this. I see students copy from one place, paste into another, and feel happy if it works. I have been wrong in the other direction too: a student used a feature I had not taught, and I concluded she had copied it. In the next class I asked her to explain. She did.
 
@@ -85,7 +87,7 @@ When someone asks me to explain code, I send the question back: ask AI for an ex
 
 ## Whose responsibility is it?
 
-Every AI system was designed, trained, configured, and put online by people's decisions. The moral and practical responsibility for what it does belongs to those who create it and those who use it. Never to the software. No matter how big the chunk of work you can delegate in one go gets, [the responsibility is still yours](/blog/en/the-responsibility-is-still-yours/).
+Every AI system was designed, trained, configured, and put online by people's decisions. The moral and practical responsibility for what it does belongs to those who create it and those who use it. Never to the software. Lakhani says he has fired people who justified themselves with "the AI gave me that": if a person is only a meat interface between the question and the machine, why are they there? No matter how big the chunk of work you can delegate in one go gets, [the responsibility is still yours](/blog/en/the-responsibility-is-still-yours/).
 
 **If you create** — train a model, set up an agent, write the prompt other people will use:
 
@@ -179,6 +181,7 @@ In [chapter 8](/ai/context/) I said that if I had to pick a single idea from thi
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the team started with the school that reported the bus cut, as Bia proposed, without declaring a cause. Caio kept the work-hours hypothesis and prepared the comparison, Lia scheduled the follow-up with the school, and the other schools waited. The dashboard helped Iara keep the partnership going, but it did not answer for that priority.
 - **In dispute:** can the team explain the results, hear those left out, and keep the service running if it loses a vendor? Grow now, or check that for one more semester?
 - **Paths on the table:**
   - *Iara:* take it to the whole state right away, using the available budget and urgency; errors would scale too.
@@ -242,8 +245,17 @@ Each person writes three personal commitments for using AI, one sentence each: o
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The main source is an interview with Karim R. Lakhani, a professor at Harvard Business School, co-founder and chair of the school's AI institute (formerly the Digital Data Design Institute), and co-author of the studies cited. In the interview, he mentions the school's online AI courses (minute 22); he is an interested party. Passages used: marginal cost of expertise (minutes 34 and 47); the three ways of working with AI (2 to 4); starting with the counterargument and "I never take the first answer" (7 to 9); accountability, the firings, and the "meat interface" (0, 3 and 14); half of the required MBA course devoted to building, with about 900 students (20 to 22); and who is most at risk (44 and 45).
+
+The figures of 244 consultants and 60%, 14% and 27% come from the interviewer's question (minute 2), not from Lakhani, who mentions about 800 consultants in the larger experiment. I checked them in the paper (Randazzo et al., 2025a): 146 cyborgs, 34 centaurs and 63 self-automators among 244 consultants from a single firm, on a single task. Centaurs had the most accurate recommendations; cyborgs gained practice with AI and kept their subject knowledge; self-automators gained neither, and 44% of them (28 of 63) handed in AI's answer without modifying anything. The case of the person who asked AI to check its answer and was persuaded of the error is in the same paper's section on back-and-forth work. *Persuasion bombing* comes from Randazzo et al. (2025b), with 72 consultants and thousands of logged prompts. I could not open the full text of that second paper: I used the summary published by the school itself (Blanding, 2026), which is also an interested party. The larger experiment is Dell'Acqua et al. (2023). The guide uses the categories as images for reflection, without extending the percentages to AI users in general.
+
+From Harari's conversation with Robert Guest (2026), the passages used are the Stone Age visitor and abundance (minutes 14–15), the plane and risk discussion (28–31), and digital vassal states (59–61). The visitor is a thought experiment, not a claim about Neanderthals. Harari attributes a 10% to 20% estimate of catastrophic risk to Elon Musk; this is an attribution made in the interview, not a directly verified Musk quotation or a measured probability. The reply that we are already aboard is part of the provocation Harari challenges. The guide revisits it to discuss responsibility and the capacity to act, without concluding that political choices have become impossible. The applications to Lia's case are teaching scenarios created for this guide.
+
 #### References
 
+- Blanding, M. (2026, October 29). AI 'persuasion bombing' can make experts question themselves. *Working Knowledge*. Harvard Business School. <https://library.hbs.edu/working-knowledge/ai-persuasion-bombing-can-make-experts-question-themselves>
 - Dell'Acqua, F., McFowland, E., III, Mollick, E., Lifshitz-Assaf, H., Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R. (2023). *Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality* (Working Paper No. 24-013). Harvard Business School. <https://www.hbs.edu/faculty/Pages/item.aspx?num=64700>
 - Harari, Y. N.. (2026, November 8). *AI will create digital vassal states* [Video; conversation with R. Guest at Forum 2000, October 2026]. YouTube. <https://www.youtube.com/watch?v=kziBrxxE0U0>
 - Lakhani, K. R. (2026, October 30). *Harvard AI professor: The people most at risk from AI aren't who you think* [Video interview]. Silicon Valley Girl. <https://www.youtube.com/watch?v=vFOnDsy58NU>
@@ -256,9 +268,7 @@ Each person writes three personal commitments for using AI, one sentence each: o
 - Maranhão Filho, É. (2026, March 2). *I want to be in the last 1% to be replaced*. efrem.io. <https://efrem.io/blog/en/i-want-to-be-in-the-last-1-percent-to-be-replaced/>
 - Maranhão Filho, É. (2026, November 13). *As the cost of expertise drops, what counts is the will to build*. efrem.io. <https://efrem.io/blog/en/the-cost-of-expertise-and-the-will-to-build/>
 - Maranhão Filho, É. (2026, September 8). *The responsibility is still yours*. efrem.io. <https://efrem.io/blog/en/the-responsibility-is-still-yours/>
-
-*Notes:* The source is an interview with Karim R. Lakhani, a professor at Harvard Business School. Passages used: marginal cost of expertise (minutes 34 and 47), the three ways of working with AI (2 to 4; in the interview, about 60% cyborgs, 14% centaurs and 27% self-automators), "I never take the first answer" (9), accountability and the "meat interface" (3 and 14), the required MBA course, with about 900 students (20 to 22), and who is most at risk (44 and 45). The experiment with consultants is Dell'Acqua et al. (2023).
-
-From Harari's conversation with Robert Guest (2026), the passages used are the Stone Age visitor and abundance (minutes 14–15), the plane and risk discussion (28–31), and digital vassal states (59–61). The visitor is a thought experiment, not a claim about Neanderthals. Harari attributes a 10% to 20% estimate of catastrophic risk to Elon Musk; this is an attribution made in the interview, not a directly verified Musk quotation or a measured probability. The reply that we are already aboard is part of the provocation Harari challenges. The guide revisits it to discuss responsibility and the capacity to act, without concluding that political choices have become impossible. The applications to Lia's case are teaching scenarios created for this guide. The categories and proportions reported in the interview are attributed to Lakhani; the chapter uses the images for reflection without extrapolating percentages to AI users in general.
+- Randazzo, S., Joshi, A., Kellogg, K. C., Lifshitz, H., Dell'Acqua, F., & Lakhani, K. R. (2025b). *GenAI as a power persuader: How professionals get persuasion bombed when they attempt to validate LLMs* (Working Paper No. 26-021). Harvard Business School. <https://www.hbs.edu/faculty/Pages/item.aspx?num=68073>
+- Randazzo, S., Lifshitz, H., Kellogg, K. C., Dell'Acqua, F., Mollick, E., Candelon, F., & Lakhani, K. R. (2025a). *Cyborgs, centaurs and self-automators: The three modes of human-GenAI knowledge work and their implications for skilling and the future of expertise* (Working Paper No. 26-036). Harvard Business School. <https://www.hbs.edu/ris/Publication%20Files/26-036_e7d0e59a-904c-49f1-b610-56eb2bdfe6f9.pdf>
 
 </div>

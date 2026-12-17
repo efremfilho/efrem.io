@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/context/
 interactive: "build a context window + three prompts"
 piece: "the project's instructions file"
-last_modified: 2026-12-11
+last_modified: 2026-12-17
 ---
 
 <div class="g-lia" markdown="1">
@@ -145,7 +145,7 @@ If I had to rank what goes into a request:
 4. **How to think about the problem.** The steps, when the order matters.
 5. **Output format.** When what comes back goes to another program, and not to my eyes.
 
-That order changes as the models change. Giving the model a role ("you are an expert in...") used to weigh a lot and today weighs little. And instructions written for an older model, full of caution and step-by-step, now get in the way: it's tying a better model to what the previous one needed. I've been using fewer and fewer ready-made instructions.
+That order changes as the models change. Giving the model a role ("you are an expert in...") used to weigh a lot and today weighs little. And instructions written for an older model, full of caution and step-by-step, now get in the way: it's tying a better model to what the previous one needed. I've been using fewer and fewer ready-made instructions. The same goes for the instruction packages you install in an agent: I don't install what someone else decided is good for me. When a new model arrives, a package written for the previous one can make it dumber than it is; some people turn them all off, some ask the new model to rewrite them. I'd rather ask the agent to build the tool I need. It isn't right or wrong; it's a way of working. Some people build a personal assistant with hundreds of them.
 
 A case of missing context. One semester I told the class that the assignments would be graded with AI. The class quickly figured out you could hand in the previous week's assignment and get full marks: the AI only checked whether it was correct. Nobody had told it what week we were in.
 
@@ -192,6 +192,7 @@ And teachers aren't immune. In a training session for colleagues, I set an exerc
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the flow and the mini-PRD were on record, with Lia's proposal still contested by Bia. The work was split: Caio on the count, Bia on phone use, Lia on the rules, with each person reviewing another's work. Day-to-day exceptions stayed with Lia, even when she was not around.
 - **In dispute:** what is obvious to the team and isn't written down anywhere? How do you notice there's too much context? Do long instructions protect or get in the way?
 - **Paths on the table:**
   - *Caio:* minimal instructions, with a goal and limits. That leaves room to solve the problem, but more choices for the agent to infer.
@@ -240,6 +241,16 @@ Each pair picks a real task from their work. First they write the request the wa
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The CPU-and-memory line paraphrases the passage where Karpathy compares LLMs to an operating system. Anthropic (2025) is the source for "attention budget", the "right altitude", and the principle of the smallest set of high-signal tokens. The context rot measurement is from Chroma (2025). The distinction between contextualized representations and patterns learned in parameters also draws on Sanderson (2024), in the MLP lesson. The "attention budget" is treated here as practical guidance; the Chroma study does not establish a fixed loss per token for every model or task.
+
+The persona rehearsal case is the author’s account; the original idea came from a designer he worked with. Rosala and Moran (2024) discuss limits of synthetic research. In the interview, Alves (2026) discusses risk reduction (minute 4), limits for critical decisions (17), and complementing real people (52). He co-founded a company selling this research.
+
+Mansour is Head of AI and Product Craft at Atlassian, which sells tools such as Jira, Confluence, and Rovo; he is an interested party, and the episode has sponsors. In the interview: filling context as the most important part of the job, the shared brain, and the three kinds of context (minutes 2 to 4); filling context with humans "and I guess these days with agents too" (2:29); product managers don't own decision-making, they own decision-making velocity (29:29); using AI to help the team close a context gap (29:44 to 30:45); closing the context gap with company leaders (1:05:47 to 1:06:11); open-by-default context, for people and for AI (1:18:06 to 1:18:32). He also argues that in some cases starting with the solution is the best path (46:05 to 51:58). Mansour talks mostly about the team; the move to AI is the author's.
+
+"Problematic situation" is the term of Peter Checkland, creator of Soft Systems Methodology, whom the author studied in his doctorate. The description of the method as a never-ending learning cycle that seeks to improve the situation rather than "solve" it is in Paucar-Caceres (2025); Checkland's own works were not consulted for this passage. "Human problems don't end, they evolve" is the author's summary, not a literal quote. Ries (2009) calls validated learning about customers the measure of a startup's progress and notes that Steve Blank calls this customer validation.
+
 #### References
 
 - Alves, H. (2026, February 21). *Let's get real about synthetic users* [Video]. Interview by J. Knight. One Knight in Product. <https://www.youtube.com/watch?v=W87q8M9Gl-0>
@@ -255,13 +266,5 @@ Each pair picks a real task from their work. First they write the request the wa
 - Ries, E. (2009, April 14). *Validated learning about customers*. Startup Lessons Learned. <https://www.startuplessonslearned.com/2009/04/validated-learning-about-customers.html>
 - Rosala, M., & Moran, K. (2024, June 21). *Synthetic users: If, when, and how to use AI-generated "research"*. Nielsen Norman Group. <https://www.nngroup.com/articles/synthetic-users/>
 - Sanderson, G. (2024, August 31). *How might LLMs store facts* [Illustrated lesson; text adaptation by Justin Sun]. 3Blue1Brown. <https://www.3blue1brown.com/lessons/mlp/>
-
-*Notes:* The CPU-and-memory line paraphrases the passage where Karpathy compares LLMs to an operating system. Anthropic (2025) is the source for "attention budget", the "right altitude", and the principle of the smallest set of high-signal tokens. The context rot measurement is from Chroma (2025). The distinction between contextualized representations and patterns learned in parameters also draws on Sanderson (2024), in the MLP lesson. The "attention budget" is treated here as practical guidance; the Chroma study does not establish a fixed loss per token for every model or task.
-
-The persona rehearsal case is the author’s account; the original idea came from a designer he worked with. Rosala and Moran (2024) discuss limits of synthetic research. In the interview, Alves (2026) discusses risk reduction (minute 4), limits for critical decisions (17), and complementing real people (52). He co-founded a company selling this research.
-
-Mansour is Head of AI and Product Craft at Atlassian, which sells tools such as Jira, Confluence, and Rovo; he is an interested party, and the episode has sponsors. In the interview: filling context as the most important part of the job, the shared brain, and the three kinds of context (minutes 2 to 4); filling context with humans "and I guess these days with agents too" (2:29); product managers don't own decision-making, they own decision-making velocity (29:29); using AI to help the team close a context gap (29:44 to 30:45); closing the context gap with company leaders (1:05:47 to 1:06:11); open-by-default context, for people and for AI (1:18:06 to 1:18:32). He also argues that in some cases starting with the solution is the best path (46:05 to 51:58). Mansour talks mostly about the team; the move to AI is the author's.
-
-"Problematic situation" is the term of Peter Checkland, creator of Soft Systems Methodology, whom the author studied in his doctorate. The description of the method as a never-ending learning cycle that seeks to improve the situation rather than "solve" it is in Paucar-Caceres (2025); Checkland's own works were not consulted for this passage. "Human problems don't end, they evolve" is the author's summary, not a literal quote. Ries (2009) calls validated learning about customers the measure of a startup's progress and notes that Steve Blank calls this customer validation.
 
 </div>

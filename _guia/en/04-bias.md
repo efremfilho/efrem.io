@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/bias/
 interactive: "build the training set and watch bias appear"
 piece: "rule no. 1: no \"risk\" label on any student"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -83,6 +83,7 @@ There's no such thing as eliminating bias. Every dataset is a slice of the world
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the report had lost a paragraph that treated a hypothesis as fact. Bia moved the questions into a hypotheses section, Caio reviewed the line between account and assumption, and Lia still had to rewrite the passage before the meeting.
 - **In dispute:** A score can reproduce an inequality; a simple rule also leaves people out. Who notices an error when it takes the form of support never received?
 - **Paths on the table:**
   - *Caio:* use scores to suggest visits, subject to team review. That may bring support earlier, but also repeat distortions in the records.
@@ -128,6 +129,12 @@ In groups, pick an automated system that affects the lives of people in the clas
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The details the text leaves out are in the sources. Dermatology: a 27% to 36% drop in performance (Daneshjou et al., 2022). Gender classification: up to 34.7% error for darker-skinned women and at most 0.8% for lighter-skinned men, computed from the accuracies published (Buolamwini & Gebru, 2018). Face recognition: false positives 10 to 100 times higher (NIST, 2019). The arrest is that of Robert Williams, in Detroit (ACLU, 2024). The early-warning system is the state of Wisconsin's, with a 42-percentage-point gap in false alarms (Feathers, 2023). The translation error happened on Facebook (Hern, 2017).
+
+The front-page analogy appears in Harari's conversation with Robert Guest (2026), at approximately minutes 32–33. The text uses the editorial comparison to discuss ethical responsibility. It does not adopt the interviewee's description of platform legislation as a legal conclusion.
+
 #### References
 
 - American Civil Liberties Union. (2024, June 28). *Williams v. City of Detroit*. <https://www.aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest>
@@ -137,9 +144,5 @@ In groups, pick an automated system that affects the lives of people in the clas
 - Harari, Y. N.. (2026, November 8). *AI will create digital vassal states* [Video; conversation with R. Guest at Forum 2000, October 2026]. YouTube. <https://www.youtube.com/watch?v=kziBrxxE0U0>
 - Hern, A. (2017, October 24). Facebook translates 'good morning' into 'attack them', leading to arrest. *The Guardian*. <https://www.theguardian.com/technology/2017/oct/24/facebook-palestine-israel-translates-good-morning-attack-them-arrest>
 - National Institute of Standards and Technology. (2019, December 19). *NIST study evaluates effects of race, age, sex on face recognition software*. <https://www.nist.gov/news-events/news/2019/12/nist-study-evaluates-effects-race-age-sex-face-recognition-software>
-
-*Notes:* The details the text leaves out are in the sources. Dermatology: a 27% to 36% drop in performance (Daneshjou et al., 2022). Gender classification: up to 34.7% error for darker-skinned women and at most 0.8% for lighter-skinned men, computed from the accuracies published (Buolamwini & Gebru, 2018). Face recognition: false positives 10 to 100 times higher (NIST, 2019). The arrest is that of Robert Williams, in Detroit (ACLU, 2024). The early-warning system is the state of Wisconsin's, with a 42-percentage-point gap in false alarms (Feathers, 2023). The translation error happened on Facebook (Hern, 2017).
-
-The front-page analogy appears in Harari's conversation with Robert Guest (2026), at approximately minutes 32–33. The text uses the editorial comparison to discuss ethical responsibility. It does not adopt the interviewee's description of platform legislation as a legal conclusion.
 
 </div>

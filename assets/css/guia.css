@@ -69,6 +69,7 @@
 .g-audio audio { flex: 1; min-width: 12rem; height: 2.2rem; }
 
 .g-content h2 { scroll-margin-top: 1.5rem; }
+.gw[id] { scroll-margin-top: 1.5rem; }
 .g-content code {
 	padding: .1em .35em;
 	border-radius: .35rem;
@@ -534,6 +535,14 @@ main { animation-fill-mode: backwards; }
 .gk-svg .gv-region { shape-rendering: crispEdges; }
 .gk-svg .gv-test { fill: var(--gk-ring); stroke-width: 1.7px; vector-effect: non-scaling-stroke; }
 .gk-svg .gv-wrong { fill: none; stroke: var(--g-bad); stroke-width: 1.8px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.gk-svg .gv-vote { stroke: var(--text); stroke-opacity: .7; stroke-width: 1.3px; vector-effect: non-scaling-stroke; pointer-events: none; }
+.gk-svg .gv-voter { fill: none; stroke: var(--text); stroke-width: 1.5px; vector-effect: non-scaling-stroke; pointer-events: none; }
+.gv-legend { margin-top: .7rem; }
+.gv-legend .gk-label { display: block; margin-bottom: .3rem; }
+.gv-legend ul { display: grid; gap: .3rem; margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: .8rem; line-height: 1.4; }
+.gv-legend li { display: grid; grid-template-columns: 3.2em minmax(0, 1fr); gap: .5rem; align-items: start; }
+.gv-legend b { color: var(--text); font-weight: 650; }
+.gv-ico svg { display: block; width: 3em; height: 1.25em; margin-top: .05em; overflow: visible; }
 .gk-elbow .gv-ctrain { fill: none; stroke: var(--muted); stroke-width: 2px; stroke-dasharray: 4 3; }
 .gk-elbow .gv-ctest { fill: none; stroke: var(--accent); stroke-width: 2px; stroke-linejoin: round; }
 .gk-elbow .gv-dtrain { fill: var(--muted); stroke: var(--gk-ring); stroke-width: 2px; }
@@ -693,6 +702,7 @@ main { animation-fill-mode: backwards; }
 .g-fontes ul { margin: 0; padding-left: 0; list-style: none; }
 .g-fontes li { margin: .6rem 0; }
 .g-fontes p { margin: .8rem 0 0; }
+.g-fontes p + h4, .g-fontes p + h5 { margin-top: 1.6rem; }
 .g-fontes a { overflow-wrap: anywhere; }
 
 /* Nota que substitui o widget na impressão */
@@ -760,6 +770,9 @@ main { animation-fill-mode: backwards; }
 		font-size: .9rem;
 		break-inside: avoid;
 	}
+	.g-print-note p { margin: 0; }
+	.g-print-note a { color: inherit; overflow-wrap: anywhere; }
+	.g-print-shot { display: block; width: 100%; max-width: 15cm; height: auto; margin: .6rem auto 0; border: 1px solid var(--border); border-radius: .4rem; }
 	/* abas: todos os painéis, cada um com seu título */
 	.gw { border-color: var(--border); padding: .8rem .9rem; }
 	/* Cada aba é um quadro completo. O conjunto pode ocupar várias páginas. */

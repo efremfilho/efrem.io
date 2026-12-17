@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/retrieve-before-answering/
 interactive: "which excerpts would you bring?"
 piece: "the ten most repeated questions, with the page that answers each one"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -103,6 +103,7 @@ If you can answer all five, the technical part is the smallest part. If you can'
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the team now had a shared instructions file for its agents. Lia's short version, tested by Caio, was already in use, although Bia had asked to keep track of where each rule came from and that review had not finished.
 - **In dispute:** Does finding a document settle the question or reveal conflicting versions? Who has the authority to say which one applies?
 - **Paths on the table:**
   - *Caio:* index all versions, clearly identified, to locate disagreements. That helps investigation, but an answer may still mix incompatible rules.
@@ -149,6 +150,10 @@ Hand out a four- or five-page set of regulations (your own institution's will do
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The source-based writing exercise was assigned by the author in 2014, inspired by Goldsmith (2011). The original document describes color identification, multiple sources, and discussion of reliability.
+
 #### References
 
 - Goldsmith, K. (2011). *Uncreative writing: Managing language in the digital age*. Columbia University Press.
@@ -156,7 +161,5 @@ Hand out a four- or five-page set of regulations (your own institution's will do
 - Maranhão Filho, É. (2014). *Trabalhos com plágio* [Assignment instructions, in Portuguese]. <https://docs.google.com/document/d/1MFKLA7-5aMS9MI32p3sNLCqLCmIFeQ_NFAfvylH2nzY/edit?usp=sharing>
 - Maranhão Filho, É. (2025, June 30). *Before RAG and MCP, learn the basics*. efrem.io. <https://efrem.io/blog/en/before-rag-and-mcp-learn-the-basics/>
 - Maranhão Filho, É. (2025, September 24). *My public commitment to study AI by the end of the year*. efrem.io. <https://efrem.io/blog/en/my-public-commitment-to-study-ai/>
-
-*Notes:* The source-based writing exercise was assigned by the author in 2014, inspired by Goldsmith (2011). The original document describes color identification, multiple sources, and discussion of reliability.
 
 </div>

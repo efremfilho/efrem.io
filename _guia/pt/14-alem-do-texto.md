@@ -9,7 +9,7 @@ part: 3
 permalink: /ia/alem-do-texto/
 interactive: "quatro conversões e o que perguntar a cada uma"
 piece: "a regra do que pode ser gravado e por quanto tempo fica guardado"
-last_modified: 2026-11-17
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -118,6 +118,7 @@ Uma pergunta que eu deixo sem resposta de propósito: transcrever tudo é regist
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** a entrega virou a lista do dia e um painel agregado mínimo, como Caio propôs. Bia testou a lista com duas pessoas, com dados fictícios, e Iara revisou o painel. O trabalho sem conexão ficou de fora, e essa dor de campo seguia sem solução.
 - **Em disputa:** Falar poupa tempo de registro, mas ouvir de novo e conferir também ocupa alguém. Quando uma interpretação passa a parecer uma declaração da família?
 - **Caminhos na mesa:**
   - *Bia:* guardar as notas de voz e consultar quando houver dúvida. Preserva detalhes, mas acumula informações sobre famílias e exige escuta posterior.
@@ -164,6 +165,10 @@ Em grupos: (1) gravem um minuto de conversa com pelo menos três nomes próprios
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+Radford et al. (2022) e Ho, Jain e Abbeel (2020) exemplificam mecanismos diferentes para transcrição e geração de imagens. O chuvisco é uma analogia didática para a remoção de ruído. O relato de excesso de complexidade está documentado no post do autor, citado nas referências.
+
 #### Referências
 
 - HO, Jonathan; JAIN, Ajay; ABBEEL, Pieter. **Denoising diffusion probabilistic models**. arXiv, 2020. Disponível em: <https://arxiv.org/abs/2006.11239>. Acesso em: 15 nov. 2026.
@@ -174,7 +179,5 @@ Em grupos: (1) gravem um minuto de conversa com pelo menos três nomes próprios
 - MARANHÃO FILHO, Éfrem. **Over-engineering: uma confissão**. [*S. l.*]: efrem.io, 22 out. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/over-engineering-a-confession/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Um vacilo do speech-to-text que mostra de onde veio o treinamento**. [*S. l.*]: efrem.io, 17 jan. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/a-speech-to-text-slip/>. Acesso em: 17 nov. 2026.
 - RADFORD, Alec et al. **Robust speech recognition via large-scale weak supervision**. arXiv, 2022. Disponível em: <https://arxiv.org/abs/2212.04356>. Acesso em: 15 nov. 2026.
-
-*Notas:* Radford et al. (2022) e Ho, Jain e Abbeel (2020) exemplificam mecanismos diferentes para transcrição e geração de imagens. O chuvisco é uma analogia didática para a remoção de ruído. O relato de excesso de complexidade está documentado no post do autor, citado nas referências.
 
 </div>

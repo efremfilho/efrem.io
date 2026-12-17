@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/physical-cost/
 interactive: "energy calculator"
 piece: "the monthly bill, with an owner: step up to discover, step down to run"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -82,6 +82,7 @@ It's not the only defensible answer. Someone who runs the same task thousands of
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** after the spreadsheet with real data ended up in a free assistant, the team stopped using it and took the case to Aída. It kept building with Caio's fictional copy; the reduced spreadsheet awaited review, and Iara would get a demo with made-up examples.
 - **In dispute:** Cost appears in credits, checking work, time in the field, and physical resources. Which of those bills does the budget leave invisible?
 - **Paths on the table:**
   - *Caio:* keep the capable model for uncertain work and compare alternatives on proven tasks. That preserves capability, but requires spending to measure before saving.
@@ -127,6 +128,10 @@ Using the calculator in this chapter, each person estimates their own daily use.
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The values behind the orders of magnitude in the text: 0.24 Wh and 0.26 ml per median text prompt (Vahdat & Dean, 2025); 0.34 Wh per average query (Altman, 2025); about 3.4 million joules for five seconds of video, more than 700 times one image (O'Donnell & Crownhart, 2025); 415 TWh consumed by data centers in 2024, close to 1.5% of the world's electricity, with a projection of about 945 TWh in 2030 (International Energy Agency, 2025).
+
 #### References
 
 - Altman, S. (2025). *The gentle singularity*. <https://blog.samaltman.com/the-gentle-singularity>
@@ -134,7 +139,5 @@ Using the calculator in this chapter, each person estimates their own daily use.
 - Maranhão Filho, É. (2025, August 21). *Is fine-tuning still worth it?*. efrem.io. <https://efrem.io/blog/en/is-fine-tuning-still-worth-it/>
 - O'Donnell, J., & Crownhart, C. (2025, May 20). We did the math on AI's energy footprint. Here's the story you haven't heard. *MIT Technology Review*. <https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/>
 - Vahdat, A., & Dean, J. (2025, August 21). *Measuring the environmental impact of AI inference*. Google Cloud Blog. <https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference>
-
-*Notes:* The values behind the orders of magnitude in the text: 0.24 Wh and 0.26 ml per median text prompt (Vahdat & Dean, 2025); 0.34 Wh per average query (Altman, 2025); about 3.4 million joules for five seconds of video, more than 700 times one image (O'Donnell & Crownhart, 2025); 415 TWh consumed by data centers in 2024, close to 1.5% of the world's electricity, with a projection of about 945 TWh in 2030 (International Energy Agency, 2025).
 
 </div>

@@ -53,7 +53,7 @@ node _tools/guia/pdf.js <url> <saida.pdf>          # PDF da versão livro (preci
 
 **Só entra em primeira pessoa o que o autor disse ou escreveu.** Não invente rotina, hábito, número ou opinião em nome dele. Na dúvida, pergunte ou deixe de fora.
 
-**Socrático e atemporal.** Títulos de seção em forma de pergunta; provocação no lugar de gabarito. No corpo do texto não entram nomes de produto, versões, preços nem datas: o nome e o número exatos ficam nas referências e nas notas.
+**Socrático e atemporal.** Títulos de seção em forma de pergunta; provocação no lugar de gabarito. No corpo do texto não entram nomes de produto, versões, preços nem datas: o nome e o número exatos ficam nas referências e nas notas. A exceção são os marcos históricos: numa passagem de história, o ano e o nome do marco ficam no texto, porque a ordem importa. O que é recente, perto do presente, continua nas referências e nas notas.
 
 **Convenção.** "IA", sem adjetivo, é IA generativa. Quando for outra coisa, o texto avisa.
 
@@ -61,7 +61,7 @@ node _tools/guia/pdf.js <url> <saida.pdf>          # PDF da versão livro (preci
 
 **Analogias.** Exemplos e analogias vêm de organizações públicas e privadas: lideranças de governo, de organizações sem fins lucrativos e de empresas.
 
-**Jornada da Lia.** Contada como um caso, com prazo, conflito e mais de um caminho defensável. Lia, Bia e Caio constroem: discutem a estratégia, dividem o trabalho, cada pessoa implementa com os seus agentes e uma revisa o que a outra fez. Iara coordena a parceria pela secretaria de educação; Aída é da área de tecnologia. As cenas mostram pedidos a agentes e a leitura do que voltou. Cada capítulo tem cena (termina em pergunta), provocação e diário de bordo: o que ficou em disputa, os caminhos na mesa (um por personagem, com o custo) e o que o time fez, por enquanto. Personagem nova leva nome que brinque com "IA" ou "AI".
+**Jornada da Lia.** Contada como um caso, com prazo, conflito e mais de um caminho defensável. Lia, Bia e Caio constroem: discutem a estratégia, dividem o trabalho, cada pessoa implementa com os seus agentes e uma revisa o que a outra fez. Iara coordena a parceria pela secretaria de educação; Aída é da área de tecnologia. As cenas mostram pedidos a agentes e a leitura do que voltou. Cada capítulo tem cena (termina em pergunta), provocação e diário de bordo: a partir do capítulo 2, onde o time estava (o que tinha decidido no capítulo anterior, para quem não lembra); o que ficou em disputa, os caminhos na mesa (um por personagem, com o custo) e o que o time fez, por enquanto. Personagem nova leva nome que brinque com "IA" ou "AI".
 
 **O alerta.** Quando o autor opina fora da área dele (arte, design, direito, estatística, educação), o texto diz isso com todas as letras, na voz dele, e o conceito é conferido em fonte antes de publicar. Tom humano, sim; erro de fato, dado ou conceito, não.
 

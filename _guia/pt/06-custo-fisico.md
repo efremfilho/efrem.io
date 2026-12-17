@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/custo-fisico/
 interactive: "calculadora de energia"
 piece: "a conta do mês, com dono: sobe para descobrir, desce para rodar"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -82,6 +82,7 @@ Não é a única resposta defensável. Quem roda a mesma tarefa milhares de veze
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** depois que a planilha com dados reais foi parar num assistente gratuito, o time parou de usá-lo e levou o caso a Aída. Seguiu construindo com a cópia fictícia de Caio; a planilha reduzida esperava revisão, e Iara receberia uma demonstração com exemplos inventados.
 - **Em disputa:** O custo aparece nos créditos, no trabalho de conferir, no tempo em campo e nos recursos físicos. Qual dessas contas o orçamento está deixando invisível?
 - **Caminhos na mesa:**
   - *Caio:* manter o modelo capaz na parte ainda incerta e comparar alternativas nas tarefas já provadas. Preserva capacidade, mas exige gastar para medir antes de economizar.
@@ -127,6 +128,10 @@ Com a calculadora do capítulo, cada pessoa estima o próprio uso diário. Somem
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+Os valores por trás das ordens de grandeza do texto: 0,24 Wh e 0,26 ml por prompt de texto mediano (Vahdat; Dean, 2025); 0,34 Wh por consulta média (Altman, 2025); cerca de 3,4 milhões de joules para cinco segundos de vídeo, mais de 700 vezes uma imagem (O'Donnell; Crownhart, 2025); 415 TWh consumidos por data centers em 2024, perto de 1,5% da eletricidade mundial, com projeção de cerca de 945 TWh em 2030 (International Energy Agency, 2025).
+
 #### Referências
 
 - ALTMAN, Sam. **The gentle singularity**. [*S. l.*], 2025. Disponível em: <https://blog.samaltman.com/the-gentle-singularity>. Acesso em: 13 nov. 2026.
@@ -134,7 +139,5 @@ Com a calculadora do capítulo, cada pessoa estima o próprio uso diário. Somem
 - MARANHÃO FILHO, Éfrem. **Ainda vale fazer fine-tuning?**. [*S. l.*]: efrem.io, 21 ago. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/is-fine-tuning-still-worth-it/>. Acesso em: 17 nov. 2026.
 - O'DONNELL, James; CROWNHART, Casey. We did the math on AI's energy footprint. Here's the story you haven't heard. **MIT Technology Review**, Cambridge, MA, 20 maio 2025. Disponível em: <https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/>. Acesso em: 13 nov. 2026.
 - VAHDAT, Amin; DEAN, Jeff. Measuring the environmental impact of AI inference. **Google Cloud Blog**, [*s. l.*], 21 ago. 2025. Disponível em: <https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference>. Acesso em: 13 nov. 2026.
-
-*Notas:* Os valores por trás das ordens de grandeza do texto: 0,24 Wh e 0,26 ml por prompt de texto mediano (Vahdat; Dean, 2025); 0,34 Wh por consulta média (Altman, 2025); cerca de 3,4 milhões de joules para cinco segundos de vídeo, mais de 700 vezes uma imagem (O'Donnell; Crownhart, 2025); 415 TWh consumidos por data centers em 2024, perto de 1,5% da eletricidade mundial, com projeção de cerca de 945 TWh em 2030 (International Energy Agency, 2025).
 
 </div>

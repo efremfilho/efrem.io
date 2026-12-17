@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/how-i-organize/
 interactive: "anatomy of a work environment"
 piece: "folders by city and keys in order"
-last_modified: 2026-11-17
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -151,6 +151,7 @@ About API keys, which you'll run into when you build your own agent:
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** script, tests, agent instructions, and decisions moved into a repository, as Bia proposed. Caio gathered the fixes and Bia reviewed them. About the five absences, the record said: "we don't know; we inherited it."
 - **In dispute:** The current tool gets in the way in the field; the new one may get in the way of people who must learn and support it. Who has the time to pay for that transition?
 - **Paths on the table:**
   - *Caio:* test the offline alternative in an isolated project. That tackles a real difficulty, but splits attention between two tools.
@@ -196,12 +197,14 @@ On paper, each person draws their ideal folder tree: what are your areas of work
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The vendor that introduced weekly limits is Anthropic (Zeff, 2025). The usage numbers in this chapter come from my own routine: in November 2026, the three subscriptions added up to about R$ 2,000 a month, with Brazil's monthly minimum wage at R$ 1,621. The account of testing switches across agents and comparing cloud environments, mobile versions, execution styles, and ecosystems refers to the author's use of Claude Code, Codex, and Gemini (Antigravity CLI) and the discussion around the post cited in the references.
+
 #### References
 
 - Maranhão Filho, É. (2025, July 17). *Are we going back to the terminal?*. efrem.io. <https://efrem.io/blog/en/are-we-going-back-to-the-terminal/>
 - Maranhão Filho, É. (2026, November 17). *Coding agents are becoming a commodity*. efrem.io. <https://efrem.io/blog/en/coding-agents-are-becoming-a-commodity/>
 - Zeff, M. (2025, July 28). Anthropic unveils new rate limits to curb Claude Code power users. *TechCrunch*. <https://techcrunch.com/2025/07/28/anthropic-unveils-new-rate-limits-to-curb-claude-code-power-users/>
-
-*Notes:* The vendor that introduced weekly limits is Anthropic (Zeff, 2025). The usage numbers in this chapter come from my own routine: in November 2026, the three subscriptions added up to about R$ 2,000 a month, with Brazil's monthly minimum wage at R$ 1,621. The account of testing switches across agents and comparing cloud environments, mobile versions, execution styles, and ecosystems refers to the author's use of Claude Code, Codex, and Gemini (Antigravity CLI) and the discussion around the post cited in the references.
 
 </div>

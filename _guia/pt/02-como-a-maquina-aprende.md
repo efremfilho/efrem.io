@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/como-a-maquina-aprende/
 interactive: "desenhe pixels, treine um modelo, agrupe pontos e recompense um agente"
 piece: "o que a planilha tem × o que a equipe sabe"
-last_modified: 2026-11-20
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -97,7 +97,7 @@ Como descobrir que botões mexer numa rede inteira? A [retropropagação](https:
 
 Não aparece um passo secreto chamado "agora entenda o mundo". Mas isso também não torna o que foi aprendido trivial. O resultado depende dos dados, das operações que conseguimos combinar e do que escolhemos chamar de erro.
 
-No experimento, o painel tem só dois ajustes: um inclina a reta; o outro a sobe ou desce. A fórmula na tela registra esses movimentos. Dá para acompanhar a ideia sem resolver a equação.
+No experimento, o painel tem só dois ajustes: um inclina a reta; o outro a sobe ou desce. A fórmula na tela registra esses movimentos. Cada passo é uma volta do ciclo acima: palpite, erro, ajuste. A curva embaixo do gráfico mostra a *loss* a cada volta, e é ela que o treino tenta derrubar: quanto mais desce, mais curtas ficam, em média, as linhas tracejadas. Quando a curva deitar, treine mais 50 passos e veja quanto ainda muda. Dá para acompanhar a ideia sem resolver a equação.
 
 <div data-widget="treino"></div>
 
@@ -113,7 +113,7 @@ No experimento da reta, cada exemplo trazia a resposta: as horas de estudo e a n
 
 - **Supervisionado:** os exemplos chegam com a resposta, o gabarito. O modelo procura uma "fórmula" para prever ou classificar casos novos. A reta acima é desse tipo.
 - **Não supervisionado:** não há gabarito. O algoritmo procura padrões escondidos nos dados, como grupos.
-- **Por reforço:** não há resposta pronta, só recompensa ou punição depois de cada tentativa. Naquele resumo, admiti que era o que eu menos sabia e menos lembrava da graduação.
+- **Por reforço:** não há resposta pronta. Um agente tenta, recebe recompensa ou punição pelo resultado e, tentativa após tentativa, passa a repetir o que rendeu mais pontos. Lembra uma equipe avaliada só por uma meta: ninguém diz o que fazer em cada caso, e o comportamento vai se ajustando ao que a meta premia. O terceiro experimento abaixo mostra isso numa grade.
 
 <div class="g-lia g-lia-missao" markdown="1">
 **Provocação:** nos três experimentos abaixo, procure o momento em que o algoritmo erra com toda a confiança. Quem percebeu o erro: ele ou você? E o que você sabia que ele não sabia?
@@ -121,7 +121,7 @@ No experimento da reta, cada exemplo trazia a resposta: as horas de estudo e a n
 
 ## E quando os exemplos já trazem a resposta?
 
-Classificar é prever uma categoria em vez de um número. Um dos jeitos mais simples é o dos **k vizinhos mais próximos**: para responder num lugar novo, o modelo procura os k exemplos de treino mais perto e [fica com a resposta da maioria](https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification). Não há equação para ajustar. O modelo guarda os exemplos e pergunta aos vizinhos.
+Classificar é prever uma categoria em vez de um número. Um dos jeitos mais simples é o dos **k vizinhos mais próximos**: para responder num lugar novo, o modelo procura os k exemplos de treino mais perto e [fica com a resposta da maioria](https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification). Não há equação para ajustar. O modelo guarda os exemplos e pergunta aos vizinhos. Aqui, o k é quantos vizinhos votam; na próxima seção, o k-means usa a mesma letra para outra coisa, o número de grupos.
 
 O experimento guarda parte dos pontos para a prova, como pedia a seção anterior. Comece com k = 1: cada ponto de treino é o seu próprio vizinho mais próximo, então o acerto no treino sai perfeito, inclusive nos rótulos errados. Um modelo que só [repete as respostas que acabou de ver tira nota máxima e não prevê nada útil em dados novos](https://scikit-learn.org/stable/modules/cross_validation.html). É o **sobreajuste** (*overfitting*), o "decorar o gabarito" da analogia da prova. Aumente o k: [mais vizinhos abafam o ruído, mas deixam a fronteira menos nítida](https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification). Depois, nas luas, troque para o modelo de retas.
 
@@ -132,6 +132,16 @@ O experimento guarda parte dos pontos para a prova, como pedia a seção anterio
 Tire as cores dos pontos. Sobram posições, e a pergunta muda: existem grupos aqui? O **k-means** é um algoritmo clássico para isso. Você diz quantos grupos quer, e agora o k é outro: não é o número de vizinhos, é o número de grupos. O algoritmo [escolhe k pontos de partida, leva cada ponto ao centro mais próximo, move cada centro para a média dos seus pontos e repete até os centros pararem de se mexer](https://scikit-learn.org/stable/modules/clustering.html#k-means).
 
 Ele sempre entrega k grupos. Não diz se o k faz sentido: [num caso real, não existe um número verdadeiro de grupos; ele precisa ser decidido com critérios dos dados e com o conhecimento do objetivo](https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_assumptions.html). Como mede distância até um centro, o k-means parte do princípio de que os grupos são compactos e mais ou menos redondos, e [responde mal a grupos alongados ou de formato irregular](https://scikit-learn.org/stable/modules/clustering.html#k-means). O começo sorteado também pesa: ele [sempre termina, mas pode parar numa solução pior](https://scikit-learn.org/stable/modules/clustering.html#k-means), e por isso costuma rodar várias vezes.
+
+Lado a lado com o experimento anterior, a diferença é quem traz a resposta:
+
+| | k vizinhos mais próximos | k-means |
+|---|---|---|
+| Família | Supervisionado: com gabarito | Não supervisionado: sem gabarito |
+| Os dados chegam com | posição e resposta (a cor) | só posição |
+| O que o algoritmo faz | dá a um caso novo a resposta da maioria dos vizinhos | junta os pontos em grupos |
+| O que é o k | quantos vizinhos votam | quantos grupos você pede |
+| Como saber se acertou | prova com casos que ficaram fora do treino | não há prova pronta: alguém julga se os grupos fazem sentido |
 
 <div data-widget="kmeans"></div>
 
@@ -149,7 +159,7 @@ O agente não trapaceou. Fez exatamente o que a conta mandava. É a mesma pergun
 
 ## E em um modelo de linguagem, o que muda?
 
-Quando eu fazia iniciação científica, uma rede com quatro camadas e dezesseis neurônios parava o laboratório por um dia inteiro para rodar. A ideia de ajustar números continua. O tamanho e a organização das redes mudaram muito — não basta esticar aquela reta.
+Em 2004 e 2005, quando eu fazia iniciação científica, colegas do laboratório treinavam redes neurais para tentar prever a bolsa de valores, com cotações de muitas empresas, do Brasil e, se bem lembro, dos Estados Unidos. Eu não treinava nada, mas de vez em quando precisava esperar o treino da turma acabar para usar os computadores. Eram redes pequenas, de poucas camadas e algumas dezenas de neurônios, e mesmo assim o processamento levava horas: com tantos dados, devia ser preciso fazer vários testes. Em 2012, a AlexNet, a rede do [capítulo 1](/ia/o-que-e-ia/), já tinha [oito camadas, 650 mil neurônios e 60 milhões de parâmetros, e levou de cinco a seis dias para treinar em duas placas de vídeo](https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf). A ideia de ajustar números continua. O tamanho e a organização das redes mudaram muito — não basta esticar aquela reta.
 
 No [treino de linguagem que nos interessa aqui](https://www.3blue1brown.com/lessons/mini-llm/), os exemplos são trechos de texto, e uma tarefa central é prever o próximo pedaço. O próprio texto fornece a continuação com que comparar o palpite. É uma maneira de aprender padrões sem alguém precisar escrever uma regra para cada frase.
 
@@ -159,6 +169,7 @@ Daí vem a ponte: **a rede que recebe pixels pode aprender padrões de imagem; a
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o time faz busca ativa em doze escolas e ganhou prazo até a volta às aulas para mostrar uma versão própria. Lia ficou com a demonstração; Iara manteve na mesa a proposta da fornecedora, a "IA que prevê quem vai evadir", e ninguém tinha resolvido quem daria suporte.
 - **Em disputa:** Registrar mais aproxima o time da vida das famílias, mas também ocupa tempo e guarda mais informação sobre elas. Qual ausência de dado muda uma decisão?
 - **Caminhos na mesa:**
   - *Caio:* comparar primeiro os registros que já existem. Pode encontrar algo útil hoje, mas carrega os pontos cegos da planilha.
@@ -172,7 +183,7 @@ Daí vem a ponte: **a rede que recebe pixels pode aprender padrões de imagem; a
 ## O que vale guardar desta volta?
 
 - **Representação:** transformar uma situação em dados exige escolher o que entra e o que fica de fora.
-- **Treino:** ajustar parâmetros com exemplos e um critério de erro. Uma rede combina muitas operações simples.
+- **Treino:** ajustar parâmetros com exemplos e um critério de erro, como na reta do experimento. Uma rede neural faz o mesmo em escala: combina muitas operações simples, em camadas, e ajusta muito mais parâmetros.
 - **Generalização:** acertar exemplos conhecidos não basta; importa o comportamento em situações que não estavam no treino.
 - **Quem dá a resposta:** exemplos com gabarito (supervisionado), dados sem gabarito (não supervisionado) ou recompensa depois de cada tentativa (reforço). Nos três, alguém escolhe o que conta como acerto.
 
@@ -184,7 +195,7 @@ Se o treino vai bem e o uso vai mal, que parte você investigaria primeiro — e
 
 ## E no seu projeto?
 
-Retome uma saída que pareceu boa e experimente uma entrada diferente: um caso incompleto, uma exceção, uma situação que você conhece melhor que a ferramenta. O que mudou? Que informação importante só existia na sua cabeça? Guarde o exemplo para comparar quando mudar o pedido ou o procedimento.
+Escolha um comportamento que o seu projeto já registra e que você gostaria de prever: quantas solicitações chegam por semana, quanto tempo um pedido leva para ser atendido, quais orçamentos ficam sem resposta. Antes de pensar em algoritmo, pense no modelo: que números você acha que explicam esse comportamento, e de que jeito? Escreva a sua aposta, como a reta do experimento: "quanto mais isto, mais aquilo". Depois dê à IA alguns exemplos reais, peça que ela ajude a montar a conta e que explique em linguagem simples o que fez. Guarde alguns casos de fora e compare a previsão com o que aconteceu. Onde ela acerta? Onde erra, e o que você sabia que a conta não sabia?
 
 </div>
 
@@ -206,10 +217,19 @@ Distribua 10 cartões com frutas desenhadas (ou projete fotos). Peça que a turm
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+As lições de Grant Sanderson, do 3Blue1Brown, dão a base visual: algarismos manuscritos e redes em camadas (*But what is a neural network?*); ajuste pelo erro e teste com exemplos separados (*Gradient descent*); contribuição de cada parâmetro para o erro (*Backpropagation*). A combinação de traços e curvas é uma motivação para a arquitetura, não uma descrição garantida do que cada neurônio aprendeu. O painel de ajustes é uma analogia didática para parâmetros. O experimento da reta ilustra uma regressão simples, não uma rede neural completa. O relato da iniciação científica (2004–2005) é de memória do autor: quem treinava eram colegas de laboratório, com cotações de muitas empresas, e o tamanho das redes e o tempo de processamento são aproximados. Numa conta feita para esta revisão, uma rede de poucas camadas e algumas dezenas de neurônios, treinada em C com uns dez anos de cotações diárias de uma única ação, leva segundos num processador atual e minutos num computador de 2004. Com as cotações de muitas empresas e vários testes de configuração, horas de processamento são plausíveis. Os números da AlexNet estão no artigo (Krizhevsky; Sutskever; Hinton, 2012): oito camadas com pesos (cinco convolucionais e três totalmente conectadas), 650 mil neurônios, 60 milhões de parâmetros, 1,2 milhão de imagens de treino e de cinco a seis dias em duas GPUs NVIDIA GTX 580 de 3 GB.
+
+Para continuar pela [série completa](https://www.3blue1brown.com/topics/neural-networks), vale acompanhar primeiro as imagens e as perguntas; as contas podem ficar para outra leitura. Aqui o percurso vai da representação ao treino e, no capítulo seguinte, ao contexto e à geração de linguagem. As datas das referências são as das lições escritas, que também apontam para os vídeos correspondentes.
+
+A divisão em supervisionado, não supervisionado e por reforço vem do resumo de estudos do autor, citado no texto. A votação dos vizinhos, o sobreajuste, o k-means e suas suposições seguem a documentação do scikit-learn; a definição de aprendizado por reforço segue Achiam (2018). Os trechos dessas documentações foram conferidos nos arquivos-fonte das páginas, nos repositórios públicos dos projetos. Os três experimentos de tipos de aprendizado são ilustrações didáticas com dados sorteados. No de vizinhos, a prova usa 30% dos pontos e os rótulos trocados atingem só o treino; o modelo de retas é uma regressão logística ajustada por descida do gradiente. O gabarito do k-means existe só porque o próprio experimento gerou os grupos. A grade usa *Q-learning* em tabela, com taxa de aprendizado 0,5 e desconto 0,95, e a moedinha paga toda vez que o agente entra na casa dela.
+
 #### Referências
 
 - 3BLUE1BROWN. **Neural networks**. [*S. l.*], [2017-]. Série de vídeos. Disponível em: <https://www.3blue1brown.com/topics/neural-networks>. Acesso em: 13 nov. 2026.
 - ACHIAM, Joshua. **Part 1**: Key Concepts in RL. *In*: ACHIAM, Joshua. **Spinning Up in Deep Reinforcement Learning**. [*S. l.*]: OpenAI, 2018. Disponível em: <https://spinningup.openai.com/en/latest/spinningup/rl_intro.html>. Acesso em: 20 nov. 2026.
+- KRIZHEVSKY, Alex; SUTSKEVER, Ilya; HINTON, Geoffrey E. ImageNet classification with deep convolutional neural networks. **Advances in Neural Information Processing Systems**, [*s. l.*], v. 25, 2012. Disponível em: <https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html>. Acesso em: 15 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Semana 1 de estudos de IA: muita matemática, pouco para produto**. [*S. l.*]: efrem.io, 30 set. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/week-1-of-ai-studies-a-lot-of-math/>. Acesso em: 17 nov. 2026.
 - SANDERSON, Grant. **But what is a neural network?**. Adaptação textual de Josh Pullen. [*S. l.*]: 3Blue1Brown, 5 out. 2017. Lição ilustrada. Disponível em: <https://www.3blue1brown.com/lessons/neural-networks/>. Vídeo correspondente: <https://www.youtube.com/watch?v=aircAruvnKk>. Acesso em: 15 nov. 2026.
 - SANDERSON, Grant. **Gradient descent, how neural networks learn**. Adaptação textual de Josh Pullen. [*S. l.*]: 3Blue1Brown, 16 out. 2017. Lição ilustrada. Disponível em: <https://www.3blue1brown.com/lessons/gradient-descent/>. Acesso em: 15 nov. 2026.
@@ -219,11 +239,5 @@ Distribua 10 cartões com frutas desenhadas (ou projete fotos). Peça que a turm
 - SCIKIT-LEARN DEVELOPERS. **Demonstration of k-means assumptions**. [*S. l.*], [s. d.]. Exemplo da documentação. Disponível em: <https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_assumptions.html>. Acesso em: 20 nov. 2026.
 - SCIKIT-LEARN DEVELOPERS. **K-means**. *In*: SCIKIT-LEARN DEVELOPERS. **scikit-learn User Guide**: Clustering. [*S. l.*], [s. d.]. Disponível em: <https://scikit-learn.org/stable/modules/clustering.html#k-means>. Acesso em: 20 nov. 2026.
 - SCIKIT-LEARN DEVELOPERS. **Nearest Neighbors Classification**. *In*: SCIKIT-LEARN DEVELOPERS. **scikit-learn User Guide**. [*S. l.*], [s. d.]. Disponível em: <https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification>. Acesso em: 20 nov. 2026.
-
-*Notas:* As lições de Grant Sanderson, do 3Blue1Brown, dão a base visual: algarismos manuscritos e redes em camadas (*But what is a neural network?*); ajuste pelo erro e teste com exemplos separados (*Gradient descent*); contribuição de cada parâmetro para o erro (*Backpropagation*). A combinação de traços e curvas é uma motivação para a arquitetura, não uma descrição garantida do que cada neurônio aprendeu. O painel de ajustes é uma analogia didática para parâmetros. O experimento da reta ilustra uma regressão simples, não uma rede neural completa. O relato da iniciação científica é do autor.
-
-Para continuar pela [série completa](https://www.3blue1brown.com/topics/neural-networks), vale acompanhar primeiro as imagens e as perguntas; as contas podem ficar para outra leitura. Aqui o percurso vai da representação ao treino e, no capítulo seguinte, ao contexto e à geração de linguagem. As datas das referências são as das lições escritas, que também apontam para os vídeos correspondentes.
-
-A divisão em supervisionado, não supervisionado e por reforço vem do resumo de estudos do autor, citado no texto. A votação dos vizinhos, o sobreajuste, o k-means e suas suposições seguem a documentação do scikit-learn; a definição de aprendizado por reforço segue Achiam (2018). Os trechos dessas documentações foram conferidos nos arquivos-fonte das páginas, nos repositórios públicos dos projetos. Os três experimentos de tipos de aprendizado são ilustrações didáticas com dados sorteados. No de vizinhos, a prova usa 30% dos pontos e os rótulos trocados atingem só o treino; o modelo de retas é uma regressão logística ajustada por descida do gradiente. O gabarito do k-means existe só porque o próprio experimento gerou os grupos. A grade usa *Q-learning* em tabela, com taxa de aprendizado 0,5 e desconto 0,95, e a moedinha paga toda vez que o agente entra na casa dela.
 
 </div>

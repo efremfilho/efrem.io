@@ -9,7 +9,7 @@ part: 3
 permalink: /ai/agents-on-a-leash/
 interactive: "access ladder"
 piece: "the rules for access and for who answers for what"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -131,6 +131,7 @@ I thought it was excellent, for two reasons. First, the company on the other sid
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the team tried Lia's proposal on ten notes: transcribe the voice notes and tie each summary to its source passage, reviewed by whoever made the visit. Bia corrected who had said what, Caio marked the shift change as a hypothesis, and access and retention period were defined. Checking took part of the afternoon, and what was not checked did not go in as fact.
 - **In dispute:** Is reviewing the text enough when a case changes afterwards? Which delays can the team reduce, and which decisions cannot be delegated with the information it has?
 - **Paths on the table:**
   - *Bia:* pause automatic sending and return to confirmation by a person. That avoids repeating the error through the same route, but brings back the delay that made her request autonomy.
@@ -177,6 +178,12 @@ In groups, pick a hypothetical agent for your organization (customer service, fi
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The risk list is OWASP's; the "lethal trifecta" is Simon Willison's (2025). The support-channel design (who asks, who approves) describes an agent in production at the company where I work.
+
+The invoice and course-track cases are the author’s accounts. The legislative change mentioned in the former is Brazil’s tax reform (Brazil, 2025); the accountant’s check is part of the account, not tax-filing guidance.
+
 #### References
 
 - Brazil. (2025). *Lei Complementar nº 214, de 16 de janeiro de 2025* [Complementary law creating the IBS, the CBS and the Selective Tax]. <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>
@@ -184,9 +191,5 @@ In groups, pick a hypothetical agent for your organization (customer service, fi
 - Maranhão Filho, É. (2026, July 28). *Processes and guardrails for product builders and devs working together*. efrem.io. <https://efrem.io/blog/en/processes-and-guardrails-for-product-builders-and-devs/>
 - OWASP Gen AI Security Project. (2025). *LLM01:2025 prompt injection*. OWASP Foundation. <https://genai.owasp.org/llmrisk/llm01-prompt-injection/>
 - Willison, S. (2025, June 16). *The lethal trifecta for AI agents: Private data, untrusted content, and external communication*. Simon Willison's Weblog. <https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/>
-
-*Notes:* The risk list is OWASP's; the "lethal trifecta" is Simon Willison's (2025). The support-channel design (who asks, who approves) describes an agent in production at the company where I work.
-
-The invoice and course-track cases are the author’s accounts. The legislative change mentioned in the former is Brazil’s tax reform (Brazil, 2025); the accountant’s check is part of the account, not tax-filing guidance.
 
 </div>

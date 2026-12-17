@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/dados-e-privacidade/
 interactive: "o que borrar na foto + checklist"
 piece: "planilha de trabalho com códigos, e uma cópia fictícia para testar"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -94,6 +94,7 @@ Quem constrói pode acrescentar **filtros** antes do modelo, por exemplo para ba
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o time escreveu a regra nº 1, nenhum rótulo de "risco" em estudante, deixou a pontuação fora da fila e manteve, por ora, o gatilho das cinco faltas. Quem tinha quatro faltas dependia de alguém pedir uma exceção.
 - **Em disputa:** quem autorizou cada coluna dessa planilha? Se uma mãe pedisse para ver o que há sobre o filho, alguém conseguiria mostrar — e explicar? O que já saiu tem volta?
 - **Caminhos na mesa:**
   - *Aída:* suspender o uso dos dados e apurar o envio. Limita novas exposições, mas interrompe testes com a situação real.
@@ -139,6 +140,10 @@ Peça que cada pessoa abra a galeria do celular, escolha uma foto tirada na rua 
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+O aplicativo citado é o Ever; a autoridade é a Federal Trade Commission, dos Estados Unidos. A ANPD esclarece que consentimento não tem prioridade sobre outras hipóteses legais. A base aplicável depende da finalidade e das condições do tratamento; dados sensíveis têm hipóteses específicas.
+
 #### Referências
 
 - AGÊNCIA NACIONAL DE PROTEÇÃO DE DADOS. **Denúncia / Petição de Titular referente à LGPD**. Brasília, DF: ANPD, [s. d.]. Disponível em: <https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd>. Acesso em: 15 nov. 2026.
@@ -146,7 +151,5 @@ Peça que cada pessoa abra a galeria do celular, escolha uma foto tirada na rua 
 - BRASIL. **Lei nº 13.709, de 14 de agosto de 2018**. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. Acesso em: 13 nov. 2026.
 - FEDERAL TRADE COMMISSION. **California company settles FTC allegations it deceived consumers about use of facial recognition in photo storage app**. Washington, DC, jan. 2021. Disponível em: <https://www.ftc.gov/news-events/news/press-releases/2021/01/california-company-settles-ftc-allegations-it-deceived-consumers-about-use-facial-recognition-photo>. Acesso em: 13 nov. 2026.
 - FEDERAL TRADE COMMISSION. **FTC finalizes settlement with photo app developer related to misuse of facial recognition technology**. Washington, DC, maio 2021. Disponível em: <https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-finalizes-settlement-photo-app-developer-related-misuse-facial-recognition-technology>. Acesso em: 13 nov. 2026.
-
-*Notas:* O aplicativo citado é o Ever; a autoridade é a Federal Trade Commission, dos Estados Unidos. A ANPD esclarece que consentimento não tem prioridade sobre outras hipóteses legais. A base aplicável depende da finalidade e das condições do tratamento; dados sensíveis têm hipóteses específicas.
 
 </div>

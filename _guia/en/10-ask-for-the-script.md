@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/ask-for-the-script/
 interactive: "same question, ten times"
 piece: "the counting script, with ten test cases"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -135,6 +135,7 @@ In the projects I build, that design usually follows four stages:
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** there was a lookup over the FAQ that showed page and version. When documents contradicted each other, the team suspended the guidance and asked Iara to decide; one school was left waiting for an answer because of it.
 - **In dispute:** What does counting a person mean in this list? Who decides the rule before debating which calculation is right?
 - **Paths on the table:**
   - *Caio:* request the script and test the rule against known cases. That provides a procedure to check and repeat, but the team still needs to decide what it should count.
@@ -180,6 +181,10 @@ Everyone in the class pastes the same small table (20 rows) into an assistant an
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The contracts spreadsheet exercise appears on page 21 of *Panorama da IA*. The presentation proposes generating code to analyze a file and building a dashboard from the data. Questions about repetition, criteria, and use are the educational extension in this guide, not an account of participant outcomes.
+
 #### References
 
 - Maranhão Filho, É. (2025, December 4). *When I brought a bazooka to kill a fly*. efrem.io. <https://efrem.io/blog/en/a-bazooka-to-kill-a-fly/>
@@ -187,7 +192,5 @@ Everyone in the class pastes the same small table (20 rows) into an assistant an
 - Maranhão Filho, É. (2025, January 2). *Multi-agent systems and the math of compounding errors*. efrem.io. <https://efrem.io/blog/en/multi-agent-systems-and-compounding-errors/>
 - Maranhão Filho, É. (2025, October 28). *Testing a new format: deterministic vs. probabilistic agentic processes*. efrem.io. <https://efrem.io/blog/en/deterministic-vs-probabilistic-agentic-processes/>
 - Maranhão Filho, É. (n.d.). *Panorama da IA* [Presentation slides]. <https://efrem.io/panorama/>
-
-*Notes:* The contracts spreadsheet exercise appears on page 21 of *Panorama da IA*. The presentation proposes generating code to analyze a file and building a dashboard from the data. Questions about repetition, criteria, and use are the educational extension in this guide, not an account of participant outcomes.
 
 </div>

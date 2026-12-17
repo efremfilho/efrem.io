@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/como-organizo/
 interactive: "anatomia de um ambiente de trabalho"
 piece: "pastas por município e chaves em ordem"
-last_modified: 2026-11-17
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -151,6 +151,7 @@ Sobre chaves de API, que você vai encontrar quando montar um agente próprio:
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** script, testes, instruções dos agentes e decisões passaram a morar num repositório, como Bia propôs. Caio reunia as correções e Bia revisava. Sobre as cinco faltas, ficou registrado: "não sabemos; herdamos".
 - **Em disputa:** A ferramenta atual atrapalha em campo; a nova pode atrapalhar quem precisa aprender e dar suporte. Quem tem tempo para pagar essa transição?
 - **Caminhos na mesa:**
   - *Caio:* testar a alternativa sem conexão em um projeto isolado. Ataca uma dificuldade real, mas divide a atenção entre duas ferramentas.
@@ -196,12 +197,14 @@ No papel, cada pessoa desenha sua árvore de pastas ideal: quais são as frentes
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+O fornecedor que criou limites semanais é a Anthropic (Zeff, 2025). Os números de uso deste capítulo são da minha própria rotina: em novembro de 2026, as três assinaturas somavam cerca de R$ 2.000 por mês, com o salário mínimo em R$ 1.621. O relato sobre testar a troca entre agentes e comparar ambiente na nuvem, versão móvel, estilo de execução e ecossistema refere-se ao uso pelo autor de Claude Code, Codex e Gemini (Antigravity CLI) e à discussão no post citado nas referências.
+
 #### Referências
 
 - MARANHÃO FILHO, Éfrem. **Agentes para codar estão virando commodity**. [*S. l.*]: efrem.io, 17 nov. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/coding-agents-are-becoming-a-commodity/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Estamos voltando para o terminal?**. [*S. l.*]: efrem.io, 17 jul. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/are-we-going-back-to-the-terminal/>. Acesso em: 17 nov. 2026.
 - ZEFF, Maxwell. Anthropic unveils new rate limits to curb Claude Code power users. **TechCrunch**, [*s. l.*], 28 jul. 2025. Disponível em: <https://techcrunch.com/2025/07/28/anthropic-unveils-new-rate-limits-to-curb-claude-code-power-users/>. Acesso em: 13 nov. 2026.
-
-*Notas:* O fornecedor que criou limites semanais é a Anthropic (Zeff, 2025). Os números de uso deste capítulo são da minha própria rotina: em novembro de 2026, as três assinaturas somavam cerca de R$ 2.000 por mês, com o salário mínimo em R$ 1.621. O relato sobre testar a troca entre agentes e comparar ambiente na nuvem, versão móvel, estilo de execução e ecossistema refere-se ao uso pelo autor de Claude Code, Codex e Gemini (Antigravity CLI) e à discussão no post citado nas referências.
 
 </div>

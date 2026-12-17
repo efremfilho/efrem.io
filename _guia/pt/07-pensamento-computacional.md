@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/pensamento-computacional/
 interactive: "monte o algoritmo + camadas + loop"
 piece: "o fluxo da busca ativa e um mini-PRD"
-last_modified: 2026-12-10
+last_modified: 2026-12-17
 ---
 
 <div class="g-lia" markdown="1">
@@ -51,6 +51,8 @@ Para ele, a IA é muito boa no tático e péssima no estratégico. Não é defei
 Quando ele conta que a parte estratégica sempre foi a que mais o interessou, eu me reconheci. É a parte que ficou comigo quando os agentes assumiram a precisão.
 
 Até aqui, concordo. A diferença está no que cada um faz com isso. Pocock é um bom técnico: escolhe o padrão do código, as regras que o agente segue, as ferramentas que conferem o trabalho. Eu não sou. Como diz Karim Lakhani, o [custo da expertise está caindo](/ia/generalista-responsavel/), e por isso prefiro deixar com a IA as decisões técnicas em que não sou especialista; só decido quando o projeto tem um pré-requisito. Para quem está começando, vale o mesmo: não adianta tentar decidir o que você ainda não sabe avaliar.
+
+O próprio Lakhani faz um alerta, e é justo trazê-lo. Se eu deixo a IA escolher a abordagem sem prestar atenção, ela [tende a ir para a média](https://www.youtube.com/watch?v=vFOnDsy58NU&t=709s): é um modelo estatístico, e a resposta mais provável pode não servir ao meu caso. Só que a média não me incomoda. Média, aqui, tem outro nome: conhecimento acumulado, a experiência de uso que as pessoas já conhecem. Não estou reinventando a roda onde ela não precisa ser reinventada. Quando preciso que a IA saia da média, isso vem do diálogo, do trabalho em vaivém que o [capítulo 17](/ia/generalista-responsavel/) chama de ciborgue e de centauro. Lakhani dá o design como exemplo de resposta média. Design não é minha área, e digo isso com todas as letras; o que eu vejo, como quem pede, é que chegar a um design bom depende de saber pedir e de conversar bem com a IA.
 
 Isso não dispensa ninguém da parte estratégica. Pocock resume numa palavra: **se importar**. Boa parte da programação estratégica, diz ele, é se importar um pouco mais do que a pessoa ao lado com a qualidade do que está saindo. Para mim, é o mesmo que ir virando técnico com o tempo: querer cuidar do produto e fazer o melhor. Esse caminho é real e vale a pena. Só não é pré-requisito para começar.
 
@@ -108,6 +110,8 @@ Desenhar fluxo não depende de ferramenta de arrastar caixinha. É pensar algori
 Eu [escrevi que estava aprendendo código como efeito colateral](/blog/pt/chapter-7-learning-code-as-a-side-effect/). Meu objetivo continuava sendo melhorar em produto e conseguir pedir a implementação. Mas ler a resposta me fazia querer entender o que estava acontecendo. Não precisei decidir "vou virar da área técnica" antes de começar a aprender.
 
 Pocock, que programa há anos, responde parecido. Perguntado se alguém ainda precisa aprender uma linguagem de programação específica, disse que não: isso é a parte tática. O que vale é ler o suficiente para entender onde ficam as fronteiras entre as partes, e aprender as palavras. "São só palavras", diz ele: você aprende, pede ao agente, e o agente passa a cuidar daquilo. Ele, aliás, se formou em teatro e aprendeu a programar sozinho.
+
+Lakhani conta [uma história que ouviu de Stephen Wolfram](https://www.youtube.com/watch?v=vFOnDsy58NU&t=1031s), que passou décadas criando linguagens para o computador fazer matemática, integrais inclusive. As primeiras integrais, faça à mão, para entender como a coisa funciona. As próximas cem, deixe a máquina fazer: observar mil integrais resolvidas ensina mais do que fazer à mão as próximas quarenta. Concordo, no sentido de aprender: as primeiras vezes precisam ser manuais, ou de um jeito mais clássico. Mas não vai dar para fazer muita coisa à mão. Fora da sala de aula, ninguém vai pedir que você calcule uma integral sem calculadora ou software.
 
 Para começar a ler, cinco ideias ajudam. No quadro da sala eu desenho todas na parte de baixo, voltando àquela mesma equação `f(x, y) = 3x + 2y` do [capítulo 2](/ia/como-a-maquina-aprende/) — e quem usa planilha já esbarrou em várias delas:
 
@@ -275,6 +279,7 @@ Quem quer mudar alguma coisa construindo com tecnologia precisa de duas pernas: 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** saiu a primeira entrega útil: uma lista de próximos contatos, que Bia aplicava à rotina com atualização manual. Parte do orçamento foi para o teste dela, a geração em massa foi cortada, e Caio passou a medir o custo por tarefa concluída. Iara aceitou acompanhar o teste, sem tirar da mesa a proposta da fornecedora.
 - **Em disputa:** O fluxo precisa caber no prazo e no dia de quem atende. Que decisão o desenho está escondendo quando diz apenas "revisar"?
 - **Caminhos na mesa:**
   - *Caio:* simular filas com limites diferentes antes de escolher. Torna a carga visível, mas consome tempo e não mede a urgência de cada vida.
@@ -332,6 +337,14 @@ Mostre um script curto, gerado por um assistente. Antes de executar, cada pessoa
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+Os trechos usados na seção de pesquisa, no original. Brennan e Resnick (2012): conceitos "sequences, loops, parallelism, events, conditionals, operators, and data"; práticas "being incremental and iterative, testing and debugging, reusing and remixing, and abstracting and modularizing". Denny *et al.* (2023, seção 4; versão final publicada em *Communications of the ACM*, 2024): "Without the skills to read, test and verify that code does what is intended, users risk becoming mere consumers of the generated content". Prather *et al.* (2024, resumo): estudo com 21 estudantes; quem teve dificuldade "thought they performed better than they did, and finished with an illusion of competence". Sarkar *et al.* (2022): "End-user programmers often lack computational thinking skills [...], such as the ability to decompose problems into subproblems [...]. However, effective use of LLMs such as Codex requires such skills."
+
+O exemplo do workshop foi conferido nas páginas 27–31 e 38 de *Mão na massa com IA: criando apps e automações*. O texto descreve a proposta dos exercícios, sem afirmar resultados da turma. As ferramentas citadas nos slides foram omitidas do corpo: o exemplo enfatiza análise, fluxo, tela e revisão das partes.
+
+A fonte sobre programação tática e estratégica é uma entrevista de Matt Pocock ao canal NetworkChuck (Pocock, 2026). Pocock vende cursos e ferramentas de programação com IA e divulga um curso na própria entrevista (minutos 1:43–1:44); é parte interessada. Trechos usados: a distinção entre tático e estratégico, que ele credita a John Ousterhout, e por que a IA fica no tático (minutos 5–6); o código como ambiente do agente e a casa em chamas (7–8); a parte estratégica como a que mais o interessava (9) e como se importar (10–11); a língua comum e o glossário (14–24; "a primeira coisa estratégica" em 23–24); o registro de decisões (20–21); o comentário de revisão que vira conferência automática (41–42 e 51); módulos profundos testados por fora (55–57) e o esforço constante para levar o código até eles (1:02); localidade (1:10); quem programa pede melhor, com o exemplo do deslocamento de layout (1:11–1:12); a escolha pelo determinismo (1:25); a linguagem de programação como parte tática e a leitura para ver fronteiras (1:36); "são só palavras" (1:39); a formação em teatro (1:39–1:40). Traduções e paráfrases são minhas. O livro de Ousterhout não foi consultado: a distinção e o conceito de módulo profundo aparecem aqui como Pocock os apresenta. A tese de Lakhani sobre o custo da expertise é discutida no capítulo 17, onde ele é apresentado como parte interessada. Da mesma entrevista vêm o alerta sobre a abordagem média e o design (minutos 11:49 a 14:29) e a história das integrais (17:11 a 18:24). A história é de Stephen Wolfram, contada por Lakhani; a conversa original de Wolfram não foi consultada.
+
 #### Referências
 
 - BRASIL. Ministério da Educação. Conselho Nacional de Educação. Câmara de Educação Superior. **Resolução nº 5, de 14 de outubro de 2021**. Institui as Diretrizes Curriculares Nacionais do Curso de Graduação em Administração. Brasília, DF: MEC, 2021. Disponível em: <https://portal.ufrrj.br/wp-content/uploads/2016/10/rces005_21.pdf>. Acesso em: 13 nov. 2026.
@@ -351,11 +364,5 @@ Mostre um script curto, gerado por um assistente. Antes de executar, cada pessoa
 - PRATHER, James *et al.* **The widening gap**: the benefits and harms of generative AI for novice programmers. [*S. l.*]: arXiv, 2024. DOI: <https://doi.org/10.48550/arXiv.2405.17739>. Acesso em: 15 nov. 2026.
 - SARKAR, Advait *et al.* **What is it like to program with artificial intelligence?** [*S. l.*]: arXiv, 2022. DOI: <https://doi.org/10.48550/arXiv.2208.06213>. Acesso em: 15 nov. 2026.
 - WING, Jeannette M. Computational thinking. **Communications of the ACM**, New York, v. 49, n. 3, p. 33-35, mar. 2006. DOI: <https://doi.org/10.1145/1118178.1118215>. Acesso em: 13 nov. 2026.
-
-*Notas:* Os trechos usados na seção de pesquisa, no original. Brennan e Resnick (2012): conceitos "sequences, loops, parallelism, events, conditionals, operators, and data"; práticas "being incremental and iterative, testing and debugging, reusing and remixing, and abstracting and modularizing". Denny *et al.* (2023, seção 4; versão final publicada em *Communications of the ACM*, 2024): "Without the skills to read, test and verify that code does what is intended, users risk becoming mere consumers of the generated content". Prather *et al.* (2024, resumo): estudo com 21 estudantes; quem teve dificuldade "thought they performed better than they did, and finished with an illusion of competence". Sarkar *et al.* (2022): "End-user programmers often lack computational thinking skills [...], such as the ability to decompose problems into subproblems [...]. However, effective use of LLMs such as Codex requires such skills."
-
-O exemplo do workshop foi conferido nas páginas 27–31 e 38 de *Mão na massa com IA: criando apps e automações*. O texto descreve a proposta dos exercícios, sem afirmar resultados da turma. As ferramentas citadas nos slides foram omitidas do corpo: o exemplo enfatiza análise, fluxo, tela e revisão das partes.
-
-A fonte sobre programação tática e estratégica é uma entrevista de Matt Pocock ao canal NetworkChuck (Pocock, 2026). Pocock vende cursos e ferramentas de programação com IA e divulga um curso na própria entrevista (minutos 1:43–1:44); é parte interessada. Trechos usados: a distinção entre tático e estratégico, que ele credita a John Ousterhout, e por que a IA fica no tático (minutos 5–6); o código como ambiente do agente e a casa em chamas (7–8); a parte estratégica como a que mais o interessava (9) e como se importar (10–11); a língua comum e o glossário (14–24; "a primeira coisa estratégica" em 23–24); o registro de decisões (20–21); o comentário de revisão que vira conferência automática (41–42 e 51); módulos profundos testados por fora (55–57) e o esforço constante para levar o código até eles (1:02); localidade (1:10); quem programa pede melhor, com o exemplo do deslocamento de layout (1:11–1:12); a escolha pelo determinismo (1:25); a linguagem de programação como parte tática e a leitura para ver fronteiras (1:36); "são só palavras" (1:39); a formação em teatro (1:39–1:40). Traduções e paráfrases são minhas. O livro de Ousterhout não foi consultado: a distinção e o conceito de módulo profundo aparecem aqui como Pocock os apresenta. A tese de Lakhani sobre o custo da expertise é discutida no capítulo 17.
 
 </div>

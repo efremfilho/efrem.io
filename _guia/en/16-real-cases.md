@@ -8,7 +8,7 @@ order: 16
 part: 3
 permalink: /ai/real-cases/
 piece: "the service promise revised through use"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -79,6 +79,7 @@ The next round may change the hypothesis, interface, division of work, or what i
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** after an automatic message pressed the mother of a hospitalized student for a reply, the agent lost its permission to send and approvals moved to a rotation. Caio took on testing a suspension condition, Bia the checking of cases, and Lia called the mother and recorded that she had approved the sending. The queue shrank later, but reviewing was still work.
 - **In dispute:** Investigating one school may help quickly and leave others waiting. Hearing from the whole system broadens the view, but also postpones local action. Which cost will the team accept?
 - **Paths on the table:**
   - *Caio:* take the map, labeled as a hypothesis, to the department and ask about work schedules. That opens a broader conversation, but the chart may circulate without the caveat.
@@ -124,6 +125,10 @@ Choose a problem from your project. Describe one delivery that helps someone do 
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+Both references present commercial theses; their application to school outreach is a teaching scenario developed for this guide. Thoughtworks is a technology consultancy and Sequoia is an investor. The text does not adopt market forecasts, rigid divisions between intelligence and judgment, or the idea that every agent learns or is continuously trained in operation as facts. The accounts of the public-safety app, the bulk directory invite, and the build-or-buy decision are the author's.
+
 #### References
 
 - Bek, J. (2026, March 5). *Services: The new software*. Sequoia Capital. <https://sequoiacap.com/article/services-the-new-software/>
@@ -131,7 +136,5 @@ Choose a problem from your project. Describe one delivery that helps someone do 
 - Maranhão Filho, É. (2025, July 21). *Instead of looking for a SaaS, I open ChatGPT, Gemini or Colab*. efrem.io. <https://efrem.io/blog/en/instead-of-a-saas-i-open-chatgpt-gemini-or-colab/>
 - Maranhão Filho, É. (2026, March 26). *Code is not the hard part*. efrem.io. <https://efrem.io/blog/en/code-is-not-the-hard-part/>
 - Maranhão Filho, É. (2026, November 11). *I only pay for the SaaS I see value in, the rest I build*. efrem.io. <https://efrem.io/blog/en/i-only-pay-for-saas-i-see-value-in/>
-
-*Notes:* Both references present commercial theses; their application to school outreach is a teaching scenario developed for this guide. Thoughtworks is a technology consultancy and Sequoia is an investor. The text does not adopt market forecasts, rigid divisions between intelligence and judgment, or the idea that every agent learns or is continuously trained in operation as facts. The accounts of the public-safety app, the bulk directory invite, and the build-or-buy decision are the author's.
 
 </div>

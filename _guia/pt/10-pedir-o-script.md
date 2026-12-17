@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/pedir-o-script/
 interactive: "mesma pergunta, dez vezes"
 piece: "o script de contagem, com dez casos de teste"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -135,6 +135,7 @@ Nos projetos que construo, esse desenho costuma seguir quatro etapas:
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** havia uma consulta às perguntas frequentes que mostrava página e versão. Quando os documentos se contradiziam, o time suspendia a orientação e pedia decisão a Iara; uma escola ficou esperando retorno por isso.
 - **Em disputa:** O que significa contar uma pessoa nessa lista? Quem decide a regra antes de discutir qual conta está certa?
 - **Caminhos na mesa:**
   - *Caio:* pedir o script e testar a regra com casos conhecidos. Dá um procedimento para conferir e repetir, mas o time ainda precisa decidir o que ele deve contar.
@@ -180,6 +181,10 @@ Toda a turma cola a mesma tabela pequena (20 linhas) em um assistente e pedem a 
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+O exercício da planilha de contratos está na página 21 de *Panorama da IA*. A apresentação propõe gerar código para analisar um arquivo e construir um painel a partir da base. As perguntas sobre repetição, critério e uso são o desdobramento didático neste guia, não um relato de resultados obtidos pela turma.
+
 #### Referências
 
 - MARANHÃO FILHO, Éfrem. **Multiagentes e a conta dos erros que se acumulam**. [*S. l.*]: efrem.io, 2 jan. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/multi-agent-systems-and-compounding-errors/>. Acesso em: 17 nov. 2026.
@@ -187,7 +192,5 @@ Toda a turma cola a mesma tabela pequena (20 linhas) em um assistente e pedem a 
 - MARANHÃO FILHO, Éfrem. **Pessoas de produto: não tenham medo de um script**. [*S. l.*]: efrem.io, 15 jan. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/product-people-dont-be-afraid-of-a-script/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Quando usei uma bazuca para matar uma mosca**. [*S. l.*]: efrem.io, 4 dez. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/a-bazooka-to-kill-a-fly/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Testando um formato novo: processos agênticos determinísticos e probabilísticos**. [*S. l.*]: efrem.io, 28 out. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/deterministic-vs-probabilistic-agentic-processes/>. Acesso em: 17 nov. 2026.
-
-*Notas:* O exercício da planilha de contratos está na página 21 de *Panorama da IA*. A apresentação propõe gerar código para analisar um arquivo e construir um painel a partir da base. As perguntas sobre repetição, critério e uso são o desdobramento didático neste guia, não um relato de resultados obtidos pela turma.
 
 </div>

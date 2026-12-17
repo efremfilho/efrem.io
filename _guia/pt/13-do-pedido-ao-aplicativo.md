@@ -9,7 +9,7 @@ part: 3
 permalink: /ia/do-pedido-ao-aplicativo/
 interactive: "o que acontece quando você não diz?"
 piece: "lista do dia e painel agregado, com revisão de quem usa"
-last_modified: 2026-12-10
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -148,6 +148,7 @@ E chamo cedo. Numa empresa em que trabalhei, levamos anos para enxergar um padr�
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o time separou as pastas e trocou a chave compartilhada por acessos por projeto. Caio fazia um teste limitado, com dados fictícios, de uma ferramenta que funciona sem conexão; Bia seguia apoiando a atual. As novas cidades receberam uma demonstração, sem promessa de atendimento imediato.
 - **Em disputa:** Uma tela pode servir a uma decisão legítima e ainda não servir a quem está na rua. Quem usa, quem alimenta e quem fica sem atendimento se a entrega crescer?
 - **Caminhos na mesa:**
   - *Iara:* um painel agregado para acompanhar a parceria e justificar recursos. Sustenta a operação, mas não resolve sozinho o dia de quem visita.
@@ -199,6 +200,10 @@ Uma pessoa de outra dupla recebe o aplicativo e uma tarefa ("cadastre uma visita
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+Os casos são relatos do autor; nomes de pessoas, clientes e empresas foram omitidos. Os posts da série de construção documentam fases de aprendizagem, identificadas pelas datas nas referências. O pedido de diagnóstico sugerido no capítulo é um exemplo didático, não uma transcrição literal daqueles episódios. A abordagem de melhoria contínua de Matt Pocock está na entrevista citada no capítulo 7 (Pocock, 2026, minutos 7–8 e 1:02).
+
 #### Referências
 
 - MARANHÃO FILHO, Éfrem. **A era dos webmasters do vibe coding**. [*S. l.*]: efrem.io, 27 nov. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/the-webmaster-era-of-vibe-coding/>. Acesso em: 17 nov. 2026.
@@ -210,7 +215,5 @@ Uma pessoa de outra dupla recebe o aplicativo e uma tarefa ("cadastre uma visita
 - MARANHÃO FILHO, Éfrem. **Pessoas não técnicas estão melhor no Lovable do que em ferramenta de dev**. [*S. l.*]: efrem.io, 25 abr. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/non-technical-people-are-better-off-in-lovable/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Produto e UX nunca foram tão importantes**. [*S. l.*]: efrem.io, 27 out. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/product-and-ux-have-never-mattered-more/>. Acesso em: 17 nov. 2026.
 - POCOCK, Matt. **How to actually code with AI**. Entrevista ao canal NetworkChuck. [*S. l.*], 20 nov. 2026. 1 vídeo (122 min). Disponível em: <https://www.youtube.com/watch?v=mU8WKII1gpk>. Acesso em: 9 dez. 2026.
-
-*Notas:* Os casos são relatos do autor; nomes de pessoas, clientes e empresas foram omitidos. Os posts da série de construção documentam fases de aprendizagem, identificadas pelas datas nas referências. O pedido de diagnóstico sugerido no capítulo é um exemplo didático, não uma transcrição literal daqueles episódios. A abordagem de melhoria contínua de Matt Pocock está na entrevista citada no capítulo 7 (Pocock, 2026, minutos 7–8 e 1:02).
 
 </div>

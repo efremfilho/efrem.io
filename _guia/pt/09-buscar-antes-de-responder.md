@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/buscar-antes-de-responder/
 interactive: "que trechos você levaria?"
 piece: "as dez perguntas mais repetidas, com a página que responde cada uma"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -103,6 +103,7 @@ Se você consegue responder às cinco, a parte técnica é a menor. Se não cons
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o time passou a ter um arquivo de instruções compartilhado para os agentes. A versão curta de Lia, testada por Caio, já estava em uso, embora Bia tivesse pedido para preservar a origem das regras e essa revisão não tivesse terminado.
 - **Em disputa:** Encontrar um documento resolve a dúvida ou só revela versões em conflito? Quem tem autoridade para dizer qual vale?
 - **Caminhos na mesa:**
   - *Caio:* indexar todas as versões, identificadas, para localizar divergências. Ajuda a investigar, mas uma resposta ainda pode misturar regras incompatíveis.
@@ -149,6 +150,10 @@ Distribua um regulamento de quatro ou cinco páginas (o da própria instituiçã
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+O exercício de escrita com fontes foi proposto pelo autor em 2014, inspirado em Goldsmith (2011). O documento original descreve identificação por cores, fontes múltiplas e discussão da confiabilidade.
+
 #### Referências
 
 - GOLDSMITH, Kenneth. **Uncreative writing**: managing language in the digital age. New York: Columbia University Press, 2011.
@@ -156,7 +161,5 @@ Distribua um regulamento de quatro ou cinco páginas (o da própria instituiçã
 - MARANHÃO FILHO, Éfrem. **Antes de RAG e MCP, aprenda o básico**. [*S. l.*]: efrem.io, 30 jun. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/before-rag-and-mcp-learn-the-basics/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Meu compromisso público de estudar IA até o fim do ano**. [*S. l.*]: efrem.io, 24 set. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/my-public-commitment-to-study-ai/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Trabalhos com plágio**. [*S. l.*], 2014. Instrução de atividade para estudantes. Disponível em: <https://docs.google.com/document/d/1MFKLA7-5aMS9MI32p3sNLCqLCmIFeQ_NFAfvylH2nzY/edit?usp=sharing>. Acesso em: 15 nov. 2026.
-
-*Notas:* O exercício de escrita com fontes foi proposto pelo autor em 2014, inspirado em Goldsmith (2011). O documento original descreve identificação por cores, fontes múltiplas e discussão da confiabilidade.
 
 </div>

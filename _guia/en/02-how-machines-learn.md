@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/how-machines-learn/
 interactive: "draw pixels, train a model, group points, and reward an agent"
 piece: "what the spreadsheet has × what the team knows"
-last_modified: 2026-11-20
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -97,7 +97,7 @@ How do you work out which dials to turn across an entire network? [Backpropagati
 
 No secret step called "now understand the world" appears. But that doesn't make what was learned trivial either. The result depends on the data, the operations we can combine, and what we choose to call an error.
 
-In the experiment, the panel has just two adjustments: one tilts the line; the other moves it up or down. The formula on screen records these movements. You can follow the idea without solving the equation.
+In the experiment, the panel has just two adjustments: one tilts the line; the other moves it up or down. The formula on screen records these movements. Each step is one turn of the cycle above: prediction, error, adjustment. The curve under the chart shows the *loss* at each turn, and that is what training tries to bring down: the lower it goes, the shorter the dashed lines get, on average. When the curve flattens, train 50 more steps and see how much still changes. You can follow the idea without solving the equation.
 
 <div data-widget="treino"></div>
 
@@ -113,7 +113,7 @@ In the line experiment, every example came with its answer: the study hours and 
 
 - **Supervised:** the examples come with the answer, the answer key. The model looks for a "formula" to predict or classify new cases. The line above is this kind.
 - **Unsupervised:** there is no answer key. The algorithm looks for hidden patterns in the data, such as groups.
-- **Reinforcement:** there is no ready answer, only reward or punishment after each attempt. In that summary, I admitted it was the one I knew least about and remembered least from my undergrad days.
+- **Reinforcement:** there is no ready answer. An agent tries something, gets a reward or a punishment for the result and, attempt after attempt, starts repeating what earned the most points. It is like a team judged only by a target: nobody says what to do in each case, and behavior drifts toward whatever the target rewards. The third experiment below shows this on a grid.
 
 <div class="g-lia g-lia-missao" markdown="1">
 **Provocation:** in the three experiments below, look for the moment when the algorithm is wrong with total confidence. Who noticed the mistake: it or you? And what did you know that it didn't?
@@ -121,7 +121,7 @@ In the line experiment, every example came with its answer: the study hours and 
 
 ## What if the examples already carry the answer?
 
-Classifying is predicting a category instead of a number. One of the simplest ways is **k nearest neighbors**: to answer at a new spot, the model finds the k closest training examples and [goes with the majority answer](https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification). There is no equation to adjust. The model stores the examples and asks the neighbors.
+Classifying is predicting a category instead of a number. One of the simplest ways is **k nearest neighbors**: to answer at a new spot, the model finds the k closest training examples and [goes with the majority answer](https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification). There is no equation to adjust. The model stores the examples and asks the neighbors. Here, k is how many neighbors vote; in the next section, k-means uses the same letter for something else, the number of groups.
 
 The experiment holds back part of the points for the test, as the previous section asked. Start with k = 1: each training point is its own nearest neighbor, so training accuracy comes out perfect, even on the wrong labels. A model that just [repeats the answers it has just seen gets a perfect score and predicts nothing useful on new data](https://scikit-learn.org/stable/modules/cross_validation.html). That is **overfitting**, the "memorizing the answer key" of the exam analogy. Raise k: [more neighbors damp the noise but make the border less distinct](https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification). Then, on the moons, switch to the lines model.
 
@@ -132,6 +132,16 @@ The experiment holds back part of the points for the test, as the previous secti
 Take the colors off the points. Positions remain, and the question changes: are there groups here? **K-means** is a classic algorithm for that. You say how many groups you want, and now k is something else: not the number of neighbors, but the number of groups. The algorithm [picks k starting points, sends each point to the nearest center, moves each center to the mean of its points, and repeats until the centers stop moving](https://scikit-learn.org/stable/modules/clustering.html#k-means).
 
 It always delivers k groups. It doesn't say whether k makes sense: [in a real setting there is no single true number of groups; it has to be decided from data-based criteria and knowledge of the goal](https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_assumptions.html). Because it measures distance to a center, k-means assumes the groups are compact and roughly round, and it [responds poorly to elongated or irregularly shaped groups](https://scikit-learn.org/stable/modules/clustering.html#k-means). The random start matters too: it [always converges, but it may stop at a worse solution](https://scikit-learn.org/stable/modules/clustering.html#k-means), which is why it is usually run several times.
+
+Side by side with the previous experiment, the difference is who brings the answer:
+
+| | k nearest neighbors | k-means |
+|---|---|---|
+| Family | Supervised: with an answer key | Unsupervised: no answer key |
+| The data arrive with | position and answer (the color) | position only |
+| What the algorithm does | gives a new case the majority answer of its neighbors | gathers the points into groups |
+| What k is | how many neighbors vote | how many groups you ask for |
+| How to tell if it got it right | a test on cases held out of training | there is no ready-made test: someone judges whether the groups make sense |
 
 <div data-widget="kmeans"></div>
 
@@ -149,7 +159,7 @@ The agent didn't cheat. It did exactly what the arithmetic told it to. It's the 
 
 ## And in a language model, what changes?
 
-Back when I was doing undergraduate research, a network with four layers and sixteen neurons tied up the lab for an entire day to run. The idea of adjusting numbers remains. The size and organization of networks have changed a lot — stretching that line isn't enough.
+In 2004 and 2005, when I was doing undergraduate research, lab colleagues trained neural networks to try to predict the stock market, using quotes from many companies, in Brazil and, if I remember right, the United States. I didn't train anything, but every now and then I had to wait for their training to finish before I could use the computers. These were small networks, a few layers and a few dozen neurons, and even so the processing took hours: with that much data, they probably had to run many tests. In 2012, AlexNet, the network from [chapter 1](/ai/what-is-ai/), already had [eight layers, 650,000 neurons, and 60 million parameters, and took five to six days to train on two graphics cards](https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf). The idea of adjusting numbers remains. The size and organization of networks have changed a lot — stretching that line isn't enough.
 
 In the [language training that interests us here](https://www.3blue1brown.com/lessons/mini-llm/), the examples are passages of text, and a central task is predicting the next piece. The text itself supplies the continuation to compare the prediction against. It's a way of learning patterns without someone having to write a rule for every sentence.
 
@@ -159,6 +169,7 @@ Here's the bridge: **a network receiving pixels can learn image patterns; one re
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the team does outreach across twelve schools and won time until classes resume to show a version of its own. Lia took on the demo; Iara kept the vendor's proposal, the "AI that predicts who will drop out," on the table, and nobody had settled who would provide support.
 - **In dispute:** Recording more brings the team closer to families' lives, but also takes time and stores more information about them. Which missing data would change a decision?
 - **Paths on the table:**
   - *Caio:* compare the existing records first. That may reveal something useful today, but carries the spreadsheet's blind spots.
@@ -172,7 +183,7 @@ Here's the bridge: **a network receiving pixels can learn image patterns; one re
 ## What is worth keeping from this round?
 
 - **Representation:** turning a situation into data requires choosing what goes in and what stays out.
-- **Training:** adjusting parameters using examples and an error criterion. A network combines many simple operations.
+- **Training:** adjusting parameters using examples and an error criterion, as with the line in the experiment. A neural network does the same at scale: it combines many simple operations, in layers, and adjusts far more parameters.
 - **Generalization:** getting familiar examples right is not enough; behavior in situations outside training matters.
 - **Who provides the answer:** examples with an answer key (supervised), data without one (unsupervised), or a reward after each attempt (reinforcement). In all three, someone chooses what counts as getting it right.
 
@@ -184,7 +195,7 @@ If training goes well and actual use goes badly, what would you investigate firs
 
 ## What about your project?
 
-Return to an output that looked good and try a different input: an incomplete case, an exception, a situation you know better than the tool. What changed? What important information existed only in your head? Keep the example for comparison when you change the request or procedure.
+Pick a behavior your project already records and that you would like to predict: how many requests arrive each week, how long a request takes to be handled, which quotes go unanswered. Before thinking about an algorithm, think about the model: which numbers do you think explain that behavior, and how? Write down your bet, like the line in the experiment: "the more of this, the more of that." Then give the AI a few real examples, ask it to help you build the calculation, and to explain in plain language what it did. Keep a few cases aside and compare the prediction with what happened. Where does it get it right? Where does it get it wrong, and what did you know that the calculation didn't?
 
 </div>
 
@@ -206,10 +217,19 @@ Hand out 10 cards with drawings of fruit (or project photos). Ask the class to c
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+Grant Sanderson's 3Blue1Brown lessons provide the visual foundation: handwritten digits and layered networks (*But what is a neural network?*); error-based adjustment and testing on held-out examples (*Gradient descent*); each parameter's contribution to error (*Backpropagation*). Combining strokes and curves motivates the architecture; it is not a guaranteed description of what each neuron learned. The adjustment panel is a teaching analogy for parameters. The line experiment illustrates simple regression, not a complete neural network. The undergraduate research account (2004–2005) is the author's, from memory: lab colleagues did the training, with quotes from many companies, and the network sizes and processing times are approximate. In a calculation made for this revision, a network of a few layers and a few dozen neurons, trained in C on about ten years of daily quotes for a single stock, takes seconds on a current processor and minutes on a 2004 computer. With quotes from many companies and several configuration tests, hours of processing are plausible. The AlexNet figures come from the paper (Krizhevsky et al., 2012): eight layers with weights (five convolutional and three fully connected), 650,000 neurons, 60 million parameters, 1.2 million training images, and five to six days on two NVIDIA GTX 580 3GB GPUs.
+
+To continue through the [full series](https://www.3blue1brown.com/topics/neural-networks), follow the images and questions first; the calculations can wait for another reading. Here the path runs from representation to training and, in the next chapter, to context and language generation. Reference dates are those of the written lessons, which also link to their companion videos.
+
+The split into supervised, unsupervised and reinforcement learning comes from the author's study summary, cited in the text. The neighbor vote, overfitting, k-means and its assumptions follow the scikit-learn documentation; the definition of reinforcement learning follows Achiam (2018). The passages from these documentation pages were checked against the pages' source files in the projects' public repositories. The three experiments on kinds of learning are teaching illustrations with randomly generated data. In the neighbors experiment, the test uses 30% of the points and swapped labels affect training only; the lines model is a logistic regression fitted by gradient descent. The k-means answer key exists only because the experiment itself generated the groups. The grid uses tabular *Q-learning*, with a learning rate of 0.5 and a discount of 0.95, and the coin pays every time the agent enters its square.
+
 #### References
 
 - 3Blue1Brown. (n.d.). *Neural networks* [Video series]. <https://www.3blue1brown.com/topics/neural-networks>
 - Achiam, J. (2018). Part 1: Key concepts in RL. In *Spinning Up in deep reinforcement learning*. OpenAI. <https://spinningup.openai.com/en/latest/spinningup/rl_intro.html>
+- Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). ImageNet classification with deep convolutional neural networks. *Advances in Neural Information Processing Systems, 25*. <https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html>
 - Maranhão Filho, É. (2025, September 30). *Week 1 of AI studies: a lot of math, little for product people*. efrem.io. <https://efrem.io/blog/en/week-1-of-ai-studies-a-lot-of-math/>
 - Sanderson, G. (2017, November 3). *What is backpropagation really doing?* [Illustrated lesson; text adaptation by Josh Pullen]. 3Blue1Brown. <https://www.3blue1brown.com/lessons/backpropagation/>
 - Sanderson, G. (2017, October 16). *Gradient descent, how neural networks learn* [Illustrated lesson; text adaptation by Josh Pullen]. 3Blue1Brown. <https://www.3blue1brown.com/lessons/gradient-descent/>
@@ -219,11 +239,5 @@ Hand out 10 cards with drawings of fruit (or project photos). Ask the class to c
 - scikit-learn developers. (n.d.). *Demonstration of k-means assumptions* [Documentation example]. <https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_assumptions.html>
 - scikit-learn developers. (n.d.). K-means. In *scikit-learn user guide: Clustering*. <https://scikit-learn.org/stable/modules/clustering.html#k-means>
 - scikit-learn developers. (n.d.). Nearest neighbors classification. In *scikit-learn user guide*. <https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification>
-
-*Notes:* Grant Sanderson's 3Blue1Brown lessons provide the visual foundation: handwritten digits and layered networks (*But what is a neural network?*); error-based adjustment and testing on held-out examples (*Gradient descent*); each parameter's contribution to error (*Backpropagation*). Combining strokes and curves motivates the architecture; it is not a guaranteed description of what each neuron learned. The adjustment panel is a teaching analogy for parameters. The line experiment illustrates simple regression, not a complete neural network. The undergraduate research account is the author's.
-
-To continue through the [full series](https://www.3blue1brown.com/topics/neural-networks), follow the images and questions first; the calculations can wait for another reading. Here the path runs from representation to training and, in the next chapter, to context and language generation. Reference dates are those of the written lessons, which also link to their companion videos.
-
-The split into supervised, unsupervised and reinforcement learning comes from the author's study summary, cited in the text. The neighbor vote, overfitting, k-means and its assumptions follow the scikit-learn documentation; the definition of reinforcement learning follows Achiam (2018). The passages from these documentation pages were checked against the pages' source files in the projects' public repositories. The three experiments on kinds of learning are teaching illustrations with randomly generated data. In the neighbors experiment, the test uses 30% of the points and swapped labels affect training only; the lines model is a logistic regression fitted by gradient descent. The k-means answer key exists only because the experiment itself generated the groups. The grid uses tabular *Q-learning*, with a learning rate of 0.5 and a discount of 0.95, and the coin pays every time the agent enters its square.
 
 </div>

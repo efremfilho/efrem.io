@@ -9,7 +9,7 @@ part: 3
 permalink: /ai/beyond-text/
 interactive: "four conversions and what to ask each one"
 piece: "the rule for what can be recorded and how long it's kept"
-last_modified: 2026-11-17
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -118,6 +118,7 @@ A question I'm leaving unanswered on purpose: is transcribing everything a bette
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the delivery became the day's list and a minimal aggregate dashboard, as Caio proposed. Bia tested the list with two people, using fictional data, and Iara reviewed the dashboard. Offline work was left out, and that field problem remained unsolved.
 - **In dispute:** Talking saves recording time, but listening again and checking also occupies someone. When does an interpretation start to look like a statement from the family?
 - **Paths on the table:**
   - *Bia:* keep the voice notes and consult them when questions arise. That preserves details, but accumulates information about families and requires later listening.
@@ -164,6 +165,10 @@ In groups: (1) record one minute of conversation with at least three proper name
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+Radford et al. (2022) and Ho, Jain, and Abbeel (2020) illustrate different mechanisms for transcription and image generation. Static is a teaching analogy for denoising. The overengineering account is documented in the author's post, cited in the references.
+
 #### References
 
 - Ho, J., Jain, A., & Abbeel, P. (2020). *Denoising diffusion probabilistic models*. arXiv. <https://arxiv.org/abs/2006.11239>
@@ -174,7 +179,5 @@ In groups: (1) record one minute of conversation with at least three proper name
 - Maranhão Filho, É. (2026, August 18). *Recording calls to think things through with Claude*. efrem.io. <https://efrem.io/blog/en/recording-calls-to-think-with-claude/>
 - Maranhão Filho, É. (2026, November 17). *Coding agents are becoming a commodity*. efrem.io. <https://efrem.io/blog/en/coding-agents-are-becoming-a-commodity/>
 - Radford, A., Kim, J. W., Xu, T., Brockman, G., McLeavey, C., & Sutskever, I. (2022). *Robust speech recognition via large-scale weak supervision*. arXiv. <https://arxiv.org/abs/2212.04356>
-
-*Notes:* Radford et al. (2022) and Ho, Jain, and Abbeel (2020) illustrate different mechanisms for transcription and image generation. Static is a teaching analogy for denoising. The overengineering account is documented in the author's post, cited in the references.
 
 </div>

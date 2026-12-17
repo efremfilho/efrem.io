@@ -8,7 +8,7 @@ order: 16
 part: 3
 permalink: /ia/casos-reais/
 piece: "a promessa do serviço revista à luz do uso"
-last_modified: 2026-11-16
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -79,6 +79,7 @@ A próxima volta pode mudar a hipótese, a interface, a divisão do trabalho ou 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** depois de uma mensagem automática que cobrou retorno da mãe de um estudante internado, o agente perdeu o acesso de envio e as autorizações passaram a um rodízio. Caio ficou com o teste de uma condição de suspensão, Bia com a conferência dos casos, e Lia ligou para a mãe e registrou que tinha autorizado o envio. A fila diminuiu depois, mas revisar continuou dando trabalho.
 - **Em disputa:** Investigar em uma escola pode ajudar logo e deixar outras esperando. Ouvir toda a rede amplia a visão, mas também adia uma ação local. Qual custo o time aceita?
 - **Caminhos na mesa:**
   - *Caio:* levar o mapa, identificado como hipótese, à secretaria e perguntar sobre os horários de trabalho. Abre uma conversa maior, mas o gráfico pode circular sem a ressalva.
@@ -124,6 +125,10 @@ Escolha um problema do seu projeto. Descreva uma entrega que ajude alguém a exe
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+As duas referências apresentam teses comerciais; a aplicação à busca ativa é uma elaboração didática deste guia. Thoughtworks é uma consultoria de tecnologia e Sequoia é uma investidora. O texto não adota como fatos as previsões de mercado, as divisões rígidas entre inteligência e julgamento nem a ideia de que todo agente aprende ou é treinado continuamente em operação. Os relatos sobre o aplicativo de segurança pública, o convite em massa no diretório e a decisão entre assinar ou construir são do autor.
+
 #### Referências
 
 - BEK, Julien. **Services**: the new software. [*S. l.*]: Sequoia Capital, 5 mar. 2026. Disponível em: <https://sequoiacap.com/article/services-the-new-software/>. Acesso em: 16 nov. 2026.
@@ -131,7 +136,5 @@ Escolha um problema do seu projeto. Descreva uma entrega que ajude alguém a exe
 - MARANHÃO FILHO, Éfrem. **No lugar de procurar um SaaS, abro o ChatGPT, o Gemini ou o Colab**. [*S. l.*]: efrem.io, 21 jul. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/instead-of-a-saas-i-open-chatgpt-gemini-or-colab/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **O código não é a parte difícil**. [*S. l.*]: efrem.io, 26 mar. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/code-is-not-the-hard-part/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Só pago os SaaS em que vejo valor, o resto eu construo**. [*S. l.*]: efrem.io, 11 nov. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/i-only-pay-for-saas-i-see-value-in/>. Acesso em: 17 nov. 2026.
-
-*Notas:* As duas referências apresentam teses comerciais; a aplicação à busca ativa é uma elaboração didática deste guia. Thoughtworks é uma consultoria de tecnologia e Sequoia é uma investidora. O texto não adota como fatos as previsões de mercado, as divisões rígidas entre inteligência e julgamento nem a ideia de que todo agente aprende ou é treinado continuamente em operação. Os relatos sobre o aplicativo de segurança pública, o convite em massa no diretório e a decisão entre assinar ou construir são do autor.
 
 </div>

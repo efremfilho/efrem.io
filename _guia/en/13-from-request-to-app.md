@@ -9,7 +9,7 @@ part: 3
 permalink: /ai/from-request-to-app/
 interactive: "what happens when you don't say it?"
 piece: "daily list and aggregate dashboard, reviewed by the people using them"
-last_modified: 2026-12-10
+last_modified: 2026-12-15
 ---
 
 <div class="g-lia" markdown="1">
@@ -148,6 +148,7 @@ And I call early. At a company where I worked, it took us years to see a pattern
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
+- **Where we were:** the team separated the folders and replaced the shared key with per-project access. Caio was running a limited test, with fictional data, of a tool that works offline; Bia kept supporting the current one. The new cities got a demo, with no promise of immediate service.
 - **In dispute:** A screen can serve a legitimate decision and still not help people in the field. Who uses it, who supplies the data, and who goes without help if the scope grows?
 - **Paths on the table:**
   - *Iara:* an aggregate dashboard to monitor the partnership and justify resources. That supports the operation, but does not by itself help visitors through their day.
@@ -199,6 +200,10 @@ A person from another pair gets the app and a task ("log a visit"). The people w
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+The cases are the author's accounts; names of people, clients, and companies were omitted. The building-series posts document learning phases, dated in the references. The diagnostic request suggested in the chapter is a teaching example, not a literal transcript of those episodes. Matt Pocock's continuous-improvement approach comes from the interview cited in chapter 7 (Pocock, 2026, minutes 7–8 and 1:02).
+
 #### References
 
 - Maranhão Filho, É. (2025, April 1). *Chapter 3: autonomy is the differentiator, not speed*. efrem.io. <https://efrem.io/blog/en/chapter-3-autonomy-not-speed/>
@@ -210,7 +215,5 @@ A person from another pair gets the app and a task ("log a visit"). The people w
 - Maranhão Filho, É. (2026, March 26). *Code is not the hard part*. efrem.io. <https://efrem.io/blog/en/code-is-not-the-hard-part/>
 - Maranhão Filho, É. (2026, October 27). *Product and UX have never mattered more*. efrem.io. <https://efrem.io/blog/en/product-and-ux-have-never-mattered-more/>
 - Pocock, M. (2026, November 20). *How to actually code with AI* [Video interview]. NetworkChuck. <https://www.youtube.com/watch?v=mU8WKII1gpk>
-
-*Notes:* The cases are the author's accounts; names of people, clients, and companies were omitted. The building-series posts document learning phases, dated in the references. The diagnostic request suggested in the chapter is a teaching example, not a literal transcript of those episodes. Matt Pocock's continuous-improvement approach comes from the interview cited in chapter 7 (Pocock, 2026, minutes 7–8 and 1:02).
 
 </div>

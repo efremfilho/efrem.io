@@ -35,6 +35,7 @@ layout: default
 
 <nav class="b-toc" aria-label="{{ t.toc }}">
 	<h2 class="b-toc-title">{{ t.toc }}</h2>
+	<p class="b-toc-intro"><a href="#tldr">{{ t.tldr }}</a></p>
 	<p class="b-toc-intro"><a href="#intro">{{ t.intro }}</a></p>
 	{% for part in t.parts %}
 	{% assign part_number = forloop.index %}
@@ -47,16 +48,28 @@ layout: default
 	{% endfor %}
 </nav>
 
-{% comment %} Apresentação: o mesmo texto de abertura do índice (ia/index.md ou ai/index.md). {% endcomment %}
+{% comment %} Apresentação: o mesmo texto de abertura do índice (ia/index.md ou ai/index.md). No livro, o quadro do TL;DR (até o marcador guia-fim-tldr) vem antes, em seção própria. {% endcomment %}
 {% assign intro_page = site.pages | where: "url", t.home | first %}
 {% if intro_page %}
+{% capture opening_html %}{% include guia/abertura.html body=intro_page.content lang=page.lang %}{% endcapture %}
+{% assign opening_html = opening_html | replace: '<h4', '<h5' | replace: '</h4>', '</h5>' | replace: '<h2', '<h3' | replace: '</h2>', '</h3>' | replace: ' id="', ' data-id="' %}
+{% assign opening_parts = opening_html | split: '<!-- guia-fim-tldr -->' %}
+{% if opening_parts.size > 1 %}
+<section class="b-chapter b-tldr" id="tldr">
+	<article class="post-content g-content">
+		{{ opening_parts[0] }}
+	</article>
+</section>
+{% assign intro_html = opening_parts[1] %}
+{% else %}
+{% assign intro_html = opening_html %}
+{% endif %}
 <section class="b-chapter b-intro" id="intro">
 	<header class="b-chapter-head">
 		<h2 class="b-chapter-title">{{ t.intro }}</h2>
 	</header>
 	<article class="post-content g-content">
-		{% capture opening_html %}{% include guia/abertura.html body=intro_page.content lang=page.lang %}{% endcapture %}
-		{{ opening_html | replace: '<h4', '<h5' | replace: '</h4>', '</h5>' | replace: '<h2', '<h3' | replace: '</h2>', '</h3>' | replace: ' id="', ' data-id="' }}
+		{{ intro_html }}
 	</article>
 </section>
 {% endif %}

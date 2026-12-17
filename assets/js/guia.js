@@ -94,15 +94,16 @@
 			if (!d) return;
 			ev.preventDefault();
 			drag = { i: nearest(d), d0: d, moved: false };
+			if (drag.i < 0 && o.onSpot) o.onSpot(d);
 			try { svg.setPointerCapture(ev.pointerId); } catch (e) { /* segue sem captura */ }
 		});
 		svg.addEventListener('pointermove', (ev) => {
 			const d = toData(ev);
 			if (!d) return;
-			if (!drag) { hover(nearest(d)); return; }
+			if (!drag) { hover(nearest(d)); if (o.onSpot) o.onSpot(d); return; }
 			if (!drag.moved && Math.hypot(d[0] - drag.d0[0], d[1] - drag.d0[1]) < 1.5) return;
 			drag.moved = true;
-			if (drag.i < 0) return;
+			if (drag.i < 0) { if (o.onSpot) o.onSpot(d); return; }
 			const p = o.points()[drag.i];
 			p.x = clamp(d[0]); p.y = clamp(d[1]);
 			hover(drag.i, true);
@@ -117,7 +118,7 @@
 			else if (d && d[0] >= 0 && d[0] <= 100 && d[1] >= 0 && d[1] <= 100 && o.onAdd(clamp(d[0]), clamp(d[1]))) hover(o.points().length - 1, true);
 		});
 		svg.addEventListener('pointercancel', () => { drag = null; });
-		svg.addEventListener('pointerleave', () => { if (!drag) hover(-1); });
+		svg.addEventListener('pointerleave', () => { if (!drag) { hover(-1); if (o.onSpot) o.onSpot(null); } });
 	}
 	// Lê uma lista colada (de planilha ou à mão): números separados por ponto e vírgula, tab, espaço ou vírgula.
 	function parseRows(txt, max) {
@@ -251,8 +252,8 @@
 	/* ---------- Cap. 2: loop de treino ---------- */
 	W.treino = function (el) {
 		const t = L({
-			pt: { title: 'Treine um modelo de uma linha só', sub: 'Cada ponto é uma pessoa da turma: horas de estudo × nota. O modelo é a reta nota = w · horas + b. Ele começa chutando e ajusta w e b para diminuir o erro.', step: '1 passo', run: 'Treinar 50 passos', reset: 'Recomeçar', steps: 'passos', err: 'erro médio (quanto menor, melhor)', eq: 'equação atual', x: 'horas de estudo', y: 'nota', note: 'As linhas tracejadas são os erros: a distância entre o que o modelo previu e o que aconteceu. Aqui, treinar procura encolher essas linhas. Redes maiores também ajustam parâmetros para reduzir um erro, mas combinam outras operações e critérios. Ir bem nestes pontos não garante acertar dados novos.', loss: 'erro ao longo do treino' },
-			en: { title: 'Train a one-line model', sub: 'Each dot is a student: study hours × grade. The model is the line grade = w · hours + b. It starts by guessing and adjusts w and b to shrink the error.', step: '1 step', run: 'Train 50 steps', reset: 'Start over', steps: 'steps', err: 'mean error (lower is better)', eq: 'current equation', x: 'study hours', y: 'grade', note: 'The dashed lines are the errors: the distance between what the model predicted and what happened. Here, training tries to shrink those lines. Larger networks also adjust parameters to reduce an error, but combine other operations and criteria. Doing well on these points does not guarantee success on new data.', loss: 'error during training' }
+			pt: { title: 'Treine um modelo de uma linha só', sub: 'Cada ponto é uma pessoa da turma: horas de estudo × nota. O modelo é a reta nota = w · horas + b. Ele começa chutando e ajusta w e b para diminuir o erro.', step: '1 passo', run: 'Treinar 50 passos', more: 'Treinar mais 50 passos', reset: 'Recomeçar', steps: 'passos', err: 'erro médio, a loss (quanto menor, melhor)', eq: 'equação atual', x: 'horas de estudo', y: 'nota', ax: 'passos de treino →', ay: 'erro', note: 'As linhas tracejadas são os erros: a distância entre o que o modelo previu e o que aconteceu. Aqui, treinar procura encolher essas linhas.', loss: 'A loss ao longo do treino: o erro médio medido depois de cada passo', lossNote: 'Esta curva é a loss: junta todas as linhas tracejadas num número só (a média dos erros, cada um elevado ao quadrado, para que os grandes pesem mais). Ela despenca nos primeiros passos, quando a reta está longe dos pontos, e depois quase deita: cada passo ainda mexe em w e b, mas sobra pouco erro para tirar. Não chega a zero, porque nenhuma reta passa por todos os pontos; daí em diante, treinar mais quase não muda nada. Redes maiores também ajustam parâmetros para reduzir um erro, mas combinam outras operações e critérios. Ir bem nestes pontos não garante acertar dados novos.' },
+			en: { title: 'Train a one-line model', sub: 'Each dot is a student: study hours × grade. The model is the line grade = w · hours + b. It starts by guessing and adjusts w and b to shrink the error.', step: '1 step', run: 'Train 50 steps', more: 'Train 50 more steps', reset: 'Start over', steps: 'steps', err: 'mean error, the loss (lower is better)', eq: 'current equation', x: 'study hours', y: 'grade', ax: 'training steps →', ay: 'error', note: 'The dashed lines are the errors: the distance between what the model predicted and what happened. Here, training tries to shrink those lines.', loss: 'The loss during training: the mean error measured after each step', lossNote: 'This curve is the loss: it rolls all the dashed lines into a single number (the mean of the errors, each one squared so the big ones weigh more). It plunges in the first steps, while the line is far from the dots, then almost flattens: each step still nudges w and b, but there is little error left to remove. It never reaches zero, because no straight line passes through every dot; from there on, more training barely changes anything. Larger networks also adjust parameters to reduce an error, but combine other operations and criteria. Doing well on these points does not guarantee success on new data.' }
 		});
 		frame(el, t.title, t.sub);
 		const DATA = [[1, 2.4], [2, 2.9], [2.5, 4.1], [3.5, 4.0], [4, 5.2], [5, 5.4], [6, 6.9], [7, 6.6], [8, 8.3], [9, 8.6]];
@@ -260,7 +261,8 @@
 		const px = (x) => X0 + (x / 10) * PW, py = (y) => Y0 - (Math.max(0, Math.min(10, y)) / 10) * PH;
 		let w, b, n, hist, timer = null;
 		const svgEl = s('svg', { viewBox: '0 0 330 220', role: 'img', 'aria-label': t.title });
-		const lossEl = s('svg', { viewBox: '0 0 330 50', role: 'img', 'aria-label': t.loss });
+		const lossEl = s('svg', { viewBox: '0 0 330 76', role: 'img', 'aria-label': t.loss });
+		const LX = 34, LW = 286, LT = 8, LB = 56;
 		const stats = h('div', { class: 'gw-stats' });
 		const mse = () => DATA.reduce((a, [x, y]) => a + Math.pow(w * x + 10 * b - y, 2), 0) / DATA.length;
 		function gd() {
@@ -278,24 +280,35 @@
 			svgEl.appendChild(s('line', { x1: px(0), y1: py(10 * b), x2: px(10), y2: py(w * 10 + 10 * b), stroke: 'var(--accent)', 'stroke-width': 2.5, 'stroke-linecap': 'round' }));
 			DATA.forEach(([x, y]) => svgEl.appendChild(s('circle', { cx: px(x), cy: py(y), r: 4.5, fill: 'var(--accent-2)' })));
 			lossEl.textContent = '';
-			const max = hist[0] || 1;
-			const pts = hist.map((v, i) => `${(5 + (i / Math.max(60, hist.length - 1)) * 320).toFixed(1)},${(45 - (v / max) * 40).toFixed(1)}`).join(' ');
-			lossEl.appendChild(s('polyline', { points: pts, fill: 'none', stroke: 'var(--g-bad)', 'stroke-width': 2 }));
+			const max = hist[0] || 1, span = Math.max(60, hist.length - 1);
+			const lx = (i) => LX + (i / span) * LW, ly = (v) => LB - (v / max) * (LB - LT);
+			lossEl.appendChild(s('line', { x1: LX, y1: LB, x2: LX + LW, y2: LB, stroke: 'var(--border-focus)' }));
+			lossEl.appendChild(s('line', { x1: LX, y1: LB, x2: LX, y2: LT - 4, stroke: 'var(--border-focus)' }));
+			[[LX - 4, LT + 3, fmt(max, 1), 'end'], [LX - 4, LB + 3, '0', 'end'], [LX, LB + 11, '0', 'middle'], [lx(hist.length - 1), LB + 11, fmt(n), 'middle']].forEach(([x, y, txt, a]) =>
+				lossEl.appendChild(s('text', { x, y, 'text-anchor': a, fill: 'var(--muted)', 'font-size': 8, text: txt })));
+			lossEl.appendChild(s('text', { x: LX + LW, y: LB + 19, 'text-anchor': 'end', fill: 'var(--muted)', 'font-size': 8, text: t.ax }));
+			lossEl.appendChild(s('text', { x: LX + 4, y: LT - 1, fill: 'var(--muted)', 'font-size': 8, text: t.ay }));
+			lossEl.appendChild(s('polyline', { points: hist.map((v, i) => lx(i).toFixed(1) + ',' + ly(v).toFixed(1)).join(' '), fill: 'none', stroke: 'var(--g-bad)', 'stroke-width': 2, 'stroke-linejoin': 'round' }));
+			lossEl.appendChild(s('circle', { cx: lx(hist.length - 1), cy: ly(hist[hist.length - 1]), r: 3, fill: 'var(--g-bad)' }));
+			if (n > 0) lossEl.appendChild(s('text', { x: lx(hist.length - 1), y: ly(hist[hist.length - 1]) - 6, 'text-anchor': hist.length - 1 > span * 0.9 ? 'end' : 'middle', fill: 'var(--g-bad)', 'font-size': 8, 'font-weight': 700, text: fmt(hist[hist.length - 1], 2) }));
+			runBtn.textContent = n > 0 ? t.more : t.run;
 			stats.textContent = '';
 			[[fmt(n), t.steps], [fmt(mse(), 2), t.err], [`${t.y} = ${fmt(w, 2)} · h + ${fmt(10 * b, 2)}`, t.eq]].forEach(([v, l], i) =>
 				stats.appendChild(h('div', { class: 'gw-stat' }, [h('b', { text: v, style: i === 2 ? 'font-size:1rem' : null }), h('span', { text: l })])));
 		}
 		function reset() { clearInterval(timer); timer = null; w = 0; b = 0.1; n = 0; hist = []; hist.push(mse()); draw(); }
+		const runBtn = btn(t.run, () => { if (timer) return; let k = 0; timer = setInterval(() => { gd(); draw(); if (++k >= 50) { clearInterval(timer); timer = null; } }, 40); });
 		el.appendChild(svgEl);
 		el.appendChild(h('div', { class: 'gw-row', style: 'margin-top:.6rem' }, [
 			btn(t.step, () => { gd(); draw(); }, 'primary'),
-			btn(t.run, () => { if (timer) return; let k = 0; timer = setInterval(() => { gd(); draw(); if (++k >= 50) { clearInterval(timer); timer = null; } }, 40); }),
+			runBtn,
 			btn(t.reset, reset, 'ghost')
 		]));
 		el.appendChild(stats);
+		el.appendChild(h('p', { class: 'gw-note', text: t.note }));
 		el.appendChild(h('p', { class: 'gw-note', style: 'margin-bottom:.2rem', text: t.loss }));
 		el.appendChild(lossEl);
-		el.appendChild(h('p', { class: 'gw-note', text: t.note }));
+		el.appendChild(h('p', { class: 'gw-note', text: t.lossNote }));
 		reset();
 	};
 
@@ -760,7 +773,7 @@
 		const t = L({
 			pt: {
 				title: 'Aprender com gabarito: os vizinhos votam',
-				sub: 'Agora cada ponto de treino vem com a resposta: a cor e o formato. Para responder num lugar novo, o modelo procura os k pontos de treino mais perto e fica com a resposta da maioria. Os pontos vazados ficam guardados para a prova: o modelo nunca os vê no treino. Mude o k e os dados: quando ele aprende, e quando só decora?',
+				sub: 'Cada ponto de treino já vem com a resposta. Para responder num lugar novo, o modelo procura os k pontos de treino mais perto e fica com a resposta da maioria. Mude o k e os dados: quando ele aprende, e quando só decora?',
 				data: 'Dados',
 				presets: { clouds: 'Duas nuvens', three: 'Três classes', moons: 'Luas', xor: 'Xadrez', rings: 'Anéis' },
 				k: 'Vizinhos que votam (k)', noise: 'Rótulos de treino trocados', spread: 'Espalhamento', reroll: '🎲 Outros dados',
@@ -786,7 +799,19 @@
 				readout: (n, m) => `${n} pontos de treino e ${m} de prova. Arraste um ponto para mudar seus números, toque num espaço vazio para criar um ponto de treino, toque num ponto para apagá-lo.`,
 				trainPt: (x, y, c, wrong) => `Ponto de treino (${x}; ${y}) · classe ${c}` + (wrong ? ` · o rótulo foi trocado: o modelo recebeu “classe ${wrong}”` : ''),
 				testPt: (x, y, c, pred, ok) => `Ponto de prova (${x}; ${y}) · classe ${c} · o modelo responde ${pred} ` + (ok ? '✓' : '✗'),
-				legend: 'Cheio: treino, com a resposta que o modelo recebeu. Vazado: prova. ✕: prova errada. Fundo: o que o modelo responderia em cada lugar.',
+				legendTitle: 'O que é cada coisa',
+				legend: {
+					axes: ['Eixos', 'duas características de cada caso, como faltas e nota.'],
+					train: ['Ponto cheio', 'caso de treino, com a resposta que o modelo recebeu. Cor e formato dizem a mesma coisa: a classe.'],
+					test: ['Ponto vazado', 'caso de prova, que o modelo não vê no treino. A cor é a resposta certa, para conferir.'],
+					wrong: ['✕ vermelho', 'o modelo errou este caso de prova.'],
+					area: ['Cor do fundo', 'o que o modelo responderia a um caso novo ali. Onde a cor muda fica a fronteira.'],
+					vote: ['k', 'quantos casos de treino mais perto votam. Passe o mouse (ou arraste o dedo) no gráfico para ver as linhas até eles.']
+				},
+				count: (n, c) => `${n} da ${c}`,
+				spot: (k, votes, ans, tie) => (k === 1 ? 'Para um caso novo aqui, vota o caso de treino mais perto (a linha): ' : `Para um caso novo aqui, votam os ${k} casos de treino mais perto (as linhas): `) + votes + `. Resposta: ${ans}, a cor do fundo.` + (tie ? ' Deu empate, e vale a classe do caso mais perto.' : ''),
+				spotLine: (ans) => `Para um caso novo aqui, os cortes retos respondem ${ans}, a cor do fundo.`,
+				votes: (v) => ` · votaram ${v}`,
 				edit: 'Ver e mudar os números',
 				editHelp: 'Uma linha por ponto: característica 1; característica 2; classe (1 a 3); 1 para prova ou 0 para treino. Valores de 0 a 100.',
 				x: 'característica 1 →', y: 'característica 2 →',
@@ -795,7 +820,7 @@
 			},
 			en: {
 				title: 'Learning with an answer key: the neighbors vote',
-				sub: 'Now every training point comes with its answer: the color and the shape. To answer at a new spot, the model finds the k nearest training points and goes with the majority. The hollow points are held back for the test: the model never sees them in training. Change the k and the data: when does it learn, and when does it just memorize?',
+				sub: 'Every training point already comes with its answer. To answer at a new spot, the model finds the k nearest training points and goes with the majority. Change the k and the data: when does it learn, and when does it just memorize?',
 				data: 'Data',
 				presets: { clouds: 'Two clouds', three: 'Three classes', moons: 'Moons', xor: 'Checkerboard', rings: 'Rings' },
 				k: 'Neighbors who vote (k)', noise: 'Swapped training labels', spread: 'Spread', reroll: '🎲 New data',
@@ -821,7 +846,19 @@
 				readout: (n, m) => `${n} training points and ${m} test points. Drag a point to change its numbers, tap an empty spot to add a training point, tap a point to delete it.`,
 				trainPt: (x, y, c, wrong) => `Training point (${x}; ${y}) · class ${c}` + (wrong ? ` · its label was swapped: the model got “class ${wrong}”` : ''),
 				testPt: (x, y, c, pred, ok) => `Test point (${x}; ${y}) · class ${c} · the model answers ${pred} ` + (ok ? '✓' : '✗'),
-				legend: 'Filled: training, with the answer the model received. Hollow: test. ✕: wrong on the test. Background: what the model would answer at each spot.',
+				legendTitle: 'What each thing is',
+				legend: {
+					axes: ['Axes', 'two features of each case, such as absences and grade.'],
+					train: ['Filled point', 'a training case, with the answer the model received. Color and shape say the same thing: the class.'],
+					test: ['Hollow point', 'a test case, which the model does not see in training. Its color is the right answer, for checking.'],
+					wrong: ['Red ✕', 'the model got this test case wrong.'],
+					area: ['Background color', 'what the model would answer for a new case there. Where the color changes is the border.'],
+					vote: ['k', 'how many of the nearest training cases vote. Hover over the chart (or drag a finger) to see lines to them.']
+				},
+				count: (n, c) => `${n} for ${c}`,
+				spot: (k, votes, ans, tie) => (k === 1 ? 'For a new case here, the nearest training case votes (the line): ' : `For a new case here, the ${k} nearest training cases vote (the lines): `) + votes + `. Answer: ${ans}, the background color.` + (tie ? ' It was a tie, so the class of the nearest case wins.' : ''),
+				spotLine: (ans) => `For a new case here, the straight cuts answer ${ans}, the background color.`,
+				votes: (v) => ` · votes: ${v}`,
 				edit: 'See and change the numbers',
 				editHelp: 'One line per point: feature 1; feature 2; class (1 to 3); 1 for test or 0 for training. Values from 0 to 100.',
 				x: 'feature 1 →', y: 'feature 2 →',
@@ -834,7 +871,7 @@
 
 		const KMAX = 25, GRID = 40, MAXPTS = 400, NCLS = 3;
 		const st = { preset: 'clouds', spread: 8, noise: 10, k: 1, model: 'knn', dataSeed: 1, paint: 0 };
-		let P = [], fit = null, hover = -1, queued = false;
+		let P = [], fit = null, hover = -1, spot = null, queued = false;
 		const pc = (v) => fmt(v, 0) + '%';
 
 		function generate() {
@@ -995,6 +1032,22 @@
 		]);
 		const lineNote = h('p', { class: 'gw-note', text: t.lineNote });
 		const GLYPH = ['●', '■', '▲'];
+		const ICON = {
+			axes: '<path class="gk-frame" d="M3 1V9H21"/>',
+			train: shape('gk-pt f0', 4, 95, 3, 0) + shape('gk-pt f1', 12, 95, 3, 1) + shape('gk-pt f2', 20, 95.6, 3, 2),
+			test: shape('gv-test s0', 7, 95, 3, 0) + shape('gv-test s1', 17, 95, 3, 1),
+			wrong: shape('gv-test s1', 12, 95, 3, 1) + '<path class="gv-wrong" d="M8.5 1.5L15.5 8.5M15.5 1.5L8.5 8.5"/>',
+			area: '<rect class="gk-area gv-region f0" x="1" y="1" width="11" height="8"/><rect class="gk-area gv-region f1" x="12" y="1" width="11" height="8"/><rect class="gk-frame" x="1" y="1" width="22" height="8"/>',
+			vote: '<line class="gv-vote" x1="12" y1="5" x2="3" y2="2"/><line class="gv-vote" x1="12" y1="5" x2="21" y2="3"/><line class="gv-vote" x1="12" y1="5" x2="16" y2="9"/>' +
+				shape('gk-pt f0', 3, 98, 2, 0) + shape('gk-pt f0', 21, 97, 2, 0) + shape('gk-pt f1', 16, 91, 2, 1) + '<circle class="gk-hl" cx="12" cy="5" r="1.2"/>'
+		};
+		const legend = h('div', { class: 'gv-legend' }, [
+			h('span', { class: 'gk-label', text: t.legendTitle }),
+			h('ul', null, Object.keys(ICON).map((key) => h('li', null, [
+				h('span', { class: 'gv-ico', 'aria-hidden': 'true', html: '<svg class="gk-svg" viewBox="0 0 24 10">' + ICON[key] + '</svg>' }),
+				h('span', null, [h('b', { text: t.legend[key][0] + ': ' }), t.legend[key][1]])
+			])))
+		]);
 		const paintBtns = Array.from({ length: NCLS }, (_, c) => {
 			const b = h('button', { type: 'button', class: 'gw-btn', onclick: () => { st.paint = c; render(); } }, [h('span', { class: 'gv-g' + c, text: GLYPH[c] + ' ' }), t.cls(c + 1)]);
 			return b;
@@ -1014,7 +1067,7 @@
 			h('div', { class: 'gv-spread' }, [sdBox, btn(t.reroll, () => { st.dataSeed++; P = generate(); refresh(); }, 'ghost')])
 		]));
 		el.appendChild(h('div', { class: 'gk-top' }, [
-			h('div', null, [main, readout, h('p', { class: 'gk-legend', text: t.legend })]),
+			h('div', null, [main, readout, legend]),
 			h('div', { class: 'gk-side' }, [
 				h('span', { class: 'gk-label', text: t.model }),
 				h('div', { class: 'gw-row' }, modelBtns),
@@ -1048,13 +1101,35 @@
 			queued = true;
 			(window.requestAnimationFrame || setTimeout)(() => { queued = false; refresh(); });
 		}
+		// quem vota num lugar: os k casos de treino mais perto, com a resposta que cada um recebeu
+		function voters(x, y) {
+			const k = kNow(), nb = neighbors(x, y, fit.T, k), count = new Array(fit.C).fill(0);
+			nb.forEach((j) => count[fit.T[j].l]++);
+			const top = Math.max(...count);
+			const txt = count.map((n, c) => [n, c]).filter((q) => q[0]).sort((a, b) => b[0] - a[0]).map((q) => t.count(q[0], t.cls(q[1] + 1))).join(', ');
+			return { k, nb, txt, ans: vote(nb, fit.T, k, fit.C), tie: count.filter((n) => n === top).length > 1 };
+		}
+		const voteLines = (x, y, nb) => nb.map((j) => `<line class="gv-vote" x1="${X(x)}" y1="${Y(y)}" x2="${X(fit.T[j].x)}" y2="${Y(fit.T[j].y)}"/>`).join('') +
+			nb.map((j) => `<circle class="gv-voter" cx="${X(fit.T[j].x)}" cy="${Y(fit.T[j].y)}" r="2.2"/>`).join('');
 		function showHover() {
-			const p = P[hover];
+			const p = P[hover], knn = st.model === 'knn' && fit.T.length > 0;
 			hl.innerHTML = p ? `<circle class="gk-hl" cx="${X(p.x)}" cy="${Y(p.y)}" r="3"/>` : '';
-			if (!p) { readout.textContent = t.readout(fmt(fit.T.length), fmt(fit.E.length)); return; }
+			if (!p) {
+				const inside = spot && spot[0] >= 0 && spot[0] <= 100 && spot[1] >= 0 && spot[1] <= 100 && predict;
+				if (!inside) { readout.textContent = t.readout(fmt(fit.T.length), fmt(fit.E.length)); return; }
+				const [x, y] = spot;
+				if (!knn) { readout.textContent = t.spotLine(t.cls(predict(x, y) + 1)); return; }
+				const v = voters(x, y);
+				hl.innerHTML = voteLines(x, y, v.nb) + `<circle class="gk-hl" cx="${X(x)}" cy="${Y(y)}" r="1.2"/>`;
+				readout.textContent = t.spot(v.k, v.txt, t.cls(v.ans + 1), v.tie);
+				return;
+			}
 			if (!p.test) { const l = label(p, fit.C); readout.textContent = t.trainPt(fmt(p.x), fmt(p.y), p.c + 1, l !== p.c ? l + 1 : null); return; }
 			const guess = predict ? predict(p.x, p.y) : null;
-			readout.textContent = guess === null ? t.trainPt(fmt(p.x), fmt(p.y), p.c + 1, null) : t.testPt(fmt(p.x), fmt(p.y), p.c + 1, guess + 1, guess === p.c);
+			if (guess === null) { readout.textContent = t.trainPt(fmt(p.x), fmt(p.y), p.c + 1, null); return; }
+			let txt = t.testPt(fmt(p.x), fmt(p.y), p.c + 1, guess + 1, guess === p.c);
+			if (knn) { const v = voters(p.x, p.y); hl.innerHTML = voteLines(p.x, p.y, v.nb) + hl.innerHTML; txt += t.votes(v.txt); }
+			readout.textContent = txt;
 		}
 		function verdict() {
 			if (!fit.T.length) return [t.say.noTrain, ''];
@@ -1088,6 +1163,7 @@
 		pointEditor(main, {
 			points: () => P,
 			onHover: (i) => { hover = i; showHover(); },
+			onSpot: (d) => { spot = d; showHover(); },
 			onMove: schedule,
 			onRemove: (i) => { P.splice(i, 1); hover = -1; refresh(); },
 			// quem cria o ponto escolhe a classe: o rótulo dele nunca vem trocado (r1 = 1)
@@ -2268,18 +2344,44 @@
 
 	/* ---------- Impressão: widgets viram notas, abas e notas de aula abrem ---------- */
 	const STATIC = { tabs: 1, checklist: 1 }; // estes já imprimem bem: o conteúdo vem do Markdown
+	// Âncora de cada experimento (#experimento-pixels, #experiment-pixels), contada dentro do capítulo.
+	// No livro, fica só em data-anchor, porque a nota aponta para a página do capítulo.
+	function anchorFor(el, name) {
+		const scope = el.closest('[data-chapter-url]') || document;
+		const same = Array.prototype.slice.call(scope.querySelectorAll('[data-widget="' + name + '"]'));
+		const i = same.indexOf(el);
+		return L({ pt: 'experimento-', en: 'experiment-' }) + name + (i > 0 ? '-' + (i + 1) : '');
+	}
+	// Na impressão, o experimento vira uma nota com link direto e a captura de tela gerada por
+	// _tools/guia/capturar-experimentos.js (em /assets/img/guia/experimentos/<caminho do capítulo>/<âncora>.png).
 	function printNote(el) {
 		el.classList.add('gw-js');
 		const title = el.querySelector('.gw-title');
 		const chapter = el.closest('[data-chapter-url]');
 		const path = chapter ? chapter.getAttribute('data-chapter-url') : location.pathname;
-		const note = h('p', { class: 'g-print-note' }, [
-			h('b', { text: L({ pt: 'Experimento interativo', en: 'Interactive experiment' }) + (title ? ': ' : '') }),
-			title ? title.textContent : '',
-			' — ' + L({ pt: 'abra em ', en: 'open at ' }),
-			h('span', { class: 'gw-mono', text: 'efrem.io' + path })
+		const anchor = el.getAttribute('data-anchor');
+		const shot = h('img', {
+			class: 'g-print-shot',
+			src: '/assets/img/guia/experimentos' + path + anchor + '.png',
+			alt: L({ pt: 'Captura de tela do experimento', en: 'Screenshot of the experiment' }) + (title ? ': ' + title.textContent : ''),
+			onerror: () => shot.remove()
+		});
+		const note = h('div', { class: 'g-print-note' }, [
+			h('p', {}, [
+				h('b', { text: L({ pt: 'Experimento interativo', en: 'Interactive experiment' }) + (title ? ': ' : '') }),
+				title ? title.textContent : '',
+				' — ' + L({ pt: 'abra em ', en: 'open at ' }),
+				h('a', { class: 'gw-mono', href: 'https://efrem.io' + path + '#' + anchor, text: 'efrem.io' + path + '#' + anchor })
+			]),
+			shot
 		]);
 		el.parentNode.insertBefore(note, el.nextSibling);
+	}
+	// Abrir a página já no experimento: o id só existe depois que o script roda.
+	function goToAnchor() {
+		const id = decodeURIComponent(location.hash.slice(1));
+		const target = id && document.getElementById(id);
+		if (target && target.hasAttribute('data-widget')) requestAnimationFrame(() => target.scrollIntoView());
 	}
 	function printing() {
 		const openAll = () => document.querySelectorAll('details.g-aula').forEach((d) => { d.open = true; });
@@ -2293,11 +2395,15 @@
 			const name = el.getAttribute('data-widget');
 			const fn = W[name];
 			if (!fn) return;
+			const anchor = anchorFor(el, name);
+			el.setAttribute('data-anchor', anchor);
+			if (!el.id && !el.closest('[data-guia-book]')) el.id = anchor;
 			try { fn(el); if (!STATIC[name] && el.classList.contains('gw')) printNote(el); } catch (e) { if (window.console) console.error('guia widget', name, e); }
 		});
 		reading();
 		printing();
 		feedback();
+		goToAnchor();
 	}
 	if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

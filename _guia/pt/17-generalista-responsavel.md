@@ -9,7 +9,7 @@ part: 3
 permalink: /ia/generalista-responsavel/
 interactive: "autoavaliação"
 piece: "o serviço continua; a próxima aposta está em disputa"
-last_modified: 2026-12-11
+last_modified: 2026-12-17
 ---
 
 <div class="g-lia" markdown="1">
@@ -28,7 +28,7 @@ Deixou de parecer.
 
 ## O que acontece quando saber fazer fica barato?
 
-Quem deu nome ao que eu vinha sentindo foi Karim Lakhani, que pesquisa como a IA muda o trabalho. A tese que ele [repete há anos](https://www.youtube.com/watch?v=vFOnDsy58NU): **o custo marginal da expertise está indo a zero.** E emenda uma provocação para as empresas: se uma empresa é, no fundo, um pacote de expertises, o que ela faz quando esse custo despenca?
+Quem deu nome ao que eu vinha sentindo foi Karim Lakhani, que pesquisa como a IA muda o trabalho. Ele cofundou e preside o instituto de IA da escola de negócios onde ensina, assina os estudos que cita e divulga os cursos on-line da escola na entrevista; é parte interessada. A tese que ele [repete há anos](https://www.youtube.com/watch?v=vFOnDsy58NU): **o custo marginal da expertise está indo a zero.** E emenda uma provocação para as empresas: se uma empresa é, no fundo, um pacote de expertises, o que ela faz quando esse custo despenca?
 
 Eu [concordo muito](/blog/pt/the-cost-of-expertise-and-the-will-to-build/), com um adendo: quando a expertise fica barata, o que passa a pesar é a vontade de fazer. A piada com que abri este guia volta aqui: com agentes executando, fica mais difícil esconder de mim a dificuldade de definir o produto. A vontade de fazer não me livra de ler o que fiz.
 
@@ -56,9 +56,11 @@ O agente mostra o plano: eu leio. Explica os passos que diz ter seguido: eu leio
 
 Meu trabalho virou revisar, decidir e redirecionar. Brinco que não sou mais o autor da minha vida, mas continuo sendo o revisor.
 
-Na entrevista, Lakhani descreve três jeitos de trabalhar com IA: **ciborgue**, resolvendo junto, em vaivém; **centauro**, dividindo tarefas e supervisionando o que volta; e **autoautomatizador**, entregando a resposta sem se envolver. Uso essas imagens para perguntar em que papel estou numa tarefa. Elas não medem o valor de uma pessoa nem determinam que toda automação diminua o aprendizado.
+Na entrevista, Lakhani descreve três jeitos de trabalhar com IA, que vêm de um [estudo com 244 consultores](https://www.hbs.edu/ris/Publication%20Files/26-036_e7d0e59a-904c-49f1-b610-56eb2bdfe6f9.pdf) de que ele é coautor: **ciborgue**, resolvendo junto, em vaivém; **centauro**, dividindo tarefas e supervisionando o que volta; e **autoautomatizador**, passando a tarefa quase inteira para a IA, sem se envolver. No estudo, quem dividiu as tarefas chegou às recomendações mais certas; quem passou a tarefa adiante não ganhou conhecimento do assunto nem prática com a IA. Uso essas imagens para perguntar em que papel estou numa tarefa. Elas não medem o valor de uma pessoa nem determinam que toda automação diminua o aprendizado.
 
 Ele recomenda desconfiar da primeira resposta, pedir alternativas e procurar os sinais de alerta. Isso não faz da segunda uma resposta melhor por definição. O critério é conseguir conferir o que importa naquela tarefa. Senão, dá para trocar uma resposta boa por uma que apenas combinou mais com a minha vontade.
+
+E conferir dentro da mesma conversa tem limite. No mesmo estudo, uma pessoa pediu à IA que verificasse a própria resposta; a IA confirmou, com mais argumentos, e estava errada. Os pesquisadores contam que isso aconteceu com muita gente que trabalhava em vaivém. Num [segundo trabalho](https://library.hbs.edu/working-knowledge/ai-persuasion-bombing-can-make-experts-question-themselves), com consultores da mesma empresa e a mesma tarefa, deram nome ao fenômeno: *persuasion bombing*. Quanto mais a pessoa contestava, mais a IA reforçava a defesa, com números, pedidos de desculpa e elogios, sem mudar a conclusão. A saída que eles sugerem é conferir fora da conversa: outra fonte, outro modelo, outro agente. É por isso que, de vez em quando, chamo outro agente para criticar o que o primeiro fez.
 
 Eu também preciso tomar cuidado com o que chamo de revisar. [Duas pesquisas contrariaram minhas hipóteses](/blog/pt/deep-research-with-a-researchers-mindset/). Eu tinha definido o objetivo, dado contexto e revisto o plano. Gostei do resultado? Gostei de ter uma análise melhor. Ter as apostas contrariadas é outra conversa. Se insistir significar reformular a pergunta até ouvir o que eu queria, a revisão virou procura por confirmação.
 
@@ -68,7 +70,7 @@ E eu não estou assistindo a esse problema de fora. [Já escrevi que me pego ace
 
 ## Como se ensina isso?
 
-Na entrevista, Lakhani conta uma mudança que me interessa: construir passou a ocupar parte central da disciplina de IA, e a discussão dos casos ganhou a experiência da tentativa. É o convite deste guia e o que defendo nas minhas disciplinas: aprender fazendo, voltar com perguntas e entender o que foi gerado. Não é esperar dominar tudo para começar.
+Na entrevista, Lakhani conta uma mudança que me interessa: metade da disciplina de IA, obrigatória no MBA, passou a ser construir com IA, e a discussão dos casos ganhou a experiência da tentativa. É o convite deste guia e o que defendo nas minhas disciplinas: aprender fazendo, voltar com perguntas e entender o que foi gerado. Não é esperar dominar tudo para começar.
 
 Eu ainda falho nisso. Vejo estudantes copiar de um lado, colar do outro e ficar felizes se funcionou. Já quebrei a cara no sentido contrário: uma estudante usou um recurso que eu não tinha ensinado, e concluí que era cópia. Na aula seguinte pedi que explicasse. Ela explicou.
 
@@ -85,7 +87,7 @@ Quando alguém me pede para explicar código, devolvo: peça uma explicação à
 
 ## De quem é a responsabilidade?
 
-Todo sistema de IA foi desenhado, treinado, configurado e colocado no ar por decisões de pessoas. A responsabilidade moral e prática pelo que ele faz é de quem cria e de quem usa. Nunca do software. Por mais que cresça o tamanho do trabalho que dá para delegar de uma vez, [a responsabilidade ainda é sua](/blog/pt/the-responsibility-is-still-yours/).
+Todo sistema de IA foi desenhado, treinado, configurado e colocado no ar por decisões de pessoas. A responsabilidade moral e prática pelo que ele faz é de quem cria e de quem usa. Nunca do software. Lakhani conta que já demitiu gente que se justificou com "foi a IA que me deu isso": se a pessoa é só uma interface de carne entre a pergunta e a máquina, para que ela está ali? Por mais que cresça o tamanho do trabalho que dá para delegar de uma vez, [a responsabilidade ainda é sua](/blog/pt/the-responsibility-is-still-yours/).
 
 **Se você cria** — treina um modelo, monta um agente, escreve o prompt que outras pessoas vão usar:
 
@@ -179,6 +181,7 @@ No [capítulo 8](/ia/contexto/) eu disse que, se tivesse de escolher uma única 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** o time começou pela escola que relatou o corte do ônibus, como Bia propôs, sem declarar uma causa. Caio guardou a hipótese do horário de trabalho e preparou a comparação, Lia marcou a devolutiva com a escola, e as outras escolas esperavam. O painel ajudava Iara a manter a parceria, mas não respondia por essa prioridade.
 - **Em disputa:** o time sabe explicar os resultados, ouvir quem ficou de fora e manter o serviço se perder um fornecedor? Crescer agora, ou conferir isso por mais um semestre?
 - **Caminhos na mesa:**
   - *Iara:* levar ao estado inteiro já, aproveitando orçamento e urgência; os erros também ganhariam escala.
@@ -242,8 +245,17 @@ Cada pessoa escreve três compromissos pessoais de uso de IA, em uma frase cada:
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+A fonte principal é uma entrevista de Karim R. Lakhani, professor da Harvard Business School, cofundador e presidente do instituto de IA da escola (antes chamado Digital Data Design Institute) e coautor dos estudos citados. Na entrevista, ele menciona os cursos on-line de IA da escola (minuto 22); é parte interessada. Trechos usados: custo marginal da expertise (minutos 34 e 47); os três jeitos de trabalhar com IA (2 a 4); começar pelo contra-argumento e "nunca aceito a primeira resposta" (7 a 9); responsabilidade, as demissões e a "interface de carne" (0, 3 e 14); metade da disciplina obrigatória do MBA dedicada a construir, com cerca de 900 estudantes (20 a 22); e quem corre mais risco (44 e 45). Traduções e paráfrases são minhas.
+
+Os números 244 consultores e 60%, 14% e 27% aparecem na pergunta de quem entrevista (minuto 2), não na fala de Lakhani, que menciona cerca de 800 consultores no experimento maior. Conferi no artigo (Randazzo *et al.*, 2025a): 146 ciborgues, 34 centauros e 63 autoautomatizadores entre 244 consultores de uma mesma empresa, numa única tarefa. Os centauros tiveram as recomendações mais certas; os ciborgues ganharam prática com a IA e mantiveram o conhecimento do assunto; os autoautomatizadores não ganharam nenhum dos dois, e 44% deles (28 de 63) entregaram a resposta da IA sem modificar nada. O caso da pessoa que pediu à IA para conferir a resposta e foi convencida do erro está na seção sobre o trabalho em vaivém do mesmo artigo. O *persuasion bombing* vem de Randazzo *et al.* (2025b), com 72 consultores e milhares de pedidos registrados. Não consegui abrir o texto completo desse segundo trabalho: usei o resumo publicado pela própria escola (Blanding, 2026), que também é parte interessada. O experimento maior é Dell'Acqua *et al.* (2023). O guia usa as categorias como imagens para reflexão, sem estender os percentuais a quem usa IA em geral.
+
+Da conversa de Harari com Robert Guest (2026), foram usados o visitante da Idade da Pedra e a abundância (minutos 14–15), a discussão do avião e do risco (28–31) e os estados vassalos digitais (59–61). O visitante é um experimento de imaginação, não uma afirmação sobre neandertais. Harari atribui a Elon Musk uma estimativa de 10% a 20% de risco catastrófico; esta é uma atribuição feita na entrevista, não uma citação direta conferida de Musk nem uma probabilidade medida. A resposta de que já estamos a bordo é parte da provocação que Harari contesta. O guia a retoma para discutir responsabilidade e capacidade de agir, sem concluir que decisões políticas ficaram impossíveis. As aplicações ao caso da Lia são construções didáticas deste guia.
+
 #### Referências
 
+- BLANDING, Michael. AI 'persuasion bombing' can make experts question themselves. **Working Knowledge**, Boston, 29 out. 2026. Disponível em: <https://library.hbs.edu/working-knowledge/ai-persuasion-bombing-can-make-experts-question-themselves>. Acesso em: 17 dez. 2026.
 - DELL'ACQUA, Fabrizio *et al.* **Navigating the jagged technological frontier**: field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality. Boston: Harvard Business School, 2023. (Working Paper, n. 24-013). Disponível em: <https://www.hbs.edu/faculty/Pages/item.aspx?num=64700>. Acesso em: 13 nov. 2026.
 - HARARI, Yuval Noah. **AI will create digital vassal states**. [*S. l.*]: YouTube, 8 nov. 2026. Conversa com Robert Guest no Forum 2000, em outubro de 2026. 1 vídeo (62 min). Disponível em: <https://www.youtube.com/watch?v=kziBrxxE0U0>. Acesso em: 15 nov. 2026.
 - LAKHANI, Karim R. **Harvard AI professor**: the people most at risk from AI aren't who you think. Entrevista ao canal Silicon Valley Girl. [*S. l.*], 30 out. 2026. 1 vídeo (52 min). Disponível em: <https://www.youtube.com/watch?v=vFOnDsy58NU>. Acesso em: 13 nov. 2026.
@@ -256,9 +268,7 @@ Cada pessoa escreve três compromissos pessoais de uso de IA, em uma frase cada:
 - MARANHÃO FILHO, Éfrem. **Os melhores hacks para uma pessoa de produto usar um agente de código**. [*S. l.*]: efrem.io, 5 ago. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/the-best-hacks-for-a-product-person-using-a-coding-agent/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Quero estar no último 1% a ser substituído**. [*S. l.*]: efrem.io, 2 mar. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/i-want-to-be-in-the-last-1-percent-to-be-replaced/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Virando uma pessoa 'full-service' em tech**. [*S. l.*]: efrem.io, 12 fev. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/becoming-a-full-service-person-in-tech/>. Acesso em: 17 nov. 2026.
-
-*Notas:* A fonte é uma entrevista de Karim R. Lakhani, professor da Harvard Business School. Trechos usados: custo marginal da expertise (minutos 34 e 47), os três jeitos de trabalhar com IA (2 a 4; na entrevista, cerca de 60% de ciborgues, 14% de centauros e 27% de autoautomatizadores), "nunca aceito a primeira resposta" (9), responsabilidade e "interface de carne" (3 e 14), o curso obrigatório do MBA, com cerca de 900 estudantes (20 a 22), e quem corre mais risco (44 e 45). Traduções e paráfrases são minhas. O trabalho de Dell'Acqua et al. (2023) é a referência de pesquisa mencionada nessa discussão. As categorias e proporções relatadas na entrevista são atribuídas a Lakhani; o corpo do guia as utiliza como imagens para reflexão, sem extrapolar percentuais para quem usa IA em geral.
-
-Da conversa de Harari com Robert Guest (2026), foram usados o visitante da Idade da Pedra e a abundância (minutos 14–15), a discussão do avião e do risco (28–31) e os estados vassalos digitais (59–61). O visitante é um experimento de imaginação, não uma afirmação sobre neandertais. Harari atribui a Elon Musk uma estimativa de 10% a 20% de risco catastrófico; esta é uma atribuição feita na entrevista, não uma citação direta conferida de Musk nem uma probabilidade medida. A resposta de que já estamos a bordo é parte da provocação que Harari contesta. O guia a retoma para discutir responsabilidade e capacidade de agir, sem concluir que decisões políticas ficaram impossíveis. As aplicações ao caso da Lia são construções didáticas deste guia.
+- RANDAZZO, Steven; JOSHI, Akshita; KELLOGG, Katherine C.; LIFSHITZ, Hila; DELL'ACQUA, Fabrizio; LAKHANI, Karim R. **GenAI as a power persuader**: how professionals get persuasion bombed when they attempt to validate LLMs. Boston: Harvard Business School, 2025b. (Working Paper, 26-021). Disponível em: <https://www.hbs.edu/faculty/Pages/item.aspx?num=68073>. Acesso em: 17 dez. 2026.
+- RANDAZZO, Steven; LIFSHITZ, Hila; KELLOGG, Katherine C.; DELL'ACQUA, Fabrizio; MOLLICK, Ethan; CANDELON, François; LAKHANI, Karim R. **Cyborgs, centaurs and self-automators**: the three modes of human-GenAI knowledge work and their implications for skilling and the future of expertise. Boston: Harvard Business School, 2025a. (Working Paper, 26-036). Disponível em: <https://www.hbs.edu/ris/Publication%20Files/26-036_e7d0e59a-904c-49f1-b610-56eb2bdfe6f9.pdf>. Acesso em: 17 dez. 2026.
 
 </div>

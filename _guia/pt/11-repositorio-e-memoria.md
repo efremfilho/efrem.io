@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/repositorio-e-memoria/
 interactive: "linha do tempo de branches + anatomia do repositório"
 piece: "o repositório com as decisões registradas"
-last_modified: 2026-12-11
+last_modified: 2026-12-17
 ---
 
 <div class="g-lia" markdown="1">
@@ -18,7 +18,7 @@ last_modified: 2026-12-11
 Na segunda-feira, as transferências voltaram a ser contadas em dobro. Lia tinha enviado à secretaria uma cópia do script anterior à revisão de Bia. Caio corrigira outra parte no fim de semana; as duas mudanças estavam certas separadamente, mas não estavam juntas. "Então só uma pessoa mexe", sugeriu Lia. Bia discordou: se tudo esperasse uma pessoa, continuariam perdendo visitas. Pediu ao agente que comparasse as cópias; Caio revisou as diferenças e encontrou a correção perdida. No meio disso, Iara perguntou de onde vinha o limite de cinco faltas. Lia tinha documentado como contar, não por que aquele limite existia. Como guardar tanto o que mudou quanto o que ninguém ainda sabe explicar?
 </div>
 
-A primeira coisa que eu recomendo para quem começa a construir qualquer coisa com IA — produto, automação, um livro, até um agente pessoal — não é uma ferramenta de IA. É criar um repositório.
+A primeira coisa que eu recomendo para quem começa a construir qualquer coisa com IA — produto, automação, um livro, até um agente pessoal — não é uma ferramenta de IA. É criar um repositório. É o primeiro passo da lista do [capítulo 1](/ia/o-que-e-ia/), para quando a primeira versão vai continuar.
 
 Parece conselho de programador para programador. Não é. Se o [capítulo 8](/ia/contexto/) disse que as decisões do projeto precisam chegar à janela, este responde à pergunta seguinte: **onde fica guardado tudo o que precisa voltar para a janela amanhã?**
 
@@ -163,11 +163,12 @@ Vale para gente também. Entrou uma pessoa nova no time? Libera o acesso ao repo
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
+- **Onde estávamos:** um número levado a uma reunião estava errado. O time avisou, adotou o script de contagem proposto por Caio e montou com Bia dez casos de teste, incluindo transferência; Lia registrou o que a contagem incluía. A correção chegou depois da reunião, e Iara teve de voltar ao assunto.
 - **Em disputa:** Centralizar evita algumas colisões e cria espera. Dividir permite avançar, mas exige combinar como as partes se encontram. Onde ficam os porquês?
 - **Caminhos na mesa:**
   - *Lia:* uma pessoa mantém a versão que vai ao ar. Simplifica a coordenação, mas concentra trabalho e dependência nela.
   - *Caio:* separar as partes e combinar horários de integração. Preserva autonomia, mas as regras compartilhadas ainda podem entrar em conflito.
-  - *Bia:* usar um repositório com propostas de mudança e revisão de outra pessoa. Permite comparar e recuperar versões salvas, mas exige aprender uma rotina e reservar tempo para revisar.
+  - *Bia:* usar o repositório que Caio sugerira no começo, com propostas de mudança e revisão de outra pessoa. Permite comparar e recuperar versões salvas, mas exige aprender a rotina que ela tinha adiado e reservar tempo para revisar.
 - **O que o time fez, por enquanto:** adotou a proposta de Bia. Guardou o script, os testes, as instruções dos agentes e as decisões no repositório. Caio reuniu as correções; Bia revisou; Lia substituiu a cópia enviada. Sobre as cinco faltas, registraram "não sabemos; herdamos". O histórico começava ali, com essa lacuna.
 </div>
 
@@ -208,6 +209,10 @@ Cada pessoa cria uma conta no GitHub e um repositório privado para um projeto p
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+A preferência por criar projetos no GitHub mesmo quando a entrega não é código, usando AGENTS.md e pastas docs/ para decisões, caminhos percorridos e atas, é um relato do autor. O caso do próprio site e livro descreve a estrutura do repositório: README.md, AGENTS.md, capítulos, ferramentas e regras de exclusão em .gitignore e _config.yml. A pasta temp/ é material local e privado; seus conteúdos não são reproduzidos neste exemplo. Git mantém o histórico registrado dos arquivos acompanhados, não uma cópia automática de tudo que existe na pasta de trabalho (Chacon; Straub, 2014, seção 2.2).
+
 #### Referências
 
 - AGENTS.MD. [*S. l.*], [2025?]. Disponível em: <https://agents.md/>. Acesso em: 13 nov. 2026.
@@ -218,7 +223,5 @@ Cada pessoa cria uma conta no GitHub e um repositório privado para um projeto p
 - MARANHÃO FILHO, Éfrem. **Gravar a call para pensar junto com o Claude**. [*S. l.*]: efrem.io, 18 ago. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/recording-calls-to-think-with-claude/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **O AgentKit não vai acabar com os iPaaS**. [*S. l.*]: efrem.io, 7 out. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/agentkit-wont-kill-the-ipaas/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Processos e guardrails para product builders e devs trabalharem juntos**. [*S. l.*]: efrem.io, 28 jul. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/processes-and-guardrails-for-product-builders-and-devs/>. Acesso em: 17 nov. 2026.
-
-*Notas:* A preferência por criar projetos no GitHub mesmo quando a entrega não é código, usando AGENTS.md e pastas docs/ para decisões, caminhos percorridos e atas, é um relato do autor. O caso do próprio site e livro descreve a estrutura do repositório: README.md, AGENTS.md, capítulos, ferramentas e regras de exclusão em .gitignore e _config.yml. A pasta temp/ é material local e privado; seus conteúdos não são reproduzidos neste exemplo. Git mantém o histórico registrado dos arquivos acompanhados, não uma cópia automática de tudo que existe na pasta de trabalho (Chacon; Straub, 2014, seção 2.2).
 
 </div>
