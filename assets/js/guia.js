@@ -41,7 +41,7 @@
 		return el;
 	}
 
-	/* ---------- Ajudantes dos experimentos com pontos (cap. 2) ---------- */
+	/* ---------- Ajudantes dos experimentos com pontos (cap. 4) ---------- */
 	// Números sorteados com semente: os mesmos dados a cada visita.
 	function rng(seed) {
 		let a = seed >>> 0;
@@ -1706,7 +1706,7 @@
 		const sa = h('p', { 'aria-live': 'polite' }), sb = h('p');
 		function paint() {
 			la.textContent = ''; lb.textContent = '';
-			runs.slice(-5).forEach((r) => {
+			runs.slice(-10).forEach((r) => {
 				la.appendChild(h('li', null, [h('span', { text: `${t.run} ${r.i}` }), h('span', { class: r.v === TRUE ? 'gw-ok' : 'gw-bad', text: money(r.v) })]));
 				lb.appendChild(h('li', null, [h('span', { text: `${t.run} ${r.i}` }), h('span', { class: 'gw-ok', text: money(TRUE) })]));
 			});
@@ -2352,7 +2352,7 @@
 		const i = same.indexOf(el);
 		return L({ pt: 'experimento-', en: 'experiment-' }) + name + (i > 0 ? '-' + (i + 1) : '');
 	}
-	// Na impressão, o experimento vira uma nota com link direto e a captura de tela gerada por
+	// Na impressão, o experimento vira uma imagem, com o convite para mexer nele na web. A captura é gerada por
 	// _tools/guia/capturar-experimentos.js (em /assets/img/guia/experimentos/<caminho do capítulo>/<âncora>.png).
 	function printNote(el) {
 		el.classList.add('gw-js');
@@ -2366,14 +2366,15 @@
 			alt: L({ pt: 'Captura de tela do experimento', en: 'Screenshot of the experiment' }) + (title ? ': ' + title.textContent : ''),
 			onerror: () => shot.remove()
 		});
+		const url = 'efrem.io' + path + '#' + anchor;
 		const note = h('div', { class: 'g-print-note' }, [
+			shot,
 			h('p', {}, [
-				h('b', { text: L({ pt: 'Experimento interativo', en: 'Interactive experiment' }) + (title ? ': ' : '') }),
-				title ? title.textContent : '',
-				' — ' + L({ pt: 'abra em ', en: 'open at ' }),
-				h('a', { class: 'gw-mono', href: 'https://efrem.io' + path + '#' + anchor, text: 'efrem.io' + path + '#' + anchor })
-			]),
-			shot
+				h('b', { text: L({ pt: 'Experimento', en: 'Experiment' }) + (title ? ': ' : '. ') }),
+				title ? title.textContent.replace(/([^.?!])$/, '$1.') + ' ' : '',
+				L({ pt: 'No papel, só a imagem. Para mexer e ver o que muda, abra na web: ', en: 'On paper, only the picture. To try it and see what changes, open it on the web: ' }),
+				h('a', { class: 'gw-mono', href: 'https://' + url, text: url })
+			])
 		]);
 		el.parentNode.insertBefore(note, el.nextSibling);
 	}
