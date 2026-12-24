@@ -96,7 +96,7 @@ Nem sempre sei. Há um experimento sobre isso, com [758 pessoas de uma consultor
 | **Com IA** | Mais tarefas feitas, mais depressa e melhor | Mais respostas erradas do que quem trabalhou sem ela |
 | **O detalhe** | Ganhou mais quem tinha ido pior antes | A planilha parecia completa; a pista decisiva estava nas entrevistas |
 
-O que mais me interessa está fora da tabela: quem avaliou os textos achou os que foram feitos com IA mais coerentes, estivessem certos ou errados. O estudo tem limites que ele mesmo aponta: uma empresa, uma única tarefa do lado de fora e uma fronteira que anda a cada modelo novo.
+Um achado ficou fora da tabela: quem avaliou os textos achou os que foram feitos com IA mais coerentes, estivessem certos ou errados. O estudo tem limites que ele mesmo aponta: uma empresa, uma única tarefa do lado de fora e uma fronteira que anda a cada modelo novo.
 
 O time da Lia cruzou essa linha sem perceber. O agente que comparou as cópias mostrou a diferença que ninguém achava; o que resumiu a nota de voz engoliu um "talvez". As duas pareciam a mesma coisa: ler e contar o que leu.
 

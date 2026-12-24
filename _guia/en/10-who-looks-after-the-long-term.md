@@ -198,7 +198,7 @@ On Lia's list, the difference is concrete. If each rule is its own function, the
 
 From what Ousterhout and Pocock show, five things fit any project, even for someone who doesn't write the code:
 
-- **One language.** The same name for the same thing in conversation, on the screen, in the code, and in the database. Pocock calls it the first strategic thing to do: a glossary that grows from the parts you're working on. Does a marked row on the list mean "contact attempted" or "family reached"? I don't keep a glossary; what I have is the `docs/` folder from [chapter 9](/ai/repository-as-memory/).
+- **One language.** The same name for the same thing in conversation, on the screen, in the code, and in the database. Pocock calls it the first strategic thing to do: a glossary that grows from the parts you're working on. Does a marked row on the list mean "contact attempted" or "family reached"? The `docs/` folder from [chapter 9](/ai/repository-as-memory/) is already a place to keep the answer.
 - **Recorded decisions.** Code only shows the present. Without a record of the why, the agent repeats the same mistakes, and obscurity grows.
 - **Deterministic checks.** Tests and automated rules that tell the agent, quickly, that it got something wrong. I want tests as deterministic as possible: a check that runs the same way every time and gives the same answer for the same input. Pocock goes further: when he writes a comment in a review, he asks what to change so he never has to write it again and, where possible, turns it into an automated check. "If you have a choice between determinism and non-determinism, why would you ever pick non-determinism?"
 - **Clear boundaries.** Parts with a simple entry point, tested from the outside.

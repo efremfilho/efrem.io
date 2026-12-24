@@ -96,7 +96,7 @@ I don't always. There's an experiment about it, with [758 people at a consulting
 | **With AI** | More tasks done, faster and better | More wrong answers than people working without it |
 | **The detail** | Those who had done worse before gained the most | The spreadsheet looked complete; the decisive clue was in the interviews |
 
-What interests me most is outside the table: the people who graded the texts found the ones made with AI more coherent, whether they were right or wrong. The study has limits it points out itself: one company, a single task on the outside, and a frontier that moves with every new model.
+One finding is outside the table: the people who graded the texts found the ones made with AI more coherent, whether they were right or wrong. The study has limits it points out itself: one company, a single task on the outside, and a frontier that moves with every new model.
 
 Lia's team crossed that line without noticing. The agent that compared the copies showed the difference nobody could find; the one that summarized the voice note swallowed a "maybe." Both looked like the same thing: read, and tell what you read.
 

@@ -198,7 +198,7 @@ Na lista da Lia, a diferença é concreta. Se cada regra for uma função própr
 
 Do que Ousterhout e Pocock mostram, cinco coisas cabem em qualquer projeto, mesmo para quem não escreve o código:
 
-- **Uma língua só.** O mesmo nome para a mesma coisa na conversa, na tela, no código e no banco de dados. Pocock chama isso de a primeira coisa estratégica a fazer: um glossário que cresce a partir das partes em que você está mexendo. Uma linha marcada na lista é "contato tentado" ou "família atendida"? Eu não mantenho glossário; o que tenho é a pasta `docs/` do [capítulo 9](/ia/repositorio-e-memoria/).
+- **Uma língua só.** O mesmo nome para a mesma coisa na conversa, na tela, no código e no banco de dados. Pocock chama isso de a primeira coisa estratégica a fazer: um glossário que cresce a partir das partes em que você está mexendo. Uma linha marcada na lista é "contato tentado" ou "família atendida"? A pasta `docs/` do [capítulo 9](/ia/repositorio-e-memoria/) já é um lugar para guardar a resposta.
 - **Decisões registradas.** O código mostra só o presente. Sem o registro do porquê, o agente repete os mesmos erros, e a obscuridade cresce.
 - **Conferência determinística.** Testes e regras automáticas que avisam o agente, rápido, que ele errou. Eu quero os testes o mais determinísticos possível: uma conferência que roda do mesmo jeito toda vez e dá a mesma resposta para a mesma entrada. Pocock vai além: quando escreve um comentário numa revisão, pergunta o que mudar para nunca mais precisar escrevê-lo e, se der, transforma aquilo numa conferência automática. "Se você pode escolher entre determinismo e não determinismo, por que escolheria o segundo?"
 - **Fronteiras claras.** Partes com uma entrada simples, testadas por fora.
