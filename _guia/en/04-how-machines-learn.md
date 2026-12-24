@@ -4,19 +4,35 @@ subtitle: "Data, neural networks, training, generalization, and who provides the
 description: "How examples become adjustments, adjustments combine in networks, and a machine learns patterns. Without having to solve the equation."
 lang: en
 ref: how-machines-learn
-order: 2
+order: 4
 part: 1
 permalink: /ai/how-machines-learn/
 interactive: "draw pixels, train a model, group points, and reward an agent"
 piece: "what the spreadsheet has × what the team knows"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**Lia's journey** · scene 2
+**Lia's journey** · scene 4
 
-Caio asked an agent for a model using the historical data Iara made available inside the department's environment. An attractive accuracy figure came back. Bia asked about the canceled bus route, work, people caring for younger children. None of those were columns. "Then let's record them during visits," she proposed. Caio asked the agent for something else: "show where data is missing and compare shifts, without predicting individuals." The concentration in evening classes deserved a look, even without explaining its cause. Bia insisted on hearing from families; Lia set aside part of the visits for that. In the first round, filling in the new record took the time of an already scheduled contact. What information is worth that time — and what can they learn from the incomplete data they already have?
+Aída clears a dataset with no names, inside the department's environment. Caio asks the agent for a model trained on three years of attendance. It comes back ninety-five percent accurate, and the number goes to the group chat with an exclamation mark.
+
+Bia asks for another calculation: "what if I say nobody leaves school?" The agent runs it. Ninety-five percent. Out of every hundred students in that dataset, five leave; whoever bets that everyone stays gets the other ninety-five right. Caio's model flagged two names in every hundred: it got one right, got the other wrong, and let four go by.
+
+Then she asks for Ian's score. Low. In the model, he was "four absences this month," like half the evening students. Friday wasn't a column. Neither was the bus line that was cut, nor work, nor who looks after the younger children.
+
+"Then let's record that during the visits," Bia proposes. Since the phone call about the leak, nine of the thirty-seven families had stopped opening the door. What information is worth the time of a visit — and who will still want to tell?
 </div>
+
+<figure class="g-peca">
+<div class="g-peca-title">Drawing of the round <span>Two ways of being 95% right</span></div>
+<div class="gp-cols">
+<div class="gp-box"><span class="gp-k">Caio's model</span><div class="gp-dots" role="img" aria-label="One hundred students: 1 departure flagged, 4 not flagged, 1 false alarm"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="hit"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="alarm"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><p><strong>95 right out of 100.</strong> Found 1 of 5.</p></div>
+<div class="gp-box"><span class="gp-k">"Nobody leaves school"</span><div class="gp-dots" role="img" aria-label="One hundred students: 5 departures not flagged"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><p><strong>95 right out of 100.</strong> Found 0 of 5.</p></div>
+</div>
+<p class="gp-legend"><span><i class=""></i> stayed in school</span> <span><i class="hit"></i> left, and the model flagged it</span> <span><i class="miss"></i> left, and nobody flagged it</span> <span><i class="alarm"></i> stayed, and the model raised a false alarm</span></p>
+<figcaption>Each square is a student. Accuracy is the same in both. What changes is how many of the five people who left somebody would have looked for.</figcaption>
+</figure>
 
 Almost nobody reading this guide is going to train a model: what we touch, day to day, is the input and the settings. But anyone who builds with AI needs to know **what happens** when someone says they "trained a model." That's where the human decisions live — and it's what explains half the oddities in the chapters ahead.
 
@@ -35,7 +51,7 @@ The analogy separates studying from using what was studied. It doesn't explain h
 
 ## How does the world turn into numbers?
 
-Think of Caio's spreadsheet. A row tries to represent a life using absences, grades, and distance. It lets us calculate things; it also leaves plenty out. These properties used to describe something are called **features**.
+Think of the data Caio used. A row tries to represent a life using absences, shift, and grades. It lets us calculate things; it also leaves plenty out. Friday wasn't a column. These properties used to describe something are called **features**.
 
 An image can become a list too. In the experiment below, a white pixel becomes `0`, a black pixel becomes `1`. An 8×8 grid gives us 64 numbers. That list is a **vector**. Fancy name, an idea that fits in a spreadsheet row.
 
@@ -102,10 +118,10 @@ In the experiment, the panel has just two adjustments: one tilts the line; the o
 <div data-widget="treino"></div>
 
 <div class="g-box g-warn" markdown="1">
-**One word, two meanings.** The adjustment that moves the line up or down is called mathematical **bias**. The **algorithmic bias** in chapter 4 is a different discussion: patterns of results that can harm groups unequally. A shared name doesn't make them the same problem.
+**One word, two meanings.** The adjustment that moves the line up or down is called mathematical **bias**. The **algorithmic bias** in [chapter 6](/ai/bias/) is a different discussion: patterns of results that can harm groups unequally. A shared name doesn't make them the same problem.
 </div>
 
-Reducing the error on this set is one part of the job. The other is [checking against examples left out of training](https://www.3blue1brown.com/lessons/gradient-descent/). In Caio's case: getting the spreadsheet's past right doesn't prove the model will help a family tomorrow. And who chose to measure accuracy instead of how many families received help? That choice didn't come out of the equation.
+Reducing the error on this set is one part of the job. The other is [checking against examples left out of training](https://www.3blue1brown.com/lessons/gradient-descent/). In Caio's case: getting ninety-five out of a hundred right, in a past where almost nobody leaves, doesn't prove the model will help a family tomorrow. And who chose to measure accuracy instead of how many families received help? That choice didn't come out of the equation.
 
 ## Who provides the answer?
 
@@ -145,7 +161,7 @@ Side by side with the previous experiment, the difference is who brings the answ
 
 <div data-widget="kmeans"></div>
 
-In Caio's case, grouping the students into four groups would produce borders as crisp as the ones in the experiment. Who would name each group? And what would that name start deciding?
+In Caio's case, grouping students into four groups would produce borders as crisp as the ones in the experiment. Who would name each group? And what would that name start deciding?
 
 ## What if there is only a reward?
 
@@ -163,19 +179,20 @@ In 2004 and 2005, when I was doing undergraduate research, lab colleagues traine
 
 In the [language training that interests us here](https://www.3blue1brown.com/lessons/mini-llm/), the examples are passages of text, and a central task is predicting the next piece. The text itself supplies the continuation to compare the prediction against. It's a way of learning patterns without someone having to write a rule for every sentence.
 
-Here's the bridge: **a network receiving pixels can learn image patterns; one receiving text can learn language patterns.** In the next chapter, we'll follow how context changes what each piece represents. Then, how that becomes an answer. Being able to continue a sentence and having evidence about the student's life are different jobs.
+Here's the bridge: **a network receiving pixels can learn image patterns; one receiving text can learn language patterns.** In the next chapter, we'll follow how context changes what each piece represents. Then, how that becomes an answer. Being able to continue a sentence and having evidence about a person's life are different jobs.
 
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** the team does outreach across twelve schools and won time until classes resume to show a version of its own. Lia took on the demo; Iara kept the vendor's proposal, the "AI that predicts who will drop out," on the table, and nobody had settled who would provide support.
-- **In dispute:** Recording more brings the team closer to families' lives, but also takes time and stores more information about them. Which missing data would change a decision?
+- **Where we were:** after the leak, the families were told, the spreadsheet was down to four columns with codes in place of names, and Caio started building with fictional data. Aída keeps an eye on what goes in and what comes out.
+- **In dispute:** recording more brings the team closer to the families' lives, two weeks after what was already recorded leaked. Which missing data changes a decision?
 - **Paths on the table:**
-  - *Caio:* compare the existing records first. That may reveal something useful today, but carries the spreadsheet's blind spots.
-  - *Bia:* listen and record reasons during visits. That adds context, but reduces the number of contacts and requires more care with records.
-  - *Lia:* pause the model and map the gaps with the team. That avoids a premature prediction, but may postpone a signal that could already help.
-- **What the team did, for now:** shelved the predictive model and tried Bia's proposed record during some visits. Caio kept the shift comparison for review. The contact they could not fit in had to be rescheduled; listening better had not come free.
+  - *Caio:* add more columns and train again. It may find a signal nobody saw, but it asks the families for more than they have just lost.
+  - *Bia:* three questions per visit, no names, and the family answers if it wants to. It brings in what doesn't fit in the spreadsheet, but takes time at the door.
+  - *Lia:* leave the model in the drawer and write down what it's missing. It avoids a bad prediction, but helps nobody this week.
+- **What the team did, for now:** the model went into the drawer with a note: "95% accurate because almost nobody leaves; doesn't know what Friday is." Bia started asking the three questions on some visits. Caio kept a comparison between shifts to look at later.
+- **Balance of the round:** the three-question record is ready. It cost 3 visits that didn't fit in the schedule.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">

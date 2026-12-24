@@ -9,14 +9,35 @@ part: 3
 permalink: /ai/agents-on-a-leash/
 interactive: "access ladder"
 piece: "the rules for access and for who answers for what"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
 **Lia's journey** · scene 15
 
-Lia's exception queue grew. While she was in a meeting, a visit confirmation did not go out; by the time she replied, the family could no longer receive the team. Bia asked to let the agent send the prepared contacts. Caio pointed out that the list had no field to suspend messages when circumstances changed. Lia authorized the routine anyway: the messages had been reviewed. By morning, eleven had gone out. One pressed for a response from the mother of a hospitalized student; the new information was in the visit account, not the sending list. Aída asked who had authorized it. Lia answered. Centralizing everything had caused waiting; releasing the messages had caused harm. What change would address both problems without pretending either one did not exist?
+October. The exceptions left Lia's desk during the recess. The messages to families didn't: they only go out after she approves them, one by one. On Thursday, at seven in the evening, eleven are waiting, and the visits are in the morning. Bia, who in May didn't even want a new spreadsheet, is the one who asks: "let the agent send them. I've already read all eleven." Caio points out that the list has no field for holding a message back. Lia is walking into another meeting. She approves from her phone.
+
+At nine that night, the other pair records a voice note: the son of one of those mothers has just been admitted to the hospital.
+
+At seven in the morning, the eleven messages go out. Ten are fine. The eleventh presses the mother about her son's attendance. She replies with a photo of the hospital wristband.
+
+The information existed. It was in the voice note, not on the send list. Aída asks who authorized it, and this time somebody knows the answer: Lia. Waiting for her approval had already cost visits; doing without it cost that. What change would face both problems without pretending one of them doesn't exist?
 </div>
+
+<figure class="g-peca">
+<div class="g-peca-title">Drawing of the round <span>What changed between the review and the send</span></div>
+<ol class="gp-line">
+<li><strong>Thursday, 7 p.m.</strong> Bia reads the eleven messages. Lia approves from her phone.</li>
+<li class="hot"><strong>Thursday, 9 p.m.</strong> The other pair records a note: one of the sons was admitted to the hospital.</li>
+<li><strong>Friday, 7 a.m.</strong> The agent sends all eleven.</li>
+</ol>
+<div class="gp-queue big" role="img" aria-label="Eleven messages: ten with no problem and one that pressed the mother of a student in the hospital"><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="b"></i></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Where the hospital news was</th><th>Who read it</th></tr></thead><tbody>
+<tr><td class="g">the pair's voice note</td><td>whoever recorded it</td></tr>
+<tr><td class="x">send list</td><td>the agent</td></tr>
+</tbody></table></div>
+<figcaption>The review held at seven in the evening. Twelve hours later, the text was the same and the case wasn't.</figcaption>
+</figure>
 
 In a demonstration, I asked an agent with access to my calendar and my email to schedule a lunch with a colleague, on Monday. It understood which Monday I meant, found a free slot, created the event, and sent the invitation. It sent it twice. It wrote a text I never asked for, out of its own head. And the conversation ended with an error message, while the log marked everything as completed.
 
@@ -30,7 +51,7 @@ The tool's name does not settle the distinction. An agent can assist me while I 
 
 There are also two separate questions: did AI participate **in building**, or does it participate **in each delivery**? Caio's agent writes the script; counting can then run without a model. Summarizing Bia's notes, however, consults a model for each new report. Both need computational thinking: defined inputs, connected steps, usable outputs, and a way to locate failures.
 
-Assistance is not an inferior phase that must end. Automation can free attention for another problem; it can also create a checking queue larger than the original task. The message sent to the family had been reviewed. The situation had already changed. What would the team need to observe between preparation and sending?
+Assistance is not an inferior phase that must end. Automation can free attention for another problem; it can also create a checking queue larger than the original task. The eleventh message had been reviewed. The situation had already changed. What would the team need to observe between preparation and sending?
 
 ## How much access is too much access?
 
@@ -44,9 +65,9 @@ I live between rungs 2 and 4. Each one has its reason.
 
 **One browser tab.** I have an extension that puts the assistant inside the browser, and it only sees the tabs I add to its group — a little colored strip marks which ones they are. That's how I issue my invoices each month: I open the city hall's system (in Brazil, that's where service invoices are issued), allow that tab, and ask for the invoices. Its context is one page. There's no way for it to open my email "to help."
 
-**One repository.** The default from [chapter 11](/ai/repository-as-memory/). Work and history stay together. Limiting the agent to that project also requires environment permissions; Git recovers saved versions, not a sent email.
+**One repository.** The default from [chapter 9](/ai/repository-as-memory/). Work and history stay together. Limiting the agent to that project also requires environment permissions; Git recovers saved versions, not a sent email.
 
-**A fenced cloud environment.** The one from [chapter 12](/ai/how-i-organize/): disposable machine, only that project's secrets, a list of allowed domains.
+**A fenced cloud environment.** The one from [chapter 13](/ai/physical-cost/): disposable machine, only that project's secrets, a list of allowed domains.
 
 **The whole machine.** People who do this the right way use an isolated computer, separate from their personal machine. That's a good start. But notice: for the agent to be useful, you end up handing over your email, your messaging app, your accounts. The machine is isolated; **you** aren't.
 
@@ -84,7 +105,7 @@ At the company, we have a support agent in a messaging channel. It works like th
 
 The agent writes "I found three duplicate tickets; may I close the second and the third?" and only acts after an "ok" from someone with the authority. Everyone gets faster at understanding; nobody gets a shortcut to changing production.
 
-This design — **many can ask, few can approve, the agent never approves itself** — works for almost any process. It's the pull request from chapter 11 applied to operations.
+This design — **many can ask, few can approve, the agent never approves itself** — works for almost any process. It's the pull request from [chapter 9](/ai/repository-as-memory/) applied to operations.
 
 <figure class="g-board">
 	<div class="g-board-title">Architecture board · Leashes for agents <span>The lethal trifecta and the operations approval funnel</span></div>
@@ -131,13 +152,14 @@ I thought it was excellent, for two reasons. First, the company on the other sid
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** the team tried Lia's proposal on ten notes: transcribe the voice notes and tie each summary to its source passage, reviewed by whoever made the visit. Bia corrected who had said what, Caio marked the shift change as a hypothesis, and access and retention period were defined. Checking took part of the afternoon, and what was not checked did not go in as fact.
-- **In dispute:** Is reviewing the text enough when a case changes afterwards? Which delays can the team reduce, and which decisions cannot be delegated with the information it has?
+- **Where we were:** a "maybe" turned into certainty in a summary, and a family left the queue too soon. The team created the "to confirm" field, started tying each summary to the stretch of audio, and stopped recording families.
+- **In dispute:** is reviewing the text enough when the case changes after the review? Which wait can be reduced, and which decision can't be delegated with the information the agent has?
 - **Paths on the table:**
-  - *Bia:* pause automatic sending and return to confirmation by a person. That avoids repeating the error through the same route, but brings back the delay that made her request autonomy.
-  - *Caio:* create an explicit suspension condition and test it before restoring sending. That may address the failure they found, but depends on current information and cannot cover every future exception.
-  - *Lia:* share authorizations through a rota. That reduces dependence on her, but takes time from other tasks and requires more people to read the case.
-- **What the team did, for now:** removed the agent's sending access and adopted a review rota. Caio would test the suspension condition; Bia would check the cases. Lia called the mother and recorded the authorization she had given. Fewer contacts went out that morning. The queue later shrank, but the work of reviewing remained.
+  - *Bia:* keep automatic sending, with a last-minute check at six thirty. It removes the wait, but someone gets up early every day.
+  - *Caio:* take sending access away from the agent until there's a tested way to hold a message. It avoids repeating the mistake, but brings the delay back.
+  - *Lia:* an approval rota, so it doesn't depend on her. It spreads the load, but more people need to know each case.
+- **What the team did, for now:** the agent lost its sending access that same day, and approval went into a rota. Caio built the hold button and a test: new note about the family, no message goes out. Lia called the mother, with no script, and recorded in the repository that the authorization had been hers.
+- **Balance of the round:** the hold button is ready, with a test. It cost 4 visits.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">

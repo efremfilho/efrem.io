@@ -4,18 +4,24 @@ subtitle: "Bias, criteria, and consequences."
 description: "The model is neither prejudiced nor neutral. It repeats, very efficiently, the slice of the world someone handed it."
 lang: en
 ref: bias
-order: 4
+order: 6
 part: 1
 permalink: /ai/bias/
 interactive: "build the training set and watch bias appear"
 piece: "rule no. 1: no \"risk\" label on any student"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**Lia's journey** · scene 4
+**Lia's journey** · scene 6
 
-The team was already using the draft list to discuss contacts. Now the queue would have consequences outside the meeting. Caio brought the model back out to compare its scores with the visit list. Almost every evening class in outlying schools turned red, even without a recent absence. "This could show where support is missing," he said. "Or say again who the system already expects to fail," Bia replied. She wanted to delete the scores. Caio agreed not to display them as labels, but asked who would go first on the list: spreadsheet order also selected people. Lia proposed five consecutive absences, a rule the team already had. Bia mentioned a student with four. The label would leave the screen; the queue would remain. Who would be left waiting under each of these choices?
+June. Thirty-seven names, twenty-four visits. Caio takes the model out of the drawer just to compare. Sorted by score, the queue puts all the evening students at the top, in red, including those who hadn't missed a day that month. "That may show where support is missing," he says. "Or repeat who the system already expects to fail," Bia answers. The score goes.
+
+What's left is the order by consecutive absences, which nobody finds unfair. Bia checks who was left at the bottom over the last three weeks: almost always the same thirteen families, eleven of them from evening classes. The pairs work until six. At six, anyone who studies in the evening is just leaving work. The pair knocks, nobody answers, and the family goes back to the bottom. No line in the spreadsheet said to do that.
+
+On Wednesday, Naiara, the principal of Ian's school, calls Bia. He had gone past fifteen absences, and the school notified the Child Protection Council, [as the law requires](https://www.planalto.gov.br/ccivil_03/leis/l9394.htm). "I thought you had already been there." His name was at the bottom of a sheet that went into the shredder.
+
+The score saw too much of the evening students; the queue never got to him. Who notices a mistake that looks like a door nobody knocked on?
 </div>
 
 Everyone sees reality through a keyhole: the culture they grew up in, where they live, what they've lived through. That isn't a character flaw, it's the human condition, and it has a name: **human bias**. The trouble starts when that keyhole view becomes training data.
@@ -24,7 +30,7 @@ Everyone sees reality through a keyhole: the culture they grew up in, where they
 
 The example I use most in class is silly on purpose. Imagine I want a classifier that tells bears from dogs. I put together my photo set with what I have on hand: black bears and Samoyeds (those fluffy white dogs).
 
-The training loop from [chapter 2](/ai/how-machines-learn/) does its job just right: it looks for the easiest correlation that separates the two groups. And the easiest one is color. In practice, the model learns that **dark = bear** and **light = dog**.
+The training loop from [chapter 4](/ai/how-machines-learn/) does its job just right: it looks for the easiest correlation that separates the two groups. And the easiest one is color. In practice, the model learns that **dark = bear** and **light = dog**.
 
 Then a black Labrador shows up. The model answers, with total confidence: bear.
 
@@ -35,7 +41,7 @@ Nobody programmed that mistake. It came out of a chain of innocent choices:
 3. **Algorithmic bias** — the model tied color to category and is systematically wrong about whoever got left out.
 
 <div class="g-lia g-lia-missao" markdown="1">
-**Provocation:** build the training set in the experiment until it gets all four right. Then answer: in Caio's model, what would the "fur color" be — the easy feature that seems to explain everything and doesn't?
+**Provocation:** build the training set in the experiment until it gets all four right. Then answer: in the team's queue, what plays the part of the "fur color" — the easy feature that seems to explain everything and doesn't?
 </div>
 
 <div data-widget="vies"></div>
@@ -45,6 +51,8 @@ It's worth playing with the experiment until you notice three things: biased dat
 ## Does it take a model for this to happen?
 
 No. The Samoyed shows up in any data collection. A group of students in one of my classes wanted to validate a nutrition app. Disciplined people, gym people. They sent the survey to their friends — same profile — and to family. About a hundred people said they were interested. Three or four used it, and only when someone reminded them.
+
+Lia's queue is another case with no model at all. The spreadsheet didn't say "evening students last." The pairs' working hours did.
 
 Is there anything wrong with running a biased survey? No, as long as you know it's biased. The problem is forgetting that when it's time to draw conclusions — or to train something on top of it.
 
@@ -70,7 +78,7 @@ This analogy interests me more than treating Harari as an authority on everythin
 
 (A warning: law and journalism are not my field. I'm using the comparison to discuss ethical responsibility and product design. It doesn't prove that the legal rules for a platform and a newspaper are the same.)
 
-Go back to Caio's dashboard. Even without writing "high risk," an ordered list already puts someone on the front page. If the goal is more visits with less travel, people who live far away could always end up waiting. If it's to address the most serious situation first, the number of visits might fall. Which goal did the team choose? Who stopped appearing? And who can challenge the order?
+Go back to the team's queue. Even without writing "high risk," an ordered list already puts someone on the front page, and the order nobody found unfair almost always left the same thirteen families on the last one. If the goal is more visits with less travel, people who live far away could always end up waiting. If it's to address the most serious situation first, the number of visits might fall. Which goal did the team choose? Who stopped appearing? And who can challenge the order?
 
 ## What can you do?
 
@@ -79,17 +87,26 @@ There's no such thing as eliminating bias. Every dataset is a slice of the world
 - **If you build** (train a model, assemble a dataset, configure an agent): look for who is missing from the data; bring in people whose life experience is different from yours to try to break the system; document where it fails.
 - **If you use**: in a decision that affects someone's life (health, justice, credit, employment), the AI's output is a guess to be checked, not a verdict. And when you find an error, report it.
 
+<figure class="g-peca">
+<div class="g-peca-title">Drawing of the round <span>Who is always left at the end</span></div>
+<div class="gp-box"><span class="gp-k">Through week 5: 24 visits, all before 6 p.m.</span><div class="gp-queue" role="img" aria-label="Queue of 37 families: 24 with a visit, 13 waiting, 11 of them from evening classes"><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="w n"></i><i class="w n"></i><i class="w n"></i><i class="w n"></i><i class="w n"></i><i class="w n"></i><i class="w n"></i><i class="w n"></i><i class="w n"></i><i class="w n"></i><i class="w n"></i><i class="w"></i><i class="w"></i></div></div>
+<div class="gp-box ok"><span class="gp-k">Week 6: 18 daytime visits and 6 after 6 p.m.</span><div class="gp-queue" role="img" aria-label="Queue after the change: 18 daytime visits and 6 in the evening, 13 waiting"><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v n"></i><i class="v n"></i><i class="v n"></i><i class="v n"></i><i class="v n"></i><i class="v n"></i><i class="w n"></i><i class="w n"></i><i class="w n"></i><i class="w n"></i><i class="w n"></i><i class="w"></i><i class="w"></i><i class="w"></i><i class="w"></i><i class="w"></i><i class="w"></i><i class="w"></i><i class="w"></i></div></div>
+<p class="gp-legend"><span><i class="v"></i> visited this week</span> <span><i class="w"></i> waiting</span> <span><i class="v n"></i> striped: evening classes</span></p>
+<p class="gp-out">Not in the drawing: Ian, 17 absences, all on Fridays.</p>
+<figcaption>There are still twenty-four visits, and thirteen families still wait. What changed is who waits.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** the report had lost a paragraph that treated a hypothesis as fact. Bia moved the questions into a hypotheses section, Caio reviewed the line between account and assumption, and Lia still had to rewrite the passage before the meeting.
-- **In dispute:** A score can reproduce an inequality; a simple rule also leaves people out. Who notices an error when it takes the form of support never received?
+- **Where we were:** a report almost went out saying Ian was absent because of "lack of interest," when nobody had spoken with him. The team created the rule "a sentence with no origin becomes a question" and kept a sheet of questions for the visits.
+- **In dispute:** the score repeats an inequality; the queue by consecutive absences also leaves people out, with no AI needed. Who ends up at the bottom, and why?
 - **Paths on the table:**
-  - *Caio:* use scores to suggest visits, subject to team review. That may bring support earlier, but also repeat distortions in the records.
-  - *Bia:* prioritize requests from schools, without scoring individuals. That listens to people familiar with the case, but favors schools able to ask for help.
-  - *Lia:* start with five consecutive absences. The team can explain that rule, but reaching the threshold may come too late.
-- **What the team did, for now:** wrote rule #1: no "risk" labels on students. It kept the scores out of the operational queue and provisionally retained the five-absence trigger. The student with four still depended on someone requesting an exception.
+  - *Caio:* use the score only within the team, without showing it on screen. It may bring support forward, but it repeats the old records where nobody can see it.
+  - *Bia:* set aside six of the twenty-four visits for after six in the evening. It reaches the evening students, but six daytime families wait another week.
+  - *Lia:* keep the order and record every door that didn't open. It's easy to explain, but it only shows the problem after it has happened.
+- **What the team did, for now:** Bia's proposal. The score was dropped for good, and rule #1 now covers the order of the queue too. On the first evening, the pair went to Ian's home. His grandmother answered: on Fridays he closes up the neighborhood market. She asked whether it was true that the Council was going to take him away from her. The pair didn't know what to say on the spot; the next day, Naiara explained that it wasn't.
+- **Balance of the round:** a queue with evening hours is ready. It cost 2 visits.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -135,9 +152,12 @@ The details the text leaves out are in the sources. Dermatology: a 27% to 36% dr
 
 The front-page analogy appears in Harari's conversation with Robert Guest (2026), at approximately minutes 32–33. The text uses the editorial comparison to discuss ethical responsibility. It does not adopt the interviewee's description of platform legislation as a legal conclusion.
 
+The notice to the Child Protection Council in the scene follows article 12, item VIII, of Law No. 9,394 (Brazil, 1996), as amended in 2025: the school notifies when absences exceed 30% of the percentage allowed by law. With 200 school days and a 25% absence limit, that is around fifteen days; the calculation is the author's approximation, and law is not his field.
+
 #### References
 
 - American Civil Liberties Union. (2024, June 28). *Williams v. City of Detroit*. <https://www.aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest>
+- Brazil. (1996). *Lei nº 9.394, de 20 de dezembro de 1996* [National education guidelines and framework law]. <https://www.planalto.gov.br/ccivil_03/leis/l9394.htm>
 - Buolamwini, J., & Gebru, T. (2018). Gender shades: Intersectional accuracy disparities in commercial gender classification. *Proceedings of Machine Learning Research, 81*, 77–91. <https://proceedings.mlr.press/v81/buolamwini18a.html>
 - Daneshjou, R., Vodrahalli, K., Novoa, R. A., Jenkins, M., et al. (2022). Disparities in dermatology AI performance on a diverse, curated clinical image set. *Science Advances, 8*(32), Article eabq6147. <https://doi.org/10.1126/sciadv.abq6147>
 - Feathers, T. (2023, April 27). False alarm: How Wisconsin uses race and income to label students "high risk". *The Markup*. <https://themarkup.org/machine-learning/2023/04/27/false-alarm-how-wisconsin-uses-race-and-income-to-label-students-high-risk>

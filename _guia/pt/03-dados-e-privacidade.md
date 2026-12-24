@@ -4,21 +4,29 @@ subtitle: "Privacidade, finalidade e acesso."
 description: "A diferença entre dado público, dado pessoal e dado sensível — e o hábito de recortar, borrar e minimizar antes de apertar enviar."
 lang: pt-BR
 ref: data-privacy
-order: 5
+order: 3
 part: 1
 permalink: /ia/dados-e-privacidade/
 interactive: "o que borrar na foto + checklist"
 piece: "planilha de trabalho com códigos, e uma cópia fictícia para testar"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**A jornada da Lia** · cena 5
+**A jornada da Lia** · cena 3
 
-Onze da noite, véspera de reunião com a Iara. Caio mandou no grupo: "resumo pronto, joguei a planilha num assistente gratuito e ele limpou tudo". A planilha: nome, data de nascimento, endereço, telefone da mãe, se a família recebe benefício. Lia leu três vezes. Aqueles dados não eram do Caio, nem dela. Eram de adolescentes, e de famílias que nunca souberam que estavam em uma planilha. De manhã, quem ligou não foi a Iara. Foi Aída, da área de tecnologia da secretaria, querendo saber quem tinha autorizado aquilo. Quem tinha?
+Quinta-feira, onze da noite. Caio escreve no grupo: "joguei a planilha num assistente gratuito e ele limpou tudo em dois minutos". Lia abre o arquivo. Trinta e sete linhas: nome, data de nascimento, endereço, telefone da mãe, se a família recebe benefício, motivo da falta. Na linha 12 alguém tinha anotado "gravidez". Ela lê três vezes. Aqueles dados não eram do Caio, nem dela. Eram de adolescentes, e de famílias que nunca souberam que estavam numa planilha.
+
+Lia liga para Iara às onze e meia. Iara não briga; passa um telefone. Quem atende, às sete da manhã, é Aída, da área de tecnologia da secretaria. Ela faz duas perguntas: quem autorizou e a que horas vocês souberam.
+
+"Por que a hora?"
+
+"Porque o prazo conta daí." São [três dias úteis](https://www.normasbrasil.com.br/norma/resolucao-15-2024_458235.html). Quinta à noite, sexta, segunda: vence na terça.
+
+Caio sugere apagar a conta e avisar as famílias só se aparecer algum problema. Bia pensa nas portas em que vai bater na segunda. O que se diz a uma mãe que abriu a porta confiando?
 </div>
 
-Se o modelo aprende com dados, a pergunta seguinte é óbvia e quase nunca é feita: **dados de quem?** Este capítulo é sobre a fronteira que vale desenhar antes de subir qualquer coisa em qualquer ferramenta.
+Se a resposta depende do que eu levo para a janela, a pergunta seguinte é óbvia e quase nunca é feita: **dados de quem?** Este capítulo é sobre a fronteira que vale desenhar antes de subir qualquer coisa em qualquer ferramenta.
 
 Não sou da área jurídica. Aqui eu quero ajudar a perceber as perguntas que um projeto precisa levar a quem cuida disso, sem transformar uma regra de bolso em parecer.
 
@@ -43,7 +51,7 @@ Não sou da área jurídica. Aqui eu quero ajudar a perceber as perguntas que um
 Coletar e usar dados pessoais exige uma base legal aplicável. **Consentimento é uma das possibilidades, sem prioridade automática sobre as outras**, como esclarece a [ANPD](https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd). Há hipóteses como obrigação legal, execução de contrato e políticas públicas, com requisitos próprios; dados sensíveis têm regras específicas. A [lista oficial](https://www.gov.br/anpd/pt-br/acesso-a-informacao/perguntas-frequentes) ajuda a começar a conversa. "A pessoa deixou" não encerra o cuidado com finalidade, necessidade e proteção.
 
 <div class="g-lia g-lia-missao" markdown="1">
-**Provocação:** na cena abaixo, encontre tudo o que identificaria alguém. Depois pense na planilha da Lia: o que ali é necessário para a tarefa, e o que só está ali porque sempre esteve?
+**Provocação:** na cena abaixo, encontre tudo o que identificaria alguém. Depois volte à planilha do Caio: o que ali é necessário para marcar uma visita, e o que só está ali porque sempre esteve?
 </div>
 
 <div data-widget="privacidade"></div>
@@ -90,17 +98,40 @@ Quem constrói pode acrescentar **filtros** antes do modelo, por exemplo para ba
 **Como eu faço:** a memória do assistente que eu uso fica desligada. Um dia fiz o teste de perguntar "o que você sabe sobre mim?". É meio assustador. Desliguei. E, para testar uma ideia, dado fictício com o mesmo formato do real resolve quase sempre: custa trinta segundos pedir para a IA gerar.
 </div>
 
+## E quando o dado já saiu?
+
+Os três gestos servem para antes. Lia ficou sabendo depois, às onze da noite, e uma das duas perguntas da Aída foi a que horas. No Brasil, a ANPD, autoridade que cuida da LGPD, dá [três dias úteis](https://www.normasbrasil.com.br/norma/resolucao-15-2024_458235.html) para a organização comunicar o incidente, à autoridade e às pessoas atingidas, quando ele pode trazer risco ou dano relevante. A contagem parte do momento em que a organização soube que o caso atingiu dados pessoais.
+
+(O alerta do começo vale em dobro aqui. A história é didática e eu não sou da área: quem diz se um caso se encaixa, e o que comunicar, é quem cuida de dados e a área jurídica da sua organização.)
+
+A pergunta de produto vem antes do incidente: se acontecer hoje à noite, o time sabe para quem ligar?
+
+<figure class="g-peca">
+<div class="g-peca-title">Desenho da volta <span>Uma noite, um prazo e cinco colunas a menos</span></div>
+<ol class="gp-line">
+<li class="hot"><strong>quinta, 23h</strong> Caio avisa no grupo. O time fica sabendo, e o prazo começa.</li>
+<li><strong>quinta, 23h30</strong> Lia liga para Iara.</li>
+<li><strong>sexta, 7h</strong> Aída pergunta quem autorizou e a que horas souberam.</li>
+<li class="hot"><strong>terça</strong> Vence o prazo de três dias úteis para comunicar.</li>
+</ol>
+<div class="gp-cols">
+<div class="gp-box bad"><span class="gp-k">Antes: 9 colunas</span><p class="gp-chips"><span class="bad">nome</span> <span class="bad">nascimento</span> <span class="bad">endereço</span> <span class="bad">telefone da mãe</span> <span class="bad">benefício</span> <span class="bad">motivo da falta</span> <span class="">turno</span> <span class="">faltas seguidas</span> <span class="">próximo contato</span></p></div>
+<div class="gp-box ok"><span class="gp-k">Depois: 4 colunas</span><p class="gp-chips"><span class="ok">código</span> <span class="">turno</span> <span class="">faltas seguidas</span> <span class="">próximo contato</span></p></div>
+</div>
+<figcaption>Em vermelho, o que ninguém precisava para marcar uma visita. O endereço continua com a escola; a dupla pede quando vai sair.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** o time escreveu a regra nº 1, nenhum rótulo de "risco" em estudante, deixou a pontuação fora da fila e manteve, por ora, o gatilho das cinco faltas. Quem tinha quatro faltas dependia de alguém pedir uma exceção.
-- **Em disputa:** quem autorizou cada coluna dessa planilha? Se uma mãe pedisse para ver o que há sobre o filho, alguém conseguiria mostrar — e explicar? O que já saiu tem volta?
+- **Onde estávamos:** os três agentes passaram a receber a mesma página de instruções, com a regra nº 1: ninguém é "de risco". A versão curta entrou em uso sem a origem das regras, que Bia queria manter.
+- **Em disputa:** quem autorizou cada coluna daquela planilha? Se uma mãe pedisse para ver o que há sobre o filho, alguém conseguiria mostrar e explicar? O que já saiu tem volta?
 - **Caminhos na mesa:**
-  - *Aída:* suspender o uso dos dados e apurar o envio. Limita novas exposições, mas interrompe testes com a situação real.
-  - *Caio:* seguir só com dado inventado até resolverem. Permite construir, mas não revela todos os problemas dos registros reais.
-  - *Lia:* reduzir as colunas e substituir nomes por códigos no ambiente aprovado. Dá continuidade a parte do trabalho, mas exige revisar acessos e não desfaz o envio anterior.
-- **O que o time fez, por enquanto:** interrompeu o uso daquele assistente com dados reais e levou o ocorrido a Aída. Para continuar construindo, adotou a cópia fictícia de Caio. A planilha reduzida ficou aguardando revisão; Iara receberia uma demonstração com exemplos inventados.
+  - *Aída:* comunicar à autoridade e às famílias e parar tudo até fechar a apuração. Protege quem foi exposto, mas a semana para, e algumas portas podem não abrir mais.
+  - *Caio:* apagar o que der e seguir só com dado inventado. Permite continuar construindo, mas deixa as famílias sem saber.
+  - *Lia:* avisar as famílias e continuar com uma planilha menor, com códigos no lugar dos nomes. As visitas seguem, mas nada disso desfaz o envio de quinta.
+- **O que o time fez, por enquanto:** avisou as trinta e sete famílias, uma por uma, e Aída cuidou da comunicação à autoridade. O assistente gratuito saiu de uso. A planilha caiu de nove colunas para quatro; a folha antiga, com nomes, foi para o triturador. Caio fez uma cópia com dados inventados para construir, e daí em diante foi quem mais perguntou "isso pode?".
+- **Saldo da volta:** ficou pronta uma planilha de quatro colunas, sem nome de ninguém. Custou 6 visitas, trocadas por telefonemas para contar o que tinha acontecido.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -144,10 +175,13 @@ Peça que cada pessoa abra a galeria do celular, escolha uma foto tirada na rua 
 
 O aplicativo citado é o Ever; a autoridade é a Federal Trade Commission, dos Estados Unidos. A ANPD esclarece que consentimento não tem prioridade sobre outras hipóteses legais. A base aplicável depende da finalidade e das condições do tratamento; dados sensíveis têm hipóteses específicas.
 
+O prazo de três dias úteis está nos artigos 6º (comunicação à ANPD) e 9º (comunicação às pessoas afetadas) da Resolução CD/ANPD nº 15 (2024), e conta a partir do momento em que quem controla os dados fica sabendo que o incidente os afetou. A comunicação é obrigatória quando o incidente pode causar risco ou dano relevante. O texto foi lido na cópia do site Normas Brasil. A cena da Lia é inventada e não substitui orientação jurídica: direito não é a área do autor.
+
 #### Referências
 
 - AGÊNCIA NACIONAL DE PROTEÇÃO DE DADOS. **Denúncia / Petição de Titular referente à LGPD**. Brasília, DF: ANPD, [s. d.]. Disponível em: <https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd>. Acesso em: 15 nov. 2026.
 - AGÊNCIA NACIONAL DE PROTEÇÃO DE DADOS. **Perguntas frequentes**. Brasília, DF: ANPD, 2026. Seções 2.5 e 2.6. Disponível em: <https://www.gov.br/anpd/pt-br/acesso-a-informacao/perguntas-frequentes>. Acesso em: 15 nov. 2026.
+- AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS. **Resolução CD/ANPD nº 15, de 24 de abril de 2024**. Aprova o Regulamento de Comunicação de Incidente de Segurança. Brasília, DF: ANPD, 2024. Disponível em: <https://www.normasbrasil.com.br/norma/resolucao-15-2024_458235.html>. Acesso em: 24 dez. 2026.
 - BRASIL. **Lei nº 13.709, de 14 de agosto de 2018**. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. Acesso em: 13 nov. 2026.
 - FEDERAL TRADE COMMISSION. **California company settles FTC allegations it deceived consumers about use of facial recognition in photo storage app**. Washington, DC, jan. 2021. Disponível em: <https://www.ftc.gov/news-events/news/press-releases/2021/01/california-company-settles-ftc-allegations-it-deceived-consumers-about-use-facial-recognition-photo>. Acesso em: 13 nov. 2026.
 - FEDERAL TRADE COMMISSION. **FTC finalizes settlement with photo app developer related to misuse of facial recognition technology**. Washington, DC, maio 2021. Disponível em: <https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-finalizes-settlement-photo-app-developer-related-misuse-facial-recognition-technology>. Acesso em: 13 nov. 2026.

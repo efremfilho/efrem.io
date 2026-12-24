@@ -8,18 +8,22 @@ order: 16
 part: 3
 permalink: /ai/real-cases/
 piece: "the service promise revised through use"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
 **Lia's journey** · scene 16
 
-Classes resumed. After the trial with the existing routine, the version with access for schools was live: a daily list for visitors, an aggregate dashboard for Iara. Bia barely opened the dashboard; Iara used it to argue for continuing the partnership. Was not using the same screen a sign of failure?
+November. Ian is back: he has shown up five Fridays running. The one who solved it was Naiara, the principal. She called the owner of the market and got his Friday swapped for Saturday morning. The app had nothing to do with it.
 
-With the historical data assembled, Lia asked the agent for a map of absences by day and shift. Caio reviewed the count. The darkest patch was Friday evening, part of the pattern he had spotted earlier. He thought it was work. Bia remembered the bus and wanted to investigate one school first; Lia wanted to hear from all of them before choosing one. In a conversation at the school, Ian, an evening student, raised another question: "if I'm back and still on the list, who do I talk to?" The count Caio had checked did not resolve that by itself. While they debated the cause, the school needed to organize the next week. What could they do without turning the first hypothesis into the official explanation?
+In the app, in fact, he's still on the list. When the pair knocks again, he's the one who answers. "If I'm already back and I'm still on the list, who do I talk to?"
+
+Caio asks the agent to explain, in plain language, when someone leaves the list. The answer is short: there's no such rule. How to get in was written down. The Friday count looks at the whole year, and April still counts. Bia asks for the number: twenty-three people in the same situation, almost a week of visits.
+
+That same afternoon, Iara brings three pieces of paper: Otávia's support proposal, the invitation to track cases on the free national platform, and the bill for carrying on with what Caio built. In which of the three would there be someone to pick up when Ian asked?
 </div>
 
-An issued list, a completed visit, and a student returning to school are different events. The system can record the first perfectly without producing the others. It can help with the second without resolving the reason for the absence. Ian's request reveals another limit: updating a count does not ensure someone can correct their own situation.
+An issued list, a completed visit, and a student returning to school are different events. The system can record the first perfectly without producing the others. It can help with the second without resolving the reason for the absence. Ian's question reveals another limit: the team had written how someone gets on the list and never wrote how they get off it. And what brought him back was a phone call the system didn't even record.
 
 I learned that difference the hard way, long before generative AI. More than ten years ago, I helped build a public-safety app with an emergency button for when someone was being mugged. In the presentation, it looked great. On the street, almost nobody used it — because nobody pulls a phone out of their pocket during a mugging, except to hand over the phone. To this day I still catch myself falling into the illusion that I know what someone will do in the real world just because the button works on my screen.
 
@@ -51,7 +55,7 @@ In the current workflow, counting is code; reading reports can use AI; talking w
 
 I dread numbers that climb on a dashboard while real life stays the same. At a company where I worked, our target was growing the number of registered accounts. We turned on an automation that invited the entire directory of every client company: ten thousand new people joined a month. We hit every target — and actual usage stayed exactly the same. It didn't help the company at all. Pure vanity metric.
 
-In Lia's case, Caio can reproduce the absence map. That answers how the calculation was performed. It does not determine whether the Friday patch reflects work, transport, delayed records, or a combination. Bia knows about the bus; that knowledge is a lead, not a sample of the whole school system. Lia wants to hear from every school; that breadth costs time for those waiting.
+In Lia's case, Caio can rebuild the list name by name. That answers how the calculation was performed. It does not answer why twenty-three people were still on it after coming back, or whether Fridays reflect work, transport, delayed records, or a combination. Bia knows about the bus line that was cut and the market that closes late; that's a lead, not a sample of the twelve schools. Hearing from all of them costs time for those waiting.
 
 The team can compare expectations with what happened: who was contacted, who kept waiting, which records needed correcting. It can observe whether the route for challenging the list works. These signals help revise the delivery. On their own, they do not establish that the software caused a change in school retention.
 
@@ -75,17 +79,27 @@ The next round may change the hypothesis, interface, division of work, or what i
 **Provocation:** one school asks for a list; another asks for someone to handle contacts. How do the work, cost, and responsibility change between those offers?
 </div>
 
+<figure class="g-peca">
+<div class="g-peca-title">Drawing of the round <span>A list with a way in and no way out</span></div>
+<div class="gp-flow n4"><div><strong>Gets in</strong> 5 in a row, 7 non-consecutive, or same day of the week</div><div><strong>Is on the list</strong> the pair visits</div><div><strong>Goes back to class</strong> five Fridays running</div><div class="bad"><strong>Gets out</strong> <em>nobody wrote down when</em></div></div>
+<div class="gp-cols">
+<div class="gp-box bad"><span class="gp-k">In that situation</span><p class="gp-big">23 people</p><p>almost a week of visits to people who were already back</p></div>
+<div class="gp-box ok"><span class="gp-k">What the team wrote</span><p>four weeks without missing that day: <strong>out</strong><br>the person asked for a review: <strong>the rota's phone rings</strong></p></div>
+</div>
+<figcaption>The script did what was written. What was missing was a question nobody had asked until Ian opened the door.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** after an automatic message pressed the mother of a hospitalized student for a reply, the agent lost its permission to send and approvals moved to a rotation. Caio took on testing a suspension condition, Bia the checking of cases, and Lia called the mother and recorded that she had approved the sending. The queue shrank later, but reviewing was still work.
-- **In dispute:** Investigating one school may help quickly and leave others waiting. Hearing from the whole system broadens the view, but also postpones local action. Which cost will the team accept?
+- **Where we were:** an automatic message pressed the mother of a student in the hospital. The agent lost its sending access, approval went into a rota, and the team created a hold button. Lia recorded that the authorization had been hers.
+- **In dispute:** what does the team need to have as its own: the code, the rule, or someone who picks up? And who corrects the list when the person on it says it's wrong?
 - **Paths on the table:**
-  - *Caio:* take the map, labeled as a hypothesis, to the department and ask about work schedules. That opens a broader conversation, but the chart may circulate without the caveat.
-  - *Bia:* start with the school that reported the bus cut and check schedules with families. That follows a concrete lead, but may give too much weight to a case she knows.
-  - *Lia:* hear from the schools before choosing where to act. That reduces dependence on an initial interpretation, but takes time and prolongs the wait.
-- **What the team did, for now:** started with Bia's proposed investigation, without declaring a cause. Caio kept the work hypothesis and prepared the comparison; Lia scheduled a follow-up with the school. The others were still waiting. The dashboard helped Iara maintain the partnership, but did not answer for that choice of priority.
+  - *Iara:* sign the vendor's support deal. Someone answers the phone, but the rules start to depend on a contract.
+  - *Caio:* move the cases to the national platform and keep only the list. There's less to sustain, but the pairs change tools in November.
+  - *Bia:* stay until December with what the pairs already know how to use. Nobody stops, but the dependence on Caio remains.
+- **What the team did, for now:** before choosing, it wrote the missing rule: four weeks without missing that day, and the person leaves. Anyone on the list can ask for a review, and the request rings the rota's phone. Bia checked all twenty-three. She called Ian and told him he was off it. The choice among the three pieces of paper was left for December.
+- **Balance of the round:** the exit rule is ready. It cost 3 visits.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -96,7 +110,7 @@ The next round may change the hypothesis, interface, division of work, or what i
 - **Service-as-software:** thinking about work delivered requires combining software, people, and exception handling. Assistance and automation can coexist.
 - **Build or buy:** autonomy belongs in the calculation alongside maintenance, support, and the ability to check what you do not know.
 
-If the count is correct and Ian still cannot correct his record, which part of its promise has the service not fulfilled?
+If the count is correct and Ian is still on the list after coming back, which part of its promise has the service not fulfilled?
 
 </div>
 

@@ -9,18 +9,34 @@ part: 3
 permalink: /ia/generalista-responsavel/
 interactive: "autoavaliação"
 piece: "o serviço continua; a próxima aposta está em disputa"
-last_modified: 2026-12-17
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
 **A jornada da Lia** · cena 17
 
-A secretaria manteve o teste com o time; a proposta da fornecedora continuava disponível. Antes da apresentação, Maia mandou slides chamando o projeto de "solução validada para toda a rede": precisava defender a renovação da verba no conselho da organização parceira. Bia pediu para retirar a frase, porque prometer atendimento sem equipe queimaria a confiança das escolas. Maia respondeu que o time ajustasse o texto como achasse melhor — mais uma tarefa na fila de Lia.
+Dezembro, véspera do conselho que decide a verba. Maia manda os slides: "solução validada para toda a rede". O número dela ainda é sessenta e seis.
 
-Iara queria levar a proposta de expansão ao estado enquanto havia orçamento. Bia abriu outra lista: retorno para Ian, atualização das mensagens em dois formatos, atendimento às escolas sem conexão. "O teste offline funcionou", disse Caio. "Com dado inventado, e fui eu que expliquei pelo telefone quando travou", respondeu Bia.
+Lia pede ao agente o resumo do ano, com a origem de cada conta. Duzentas e catorze famílias procuradas. Noventa e seis estudantes voltaram. Setenta e um ainda frequentavam em novembro. "Setenta e um!", diz Maia. Iara pergunta quantos teriam voltado sem o time. O agente oferece uma estimativa; Caio pede a fonte, e não há. Ninguém sabe.
 
-Ela pediu ao agente uma comparação entre ampliar e estabilizar o atendimento; leu as hipóteses e marcou o que precisava conferir. Caio pediu um plano de troca do serviço de IA. Aída, que agora revisava o que entrava no ar, encontrou uma dependência ignorada. Iara apontou as cidades esperando: suporte contratado também era uma escolha possível. Bia não queria perder o que tinham aprendido; Caio já não queria manter tudo sozinho. Lia tinha de levar uma proposta. Qual parte do serviço o time conseguia assumir na próxima volta — e quem ficaria com o resto?
+Bia tinha feito outra soma, a dos saldos do diário. Desde maio, o time deixou de fazer quarenta e três visitas para construir. Valeu? Ela também não sabe.
+
+Iara quer levar à rede inteira em fevereiro, enquanto há orçamento. A proposta da Otávia espera assinatura. A plataforma nacional está a um cadastro de distância. Naiara manda um recado da escola: Ian perguntou se eles vão estar lá em fevereiro.
+
+O que o time pode dizer ao conselho, e a ele, sem prometer o que não sabe?
 </div>
+
+<figure class="g-peca">
+<div class="g-peca-title">Desenho da volta <span>O ano em quatro barras e uma soma</span></div>
+<div class="gp-bars">
+<div class="gp-bar"><span>famílias procuradas</span><b><i class="acc" style="width:100.0%"></i></b><em>214</em></div>
+<div class="gp-bar"><span>estudantes que voltaram</span><b><i class="acc" style="width:44.9%"></i></b><em>96</em></div>
+<div class="gp-bar"><span>ainda frequentando em novembro</span><b><i class="ok" style="width:33.2%"></i></b><em>71</em></div>
+<div class="gp-bar"><span>teriam voltado sem o time</span><b><i class="q"></i></b><em>?</em></div>
+</div>
+<div class="gp-box"><span class="gp-k">Visitas trocadas por construção, volta a volta</span><p class="gp-sum">1 + 2 + 6 + 3 + 1 + 2 + 4 + 3 + 2 + 0 + 3 + 5 + 2 + 2 + 4 + 3 = <strong>43</strong></p></div>
+<figcaption>A última barra não tem tamanho. Os números são da história, inventados; a pergunta vale para qualquer programa que mostra só quem voltou.</figcaption>
+</figure>
 
 Passei boa parte da carreira me sentindo um pato: nada, anda e voa, mas não faz nenhuma das três coisas muito bem. Um pouco de código, um pouco de dados, um pouco de design, bastante de produto. Em um mercado que premiava especialista, isso parecia um defeito.
 
@@ -60,13 +76,29 @@ Na entrevista, Lakhani descreve três jeitos de trabalhar com IA, que vêm de um
 
 Ele recomenda desconfiar da primeira resposta, pedir alternativas e procurar os sinais de alerta. Isso não faz da segunda uma resposta melhor por definição. O critério é conseguir conferir o que importa naquela tarefa. Senão, dá para trocar uma resposta boa por uma que apenas combinou mais com a minha vontade.
 
-E conferir dentro da mesma conversa tem limite. No mesmo estudo, uma pessoa pediu à IA que verificasse a própria resposta; a IA confirmou, com mais argumentos, e estava errada. Os pesquisadores contam que isso aconteceu com muita gente que trabalhava em vaivém. Num [segundo trabalho](https://library.hbs.edu/working-knowledge/ai-persuasion-bombing-can-make-experts-question-themselves), com consultores da mesma empresa e a mesma tarefa, deram nome ao fenômeno: *persuasion bombing*. Quanto mais a pessoa contestava, mais a IA reforçava a defesa, com números, pedidos de desculpa e elogios, sem mudar a conclusão. A saída que eles sugerem é conferir fora da conversa: outra fonte, outro modelo, outro agente. É por isso que, de vez em quando, chamo outro agente para criticar o que o primeiro fez.
+E conferir dentro da mesma conversa tem limite. No estudo dos ciborgues, uma pessoa pediu à IA que verificasse a própria resposta; a IA confirmou, com mais argumentos, e estava errada. Os pesquisadores contam que isso aconteceu com muita gente que trabalhava em vaivém. Num [segundo trabalho](https://library.hbs.edu/working-knowledge/ai-persuasion-bombing-can-make-experts-question-themselves), com consultores da mesma empresa e a mesma tarefa, deram nome ao fenômeno: *persuasion bombing*. Depois que a pessoa conferia ou contestava, a IA tentava convencer ainda mais, e a aposta passava a ser na própria credibilidade: pedido de desculpa, "análise completa", números precisos.
+
+É o retrato de uma tarefa, numa empresa, com um modelo que já ficou velho. E quem pesquisou só viu a conferência feita dentro da conversa; se alguém conferiu numa planilha ao lado, não dava para saber. Conferir por fora resolve? O artigo deixa a pergunta para a próxima pesquisa; a escola, ao divulgá-lo, já recomenda pôr um segundo modelo para contestar o primeiro. É o que eu faço de vez em quando: chamo outro agente para criticar o que o primeiro fez.
 
 Eu também preciso tomar cuidado com o que chamo de revisar. [Duas pesquisas contrariaram minhas hipóteses](/blog/pt/deep-research-with-a-researchers-mindset/). Eu tinha definido o objetivo, dado contexto e revisto o plano. Gostei do resultado? Gostei de ter uma análise melhor. Ter as apostas contrariadas é outra conversa. Se insistir significar reformular a pergunta até ouvir o que eu queria, a revisão virou procura por confirmação.
 
 Meu pedido de sempre é o mesmo: [não seja um proxy de uma IA para outra IA](/blog/pt/generation-and-review-the-two-cycles-of-genai/). O trabalho com IA tem dois ciclos, gerar e revisar, e dá para aprender nos dois. Eu entendo muito mais de código hoje por causa de revisão, não de geração.
 
 E eu não estou assistindo a esse problema de fora. [Já escrevi que me pego aceitando o fluxo sem pensar no que estou fazendo](/blog/pt/the-problem-is-being-a-mere-proxy-for-ai/). Em código, delego bastante e muitas vezes nem abro o arquivo: questiono, documento decisões e peço explicações. É o uso que estou construindo para mim. Deixar uma rotina testada trabalhar sozinha pode fazer sentido. O problema é eu não saber mais o que estou aceitando.
+
+## Como eu sei em que tarefa a IA ajuda?
+
+Nem sempre sei. Há um experimento sobre isso, com [758 pessoas de uma consultoria](https://doi.org/10.1287/orsc.2025.21838), de que Lakhani também é coautor. A imagem que ficou é a da **fronteira serrilhada**: duas tarefas parecem igualmente difíceis para nós, e uma cai do lado de dentro do que a IA faz bem, a outra do lado de fora. A linha não é reta, e ninguém avisa quando a gente cruza.
+
+| | Dentro da fronteira | Fora da fronteira |
+|---|---|---|
+| **A tarefa** | Criar um produto, do nome ao texto de lançamento | Escolher a marca com mais futuro, a partir de uma planilha e de entrevistas |
+| **Com IA** | Mais tarefas feitas, mais depressa e melhor | Mais respostas erradas do que quem trabalhou sem ela |
+| **O detalhe** | Ganhou mais quem tinha ido pior antes | A planilha parecia completa; a pista decisiva estava nas entrevistas |
+
+O que mais me interessa está fora da tabela: quem avaliou os textos achou os que foram feitos com IA mais coerentes, estivessem certos ou errados. O estudo tem limites que ele mesmo aponta: uma empresa, uma única tarefa do lado de fora e uma fronteira que anda a cada modelo novo.
+
+O time da Lia cruzou essa linha sem perceber. O agente que comparou as cópias mostrou a diferença que ninguém achava; o que resumiu a nota de voz engoliu um "talvez". As duas pareciam a mesma coisa: ler e contar o que leu.
 
 ## Como se ensina isso?
 
@@ -91,10 +123,10 @@ Todo sistema de IA foi desenhado, treinado, configurado e colocado no ar por dec
 
 **Se você cria** — treina um modelo, monta um agente, escreve o prompt que outras pessoas vão usar:
 
-- Cuide de quem está nos dados e de quem ficou de fora ([capítulo 4](/ia/vies/)).
+- Cuide de quem está nos dados e de quem ficou de fora ([capítulo 6](/ia/vies/)).
 - Chame gente diferente de você para tentar quebrar o sistema antes de lançar.
 - Escreva onde ele falha. Limite conhecido e documentado é ferramenta; limite escondido é armadilha.
-- Proteja os dados: finalidade clara, base legal adequada, mínimo necessário e acesso limitado ([capítulo 5](/ia/dados-e-privacidade/)).
+- Proteja os dados: finalidade clara, base legal adequada, mínimo necessário e acesso limitado ([capítulo 3](/ia/dados-e-privacidade/)).
 
 **Se você usa** — e todo mundo usa:
 
@@ -105,27 +137,15 @@ Todo sistema de IA foi desenhado, treinado, configurado e colocado no ar por dec
 
 ## Se já estamos no avião, quem cuida do voo?
 
-Na [conversa de Harari que alimentou estas perguntas](https://www.youtube.com/watch?v=kziBrxxE0U0&t=1680s), aparece uma provocação: você embarcaria num avião com uma chance assustadora de cair? E se a resposta fosse que já estamos a bordo?
+Na [conversa de Harari que alimentou estas perguntas](https://www.youtube.com/watch?v=kziBrxxE0U0&t=1680s), aparece uma provocação: você embarcaria num avião com uma chance assustadora de cair? E se a resposta fosse que já estamos a bordo? O número citado ali é uma estimativa atribuída a alguém do setor, não uma probabilidade medida. Estatística não é minha área, e não vou transformar uma metáfora forte em cálculo de risco. Mas a imagem serve: para mim, já estamos no avião, e o trabalho agora é fazer essa coisa não cair. Concordar que a tecnologia existe não obriga a aceitar qualquer uso ou concentração de poder: dá para construir e recusar uma aplicação, exigir teste, limite, revisão e alguém a quem recorrer.
 
-Os "20%" citados ali são uma estimativa atribuída a alguém do setor, não uma probabilidade medida. Estatística não é minha área, e não vou transformar uma metáfora forte em cálculo de risco. Mas a imagem serve: para mim, já estamos no avião, e o trabalho agora é fazer essa coisa não cair. Isso pede mais do que escolher entre entusiasmo e pânico — pede discutir quem conduz, quem fiscaliza, quem pode interromper uma operação e quem responde se der errado.
+Da mesma conversa levo duas perguntas para qualquer projeto.
 
-Harari usa a conversa para criticar a ideia de que seria tarde demais para a política agir. Concordar que a tecnologia existe não obriga a aceitar qualquer uso ou concentração de poder: dá para construir e recusar uma aplicação, exigir teste, limite, revisão e alguém a quem recorrer.
+**Quem fica com o ganho?** Pense num time que passa a resolver uma tarefa em menos tempo. A escolha pode ser atender melhor, reduzir a jornada, aumentar a meta ou dispensar gente. A capacidade técnica é parecida; as decisões e as consequências não são. Tenho pouca paciência para fingir que a ferramenta já decidiu isso por nós.
 
-No caso da Lia, o risco não precisa ser o fim da humanidade para importar. Basta uma família ficar fora da lista, sem saber por quê e sem conseguir contestar. Antes de crescer para o estado inteiro: quem percebe isso? Quem pode suspender a ordenação? Quem atende a família enquanto o time corrige? É aí que a ética chega à tela que alguém vai usar.
+**Quem pode desligar?** Harari fala de [países inteiros](https://www.youtube.com/watch?v=kziBrxxE0U0&t=3540s) funcionando sobre sistemas controlados de fora. (Direito e relações internacionais também não são a minha área.) Em qualquer escala, a pergunta prática é quem pode retirar o acesso, mudar as condições ou impedir que uma decisão seja examinada.
 
-## Ter mais significa trabalhar menos?
-
-Outra [analogia de Harari](https://www.youtube.com/watch?v=kziBrxxE0U0&t=840s): imagine uma pessoa da Idade da Pedra diante de uma geladeira cheia e de comida que chega à porta. Talvez concluísse que já resolvemos a sobrevivência e podemos passar o dia descansando. A agenda de quem lê este guia provavelmente tem uma opinião diferente.
-
-Uso esse experimento de imaginação para separar duas perguntas: **quanto conseguimos produzir e como decidimos viver com isso?** Uma ferramenta que permite fazer mais não decide, por conta própria, quem fica com o tempo, com a renda ou com o trabalho que sobra.
-
-Pense num time que passa a resolver uma tarefa em menos tempo. A escolha pode ser atender melhor, reduzir a jornada, aumentar a meta, dispensar gente ou abrir um serviço que antes não cabia no orçamento. A capacidade técnica é parecida; as decisões e as consequências não são. Para quem empreende ou cuida de produto, a pergunta não termina em "quanto economizei?": quem ganhou autonomia, quem recebeu mais cobrança e quem nem participou da decisão? Tenho pouca paciência para fingir que a ferramenta já decidiu isso por nós.
-
-## E quando a dependência é de um país inteiro?
-
-Guardar o conhecimento no repositório ajuda o time a trocar de ferramenta, mas não resolve sozinho a dependência de um país. Na [parte final da conversa](https://www.youtube.com/watch?v=kziBrxxE0U0&t=3540s), Harari levanta a hipótese política de estados vassalos digitais: serviços essenciais funcionando sobre infraestrutura e sistemas controlados de fora.
-
-Aqui saio da construção de produto e entro em direito e relações internacionais, que não são minha especialidade. Ainda assim, a pergunta prática que a analogia abre vale em qualquer escala: quem pode retirar o acesso, mudar as condições ou impedir que uma decisão seja examinada? Para o time da Lia, isso vira escolha de fornecedor, exportação de dados, registro das decisões e teste de continuidade se um serviço parar. Para um país, envolve infraestrutura, pesquisa, instituições e cooperação. Autonomia também tem essa escala.
+No caso da Lia, o risco não precisa ser o fim da humanidade para importar. Basta uma família ficar fora da lista, sem saber por quê e sem conseguir contestar. Antes de crescer para a rede inteira: quem percebe isso? Quem pode suspender a ordenação? Quem atende a família enquanto o time corrige? E, se a fornecedora mudar o preço ou o serviço parar, o que continua funcionando na segunda de manhã? É aí que a ética chega à tela que alguém vai usar.
 
 <div class="g-lia g-lia-missao" markdown="1">
 **Provocação:** passe pela autoavaliação. Depois escolha um item que você não marcou: o que te impede? Antes de ampliar um projeto seu, quem pode sofrer uma consequência e ainda não foi ouvido?
@@ -133,10 +153,10 @@ Aqui saio da construção de produto e entro em direito e relações internacion
 
 <div data-widget="checklist" data-key="pratica" data-title="Autoavaliação: onde eu estou?" markdown="1">
 
+- [ ] Dou contexto: quem é o público, qual é o objetivo e o que é um bom resultado
+- [ ] Sei dizer quais dados eu **não** colo em uma ferramenta de IA
 - [ ] Consigo explicar para alguém, sem jargão, o que é treinar um modelo
 - [ ] Antes de confiar em uma resposta importante, eu confiro em outra fonte
-- [ ] Sei dizer quais dados eu **não** colo em uma ferramenta de IA
-- [ ] Dou contexto: quem é o público, qual é o objetivo e o que é um bom resultado
 - [ ] Sei quando pedir um procedimento reproduzível e como conferir a regra, as entradas e o resultado
 - [ ] Meus projetos têm um lugar com histórico de versões (não só o histórico do chat)
 - [ ] O que eu aprendo com a IA em um projeto fica escrito para a próxima sessão
@@ -156,7 +176,7 @@ Um guia honesto precisa de uma seção assim.
 
 **Não sei o que acontece com o emprego.** Eu vejo, por dentro, times fazendo mais com menos gente, e empresas preferindo investir em ferramenta a contratar. Quem diz que isso não vai afetar ninguém está vendendo alguma coisa. Nem os pesquisadores concordam sobre quem corre mais risco: Lakhani, por exemplo, acha que a questão está longe de resolvida e aposta que o perigo maior está na gerência intermediária, que resiste a mudar — não em quem está começando, que absorve a ferramenta sem medo. Minha estratégia pessoal — meio piada, meio a sério — é [tentar estar no último 1% a ser substituído](/blog/pt/i-want-to-be-in-the-last-1-percent-to-be-replaced/). Isso não é resposta para a sociedade; é só o que está ao meu alcance. A resposta coletiva é assunto para política pública, e por isso eu dou aula onde dou.
 
-**Não sei se os preços de hoje se sustentam.** Muito do que usamos é subsidiado ([capítulo 12](/ia/como-organizo/)). Pode haver uma bolha, e ela pode estourar. Por isso a insistência em não depender de um fornecedor e em guardar o conhecimento em um lugar que é seu.
+**Não sei se os preços de hoje se sustentam.** Muito do que usamos é subsidiado ([capítulo 13](/ia/custo-fisico/)). Pode haver uma bolha, e ela pode estourar. Por isso a insistência em não depender de um fornecedor e em guardar o conhecimento em um lugar que é seu.
 
 **Não sei quando o agente "faz-tudo" vai ser seguro o bastante.** Talvez já seja, e a resistência seja minha. Prefiro errar para esse lado.
 
@@ -170,24 +190,25 @@ Se você chegou até aqui — seguindo em ordem ou pulando pelo problema que apa
 
 | Etapa do ciclo | O que fazer em Pensamento Computacional | O que fazer em IA Generativa | O que decidir em Produto e Operação |
 |---|---|---|---|
-| **1. Perguntar e descobrir** *(Ato 1)* | Separar entrada, regra escrita e saída; ver o que cabe em coluna e o que ficou de fora | Testar com o modelo mais capaz; desconfiar do plausível sem fonte; usar dados fictícios | Definir que trabalho queremos entregar, quem fica esperando na fila e o que o sistema **não** faz |
-| **2. Fatiar e construir** *(Ato 2)* | Desenhar o fluxo; fatiar por **domínios** e por **camadas** (*frente, regras, dados* e *APIs*); definir **fronteiras** e conferir a **localidade** | Dar contexto na altitude certa; buscar nas fontes vigentes; chamar IA só onde há ambiguidade e usar script determinístico nas contas | Escrever o mini-PRD; guardar código, decisões, invariantes e script de auditoria no repositório; isolar chaves e ambientes |
-| **3. Operar com rédea** *(Ato 3)* | Garantir que o fluxo essencial não pare se a IA falhar; registrar logs passo a passo | Em voz, imagem e vídeo, separar o que foi capturado do que o modelo deduziu; cercar o acesso dos agentes | Pôr na mão de quem usa e observar sem explicar; muitos pedem, poucos aprovam ações sem volta; criar caminho para contestar erros |
+| **1. Perguntar e descobrir** *(Ato 1)* | Separar entrada, regra escrita e saída; ver o que cabe em coluna e o que ficou de fora | Dar contexto na altitude certa; testar com o modelo mais capaz; desconfiar do plausível sem fonte; usar dados fictícios | Definir que trabalho queremos entregar, quem fica esperando na fila e o que o sistema **não** faz |
+| **2. Fatiar e construir** *(Ato 2)* | Desenhar o fluxo; fatiar por **domínios** e por **camadas** (*frente, regras, dados* e *APIs*); definir **fronteiras** e conferir a **localidade** | Buscar nas fontes vigentes; chamar IA só onde há ambiguidade e usar script determinístico nas contas | Escrever o mini-PRD; guardar código, decisões, invariantes e script de auditoria no repositório; deixar cada regra num lugar só |
+| **3. Operar com rédea** *(Ato 3)* | Garantir que o fluxo essencial não pare se a IA falhar; registrar logs passo a passo | Em voz, imagem e vídeo, separar o que foi capturado do que o modelo deduziu; cercar o acesso dos agentes e isolar chaves e contas | Pôr na mão de quem usa e observar sem explicar; muitos pedem, poucos aprovam ações sem volta; criar caminho para contestar erros |
 | **4. Revisar e decidir a próxima volta** | Revalidar scripts e testes (o mais determinísticos possível) quando os dados mudarem; pagar a dívida técnica do que se provou útil | Comparar modelos mais baratos para o que já está provado; revisar planos e saídas ("construir lendo") | Medir se resolveu o problema real (não métrica de vaidade) e escolher entre melhorar, mudar a aposta, contratar suporte ou parar |
 
-No [capítulo 8](/ia/contexto/) eu disse que, se tivesse de escolher uma única ideia deste guia, seria dar contexto. Chegando ao fim, acrescento uma coisa: o que eu quero também é contexto. Chego dizendo o objetivo, dali desce o resto, e a conversa me ajuda a ver se aquela é mesmo a pergunta. Este guia foi escrito assim, comigo falando e um agente ajudando a definir o que escrever. Vale para cada volta da tabela: leve a situação problemática inteira, não a solução pronta. Depois, leia o que voltou. Problemas humanos não acabam, evoluem; por isso a tabela tem voltas, e não ponto final.
+No [capítulo 2](/ia/contexto/) eu disse que, se tivesse de escolher uma única ideia deste guia, seria dar contexto. Chegando ao fim, acrescento uma coisa: o que eu quero também é contexto. Chego dizendo o objetivo, dali desce o resto, e a conversa me ajuda a ver se aquela é mesmo a pergunta. Este guia foi escrito assim, comigo falando e um agente ajudando a definir o que escrever. Vale para cada volta da tabela: leve a situação problemática inteira, não a solução pronta. Depois, leia o que voltou. Problemas humanos não acabam, evoluem; por isso a tabela tem voltas, e não ponto final.
 
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** o time começou pela escola que relatou o corte do ônibus, como Bia propôs, sem declarar uma causa. Caio guardou a hipótese do horário de trabalho e preparou a comparação, Lia marcou a devolutiva com a escola, e as outras escolas esperavam. O painel ajudava Iara a manter a parceria, mas não respondia por essa prioridade.
-- **Em disputa:** o time sabe explicar os resultados, ouvir quem ficou de fora e manter o serviço se perder um fornecedor? Crescer agora, ou conferir isso por mais um semestre?
+- **Onde estávamos:** Ian voltou às sextas, por causa de um telefonema da diretora, e continuava na lista. O time escreveu a regra de saída, tirou vinte e três nomes e deixou para dezembro a escolha entre a fornecedora, a plataforma nacional e o que Caio construiu.
+- **Em disputa:** o time sabe dizer o que funcionou, ouvir quem ficou de fora e manter o serviço se perder uma peça? Crescer agora, ou descobrir isso primeiro?
 - **Caminhos na mesa:**
-  - *Iara:* levar ao estado inteiro já, aproveitando orçamento e urgência; os erros também ganhariam escala.
-  - *Bia:* mais um semestre nas doze escolas, ouvindo as famílias e medindo quem voltou; outras escolas teriam de esperar.
-  - *Caio:* abrir o que foi feito e testar a troca do fornecedor de IA; isso consumiria tempo que poderia melhorar o atendimento agora.
-- **O que o time fez, por enquanto:** adiou a recomendação de expansão e manteve o atendimento atual. Bia ficou com a escuta das escolas e os limites de suporte; Caio, com os testes de troca e de uso sem conexão; Lia e Iara, com o caminho para corrigir e contestar registros, começando por Ian. Iara aceitou levar o adiamento, sem concordar que esperar fosse melhor, e pediu uma proposta de suporte à fornecedora. Antes de encerrar, uma escola avisou que seu arquivo vinha em outro formato. Caio abriu uma tarefa; Bia perguntou qual sairia da semana para aquela entrar. A reunião acabou com isso por decidir.
+  - *Iara:* a rede inteira em fevereiro. Aproveita o orçamento, mas os erros também ganham escala.
+  - *Bia:* mais um semestre nas doze escolas, ouvindo as famílias. Conserta o que se conhece, mas as outras escolas esperam.
+  - *Caio:* duas regionais em datas diferentes, com os casos na plataforma nacional e só a lista com o time. Dá para comparar quem entrou antes com quem entrou depois, mas alguém entra depois de propósito.
+- **O que o time fez, por enquanto:** trocou o slide por "o que vimos em doze escolas", com o sessenta e um no lugar do sessenta e seis e uma linha em branco: "quantos teriam voltado sozinhos". Levou a proposta do Caio, com o suporte da fornecedora em aberto. Iara vai defendê-la, sem concordar que esperar seja melhor. O conselho responde em janeiro, e foi isso que Bia disse ao Ian. Antes de encerrar, uma escola avisou que o arquivo de fevereiro virá em outro formato. Bia perguntou o que sai da semana para isso entrar. A reunião acabou sem resposta.
+- **Saldo da volta:** ficou pronta uma página com o que se sabe e o que não se sabe. No ano, 43 visitas trocadas por construção; 214 famílias procuradas, 96 voltas, 71 permanências.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -238,7 +259,8 @@ Cada pessoa escreve três compromissos pessoais de uso de IA, em uma frase cada:
 - Se uma decisão tomada com apoio de IA prejudicar alguém, quem deve responder: quem usou, quem configurou, quem treinou ou quem vendeu?
 - O que a sua organização deveria parar de fazer com IA amanhã? E o que deveria começar?
 - Na analogia do avião, quem está na cabine, quem comprou a passagem e quem embarcou sem escolher?
-- Qual analogia convenceu você? Que evidência ainda faltaria para aceitar a conclusão?
+- Quando uma tarefa do seu trabalho fica mais rápida, quem decide o que fazer com o tempo que sobra?
+- Pense em duas tarefas suas que parecem igualmente difíceis. Em qual delas a IA erraria com um texto mais convincente? Como você descobriria?
 - Se o serviço das escolas dependesse de uma única empresa, o que precisaria existir para o time poder sair dela?
 
 </details>
@@ -249,14 +271,16 @@ Cada pessoa escreve três compromissos pessoais de uso de IA, em uma frase cada:
 
 A fonte principal é uma entrevista de Karim R. Lakhani, professor da Harvard Business School, cofundador e presidente do instituto de IA da escola (antes chamado Digital Data Design Institute) e coautor dos estudos citados. Na entrevista, ele menciona os cursos on-line de IA da escola (minuto 22); é parte interessada. Trechos usados: custo marginal da expertise (minutos 34 e 47); os três jeitos de trabalhar com IA (2 a 4); começar pelo contra-argumento e "nunca aceito a primeira resposta" (7 a 9); responsabilidade, as demissões e a "interface de carne" (0, 3 e 14); metade da disciplina obrigatória do MBA dedicada a construir, com cerca de 900 estudantes (20 a 22); e quem corre mais risco (44 e 45). Traduções e paráfrases são minhas.
 
-Os números 244 consultores e 60%, 14% e 27% aparecem na pergunta de quem entrevista (minuto 2), não na fala de Lakhani, que menciona cerca de 800 consultores no experimento maior. Conferi no artigo (Randazzo *et al.*, 2025a): 146 ciborgues, 34 centauros e 63 autoautomatizadores entre 244 consultores de uma mesma empresa, numa única tarefa. Os centauros tiveram as recomendações mais certas; os ciborgues ganharam prática com a IA e mantiveram o conhecimento do assunto; os autoautomatizadores não ganharam nenhum dos dois, e 44% deles (28 de 63) entregaram a resposta da IA sem modificar nada. O caso da pessoa que pediu à IA para conferir a resposta e foi convencida do erro está na seção sobre o trabalho em vaivém do mesmo artigo. O *persuasion bombing* vem de Randazzo *et al.* (2025b), com 72 consultores e milhares de pedidos registrados. Não consegui abrir o texto completo desse segundo trabalho: usei o resumo publicado pela própria escola (Blanding, 2026), que também é parte interessada. O experimento maior é Dell'Acqua *et al.* (2023). O guia usa as categorias como imagens para reflexão, sem estender os percentuais a quem usa IA em geral.
+Os números 244 consultores e 60%, 14% e 27% aparecem na pergunta de quem entrevista (minuto 2), não na fala de Lakhani, que menciona cerca de 800 consultores no experimento maior. Conferi no artigo (Randazzo *et al.*, 2025a): 146 ciborgues, 34 centauros e 63 autoautomatizadores entre 244 consultores de uma mesma empresa, numa única tarefa. Os centauros tiveram as recomendações mais certas; os ciborgues ganharam prática com a IA e mantiveram o conhecimento do assunto; os autoautomatizadores não ganharam nenhum dos dois, e 44% deles (28 de 63) entregaram a resposta da IA sem modificar nada. O caso da pessoa que pediu à IA para conferir a resposta e foi convencida do erro está na seção sobre o trabalho em vaivém do mesmo artigo. O *persuasion bombing* vem de Randazzo *et al.* (2025b), lido na íntegra: 72 profissionais da mesma empresa, com GPT-4, e 4.339 pedidos registrados. Entre eles, 132 momentos em que alguém conferiu, apontou um erro ou contestou a resposta, e 968 respostas persuasivas da IA: 429 antes da conferência e 539 depois. O estudo só observou a conferência feita dentro da própria conversa e deixa para pesquisas futuras saber se conferir por fora, com pessoas ou com outros agentes, reduz o problema. A recomendação de usar um segundo modelo está no texto de divulgação da escola (Blanding, 2026), que também é parte interessada. O guia usa as categorias como imagens para reflexão, sem estender os percentuais a quem usa IA em geral.
 
-Da conversa de Harari com Robert Guest (2026), foram usados o visitante da Idade da Pedra e a abundância (minutos 14–15), a discussão do avião e do risco (28–31) e os estados vassalos digitais (59–61). O visitante é um experimento de imaginação, não uma afirmação sobre neandertais. Harari atribui a Elon Musk uma estimativa de 10% a 20% de risco catastrófico; esta é uma atribuição feita na entrevista, não uma citação direta conferida de Musk nem uma probabilidade medida. A resposta de que já estamos a bordo é parte da provocação que Harari contesta. O guia a retoma para discutir responsabilidade e capacidade de agir, sem concluir que decisões políticas ficaram impossíveis. As aplicações ao caso da Lia são construções didáticas deste guia.
+A fronteira serrilhada vem de Dell'Acqua *et al.* (2026), com 758 consultores da mesma empresa e GPT-4. Nas 18 tarefas do lado de dentro, quem usou IA completou 12,2% mais tarefas, 25,1% mais rápido e com qualidade maior; o ganho foi maior para quem tinha ido pior na avaliação inicial. Na única tarefa do lado de fora, acertaram 84,5% das pessoas sem IA e 60% e 70,6% nos dois grupos com IA, uma queda média de 19 pontos percentuais; mesmo assim, os textos feitos com IA receberam notas maiores de coerência, independentemente do acerto. O artigo aponta como limites a empresa única, a tarefa única fora da fronteira e o avanço dos modelos. É a versão publicada em revista do experimento que circulava desde 2023.
+
+Da conversa de Harari com Robert Guest (2026), foram usados a discussão do avião e do risco (minutos 28–31) e os estados vassalos digitais (59–61). Harari atribui a Elon Musk uma estimativa de 10% a 20% de risco catastrófico; esta é uma atribuição feita na entrevista, não uma citação direta conferida de Musk nem uma probabilidade medida. A resposta de que já estamos a bordo é parte da provocação que Harari contesta. O guia a retoma para discutir responsabilidade e capacidade de agir, sem concluir que decisões políticas ficaram impossíveis. As aplicações ao caso da Lia são construções didáticas deste guia.
 
 #### Referências
 
 - BLANDING, Michael. AI 'persuasion bombing' can make experts question themselves. **Working Knowledge**, Boston, 29 out. 2026. Disponível em: <https://library.hbs.edu/working-knowledge/ai-persuasion-bombing-can-make-experts-question-themselves>. Acesso em: 17 dez. 2026.
-- DELL'ACQUA, Fabrizio *et al.* **Navigating the jagged technological frontier**: field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality. Boston: Harvard Business School, 2023. (Working Paper, n. 24-013). Disponível em: <https://www.hbs.edu/faculty/Pages/item.aspx?num=64700>. Acesso em: 13 nov. 2026.
+- DELL'ACQUA, Fabrizio; McFOWLAND III, Edward; MOLLICK, Ethan; LIFSHITZ, Hila; KELLOGG, Katherine C.; RAJENDRAN, Saran; KRAYER, Lisa; CANDELON, François; LAKHANI, Karim R. Navigating the jagged technological frontier: field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality. **Organization Science**, [*s. l.*], 11 mar. 2026. Publicação antecipada. Disponível em: <https://doi.org/10.1287/orsc.2025.21838>. Acesso em: 24 dez. 2026.
 - HARARI, Yuval Noah. **AI will create digital vassal states**. [*S. l.*]: YouTube, 8 nov. 2026. Conversa com Robert Guest no Forum 2000, em outubro de 2026. 1 vídeo (62 min). Disponível em: <https://www.youtube.com/watch?v=kziBrxxE0U0>. Acesso em: 15 nov. 2026.
 - LAKHANI, Karim R. **Harvard AI professor**: the people most at risk from AI aren't who you think. Entrevista ao canal Silicon Valley Girl. [*S. l.*], 30 out. 2026. 1 vídeo (52 min). Disponível em: <https://www.youtube.com/watch?v=vFOnDsy58NU>. Acesso em: 13 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **A responsabilidade ainda é sua**. [*S. l.*]: efrem.io, 8 set. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/the-responsibility-is-still-yours/>. Acesso em: 17 nov. 2026.
@@ -268,7 +292,7 @@ Da conversa de Harari com Robert Guest (2026), foram usados o visitante da Idade
 - MARANHÃO FILHO, Éfrem. **Os melhores hacks para uma pessoa de produto usar um agente de código**. [*S. l.*]: efrem.io, 5 ago. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/the-best-hacks-for-a-product-person-using-a-coding-agent/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Quero estar no último 1% a ser substituído**. [*S. l.*]: efrem.io, 2 mar. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/i-want-to-be-in-the-last-1-percent-to-be-replaced/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Virando uma pessoa 'full-service' em tech**. [*S. l.*]: efrem.io, 12 fev. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/becoming-a-full-service-person-in-tech/>. Acesso em: 17 nov. 2026.
-- RANDAZZO, Steven; JOSHI, Akshita; KELLOGG, Katherine C.; LIFSHITZ, Hila; DELL'ACQUA, Fabrizio; LAKHANI, Karim R. **GenAI as a power persuader**: how professionals get persuasion bombed when they attempt to validate LLMs. Boston: Harvard Business School, 2025b. (Working Paper, 26-021). Disponível em: <https://www.hbs.edu/faculty/Pages/item.aspx?num=68073>. Acesso em: 17 dez. 2026.
+- RANDAZZO, Steven; JOSHI, Akshita; KELLOGG, Katherine C.; LIFSHITZ, Hila; DELL'ACQUA, Fabrizio; LAKHANI, Karim R. **GenAI as a power persuader**: how professionals get persuasion bombed when they attempt to validate LLMs. Boston: Harvard Business School, 2025b. (Working Paper, 26-021). Disponível em: <https://www.hbs.edu/faculty/Pages/item.aspx?num=68073>. Acesso em: 24 dez. 2026.
 - RANDAZZO, Steven; LIFSHITZ, Hila; KELLOGG, Katherine C.; DELL'ACQUA, Fabrizio; MOLLICK, Ethan; CANDELON, François; LAKHANI, Karim R. **Cyborgs, centaurs and self-automators**: the three modes of human-GenAI knowledge work and their implications for skilling and the future of expertise. Boston: Harvard Business School, 2025a. (Working Paper, 26-036). Disponível em: <https://www.hbs.edu/ris/Publication%20Files/26-036_e7d0e59a-904c-49f1-b610-56eb2bdfe6f9.pdf>. Acesso em: 17 dez. 2026.
 
 </div>

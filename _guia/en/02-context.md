@@ -4,23 +4,29 @@ subtitle: "Context and shared instructions."
 description: "What came from training meets what you put in the window. Managing that context is central to asking well — and understanding what comes back."
 lang: en
 ref: context
-order: 8
-part: 2
+order: 2
+part: 1
 permalink: /ai/context/
 interactive: "build a context window + three prompts"
 piece: "the project's instructions file"
-last_modified: 2026-12-17
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**Lia's journey** · scene 8
+**Lia's journey** · scene 2
 
-Three people, three agents, three behaviors. Caio's agent wrote "at-risk student" on every screen it generated: nobody had told it about rule no. 1. Bia's first request was "help me reduce school dropout," and back came ten bullet points, correct and useless, the same ones you'd find in any pamphlet. Lia overdid it the other way: she attached the school system's three-hundred-page manual, three sets of meeting minutes, and the whole spreadsheet, and got back, with total confidence, a procedure the school system had abandoned years earlier. Caio defended his result: "but my agent said this is better." Bia opened the screen and pointed to the label they had agreed to remove. Counting pages would not solve it: they needed purpose, current rules, and shared decisions. Where should those be written — and who would check that each agent was working from the same agreement?
+On Wednesday, three people ask three agents for the same thing: prepare the nine o'clock visit. Bia types "help me reduce school dropout" and gets ten correct, useless bullet points, the same ones as in any pamphlet. Lia attaches the network's three-hundred-page manual, three sets of minutes, and the whole spreadsheet; back comes, with full confidence, a procedure the network abandoned years ago. Caio's agent returns the best of the three: a one-page script, with simple questions, in the right order. He prints it and hands it to the pair.
+
+At eleven, the phone rings. The pair had read the title aloud, at the family's door: "Script for at-risk student."
+
+"But we took that word out on Monday," says Bia. Out of the spreadsheet. "My agent said it was clearer that way," Caio argues. "Your agent wasn't in the room."
+
+Lia takes a sheet of paper and writes at the top: "what everyone here knows and no agent knows." The first line comes easily: nobody is "at risk." It becomes rule #1. On the third line she stops. What else was obvious to the team and written down nowhere?
 </div>
 
 If I had to pick a single idea for someone to take from this guide, it would be this: **don't count on the model guessing your project's decisions. Give it the context it needs, now.**
 
-It brings patterns and knowledge from training, as we saw in [chapter 3](/ai/inside-a-language-model/). Knowing what the team decided yesterday is another matter. Product memory, files, and searches can bring that into the conversation. Using this information doesn't require changing the model's weights. When I say it 'only knows what's in the window,' I mean this specific context — not erasing what came from training.
+It brings patterns and knowledge from training, a box that chapters [4](/ai/how-machines-learn/) and [5](/ai/inside-a-language-model/) open. Knowing what the team decided yesterday is another matter. Product memory, files, and searches can bring that into the conversation. Using this information doesn't require changing the model's weights. When I say it 'only knows what's in the window,' I mean this specific context — not erasing what came from training.
 
 ## What does the model see when you ask?
 
@@ -67,7 +73,9 @@ I've done the opposite: [I brought a long design document and got better results
 
 That's what I mean when I [argue for knowing how to write](/blog/en/knowing-how-to-write-is-an-underrated-skill/): expressing the request and organizing ideas. It isn't about elegant prose. A request can be large; it needs an organization that helps the work.
 
-An example from home. The assistant's memory was left on in an account that more people in my family use. It started thinking I was studying a field that isn't mine, stored planning that wasn't mine — and began answering me worse, because of context I never asked for. Agents are learning to cope with excess. Even so, too much context costs more than it needs to and can still get in the way. I'd rather give the whole context, every time, than let it try to guess.
+An example from home. The assistant's memory was left on in an account that more people in my family use. It started thinking I was studying a field that isn't mine, stored planning that wasn't mine — and began answering me worse, because of context I never asked for. Agents are learning to cope with excess. Even so, too much material costs more than it needs to and can still get in the way.
+
+So I separate two things. **I tell the whole situation**, every time: I'd rather do that than let the model try to guess. **I choose the document:** what applies today and serves this task goes in; the three old versions of the contract stay out.
 
 <div class="g-lia g-lia-missao" markdown="1">
 **Provocation:** build a context window for Lia's question. What would you take out first — and how do you know it won't be missed?
@@ -149,7 +157,7 @@ That order changes as the models change. Giving the model a role ("you are an ex
 
 A case of missing context. One semester I told the class that the assignments would be graded with AI. The class quickly figured out you could hand in the previous week's assignment and get full marks: the AI only checked whether it was correct. Nobody had told it what week we were in.
 
-And asking is half of it. The other half is reading what came back to decide the next request.
+And asking is half of it. The other half is reading what came back to decide the next request. Teachers slip up there too. In a training session for colleagues, I set an exercise. The group pasted the instruction the tool generated, without reading it, and was surprised by the format of the answer. Someone summed it up better than I could: we did exactly what we criticize students for.
 
 ## Do I bring the solution or the situation?
 
@@ -157,7 +165,7 @@ Sherif Mansour, who leads AI and the product area at a company that sells tools 
 
 I pass along much more context than solution. I come in saying what I want, and all the context needed flows down from there: the whole situation, the problem as a whole. I hand over the tools too, but what weighs most is the context.
 
-Then we talk about what the problem is and what the possible solutions are. The assistants help me think about whether that's really the question I want to ask, because sometimes what I want isn't what I manage to write. AI, especially coding agents, helps me a lot to define the problem and think through the solution. It's the dashboard story from [chapter 13](/ai/from-request-to-app/) turned on me: what I ask for is a solution; what I have is a problem.
+Then we talk about what the problem is and what the possible solutions are. The assistants help me think about whether that's really the question I want to ask, because sometimes what I want isn't what I manage to write. AI, especially coding agents, helps me a lot to define the problem and think through the solution. It's the dashboard story from [chapter 12](/ai/from-request-to-app/) turned on me: what I ask for is a solution; what I have is a problem.
 
 Mansour himself offers a counterpoint: sometimes starting with the solution is the best path. I agree, and that's why I call all of this context. Often what I have in my head is a solution, not a problem separate from it. That's where the assistants help: thinking through problem and solution together. So I call this context a **problematic situation**: problem and solution, all mixed together.
 
@@ -171,34 +179,40 @@ The care to take is not to turn the conversation into a search for confirmation.
 
 Listening to the people who use what you build is the most important part of building anything, and the hardest to get: people have no room in their schedule and, when they do, they often answer what they think you want to hear. A designer I worked with had the idea before I did: she took the transcripts of real interviews and asked an assistant to continue the conversation in the role of that person. Today I use the same technique to rehearse before a difficult conversation.
 
-It works better than I expected. Sometimes it yields more than the interview, because the persona isn't embarrassed to answer. But it has limits I don't forget: it is far nicer than any client; it's a plausible continuation, not a person ([chapter 3](/ai/inside-a-language-model/)); and it doesn't replace talking to real people — it complements it. A question I ask myself more and more: does the person who gave the interview know that what they said is still being used?
+It works better than I expected. Sometimes it yields more than the interview, because the persona isn't embarrassed to answer. But it has limits I don't forget: it is far nicer than any client; it's a plausible continuation, not a person ([chapter 5](/ai/inside-a-language-model/)); and it doesn't replace talking to real people — it complements it. A question I ask myself more and more: does the person who gave the interview know that what they said is still being used?
 
 User-experience researchers reran real studies with synthetic participants and found the answers shallow and overly favorable ([Rosala & Moran, 2024](https://www.nngroup.com/articles/synthetic-users/)): good for raising hypotheses, not for deciding. Meanwhile, the co-founder of a company that sells exactly this kind of research — an interested party, of course — replies that research exists to reduce risk and decide better, not to follow a method, and that many people criticize it without having tried it. Even he doesn't recommend betting the company on a synthetic answer: he talks about finding the point where it speeds things up, and what should stay with people only ([Alves, 2026](https://www.youtube.com/watch?v=W87q8M9Gl-0)). Both land close to what I lived: it complements, it doesn't replace.
-
-## Who is reading the request?
-
-And teachers aren't immune. In a training session for colleagues, I set an exercise. The group pasted the instruction the tool generated, without reading it, and was surprised by the format of the answer. Someone summed it up better than I could: we did exactly what we criticize students for.
 
 ## What about day to day?
 
 - **I explain the why, not just the what.** "Keep it short because the person is reading on their phone between two meetings" works better than "keep it short."
 - **I separate the parts.** Markdown headings or tags like `<context>` help the model not mix up instructions and documents.
-- **I bring only the excerpt.** Instead of the 300-page manual, the three pages that matter. If I don't know which ones those are, that's my first request: "find the passages about X."
+- **From a document, I bring only the excerpt.** Instead of the 300-page manual, the three pages that matter. If I don't know which ones those are, that's my first request: "find the passages about X."
 - **I start a new conversation when the subject changes.** The model doesn't hold an open conversation in its head: every time you send a new message, the entire history of that session is resent from the very first line. By the 99th message, the conversation has become expensive, slow, and stuck on its own earlier mistakes. If I need to carry something forward, I ask for a summary and paste it at the start of a clean conversation.
 - **I turn on few tools.** Every connector takes up space in the window just by existing. And I keep an eye on the meter the tool shows: when a session goes past two-thirds of the window, I'm already thinking about closing it and starting another.
-- **I keep the context outside the conversation.** Everything I don't want to explain again becomes a file in the project's repository, which is the subject of [chapter 11](/ai/repository-as-memory/).
+- **I keep the context outside the conversation.** Everything I don't want to explain again becomes a file in the project's repository, which is the subject of [chapter 9](/ai/repository-as-memory/).
 
+<figure class="g-peca">
+<div class="g-peca-title">Drawing of the round <span>The page that goes at the top of every request</span></div>
+<div class="gp-sheet">
+<p class="gp-sheet-t">What everyone here knows and no agent knows</p>
+<ol><li><strong>Rule #1:</strong> nobody is "at risk." Describe the situation, never the person.</li><li><strong>What this is for:</strong> the pair needs to know who to look for tomorrow and what to ask.</li><li><strong>What we have:</strong> twelve schools, two pairs, twenty-four visits a week.</li><li><strong>Who decides:</strong> reaching out to a family is always decided by someone on the team.</li><li><strong>If information is missing:</strong> ask. Do not fill in the gap.</li><li class="cut"><s>Where each rule came from</s></li><li class="cut"><s>Which protocol applies in each case</s></li></ol>
+<p class="gp-hand">I cut the last two to fit it on one sheet — Lia</p>
+</div>
+<figcaption>One page, the same for all three agents. Remember the two lines that were cut: they will be missed.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** the flow and the mini-PRD were on record, with Lia's proposal still contested by Bia. The work was split: Caio on the count, Bia on phone use, Lia on the rules, with each person reviewing another's work. Day-to-day exceptions stayed with Lia, even when she was not around.
-- **In dispute:** what is obvious to the team and isn't written down anywhere? How do you notice there's too much context? Do long instructions protect or get in the way?
+- **Where we were:** the team came out of the first week with a "next contact" spreadsheet and twelve weeks to show a version of its own. Iara kept the vendor's offer on the table, and each person worked with their own agent and their own files.
+- **In dispute:** what has to be written down for three agents to work from the same agreement? Do long instructions protect or get in the way?
 - **Paths on the table:**
-  - *Caio:* minimal instructions, with a goal and limits. That leaves room to solve the problem, but more choices for the agent to infer.
-  - *Bia:* keep rules and examples in the request. That exposes exceptions, but increases the work of updating and finding what matters.
-  - *Lia:* summarize what someone needs to know on arrival. That makes reading easier, but puts the choice of what can disappear in the hands of whoever summarizes.
-- **What the team did, for now:** a shared instructions file. Lia prepared the short version and Caio tested it with the agent; Bia asked them to preserve the origin of the rules. The short version went into use before that review was complete.
+  - *Caio:* the bare minimum, with the goal and the limits. It gives the agent room to solve things, but leaves more for it to assume.
+  - *Bia:* the rules with an example and the origin of each one. It protects the exceptions, but someone has to keep it all current.
+  - *Lia:* one page, with what a new person would need to know to start work tomorrow. Everyone reads it, but whoever summarizes decides alone what disappears.
+- **What the team did, for now:** Lia's page. Caio repeated the request with it at the top, and the script came back without the word. To fit it on one sheet, Lia cut two lines: where each rule came from and which protocol applies in each case. Bia asked for them back; the short version went into use before anyone answered.
+- **Balance of the round:** the instruction page is ready, the same one for three agents. It cost 2 visits: the one that ended at the door and the one the pair had to repeat to apologize.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">

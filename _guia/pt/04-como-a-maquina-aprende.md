@@ -4,19 +4,35 @@ subtitle: "Dados, redes neurais, treino, generalização e quem dá a resposta."
 description: "Como exemplos viram ajustes, ajustes se combinam em redes e uma máquina aprende padrões. Sem precisar resolver a equação."
 lang: pt-BR
 ref: how-machines-learn
-order: 2
+order: 4
 part: 1
 permalink: /ia/como-a-maquina-aprende/
 interactive: "desenhe pixels, treine um modelo, agrupe pontos e recompense um agente"
 piece: "o que a planilha tem × o que a equipe sabe"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**A jornada da Lia** · cena 2
+**A jornada da Lia** · cena 4
 
-Caio pediu a um agente um modelo com os dados históricos que Iara disponibilizou no ambiente da secretaria. Voltou uma taxa de acerto bonita. Bia perguntou pela linha de ônibus que cortaram, pelo trabalho, por quem cuidava das crianças menores. Nada disso era coluna. "Então vamos registrar nas visitas", propôs. Caio pediu ao agente outra coisa: "mostre onde faltam dados e compare os turnos, sem prever pessoas". A concentração no noturno merecia uma olhada, mesmo sem explicar o motivo. Bia insistiu em ouvir as famílias; Lia reservou parte das visitas para isso. Na primeira rodada, preencher o novo registro tomou o tempo de um contato que já estava marcado. Que informação vale esse tempo — e o que dá para aprender com o dado incompleto que já existe?
+Aída libera uma base sem nomes, dentro do ambiente da secretaria. Caio pede ao agente um modelo treinado com três anos de frequência. Volta com noventa e cinco por cento de acerto, e o número vai para o grupo com ponto de exclamação.
+
+Bia pede outra conta: "e se eu disser que ninguém sai da escola?" O agente faz. Noventa e cinco por cento. De cada cem estudantes daquela base, cinco saem; quem aposta que todo mundo fica acerta os outros noventa e cinco. O modelo do Caio apontava dois nomes em cada cem: acertava um, errava o outro e deixava passar quatro.
+
+Então ela pede a nota do Ian. Baixa. No modelo, ele era "quatro faltas no mês", como metade do noturno. Sexta-feira não era coluna. A linha de ônibus que cortaram também não, nem o trabalho, nem quem cuida das crianças menores.
+
+"Então a gente registra isso nas visitas", propõe Bia. Desde o telefonema sobre o vazamento, nove das trinta e sete famílias deixaram de abrir a porta. Que informação vale o tempo de uma visita — e quem ainda vai querer contar?
 </div>
+
+<figure class="g-peca">
+<div class="g-peca-title">Desenho da volta <span>Dois jeitos de acertar 95%</span></div>
+<div class="gp-cols">
+<div class="gp-box"><span class="gp-k">Modelo do Caio</span><div class="gp-dots" role="img" aria-label="Cem estudantes: 1 saída avisada, 4 não avisadas, 1 alarme falso"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="hit"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="alarm"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><p><strong>95 acertos em 100.</strong> Achou 1 de 5.</p></div>
+<div class="gp-box"><span class="gp-k">"Ninguém sai da escola"</span><div class="gp-dots" role="img" aria-label="Cem estudantes: 5 saídas não avisadas"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="miss"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><p><strong>95 acertos em 100.</strong> Achou 0 de 5.</p></div>
+</div>
+<p class="gp-legend"><span><i class=""></i> ficou na escola</span> <span><i class="hit"></i> saiu, e o modelo avisou</span> <span><i class="miss"></i> saiu, e ninguém avisou</span> <span><i class="alarm"></i> ficou, e o modelo deu alarme falso</span></p>
+<figcaption>Cada quadrinho é um estudante. O acerto é igual nos dois. O que muda é quantas das cinco pessoas que saíram alguém teria procurado.</figcaption>
+</figure>
 
 Quase ninguém que lê este guia vai treinar um modelo: o que a gente mexe, no dia a dia, é na entrada e nas configurações. Mas quem constrói com IA precisa saber **o que acontece** quando alguém diz que "treinou um modelo". É aí que moram as decisões humanas — e é o que explica metade das esquisitices dos próximos capítulos.
 
@@ -35,7 +51,7 @@ A analogia separa estudar de usar o que foi estudado. Não explica como uma ment
 
 ## Como o mundo vira número?
 
-Pense na planilha do Caio. Uma linha tenta representar uma vida usando faltas, notas e distância. Ela permite fazer contas; também deixa muita coisa de fora. Essas propriedades usadas para descrever algo são as **características** (*features*, em inglês).
+Pense na base que Caio usou. Uma linha tenta representar uma vida usando faltas, turno e notas. Ela permite fazer contas; também deixa muita coisa de fora. Sexta-feira não era coluna. Essas propriedades usadas para descrever algo são as **características** (*features*, em inglês).
 
 Uma imagem também pode virar uma lista. No experimento abaixo, pixel branco vira `0`, pixel preto vira `1`. Uma grade de 8×8 dá 64 números. Essa lista é um **vetor**. Nome sofisticado, ideia que cabe numa linha de planilha.
 
@@ -102,10 +118,10 @@ No experimento, o painel tem só dois ajustes: um inclina a reta; o outro a sobe
 <div data-widget="treino"></div>
 
 <div class="g-box g-warn" markdown="1">
-**Duas palavras, dois sentidos.** O ajuste que sobe ou desce a reta é chamado de **viés** matemático (*bias*). O **viés algorítmico** do capítulo 4 é outra conversa: padrões de resultado que podem prejudicar grupos de forma desigual. Um nome parecido não transforma os dois no mesmo problema.
+**Duas palavras, dois sentidos.** O ajuste que sobe ou desce a reta é chamado de **viés** matemático (*bias*). O **viés algorítmico** do [capítulo 6](/ia/vies/) é outra conversa: padrões de resultado que podem prejudicar grupos de forma desigual. Um nome parecido não transforma os dois no mesmo problema.
 </div>
 
-Diminuir o erro nesse conjunto é uma parte do trabalho. A outra é [conferir com exemplos que ficaram fora do treino](https://www.3blue1brown.com/lessons/gradient-descent/). No caso do Caio: acertar o passado da planilha não prova que o modelo vai ajudar uma família amanhã. E quem escolheu medir acerto, em vez de medir quantas famílias receberam ajuda? Essa escolha não saiu da equação.
+Diminuir o erro nesse conjunto é uma parte do trabalho. A outra é [conferir com exemplos que ficaram fora do treino](https://www.3blue1brown.com/lessons/gradient-descent/). No caso do Caio: acertar noventa e cinco em cada cem, num passado em que quase ninguém sai, não prova que o modelo vai ajudar uma família amanhã. E quem escolheu medir acerto, em vez de medir quantas famílias receberam ajuda? Essa escolha não saiu da equação.
 
 ## Quem dá a resposta?
 
@@ -145,7 +161,7 @@ Lado a lado com o experimento anterior, a diferença é quem traz a resposta:
 
 <div data-widget="kmeans"></div>
 
-No caso do Caio, um agrupamento das estudantes em quatro grupos sairia com fronteiras tão nítidas quanto as do experimento. Quem daria nome a cada grupo? E o que esse nome passaria a decidir?
+No caso do Caio, um agrupamento de estudantes em quatro grupos sairia com fronteiras tão nítidas quanto as do experimento. Quem daria nome a cada grupo? E o que esse nome passaria a decidir?
 
 ## E quando só existe recompensa?
 
@@ -163,19 +179,20 @@ Em 2004 e 2005, quando eu fazia iniciação científica, colegas do laboratório
 
 No [treino de linguagem que nos interessa aqui](https://www.3blue1brown.com/lessons/mini-llm/), os exemplos são trechos de texto, e uma tarefa central é prever o próximo pedaço. O próprio texto fornece a continuação com que comparar o palpite. É uma maneira de aprender padrões sem alguém precisar escrever uma regra para cada frase.
 
-Daí vem a ponte: **a rede que recebe pixels pode aprender padrões de imagem; a que recebe texto pode aprender padrões de linguagem.** No próximo capítulo, vamos acompanhar como o contexto altera o que cada pedaço representa. Depois, como isso vira resposta. Conseguir continuar uma frase e ter evidência sobre a vida da estudante são trabalhos diferentes.
+Daí vem a ponte: **a rede que recebe pixels pode aprender padrões de imagem; a que recebe texto pode aprender padrões de linguagem.** No próximo capítulo, vamos acompanhar como o contexto altera o que cada pedaço representa. Depois, como isso vira resposta. Conseguir continuar uma frase e ter evidência sobre a vida de uma pessoa são trabalhos diferentes.
 
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** o time faz busca ativa em doze escolas e ganhou prazo até a volta às aulas para mostrar uma versão própria. Lia ficou com a demonstração; Iara manteve na mesa a proposta da fornecedora, a "IA que prevê quem vai evadir", e ninguém tinha resolvido quem daria suporte.
-- **Em disputa:** Registrar mais aproxima o time da vida das famílias, mas também ocupa tempo e guarda mais informação sobre elas. Qual ausência de dado muda uma decisão?
+- **Onde estávamos:** depois do vazamento, as famílias foram avisadas, a planilha ficou com quatro colunas e códigos no lugar dos nomes, e Caio passou a construir com dados inventados. Aída acompanha o que entra e o que sai.
+- **Em disputa:** registrar mais aproxima o time da vida das famílias, duas semanas depois de vazar o que já estava registrado. Qual ausência de dado muda uma decisão?
 - **Caminhos na mesa:**
-  - *Caio:* comparar primeiro os registros que já existem. Pode encontrar algo útil hoje, mas carrega os pontos cegos da planilha.
-  - *Bia:* ouvir e registrar motivos nas visitas. Ganha contexto, mas reduz a quantidade de contatos e aumenta o cuidado necessário com os registros.
-  - *Lia:* suspender o modelo e mapear as lacunas com o time. Evita uma previsão prematura, mas pode adiar um sinal que já ajudaria.
-- **O que o time fez, por enquanto:** deixou o modelo de previsão na gaveta e experimentou o registro proposto por Bia em algumas visitas. Caio guardou a comparação dos turnos para revisão. O contato que não coube precisou ser remarcado; ouvir melhor não tinha saído de graça.
+  - *Caio:* juntar mais colunas e treinar de novo. Pode achar um sinal que ninguém viu, mas pede às famílias mais do que elas acabaram de perder.
+  - *Bia:* três perguntas por visita, sem nome, e a família responde se quiser. Traz o que não cabe na planilha, mas toma tempo de porta.
+  - *Lia:* deixar o modelo na gaveta e escrever o que falta nele. Evita uma previsão ruim, mas não ajuda ninguém esta semana.
+- **O que o time fez, por enquanto:** o modelo foi para a gaveta com um bilhete: "acerta 95% porque quase ninguém sai; não sabe o que é sexta". Bia começou as três perguntas em algumas visitas. Caio guardou uma comparação entre os turnos para olhar depois.
+- **Saldo da volta:** ficou pronto o registro de três perguntas. Custou 3 visitas que não couberam na agenda.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">

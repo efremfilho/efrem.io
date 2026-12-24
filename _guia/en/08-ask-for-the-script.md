@@ -4,25 +4,31 @@ subtitle: "Determinism, scripts, and reproducibility."
 description: "When the result must follow a rule, ask for code that runs that rule. Repeating the calculation helps; checking what it counts is still your job."
 lang: en
 ref: deterministic
-order: 10
+order: 8
 part: 2
 permalink: /ai/ask-for-the-script/
 interactive: "same question, ten times"
 piece: "the counting script, with ten test cases"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**Lia's journey** · scene 10
+**Lia's journey** · scene 8
 
-Iara took the number Lia sent to the education secretary: thirty-seven students with five consecutive absences. That afternoon, checking the same list, Caio got forty-one from the assistant. Instead of asking for another number, he requested the counting code and set aside cases to check by hand. Bia read the script's explanation: "does this count enrollments or people? There are transfers on this list." The code repeated the calculation; the question was still open. Lia wanted to correct the report before the next meeting. Iara needed to know what she could claim now. Waiting for a better rule also had a cost — but did repeating a number give it any certainty?
+Monday morning, Lia asks the assistant how many names are on the list. Sixty-one. She sends it to Iara, who takes it to the education secretary at eleven.
+
+In the afternoon, Caio asks the same question, with the same file: sixty-six. He asks again: sixty-one. Maia, who had asked for "the latest number," has already sent sixty-six in her organization's report, with a copy to the secretary's office.
+
+Caio stops asking for the number and asks for the code that does the counting. Bia reads the plain-language explanation that comes back and stops at one line: "is this counting enrollments or counting people?" Five students had changed schools and appeared in both. The assistant settled that one way or the other on each request, without saying so.
+
+Iara calls from the hallway. The secretary wants to know which of the two holds, and the meeting starts again in ten minutes. Which of the two numbers was wrong, if nobody had said what was supposed to be counted?
 </div>
 
 During a live training session, I complained about the agent's work. I asked for a data analysis with the instruction to run code, copied the generated code into another environment, and it redid the whole analysis, identically. Then I asked how the outliers had been found. The answer was in the code: it had just taken the five largest. That didn't justify calling the values outliers. I was already thinking the agent was lazy, just like us. I complained out loud — and someone in the room reminded me that my own request said exactly "list the five largest." It was all there, for anyone who wanted to read it: the bad criterion, and whose it was.
 
 The code put the mistake in plain sight. It just wasn't the mistake I expected to find. That's why asking for the script helps: I can check the procedure, including when it faithfully carries out a bad idea of mine.
 
-Ask an AI assistant the same thing twice and you may get two different answers. Sometimes only the wording changes. Sometimes the number changes. That's not a defect: it's the normal behavior of a system that, as we saw in [chapter 3](/ai/inside-a-language-model/), rolls the dice on the most plausible continuation.
+Ask an AI assistant the same thing twice and you may get two different answers. Sometimes only the wording changes. Sometimes the number changes. That's not a defect: it's the normal behavior of a system that, as we saw in [chapter 5](/ai/inside-a-language-model/), rolls the dice among the plausible continuations.
 
 For writing an email, great — variety is welcome. For adding up this month's reimbursement spreadsheet, it's a problem.
 
@@ -36,7 +42,7 @@ I [tried reorganizing an exported spreadsheet into several tabs of an existing t
 
 That's what I seek when I ask for the script: **turning a defined rule into a procedure I can inspect, run, and reproduce**. A deterministic routine repeats its result given the same inputs and conditions. When next month's spreadsheet arrives, I want to apply the same rule to the new input, rather than ask the agent to invent again how to reorganize it. I also recorded a [video about deterministic and probabilistic processes](/blog/en/deterministic-vs-probabilistic-agentic-processes/).
 
-A bit of math helps explain the problem. In a simplified example, if three independent steps must all succeed and do so 70%, 90%, and 98% of the time, the whole chain succeeds [close to 61%](/blog/en/multi-agent-systems-and-compounding-errors/) of the time. Real processes can have related errors, so multiplying isolated rates isn't enough. Replacing a step with verifiable code helps control a source of variation; it doesn't automatically make that step 100% accurate.
+A bit of math helps explain the problem. In a simplified example, if three independent steps must all succeed and do so 70%, 90%, and 98% of the time, the whole chain succeeds [close to 62%](/blog/en/multi-agent-systems-and-compounding-errors/) of the time. Real processes can have related errors, so multiplying isolated rates isn't enough. Replacing a step with verifiable code helps control a source of variation; it doesn't automatically make that step 100% accurate.
 
 ## What if the AI wrote the code instead of the answer?
 
@@ -131,17 +137,34 @@ In the projects I build, that design usually follows four stages:
 	<figcaption><strong>Board source:</strong> the author's production hybrid-process architecture (Maranhão Filho, <em>Product people: don't be afraid of a script</em>, 2025).</figcaption>
 </figure>
 
+<figure class="g-peca">
+<div class="g-peca-title">Drawing of the round <span>Where the 61 and the 66 came from</span></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Who is in the file</th><th>Counting enrollments</th><th>Counting people</th></tr></thead><tbody>
+<tr><td>5 students who changed schools, listed in both</td><td>10</td><td>5</td></tr>
+<tr><td>56 students who did not</td><td>56</td><td>56</td></tr>
+<tr class="new"><td><strong>Total</strong></td><td class="x"><strong>66</strong></td><td class="g"><strong>61</strong></td></tr>
+</tbody></table></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Test case</th><th>The script has to answer</th></tr></thead><tbody>
+<tr><td>4 absences in a row</td><td>not on the list</td></tr>
+<tr><td>5 absences in a row</td><td>on the list</td></tr>
+<tr><td>changed schools and appears in two</td><td>on the list once, at the current school</td></tr>
+<tr><td>missed the last 4 Fridays (Ian)</td><td>on the list, by the same-day rule</td></tr>
+<tr><td>… and six more</td><td>counted by hand by Bia</td></tr>
+</tbody></table></div>
+<figcaption>Both counts are right, for different questions. The ten cases exist so the question can't change without anyone noticing.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** there was a lookup over the FAQ that showed page and version. When documents contradicted each other, the team suspended the guidance and asked Iara to decide; one school was left waiting for an answer because of it.
-- **In dispute:** What does counting a person mean in this list? Who decides the rule before debating which calculation is right?
+- **Where we were:** the team drew the flow and wrote the mini-PRD. The list started using three rules and went from thirty-seven to sixty-one names, now with Ian; there are still twenty-four visits a week. Exceptions go through Lia.
+- **In dispute:** what does it mean to count a person on this list? Who decides that before arguing about which count is right?
 - **Paths on the table:**
-  - *Caio:* request the script and test the rule against known cases. That provides a procedure to check and repeat, but the team still needs to decide what it should count.
-  - *Bia:* check the list by hand before correcting the report. That may meet today's urgent need, but uses time reserved for visits and does not solve the next list.
-  - *Lia:* remove the number from the report until the definition is settled. That avoids maintaining false certainty, but leaves Iara without the indicator she took to the meeting.
-- **What the team did, for now:** warned that the number needed correcting and adopted Caio's proposed script. Bia assembled ten cases, including a transfer, to review with him. Lia recorded what the count included. The correction arrived after the meeting, and Iara had to return to the subject.
+  - *Caio:* ask for the script and test it on known cases. It gives a count that repeats, but if the rule is wrong it comes out wrong the same way every time.
+  - *Bia:* count by hand now and answer the secretary today. It meets the emergency, but takes the afternoon and doesn't solve next Monday.
+  - *Lia:* take the number out of the report until the definition is settled. It avoids propping up a false certainty, but leaves Iara empty-handed in the hallway.
+- **What the team did, for now:** it said the number was under review and went with the script. Bia put together ten test cases, including a transfer and Ian. Lia recorded the definition: count people, at their current school. That gives sixty-one. The correction arrived after the meeting, and Maia's report had already gone out with sixty-six.
+- **Balance of the round:** a script with ten test cases is ready. It cost 3 visits.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">

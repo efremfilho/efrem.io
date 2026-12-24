@@ -4,25 +4,31 @@ subtitle: "Determinismo, scripts e replicabilidade."
 description: "Quando o resultado precisa seguir uma regra, vale pedir código que execute essa regra. Repetir a conta ajuda; conferir o que ela conta continua sendo seu trabalho."
 lang: pt-BR
 ref: deterministic
-order: 10
+order: 8
 part: 2
 permalink: /ia/pedir-o-script/
 interactive: "mesma pergunta, dez vezes"
 piece: "o script de contagem, com dez casos de teste"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**A jornada da Lia** · cena 10
+**A jornada da Lia** · cena 8
 
-Iara levou ao secretário o número enviado por Lia: trinta e sete estudantes com cinco faltas seguidas. À tarde, ao conferir a mesma lista, Caio recebeu quarenta e um do assistente. Em vez de pedir outro número, pediu o código da contagem e separou casos para conferir à mão. Bia leu a explicação do script: "isso conta matrículas ou pessoas? Tem transferência nessa lista". O código repetia a conta; a pergunta ainda estava aberta. Lia queria corrigir o relatório antes da próxima reunião. Iara precisava saber o que podia afirmar agora. Aguardar uma regra melhor também tinha custo — mas repetir um número dava a ele alguma certeza?
+Segunda de manhã, Lia pergunta ao assistente quantos nomes há na lista. Sessenta e um. Manda para Iara, que leva ao secretário às onze.
+
+À tarde, Caio faz a mesma pergunta, com o mesmo arquivo: sessenta e seis. Pergunta de novo: sessenta e um. Maia, que tinha pedido "o número mais atual", já mandou sessenta e seis no relatório da organização dela, com cópia para o gabinete.
+
+Caio para de pedir o número e pede o código da contagem. Bia lê a explicação que volta em português e para numa linha: "isso aqui conta matrícula ou conta gente?" Cinco estudantes tinham mudado de escola e apareciam nas duas. O assistente resolvia isso de um jeito ou de outro a cada pedido, sem avisar.
+
+Iara liga do corredor. O secretário quer saber qual dos dois vale, e a reunião recomeça em dez minutos. Qual dos dois números estava errado, se ninguém tinha dito o que era para contar?
 </div>
 
 Numa formação, ao vivo, eu reclamei do trabalho que o agente tinha feito. Pedi uma análise de dados com a instrução de rodar código, copiei o código gerado para outro ambiente e ele refez a análise inteira, igual. Aí perguntei como os valores fora da curva tinham sido encontrados. A resposta estava no código: ele só tinha pegado os cinco maiores. Aquilo não justificava chamar os valores de fora da curva. Eu já estava achando o agente preguiçoso igual a gente. Reclamei em voz alta — e alguém da sala lembrou que o meu pedido dizia exatamente "liste os cinco maiores". Estava tudo lá, para quem quisesse ler: o critério ruim, e de quem ele era.
 
 O código deixou o erro à vista. Só não era o erro que eu esperava encontrar. É por isso que pedir o script ajuda: posso conferir o procedimento, inclusive quando ele executa direitinho uma ideia ruim minha.
 
-Pergunte duas vezes a mesma coisa para um assistente de IA e você pode receber duas respostas diferentes. Às vezes só muda a redação. Às vezes muda o número. Isso não é defeito: é o funcionamento normal de um sistema que, como vimos no [capítulo 3](/ia/por-dentro-do-modelo/), sorteia a continuação mais plausível.
+Pergunte duas vezes a mesma coisa para um assistente de IA e você pode receber duas respostas diferentes. Às vezes só muda a redação. Às vezes muda o número. Isso não é defeito: é o funcionamento normal de um sistema que, como vimos no [capítulo 5](/ia/por-dentro-do-modelo/), sorteia entre as continuações plausíveis.
 
 Para escrever um e-mail, ótimo — variedade é bem-vinda. Para somar a planilha de reembolsos do mês, é um problema.
 
@@ -36,7 +42,7 @@ Eu [tentei reorganizar uma planilha de exportação em várias abas de um modelo
 
 É isso que procuro quando peço o script: **transformar uma regra definida num procedimento que eu consiga inspecionar, executar e reproduzir**. Uma rotina determinística, com as mesmas entradas e condições, repete o resultado. Quando a planilha do mês seguinte chegar, quero aplicar a mesma regra à entrada nova, não pedir ao agente que invente de novo como reorganizá-la. Gravei também um [vídeo sobre processos determinísticos e probabilísticos](/blog/pt/deterministic-vs-probabilistic-agentic-processes/).
 
-Tem uma conta que ajuda a lembrar o problema. Num exemplo simplificado, se três etapas independentes precisam acertar e acertam 70%, 90% e 98% das vezes, o conjunto acerta [perto de 61%](/blog/pt/multi-agent-systems-and-compounding-errors/). Processos reais podem ter erros relacionados, então não basta multiplicar taxas soltas. Trocar uma etapa por código verificável ajuda a controlar uma fonte de variação; não transforma automaticamente aquela etapa em 100% de acerto.
+Tem uma conta que ajuda a lembrar o problema. Num exemplo simplificado, se três etapas independentes precisam acertar e acertam 70%, 90% e 98% das vezes, o conjunto acerta [perto de 62%](/blog/pt/multi-agent-systems-and-compounding-errors/). Processos reais podem ter erros relacionados, então não basta multiplicar taxas soltas. Trocar uma etapa por código verificável ajuda a controlar uma fonte de variação; não transforma automaticamente aquela etapa em 100% de acerto.
 
 ## E se a IA escrevesse o código em vez da resposta?
 
@@ -131,17 +137,34 @@ Nos projetos que construo, esse desenho costuma seguir quatro etapas:
 	<figcaption><strong>Fonte do quadro:</strong> arquitetura de processos híbridos em produção do autor (Maranhão Filho, <em>Pessoas de produto, não tenham medo de um script</em>, 2025).</figcaption>
 </figure>
 
+<figure class="g-peca">
+<div class="g-peca-title">Desenho da volta <span>De onde saíram o 61 e o 66</span></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Quem está no arquivo</th><th>Contando matrículas</th><th>Contando pessoas</th></tr></thead><tbody>
+<tr><td>5 estudantes que mudaram de escola, nas duas</td><td>10</td><td>5</td></tr>
+<tr><td>56 estudantes que não mudaram</td><td>56</td><td>56</td></tr>
+<tr class="new"><td><strong>Total</strong></td><td class="x"><strong>66</strong></td><td class="g"><strong>61</strong></td></tr>
+</tbody></table></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Caso de teste</th><th>O script tem de responder</th></tr></thead><tbody>
+<tr><td>4 faltas seguidas</td><td>não entra</td></tr>
+<tr><td>5 faltas seguidas</td><td>entra</td></tr>
+<tr><td>mudou de escola e aparece em duas</td><td>entra uma vez, na escola atual</td></tr>
+<tr><td>faltou nas 4 últimas sextas (o Ian)</td><td>entra, pela regra do mesmo dia</td></tr>
+<tr><td>… e mais seis</td><td>contados à mão pela Bia</td></tr>
+</tbody></table></div>
+<figcaption>As duas contas estão certas para perguntas diferentes. Os dez casos existem para que a pergunta não mude sem alguém perceber.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** havia uma consulta às perguntas frequentes que mostrava página e versão. Quando os documentos se contradiziam, o time suspendia a orientação e pedia decisão a Iara; uma escola ficou esperando retorno por isso.
-- **Em disputa:** O que significa contar uma pessoa nessa lista? Quem decide a regra antes de discutir qual conta está certa?
+- **Onde estávamos:** o time desenhou o fluxo e escreveu o mini-PRD. A lista passou a usar três regras e foi de trinta e sete para sessenta e um nomes, agora com Ian; as visitas continuam vinte e quatro por semana. As exceções passam pela Lia.
+- **Em disputa:** o que significa contar uma pessoa nessa lista? Quem decide isso antes de discutir qual conta está certa?
 - **Caminhos na mesa:**
-  - *Caio:* pedir o script e testar a regra com casos conhecidos. Dá um procedimento para conferir e repetir, mas o time ainda precisa decidir o que ele deve contar.
-  - *Bia:* conferir a lista à mão antes de corrigir o informe. Pode atender à urgência de hoje, mas consome o tempo reservado às visitas e não resolve a próxima lista.
-  - *Lia:* retirar o número do relatório até fechar a definição. Evita sustentar uma certeza falsa, mas deixa Iara sem o indicador que levou à reunião.
-- **O que o time fez, por enquanto:** avisou que o número precisava de correção e adotou o script proposto por Caio. Bia montou dez casos, incluindo transferência, para revisar com ele. Lia registrou o que a contagem incluía. A correção chegou depois da reunião, e Iara teve de voltar ao assunto.
+  - *Caio:* pedir o script e testar com casos conhecidos. Dá uma conta que se repete, mas ela sai errada do mesmo jeito toda vez se a regra estiver errada.
+  - *Bia:* contar à mão agora e responder ao secretário ainda hoje. Atende à urgência, mas toma a tarde e não resolve a próxima segunda.
+  - *Lia:* tirar o número do relatório até fechar a definição. Evita sustentar uma certeza falsa, mas deixa Iara de mãos vazias no corredor.
+- **O que o time fez, por enquanto:** avisou que o número estava em revisão e ficou com o script. Bia montou dez casos para testar, com uma transferência e com o Ian. Lia registrou a definição: conta pessoa, na escola atual. Dá sessenta e um. A correção chegou depois da reunião, e o relatório da Maia já tinha saído com sessenta e seis.
+- **Saldo da volta:** ficou pronto um script com dez casos de teste. Custou 3 visitas.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">

@@ -9,15 +9,19 @@ part: 3
 permalink: /ai/beyond-text/
 interactive: "four conversions and what to ask each one"
 piece: "the rule for what can be recorded and how long it's kept"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
 **Lia's journey** · scene 14
 
-The communication trial reserved earlier did not produce one winning format: one family asked for audio to listen to later; another preferred a short message they could forward. Bia wanted to keep both; Caio pointed out that each version would need to follow changes in guidance. To save time after visits — since filling in the new form had already cost a contact — Bia also began recording her own voice notes.
+September. Of the ten families in the trial, four watched the video and eight listened to the audio. Bia likes the idea and applies it to herself: instead of filling in the form, she records her own notes in the car, between one door and the next. Lia asks an agent for the transcript and a summary per family.
 
-Lia asked an agent for transcripts and summaries by family. Caio reviewed one with Bia: where she said "perhaps she changed shifts," the summary stated that the student had changed; another sentence appeared as the mother's words, but was Bia's interpretation. Going back to the audio settled those questions. Would it settle the ones in records nobody could review that day? Bia wanted to keep the voice notes to preserve context; Caio wanted a short record so service could continue. What needed to reach the next person: what was said, what was understood, or what remained to be checked?
+In the note, Bia says: "the mother thinks maybe she'll be back on Monday, if the daycare opens." The summary says: "return confirmed for Monday." In the app, the case shows as resolved, and the family leaves the queue. The following Thursday, the school calls: the student hadn't come back, and nobody had gone to find out why.
+
+Caio goes back to the audio and finds the "maybe." He asks how many others vanished the same way. To know, someone would have to listen to everything again.
+
+That same day, another mother sees the phone in Bia's hand. "You can write it down. Don't record it. Last time, my son's information ended up on the internet." What needs to reach the next person: what was said, what was understood, or what's left to check?
 </div>
 
 For a long time I could only use generative AI professionally with text — I even [asked in public whether I was missing something](/blog/en/am-i-missing-out-on-multimodal-ai/). Today I [record conversations to think about later](/blog/en/recording-calls-to-think-with-claude/). Talking to the machine, for me, depends on the stage of the work. [I started talking a lot more with agents](/blog/en/coding-agents-are-becoming-a-commodity/) and have been finding my multimodal process: I talk to brainstorm, and I stop to write when I need to think before I send — especially in reviews. The machine now accepts the world in the format it happens in. The use that serves me best is one of the simplest: I share my screen with a voice assistant and ask it to guide me through a setup I haven't mastered. "Click the menu on the left. See the button on the right?" It's tech support that sees what I'm seeing.
@@ -26,11 +30,11 @@ This has a name — **multimodal** models — and it raises one question before 
 
 ## What changes when the input isn't text?
 
-An image can be represented as a grid of numbers ([chapter 2](/ai/how-machines-learn/)); audio, as measurements of a sound wave. That makes the materials available to computation. It doesn't mean every tool uses the same machinery for everything.
+An image can be represented as a grid of numbers ([chapter 4](/ai/how-machines-learn/)); audio, as measurements of a sound wave. That makes the materials available to computation. It doesn't mean every tool uses the same machinery for everything.
 
 Some transcription systems learn to [predict text from audio](https://arxiv.org/abs/2212.04356). Some image generators [learn to remove noise in stages](https://arxiv.org/abs/2006.11239): imagine an image emerging from static, an analogy for the process, not a photograph hidden inside. You don't need to master those calculations to use them; you need to recognize that requesting a transcript, reading an image, and generating another image are different tasks.
 
-The practical question remains: what was captured from the original, and what was added or interpreted? [Chapter 3](/ai/inside-a-language-model/) helps you question fluency; it does not prove fidelity when the input is voice or image either.
+The practical question remains: what was captured from the original, and what was added or interpreted? [Chapter 5](/ai/inside-a-language-model/) helps you question fluency; it does not prove fidelity when the input is voice or image either.
 
 <div class="g-lia g-lia-missao" markdown="1">
 **Provocation:** before opening each tab, answer this: if the transcript of a visit comes with a sentence nobody said, who is going to notice — and when?
@@ -58,7 +62,7 @@ The practical question remains: what was captured from the original, and what wa
 
 **What you gain.** An illustration for your materials, a sketch of a screen, variations on an idea in seconds.
 
-**Where it tends to go wrong.** It repeats the stereotypes from training ([chapter 4](/ai/bias/)): ask for "a scientist" a few times and watch who shows up. It can produce something that looks like a photograph of a real person.
+**Where it tends to go wrong.** It repeats the stereotypes from training ([chapter 6](/ai/bias/)): ask for "a scientist" a few times and watch who shows up. It can produce something that looks like a photograph of a real person.
 
 **The question.** Will the people who see this image know it was generated? Should they know?
 
@@ -66,7 +70,7 @@ The practical question remains: what was captured from the original, and what wa
 
 **What you gain.** Narration for your materials, a short explainer video, accessibility for people who don't read.
 
-**Where it tends to go wrong.** It's the use that consumes the most energy ([chapter 6](/ai/physical-cost/)). And it's the one that comes closest to putting words in someone's mouth.
+**Where it tends to go wrong.** It's the use that consumes the most energy ([chapter 13](/ai/physical-cost/)). And it's the one that comes closest to putting words in someone's mouth.
 
 **The question.** Whose voice and face are these — and did that person agree?
 
@@ -94,14 +98,14 @@ In a process I worked on that receives photos of ID documents, reading the text 
 - **Classic vision algorithms**, which aren't generative, to look for tampering: odd edges, a photo pasted on top, signs of editing.
 - **A deterministic lookup** in a registry service, to see whether the document number matches the name.
 
-None of these steps, by itself, proves a document is authentic. That made it clear to me that "using AI" does not mean using *one* model: it means choosing the right technique for each piece — and, where a reliable source exists, checking the source instead of asking for an opinion ([chapter 10](/ai/ask-for-the-script/)). Because the workflow involves personal data and may involve sensitive data, the care discussed in [chapter 5](/ai/data-and-privacy/) applies: purpose and an applicable legal basis, minimum access, and tests with fictional data when real data is unnecessary.
+None of these steps, by itself, proves a document is authentic. That made it clear to me that "using AI" does not mean using *one* model: it means choosing the right technique for each piece — and, where a reliable source exists, checking the source instead of asking for an opinion ([chapter 8](/ai/ask-for-the-script/)). Because the workflow involves personal data and may involve sensitive data, the care discussed in [chapter 3](/ai/data-and-privacy/) applies: purpose and an applicable legal basis, minimum access, and tests with fictional data when real data is unnecessary.
 
 ## So what's different from text?
 
 Three things, and all three call for more care, not less:
 
 1. **Checking takes more work.** Rereading a paragraph takes seconds; listening again to ten minutes of audio takes ten minutes. What's laborious to check tends not to get checked.
-2. **The data is more sensitive.** A voice and a face identify a person in a way a name doesn't ([chapter 5](/ai/data-and-privacy/)). A recording of a visit brings along with it the home, the children in the background, what the family shared in confidence.
+2. **The data is more sensitive.** A voice and a face identify a person in a way a name doesn't ([chapter 3](/ai/data-and-privacy/)). A recording of a visit brings along with it the home, the children in the background, what the family shared in confidence.
 3. **It costs more**, in money and in energy.
 
 A question I'm leaving unanswered on purpose: is transcribing everything a better record of the work, or is it starting to keep what used to get lost, for good reasons?
@@ -114,17 +118,24 @@ A question I'm leaving unanswered on purpose: is transcribing everything a bette
 4. **What happens if it's wrong?** A meeting summary with an error is different from a visit record with an error.
 5. **Is it really needed?** Sometimes three lines written by someone who was there are worth more than forty transcribed minutes.
 
+<figure class="g-peca">
+<div class="g-peca-title">Drawing of the round <span>Where did the "maybe" go?</span></div>
+<div class="gp-flow n3"><div><strong>Bia records</strong> "the mother thinks <mark>maybe</mark> she'll be back on Monday, <mark>if the daycare opens</mark>"</div><div><strong>The summary says</strong> "return confirmed for Monday"</div><div class="bad"><strong>The app does</strong> case resolved; the family leaves the queue</div></div>
+<div class="gp-box ok"><span class="gp-k">After the fix</span><p>situation: not back yet<br>next step: call on Monday afternoon<br><strong>to confirm:</strong> did the daycare open? did she go to class?</p><p class="gp-hand">field still open, nobody leaves the queue</p></div>
+<figcaption>The doubt vanished between the speech and the summary. The new field exists to give it somewhere to live.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** the delivery became the day's list and a minimal aggregate dashboard, as Caio proposed. Bia tested the list with two people, using fictional data, and Iara reviewed the dashboard. Offline work was left out, and that field problem remained unsolved.
-- **In dispute:** Talking saves recording time, but listening again and checking also occupies someone. When does an interpretation start to look like a statement from the family?
+- **Where we were:** the credits ran out mid-month, and nobody could say who had spent them. The team separated folders, keys, and accounts by project, replaced with a script what didn't need a model, and tried video and audio with ten families.
+- **In dispute:** speaking saves time on recording, and checking gives that time back. When does an interpretation start to look like something the family declared?
 - **Paths on the table:**
-  - *Bia:* keep the voice notes and consult them when questions arise. That preserves details, but accumulates information about families and requires later listening.
-  - *Caio:* record only status, next step, and unresolved questions. That makes records easier to use, but may erase context needed to interpret a case.
-  - *Lia:* transcribe and link each summary to its source passage. That helps checking, but multiplies records and does not by itself fix a mistaken interpretation.
-- **What the team did, for now:** tested Lia's proposal on ten notes, reviewed by the person who made the visit. Bia corrected the attribution; Caio marked the shift change as a hypothesis. The team defined access and retention periods. Transcription went quickly; checking consumed part of the afternoon, and the rest did not enter the record as confirmed facts.
+  - *Bia:* keep the audio and listen again when there's doubt. It preserves what was said, but piles up families' lives in a folder.
+  - *Caio:* record just three things: situation, next step, and doubt. It's quick to read, but erases the context you'd miss later.
+  - *Lia:* keep the summary tied to the stretch of audio it came from. It helps with checking, but only if someone has time to click.
+- **What the team did, for now:** Lia's proposal, with an addition from Caio: "maybe" became a field of its own, "to confirm," and a case with that field open doesn't leave the queue. Only the note of whoever visited gets recorded, never the family; the audio is gone in thirty days. Whoever went to the home reviews the summary.
+- **Balance of the round:** the "to confirm" field is ready. It cost 2 visits.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">

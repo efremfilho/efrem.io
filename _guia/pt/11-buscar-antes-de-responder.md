@@ -4,21 +4,27 @@ subtitle: "Busca em fontes, recuperação e autoridade."
 description: "O modelo não leu os documentos da sua organização. Como fazer com que ele consulte a página certa na hora certa — e diga quando não achou?"
 lang: pt-BR
 ref: retrieval
-order: 9
+order: 11
 part: 2
 permalink: /ia/buscar-antes-de-responder/
 interactive: "que trechos você levaria?"
 piece: "as dez perguntas mais repetidas, com a página que responde cada uma"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**A jornada da Lia** · cena 9
+**A jornada da Lia** · cena 11
 
-Iara ligou: uma família tinha recebido duas visitas na mesma semana, cada pessoa seguindo "o protocolo". Lia tinha encurtado as instruções do projeto e cortado a indicação de qual documento valia em cada situação. Bia usava o formulário que conhecia de campo; Caio achou uma versão mais recente, que não mencionava o anexo em papel. Pediu ao agente: "compare as orientações e mostre onde divergem, com a página". Bia revisou e encontrou uma exceção que a comparação tinha perdido. A busca ajudou a enxergar a briga. Não decidiu quem podia encerrá-la. Enquanto Iara consultava a secretaria, quem responderia à próxima escola?
+Semana doze, volta às aulas. Na terça, uma dupla vai à casa do Ian saber como ficou a sexta. Na quinta, a outra dupla bate na mesma porta, com as mesmas perguntas. A avó atende: "vocês não conversam entre si?"
+
+As duas seguiam "o protocolo". Uma tinha o formulário de campo, em que a mesma dupla acompanha a família até o fim. A outra tinha a versão mais nova, em que vai quem estiver mais perto. A página de instruções não dizia qual valia: era uma das linhas que Lia cortou em maio para caber numa folha.
+
+Caio pede ao agente: "compare as duas orientações e mostre onde divergem, com a página". Voltam três diferenças. Bia confere e acha uma quarta, num anexo em papel que nunca foi digitalizado.
+
+A busca mostrou a briga. Não disse quem podia encerrá-la: isso é da secretaria, e a resposta só vem na semana que vem. Amanhã, às oito, uma escola espera orientação. O que se responde a ela?
 </div>
 
-Os dois capítulos anteriores deixaram um problema montado. O [capítulo 3](/ia/por-dentro-do-modelo/) mostrou que o modelo completa com o que é plausível quando não tem o fato. O [capítulo 8](/ia/contexto/) mostrou por que organizar os documentos importa mesmo quando todos cabem na janela. Sobra a pergunta: como entregar só o pedaço certo, na hora em que ele é necessário?
+Dois capítulos anteriores deixaram um problema montado. O [capítulo 5](/ia/por-dentro-do-modelo/) mostrou que o modelo completa com o que é plausível quando não tem o fato. O [capítulo 2](/ia/contexto/) mostrou por que organizar os documentos importa mesmo quando todos cabem na janela. Sobra a pergunta: como entregar só o pedaço certo, na hora em que ele é necessário?
 
 ## De onde o modelo tira o que sabe?
 
@@ -38,7 +44,7 @@ Qual das duas colunas você gostaria que respondesse a uma pergunta sobre o prot
 É essa a ideia que ficou conhecida pela sigla RAG (*retrieval-augmented generation*, geração aumentada por recuperação), nome que vem de um [artigo acadêmico](https://arxiv.org/abs/2005.11401). Tirando o nome, são quatro passos:
 
 1. **Cortar** os documentos em trechos.
-2. **Representar** cada trecho como um vetor — o *embedding* do capítulo 3 —, de modo que trechos de assunto parecido fiquem próximos.
+2. **Representar** cada trecho como um vetor — o *embedding* do [capítulo 5](/ia/por-dentro-do-modelo/) —, de modo que trechos de assunto parecido fiquem próximos.
 3. **Buscar**, a cada pergunta, os trechos mais próximos dela.
 4. **Responder** com esses trechos dentro da janela, pedindo que o modelo diga de qual deles tirou cada afirmação.
 
@@ -99,17 +105,32 @@ Talvez não, e essa é uma pergunta honesta para fazer antes de montar qualquer 
 
 Se você consegue responder às cinco, a parte técnica é a menor. Se não consegue, nenhuma técnica resolve.
 
+<figure class="g-peca">
+<div class="g-peca-title">Desenho da volta <span>Dois protocolos na mesma porta</span></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th></th><th>Formulário de campo</th><th>Versão mais nova</th></tr></thead><tbody>
+<tr><td class="gp-th">quem volta à família</td><td>a mesma dupla, até o fim</td><td>quem estiver mais perto</td></tr>
+<tr><td class="gp-th">quando voltar</td><td>em até 7 dias</td><td>em até 15 dias</td></tr>
+<tr><td class="gp-th">onde registrar</td><td>no papel, depois na planilha</td><td>só na planilha</td></tr>
+<tr class="new"><td class="gp-th">anexo em papel</td><td>obrigatório</td><td>não é citado <em>(achado pela Bia)</em></td></tr>
+</tbody></table></div>
+<div class="gp-cols">
+<div class="gp-box"><span class="gp-k">Terça, casa do Ian</span><p>dupla 1, com o formulário</p></div>
+<div class="gp-box bad"><span class="gp-k">Quinta, mesma casa</span><p>dupla 2, com a versão nova</p><p class="gp-hand">"vocês não conversam entre si?"</p></div>
+</div>
+<figcaption>Nenhuma das duplas errou o protocolo que tinha na mão. A linha que dizia qual valia tinha sido cortada em maio.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** o time passou a ter um arquivo de instruções compartilhado para os agentes. A versão curta de Lia, testada por Caio, já estava em uso, embora Bia tivesse pedido para preservar a origem das regras e essa revisão não tivesse terminado.
-- **Em disputa:** Encontrar um documento resolve a dúvida ou só revela versões em conflito? Quem tem autoridade para dizer qual vale?
+- **Onde estávamos:** no recesso, o time pôs o limite de faltas num lugar só e tirou da Lia parte das exceções: três situações qualquer dupla decide, e o resto entrou em rodízio. Ficou uma semana para montar a tela da demonstração.
+- **Em disputa:** achar o documento resolve a dúvida ou só mostra que há duas versões? Quem tem autoridade para dizer qual vale?
 - **Caminhos na mesa:**
-  - *Caio:* indexar todas as versões, identificadas, para localizar divergências. Ajuda a investigar, mas uma resposta ainda pode misturar regras incompatíveis.
-  - *Bia:* manter provisoriamente o formulário que as equipes usam. Preserva a continuidade, mas pode prolongar uma orientação superada.
-  - *Lia:* suspender as orientações em conflito até a secretaria decidir. Evita escolher sem autoridade, mas deixa perguntas sem resposta imediata.
-- **O que o time fez, por enquanto:** montou uma consulta às perguntas frequentes com página e versão. Nos conflitos, adotou a suspensão proposta por Lia e pediu decisão a Iara. Uma escola ficou esperando retorno; o custo da cautela apareceu na agenda, não na qualidade da busca.
+  - *Caio:* pôr todas as versões na consulta, cada uma identificada. Mostra as divergências, mas uma resposta ainda pode misturar duas regras.
+  - *Bia:* valer o formulário de campo até a secretaria decidir. Ninguém para, mas pode prolongar uma orientação superada.
+  - *Lia:* onde houver conflito, a consulta não responde e manda perguntar a Iara. Não finge autoridade, mas deixa escola esperando.
+- **O que o time fez, por enquanto:** uma consulta que mostra documento, versão e página, com a trava proposta por Lia. A linha cortada voltou para a página de instruções. A escola das oito esperou dois dias. Uma pessoa da dupla ligou para a avó do Ian e pediu desculpas.
+- **Saldo da volta:** ficou pronta a consulta aos protocolos, com página e versão. Custou 3 visitas: a repetida e duas que esperaram resposta.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">

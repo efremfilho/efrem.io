@@ -4,18 +4,24 @@ subtitle: "Language models, attention, and generation."
 description: "From text to number, from number to the next word. What happens between your question and the answer — and why is plausible not the same as true?"
 lang: en
 ref: inside-llm
-order: 3
+order: 5
 part: 1
 permalink: /ai/inside-a-language-model/
 interactive: "tokens + meaning in context + the next word"
 piece: "the questions that never go out without the source attached"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**Lia's journey** · scene 3
+**Lia's journey** · scene 5
 
-Lia described a student who had stopped attending school to an assistant, without giving a name. Three confident paragraphs came back, with likely causes and a recommendation. Bia recognized situations she encountered on visits: "that's exactly it." Caio asked to see where each claim came from. There was no document about this student. The text had moved from "this can happen" to "this happened to her" without warning. Lia had already copied a passage into the draft report. Bia didn't want to throw away the questions it suggested. If an explanation fits what the team believes, does that make it easier or harder to notice that nobody has checked it?
+Iara asks for one page: "explain to me why you're looking at a student who isn't on the list." It's due Monday. Lia describes the case to an approved assistant, with no name: sixteen, evening classes, absent on Fridays. Back come three confident paragraphs. The second one says: "the student shows a lack of interest in school, aggravated by a lack of family support."
+
+"That's exactly what we see," says Bia.
+
+Caio asks to underline where each piece comes from. Sixteen: from the request. Evening classes: from the request. Fridays: from the request. Lack of interest: from nowhere. Lack of family support: from nowhere. Nobody there had spoken with Ian, or with the grandmother he lives with. The text had gone from "it can happen" to "it happened to him" without saying so.
+
+Lia had already pasted the paragraph into the report. Bia doesn't want to throw away the questions it raises. If an explanation matches what the team already believed, does it become easier or harder to notice that nobody checked it?
 </div>
 
 The [previous chapter](/ai/how-machines-learn/) showed a network as a combination of operations adjusted through training. A *Transformer* is one way to organize such a network to relate parts of a sequence. The name sounds like something out of a movie. The question stays simple: *what goes in, what changes along the way, and what comes out?*
@@ -99,7 +105,11 @@ At the end of those steps comes a distribution: probabilities assigned to possib
 
 The control you adjusted is called **temperature**. In the experiment, lowering it concentrates the probabilities; raising it gives alternatives more room. It's a variety control. It isn't a truth button. Repeating the same wrong answer more consistently is still getting it wrong.
 
-Go back to Lia's scene. The assistant received a short description; it neither received nor searched for records supporting the causes it added. It could produce an explanation that fit the subject; it had no evidence for attributing it to that person. I often say it doesn't speak the truth: it speaks the next word you want to hear. That's a provocation. The mechanism isn't reading your wishes, and an answer can be correct. The problem is that fluency alone doesn't show where the claim came from.
+Go back to Lia's scene. The assistant received three pieces of information: age, shift, and the day of the absences. It neither received nor searched for records supporting the causes it added. It could produce an explanation that fit the subject; it had no evidence for attributing it to that person.
+
+And the explanation fit a little too well. An [evaluation of Busca Ativa Escolar](https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf), a real school outreach strategy used across Brazil, found "lack of interest in school or studying" in 45.2% of the recorded reasons. People wrote those, and the evaluation itself is wary: the number departs from national trends and may point to limits in how the data was collected. "Lack of interest" is the phrase that comes out easily, for the model and for us.
+
+I often say it doesn't speak the truth: it speaks the next word you want to hear. That's a provocation. The mechanism isn't reading your wishes, and an answer can be correct. The problem is that fluency alone doesn't show where the claim came from.
 
 One mistake that cost me work was less spectacular than inventing a biography. [While migrating an application](/blog/en/migrating-to-gpt-5-has-been-painful/), the agents did not recognize the new service I wanted to use. They treated the change as an error, undid the implementation, and reverted to the familiar default. They broke the application while trying to "fix" what they did not know. I had to bring current documentation into the project. The problem could return in later changes. An answer familiar to the model may be outdated for my work.
 
@@ -135,22 +145,34 @@ Four questions start following every use:
 
 1. **Where did this claim come from?** If it depends on a fact about your organization, was it supplied, found in a source, or merely inferred? A hypothesis doesn't become a fact because it is well written.
 2. **Is the information up to date?** Training doesn't update itself with every event. The assistant may search for recent data, but I need to check whether it did, and which source it used.
-3. **Do I need to apply an exact rule?** Then it is worth separating text generation from verifiable calculation, as in [chapter 10](/ai/ask-for-the-script/).
+3. **Do I need to apply an exact rule?** Then it is worth separating text generation from verifiable calculation, as in [chapter 8](/ai/ask-for-the-script/).
 4. **Does it fit?** Everything is counted in tokens: what you write, what you attach, what it answers.
 
 It's what I repeat in every training session: [before any sophisticated technique, the basics](/blog/en/before-rag-and-mcp-learn-the-basics/). Understanding how the model works, knowing how to choose one, and knowing what to put in the input solves most of the problems.
 
+<figure class="g-peca">
+<div class="g-peca-title">Drawing of the round <span>The paragraph Caio underlined</span></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Piece of the text</th><th>Where it came from</th><th>What the team did</th></tr></thead><tbody>
+<tr><td>"sixteen, evening classes"</td><td class="g">Lia's request</td><td>stays</td></tr>
+<tr><td>"absences on Fridays"</td><td class="g">Lia's request</td><td>stays</td></tr>
+<tr><td>"shows a lack of interest"</td><td class="x">no origin</td><td>becomes a question: what happens on Fridays?</td></tr>
+<tr><td>"lack of family support"</td><td class="x">no origin</td><td>becomes a question: who does he live with, and has anyone spoken with that person?</td></tr>
+<tr class="new"><td></td><td></td><td>one more question: what else could explain this?</td></tr>
+</tbody></table></div>
+<figcaption>What was true in the text was already in the request. What was new, nobody had told the model.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** the prediction model went into the drawer. On some visits, the team was trying out the record of reasons Bia proposed, and Caio set the comparison between school shifts aside for review. Listening better had cost a rescheduled contact.
-- **In dispute:** A useful hypothesis can become an invented fact the next time it is copied. How can they keep the question without turning a person into a character in the answer?
+- **Where we were:** the prediction model went into the drawer: it was 95% accurate because almost nobody leaves, and it gave Ian a low score. Bia started asking three questions on some visits, and nine families stopped opening the door after the notice about the leak.
+- **In dispute:** a useful hypothesis can turn into a fact in the next copy. How do you keep the question without turning a person into a character in the answer?
 - **Paths on the table:**
-  - *Lia:* stop using AI to draft the report for now. That reduces this route to error, but returns all the writing to the team.
-  - *Bia:* use the hypotheses as questions for visits. That may help them listen, but can also lead them to seek only what confirms the answer.
-  - *Caio:* require an origin for every claim about a case. That preserves some writing help, but adds checking work and does not guarantee the source is right.
-- **What the team did, for now:** removed the paragraph from the report. Bia kept the questions in a hypotheses section, including "what else could explain this?"; Caio reviewed the separation between accounts and assumptions. Lia would have to rewrite the passage before the meeting.
+  - *Lia:* take AI out of the report writing for now. It closes off that route to the mistake, but hands all the writing back to the team.
+  - *Bia:* take the hypotheses along on visits as questions. It helps the team listen, but can make a pair look only for what confirms them.
+  - *Caio:* only sentences with an origin go into the report. It keeps the writing support, but someone has to check, and the origin can be wrong too.
+- **What the team did, for now:** it went with Caio's rule. The paragraph left the report and became a sheet of questions, with one more at the end: "what else could explain this?" Iara got half a page, with what was known and what still wasn't.
+- **Balance of the round:** the rule "a sentence with no origin becomes a question" is ready. It cost 1 visit.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -214,6 +236,8 @@ A selection of career paths documented in sources consulted on November 15, 2026
 | Łukasz Kaiser | Moved to [OpenAI](https://forum.openai.com/public/events/virtual-event-learning-powerful-models-from-transformers-to-reasoners-and-beyond-dxm2qrm1au), where the 2025 event biography identifies him as a deep learning researcher. |
 | Illia Polosukhin | Co-founded the NEAR blockchain project and [NEAR AI](https://near.ai/company), whose stated aim is user-owned AI. |
 
+The figure from the school outreach evaluation: "lack of interest in school or studying" accounts for 45.2% of the reasons recorded on the platform. The report calls this an overrepresentation, says it diverges from national trends, and raises doubts about how reasons are categorized (UNICEF Brasil & Undime, 2025). The student in the scene is invented.
+
 #### References
 
 - 3Blue1Brown. (n.d.). *Neural networks* [Video series]. <https://www.3blue1brown.com/topics/neural-networks>
@@ -238,6 +262,7 @@ A selection of career paths documented in sources consulted on November 15, 2026
 - Sanderson, G. (2024, April 7). *Attention in transformers, step-by-step* [Illustrated lesson; text adaptation by Justin Sun]. 3Blue1Brown. <https://www.3blue1brown.com/lessons/attention/>
 - Sanderson, G. (2024, August 31). *How might LLMs store facts* [Illustrated lesson; text adaptation by Justin Sun]. 3Blue1Brown. <https://www.3blue1brown.com/lessons/mlp/>
 - Sanderson, G. (2024, November 20). *Large language models explained briefly* [Illustrated lesson; text adaptation by Justin Sun]. 3Blue1Brown. <https://www.3blue1brown.com/lessons/mini-llm/> Companion video: <https://www.youtube.com/watch?v=LPZh9BOjkQs>
+- UNICEF Brasil, & Undime. (2025). *Avaliação consolidada Busca Ativa Escolar: Relatório final* [Consolidated evaluation of the school outreach strategy: Final report]. <https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf>
 - Uszkoreit, J.. (2017, August 31). *Transformer: a novel neural network architecture for language understanding*. Google Research. <https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/>
 - Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., & Polosukhin, I. (2017). *Attention is all you need*. arXiv. <https://doi.org/10.48550/arXiv.1706.03762>
 

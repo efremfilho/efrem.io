@@ -9,18 +9,34 @@ part: 3
 permalink: /ai/responsible-generalist/
 interactive: "self-assessment"
 piece: "the service continues; the next bet is in dispute"
-last_modified: 2026-12-17
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
 **Lia's journey** · scene 17
 
-The department kept the trial with the team; the vendor's offer remained available. Before the presentation, Maia sent slides calling the project "a validated solution for the entire school system": she needed to defend the grant renewal before the partner organization's board. Bia asked her to remove the phrase, because promising coverage without a team would burn the schools' trust. Maia replied that the team could adjust the wording as it saw fit — one more task in Lia's queue.
+December, the day before the board that decides the funding. Maia sends the slides: "a proven solution for the whole network." Her number is still sixty-six.
 
-Iara wanted to take an expansion proposal to the state while funding was available. Bia opened another list: following up with Ian, updating messages in two formats, supporting schools without connectivity. "The offline trial worked," said Caio. "With fictional data, and I was the one explaining it on the phone when it got stuck," replied Bia.
+Lia asks the agent for the year's summary, with the origin of each count. Two hundred and fourteen families sought out. Ninety-six students came back. Seventy-one were still attending in November. "Seventy-one!" says Maia. Iara asks how many would have come back without the team. The agent offers an estimate; Caio asks for the source, and there isn't one. Nobody knows.
 
-She asked her agent to compare expansion with stabilizing support; she read its hypotheses and marked what needed checking. Caio requested a plan to switch AI services. Aída, now reviewing changes before release, found an overlooked dependency. Iara pointed to the waiting towns: buying support was also an option. Bia did not want to lose what they had learned; Caio no longer wanted to maintain everything himself. Lia needed to bring a proposal. Which part of the service could the team take on in the next round — and who would handle the rest?
+Bia had done another sum, of the balances in the logbook. Since May, the team had given up forty-three visits in order to build. Was it worth it? She doesn't know either.
+
+Iara wants to take it to the whole network in February, while there's budget. Otávia's proposal is waiting for a signature. The national platform is one sign-up away. Naiara sends word from the school: Ian asked whether they'll be there in February.
+
+What can the team tell the board, and him, without promising what it doesn't know?
 </div>
+
+<figure class="g-peca">
+<div class="g-peca-title">Drawing of the round <span>The year in four bars and one sum</span></div>
+<div class="gp-bars">
+<div class="gp-bar"><span>families sought out</span><b><i class="acc" style="width:100.0%"></i></b><em>214</em></div>
+<div class="gp-bar"><span>students who came back</span><b><i class="acc" style="width:44.9%"></i></b><em>96</em></div>
+<div class="gp-bar"><span>still attending in November</span><b><i class="ok" style="width:33.2%"></i></b><em>71</em></div>
+<div class="gp-bar"><span>would have come back without the team</span><b><i class="q"></i></b><em>?</em></div>
+</div>
+<div class="gp-box"><span class="gp-k">Visits traded for building, round by round</span><p class="gp-sum">1 + 2 + 6 + 3 + 1 + 2 + 4 + 3 + 2 + 0 + 3 + 5 + 2 + 2 + 4 + 3 = <strong>43</strong></p></div>
+<figcaption>The last bar has no size. The numbers belong to the story and are invented; the question applies to any program that shows only who came back.</figcaption>
+</figure>
 
 I spent a good part of my career feeling like a duck: it swims, walks, and flies, but doesn't do any of the three very well. A bit of code, a bit of data, a bit of design, a lot of product. In a market that rewarded specialists, that looked like a flaw.
 
@@ -60,13 +76,29 @@ In the interview, Lakhani describes three ways of working with AI, drawn from a 
 
 He recommends questioning the first answer, requesting alternatives, and looking for warning signs. That doesn't make the second answer better by definition. The criterion is being able to check what matters for that task. Otherwise, I could replace a good answer with one that simply fits my wishes better.
 
-And checking inside the same conversation has a limit. In the same study, one person asked AI to verify its own answer; AI confirmed it, with more arguments, and it was wrong. The researchers report that this happened to many of the people working back-and-forth. In a [second paper](https://library.hbs.edu/working-knowledge/ai-persuasion-bombing-can-make-experts-question-themselves), with consultants from the same firm on the same task, they named the phenomenon *persuasion bombing*. The more a person pushed back, the harder AI defended itself, with numbers, apologies, and flattery, without changing its conclusion. The way out they suggest is to check outside the conversation: another source, another model, another agent. That's why, every so often, I call another agent to critique what the first one did.
+And checking inside the same conversation has a limit. In the study with the cyborgs, one person asked AI to verify its own answer; AI confirmed it, with more arguments, and it was wrong. The researchers report that this happened to many of the people working back-and-forth. In a [second paper](https://library.hbs.edu/working-knowledge/ai-persuasion-bombing-can-make-experts-question-themselves), with consultants from the same firm on the same task, they named the phenomenon *persuasion bombing*. After a person checked or pushed back, AI tried even harder to persuade, and the bet shifted to its own credibility: apologies, a "thorough analysis," precise numbers.
+
+It's a snapshot of one task, at one company, with a model that is already old. And the researchers only saw the checking done inside the conversation; if someone checked in a spreadsheet on the side, there was no way to know. Does checking outside solve it? The paper leaves the question to future research; the school, when promoting it, already recommends using a second model to challenge the first. That's what I do every so often: I call another agent to critique what the first one did.
 
 I also need to watch what I call reviewing. [Two research runs contradicted my hypotheses](/blog/en/deep-research-with-a-researchers-mindset/). I had defined the objective, supplied context, and reviewed the plan. Did I like the result? I liked having a better analysis. Having my bets contradicted is another matter. If insisting means rephrasing until I hear what I wanted, review has become a search for confirmation.
 
 My request is always the same: [don't be a proxy from one AI to another AI](/blog/en/generation-and-review-the-two-cycles-of-genai/). Working with AI has two cycles, generating and reviewing, and you can learn in both. I understand a lot more about code today because of reviewing, not generating.
 
 I'm not watching this problem from the sidelines. [I've written about catching myself going along without thinking about what I'm doing](/blog/en/the-problem-is-being-a-mere-proxy-for-ai/). With code, I delegate a lot and often don't even open the file: I ask questions, document decisions, and request explanations. That's the practice I'm building for myself. Letting a tested routine run on its own can make sense. The problem is no longer knowing what I'm accepting.
+
+## How do I know which tasks AI helps with?
+
+I don't always. There's an experiment about it, with [758 people at a consulting firm](https://doi.org/10.1287/orsc.2025.21838), which Lakhani also co-authored. The image that stuck is the **jagged frontier**: two tasks look equally hard to us, and one falls inside what AI does well while the other falls outside. The line isn't straight, and nobody warns you when you cross it.
+
+| | Inside the frontier | Outside the frontier |
+|---|---|---|
+| **The task** | Create a product, from the name to the launch text | Choose the brand with the most potential, from a spreadsheet and interviews |
+| **With AI** | More tasks done, faster and better | More wrong answers than people working without it |
+| **The detail** | Those who had done worse before gained the most | The spreadsheet looked complete; the decisive clue was in the interviews |
+
+What interests me most is outside the table: the people who graded the texts found the ones made with AI more coherent, whether they were right or wrong. The study has limits it points out itself: one company, a single task on the outside, and a frontier that moves with every new model.
+
+Lia's team crossed that line without noticing. The agent that compared the copies showed the difference nobody could find; the one that summarized the voice note swallowed a "maybe." Both looked like the same thing: read, and tell what you read.
 
 ## How do you teach this?
 
@@ -91,10 +123,10 @@ Every AI system was designed, trained, configured, and put online by people's de
 
 **If you create** — train a model, set up an agent, write the prompt other people will use:
 
-- Look out for who is in the data and who was left out ([chapter 4](/ai/bias/)).
+- Look out for who is in the data and who was left out ([chapter 6](/ai/bias/)).
 - Bring in people different from you to try to break the system before launch.
 - Write down where it fails. A known, documented limit is a tool; a hidden limit is a trap.
-- Protect the data: a clear purpose, an appropriate legal basis, the minimum necessary, and limited access ([chapter 5](/ai/data-and-privacy/)).
+- Protect the data: a clear purpose, an appropriate legal basis, the minimum necessary, and limited access ([chapter 3](/ai/data-and-privacy/)).
 
 **If you use** — and everyone does:
 
@@ -105,27 +137,15 @@ Every AI system was designed, trained, configured, and put online by people's de
 
 ## If we're already on the plane, who's looking after the flight?
 
-In the [conversation with Harari behind these questions](https://www.youtube.com/watch?v=kziBrxxE0U0&t=1680s), a provocation comes up: would you board a plane with a frightening chance of crashing? And what if the answer were that we're already aboard?
+In the [conversation with Harari behind these questions](https://www.youtube.com/watch?v=kziBrxxE0U0&t=1680s), a provocation comes up: would you board a plane with a frightening chance of crashing? And what if the answer were that we're already aboard? The number cited there is an estimate attributed to someone in the industry, not a measured probability. Statistics isn't my field, and I won't turn a striking metaphor into a risk calculation. But the image is useful: as I see it, we're already on the plane, and the job now is to keep the thing from crashing. Agreeing that the technology exists doesn't mean accepting every use or concentration of power: you can build and reject an application, demand testing, limits, review, and someone to turn to.
 
-The "20%" cited there is an estimate attributed to someone in the industry, not a measured probability. Statistics isn't my field, and I won't turn a striking metaphor into a risk calculation. But the image is useful: as I see it, we're already on the plane, and the job now is to keep the thing from crashing. That calls for more than choosing between enthusiasm and panic — it means discussing who steers, who oversees, who can stop an operation, and who answers if it goes wrong.
+From the same conversation I take two questions to any project.
 
-Harari uses the conversation to challenge the idea that it is too late for politics to act. Agreeing that the technology exists doesn't mean accepting every use or concentration of power: you can build and reject an application, demand testing, limits, review, and someone to turn to.
+**Who keeps the gain?** Think of a team that starts completing a task in less time. The choice might be better service, shorter hours, higher targets, or layoffs. The technical capability is similar; the decisions and consequences aren't. I have little patience for pretending the tool already decided that for us.
 
-In Lia's case, the risk doesn't have to be the end of humanity to matter. A family left off the list, without knowing why or being able to challenge it, is enough. Before expanding across the state: who notices? Who can suspend the ranking? Who helps the family while the team fixes it? That's where ethics reaches the screen someone will use.
+**Who can switch it off?** Harari talks about [whole countries](https://www.youtube.com/watch?v=kziBrxxE0U0&t=3540s) running on systems controlled from abroad. (Law and international relations aren't my field either.) At any scale, the practical question is who can withdraw access, change the terms, or prevent a decision from being examined.
 
-## Does having more mean working less?
-
-Another [analogy from Harari](https://www.youtube.com/watch?v=kziBrxxE0U0&t=840s): imagine someone from the Stone Age facing a full fridge and food delivered to the door. They might conclude that we've solved survival and can spend the day resting. The calendar of whoever is reading this guide probably has a different opinion.
-
-I use that thought experiment to separate two questions: **how much can we produce, and how do we choose to live with it?** A tool that lets us do more doesn't decide, on its own, who gets the time, the income, or the work that remains.
-
-Think of a team that starts completing a task in less time. The choice might be better service, shorter hours, higher targets, layoffs, or a new service that previously didn't fit the budget. The technical capability is similar; the decisions and consequences aren't. For anyone building a business or working in product, the question doesn't end at "how much did I save?": who gained autonomy, who faced more pressure, and who wasn't even part of the decision? I have little patience for pretending the tool already decided that for us.
-
-## What if an entire country is dependent?
-
-Keeping knowledge in a repository helps a team change tools, but on its own it doesn't solve a country's dependence. In the [last part of the conversation](https://www.youtube.com/watch?v=kziBrxxE0U0&t=3540s), Harari raises the political hypothesis of digital vassal states: essential services running on infrastructure and systems controlled from abroad.
-
-Here I'm stepping out of building products and into law and international relations, which aren't my specialties. Even so, the practical question the analogy opens up holds at any scale: who can withdraw access, change the terms, or prevent a decision from being examined? For Lia's team, that becomes vendor selection, data export, decision records, and testing continuity if a service stops. For a country, it involves infrastructure, research, institutions, and cooperation. Autonomy exists at that scale too.
+In Lia's case, the risk doesn't have to be the end of humanity to matter. A family left off the list, without knowing why or being able to challenge it, is enough. Before expanding to the whole school system: who notices? Who can suspend the ranking? Who helps the family while the team fixes it? And if the vendor changes the price or the service stops, what keeps working on Monday morning? That's where ethics reaches the screen someone will use.
 
 <div class="g-lia g-lia-missao" markdown="1">
 **Provocation:** go through the self-assessment. Then pick one item you didn't check: what's stopping you? Before expanding a project of your own, who might face a consequence and hasn't been heard yet?
@@ -133,10 +153,10 @@ Here I'm stepping out of building products and into law and international relati
 
 <div data-widget="checklist" data-key="pratica" data-title="Self-assessment: where am I?" markdown="1">
 
+- [ ] I give context: who the audience is, what the goal is, and what a good result looks like
+- [ ] I can say which data I do **not** paste into an AI tool
 - [ ] I can explain to someone, without jargon, what training a model is
 - [ ] Before trusting an important answer, I check it against another source
-- [ ] I can say which data I do **not** paste into an AI tool
-- [ ] I give context: who the audience is, what the goal is, and what a good result looks like
 - [ ] I know when to request a reproducible procedure and how to check its rule, inputs, and result
 - [ ] My projects have a place with version history (not just the chat history)
 - [ ] What I learn with AI on a project gets written down for the next session
@@ -156,7 +176,7 @@ An honest guide needs a section like this.
 
 **I don't know what happens to jobs.** I see, from the inside, teams doing more with fewer people, and companies preferring to invest in tools rather than hire. Anyone who says this won't affect anybody is selling something. Not even researchers agree on who is most at risk: Lakhani, for one, thinks the question is far from settled and bets the bigger danger sits in middle management, which resists change — not with people starting out, who absorb the tool without fear. My personal strategy — half joke, half serious — is to [try to be in the last 1% to be replaced](/blog/en/i-want-to-be-in-the-last-1-percent-to-be-replaced/). That's not an answer for society; it's just what's within my reach. The collective answer is a matter for public policy, and that's why I teach where I teach.
 
-**I don't know whether today's prices will hold.** Much of what we use is subsidized ([chapter 12](/ai/how-i-organize/)). There may be a bubble, and it may burst. Hence the insistence on not depending on one vendor and on keeping your knowledge in a place that's yours.
+**I don't know whether today's prices will hold.** Much of what we use is subsidized ([chapter 13](/ai/physical-cost/)). There may be a bubble, and it may burst. Hence the insistence on not depending on one vendor and on keeping your knowledge in a place that's yours.
 
 **I don't know when the "do-it-all" agent will be safe enough.** Maybe it already is, and the resistance is mine. I'd rather err on that side.
 
@@ -170,24 +190,25 @@ If you've made it this far — reading in order or jumping straight to whatever 
 
 | Stage of the cycle | What to do in Computational Thinking | What to do in Generative AI | What to decide in Product & Operations |
 |---|---|---|---|
-| **1. Ask and discover** *(Act 1)* | Separate input, written rule, and output; see what fits in a column and what was left out | Test with the most capable model; distrust plausibility without a source; use fictional data | Define what work we are promising to deliver, who waits in the queue, and what the system does **not** do |
-| **2. Slice and build** *(Act 2)* | Draw the flow; slice by **domains** and **layers** (*front, rules, data*, and *APIs*); define **boundaries** and check **locality** | Supply context at the right altitude; retrieve from current sources; call AI only where there is ambiguity and use deterministic scripts for math | Write the mini-PRD; keep code, decisions, invariants, and the audit script in the repository; isolate keys and environments |
-| **3. Operate on a leash** *(Act 3)* | Ensure the core flow doesn't halt if AI fails; log every step | In voice, image, and video, separate what was captured from what the model deduced; fence agent access | Put it in users' hands and watch without explaining; many ask, few approve irreversible actions; create a path to challenge errors |
+| **1. Ask and discover** *(Act 1)* | Separate input, written rule, and output; see what fits in a column and what was left out | Supply context at the right altitude; test with the most capable model; distrust plausibility without a source; use fictional data | Define what work we are promising to deliver, who waits in the queue, and what the system does **not** do |
+| **2. Slice and build** *(Act 2)* | Draw the flow; slice by **domains** and **layers** (*front, rules, data*, and *APIs*); define **boundaries** and check **locality** | Retrieve from current sources; call AI only where there is ambiguity and use deterministic scripts for math | Write the mini-PRD; keep code, decisions, invariants, and the audit script in the repository; keep each rule in one place |
+| **3. Operate on a leash** *(Act 3)* | Ensure the core flow doesn't halt if AI fails; log every step | In voice, image, and video, separate what was captured from what the model deduced; fence agent access and isolate keys and accounts | Put it in users' hands and watch without explaining; many ask, few approve irreversible actions; create a path to challenge errors |
 | **4. Review and decide the next round** | Revalidate scripts and tests (as deterministic as possible) when data changes; pay down technical debt on what proved useful | Compare cheaper models once a task is proven; review plans and outputs ("building by reading") | Measure whether it solved the real problem (not vanity metrics) and choose whether to improve, change the bet, buy support, or stop |
 
-In [chapter 8](/ai/context/) I said that if I had to pick a single idea from this guide, it would be giving context. Reaching the end, I add one thing: what I want is context too. I come in with the goal, the rest flows down from it, and the conversation helps me see whether that's really the question. This guide was written that way, with me talking and an agent helping define what to write. It holds for every round of the table: bring the whole problematic situation, not a ready-made solution. Then read what came back. Human problems don't end, they evolve; that's why the table has rounds, not a finish line.
+In [chapter 2](/ai/context/) I said that if I had to pick a single idea from this guide, it would be giving context. Reaching the end, I add one thing: what I want is context too. I come in with the goal, the rest flows down from it, and the conversation helps me see whether that's really the question. This guide was written that way, with me talking and an agent helping define what to write. It holds for every round of the table: bring the whole problematic situation, not a ready-made solution. Then read what came back. Human problems don't end, they evolve; that's why the table has rounds, not a finish line.
 
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** the team started with the school that reported the bus cut, as Bia proposed, without declaring a cause. Caio kept the work-hours hypothesis and prepared the comparison, Lia scheduled the follow-up with the school, and the other schools waited. The dashboard helped Iara keep the partnership going, but it did not answer for that priority.
-- **In dispute:** can the team explain the results, hear those left out, and keep the service running if it loses a vendor? Grow now, or check that for one more semester?
+- **Where we were:** Ian came back on Fridays, thanks to a phone call from the principal, and was still on the list. The team wrote the exit rule, took twenty-three names off, and left for December the choice among the vendor, the national platform, and what Caio built.
+- **In dispute:** can the team say what worked, hear who was left out, and keep the service going if it loses a piece? Grow now, or find that out first?
 - **Paths on the table:**
-  - *Iara:* take it to the whole state right away, using the available budget and urgency; errors would scale too.
-  - *Bia:* one more semester in the twelve schools, hearing families and measuring who came back; other schools would have to wait.
-  - *Caio:* open up what was built and test changing AI vendors; this would use time that could improve service now.
-- **What the team did, for now:** postponed the expansion recommendation and kept the current service running. Bia took on listening to schools and defining support limits; Caio, testing migration and offline use; Lia and Iara, a route for correcting and challenging records, starting with Ian. Iara agreed to carry the delay back, without agreeing that waiting was better, and requested a support proposal from the vendor. Before they finished, a school reported that its file used another format. Caio opened a task; Bia asked which task would leave that week's schedule to make room. The meeting ended with that still undecided.
+  - *Iara:* the whole network in February. It uses the budget, but mistakes gain scale too.
+  - *Bia:* one more semester in the twelve schools, listening to the families. It fixes what's known, but the other schools wait.
+  - *Caio:* two regional offices on different dates, with the cases on the national platform and only the list kept by the team. It lets you compare those who started earlier with those who started later, but somebody starts later on purpose.
+- **What the team did, for now:** it changed the slide to "what we saw in twelve schools," with sixty-one in place of sixty-six and one blank line: "how many would have come back on their own." It took Caio's proposal, with the vendor's support still open. Iara will argue for it, without agreeing that waiting is better. The board answers in January, and that's what Bia told Ian. Before they wrapped up, a school warned that February's file will come in another format. Bia asked what drops out of the week to make room for that. The meeting ended without an answer.
+- **Balance of the round:** one page with what's known and what isn't is ready. Over the year, 43 visits traded for building; 214 families sought out, 96 returns, 71 still attending.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -238,7 +259,8 @@ Each person writes three personal commitments for using AI, one sentence each: o
 - If a decision made with AI support harms someone, who should answer for it: whoever used it, whoever configured it, whoever trained it, or whoever sold it?
 - What should your organization stop doing with AI tomorrow? And what should it start?
 - In the plane analogy, who's in the cockpit, who bought a ticket, and who boarded without a choice?
-- Which analogy convinced you? What evidence would you still need to accept the conclusion?
+- When a task at your work gets faster, who decides what to do with the time left over?
+- Think of two tasks of yours that look equally hard. In which one would AI be wrong with a more convincing text? How would you find out?
 - If the schools' service depended on a single company, what would need to exist for the team to leave it?
 
 </details>
@@ -249,14 +271,16 @@ Each person writes three personal commitments for using AI, one sentence each: o
 
 The main source is an interview with Karim R. Lakhani, a professor at Harvard Business School, co-founder and chair of the school's AI institute (formerly the Digital Data Design Institute), and co-author of the studies cited. In the interview, he mentions the school's online AI courses (minute 22); he is an interested party. Passages used: marginal cost of expertise (minutes 34 and 47); the three ways of working with AI (2 to 4); starting with the counterargument and "I never take the first answer" (7 to 9); accountability, the firings, and the "meat interface" (0, 3 and 14); half of the required MBA course devoted to building, with about 900 students (20 to 22); and who is most at risk (44 and 45).
 
-The figures of 244 consultants and 60%, 14% and 27% come from the interviewer's question (minute 2), not from Lakhani, who mentions about 800 consultants in the larger experiment. I checked them in the paper (Randazzo et al., 2025a): 146 cyborgs, 34 centaurs and 63 self-automators among 244 consultants from a single firm, on a single task. Centaurs had the most accurate recommendations; cyborgs gained practice with AI and kept their subject knowledge; self-automators gained neither, and 44% of them (28 of 63) handed in AI's answer without modifying anything. The case of the person who asked AI to check its answer and was persuaded of the error is in the same paper's section on back-and-forth work. *Persuasion bombing* comes from Randazzo et al. (2025b), with 72 consultants and thousands of logged prompts. I could not open the full text of that second paper: I used the summary published by the school itself (Blanding, 2026), which is also an interested party. The larger experiment is Dell'Acqua et al. (2023). The guide uses the categories as images for reflection, without extending the percentages to AI users in general.
+The figures of 244 consultants and 60%, 14% and 27% come from the interviewer's question (minute 2), not from Lakhani, who mentions about 800 consultants in the larger experiment. I checked them in the paper (Randazzo et al., 2025a): 146 cyborgs, 34 centaurs and 63 self-automators among 244 consultants from a single firm, on a single task. Centaurs had the most accurate recommendations; cyborgs gained practice with AI and kept their subject knowledge; self-automators gained neither, and 44% of them (28 of 63) handed in AI's answer without modifying anything. The case of the person who asked AI to check its answer and was persuaded of the error is in the same paper's section on back-and-forth work. *Persuasion bombing* comes from Randazzo et al. (2025b), read in full: 72 professionals from the same firm, using GPT-4, and 4,339 logged prompts. Among them are 132 moments when someone checked, exposed an error, or pushed back, and 968 persuasive responses from AI: 429 before the checking and 539 after. The study only observed checking done inside the conversation itself and leaves to future research whether checking outside, with people or with other agents, reduces the problem. The recommendation to use a second model is in the school's own article about the paper (Blanding, 2026), which is also an interested party. The guide uses the categories as images for reflection, without extending the percentages to AI users in general.
 
-From Harari's conversation with Robert Guest (2026), the passages used are the Stone Age visitor and abundance (minutes 14–15), the plane and risk discussion (28–31), and digital vassal states (59–61). The visitor is a thought experiment, not a claim about Neanderthals. Harari attributes a 10% to 20% estimate of catastrophic risk to Elon Musk; this is an attribution made in the interview, not a directly verified Musk quotation or a measured probability. The reply that we are already aboard is part of the provocation Harari challenges. The guide revisits it to discuss responsibility and the capacity to act, without concluding that political choices have become impossible. The applications to Lia's case are teaching scenarios created for this guide.
+The jagged frontier comes from Dell'Acqua et al. (2026), with 758 consultants from the same firm and GPT-4. On the 18 tasks inside it, people using AI completed 12.2% more tasks, 25.1% faster, and with higher quality; the gain was greater for those who had done worse in the initial assessment. On the single task outside it, 84.5% of people without AI got it right, against 60% and 70.6% in the two groups with AI, an average drop of 19 percentage points; even so, texts made with AI received higher coherence scores regardless of correctness. The paper names as limits the single firm, the single task outside the frontier, and the advance of the models. This is the journal version of an experiment that had circulated since 2023.
+
+From Harari's conversation with Robert Guest (2026), the passages used are the plane and risk discussion (minutes 28–31) and digital vassal states (59–61). Harari attributes a 10% to 20% estimate of catastrophic risk to Elon Musk; this is an attribution made in the interview, not a directly verified Musk quotation or a measured probability. The reply that we are already aboard is part of the provocation Harari challenges. The guide revisits it to discuss responsibility and the capacity to act, without concluding that political choices have become impossible. The applications to Lia's case are teaching scenarios created for this guide.
 
 #### References
 
 - Blanding, M. (2026, October 29). AI 'persuasion bombing' can make experts question themselves. *Working Knowledge*. Harvard Business School. <https://library.hbs.edu/working-knowledge/ai-persuasion-bombing-can-make-experts-question-themselves>
-- Dell'Acqua, F., McFowland, E., III, Mollick, E., Lifshitz-Assaf, H., Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R. (2023). *Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality* (Working Paper No. 24-013). Harvard Business School. <https://www.hbs.edu/faculty/Pages/item.aspx?num=64700>
+- Dell'Acqua, F., McFowland, E., III, Mollick, E., Lifshitz, H., Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R. (2026). Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality. *Organization Science*. Advance online publication. <https://doi.org/10.1287/orsc.2025.21838>
 - Harari, Y. N.. (2026, November 8). *AI will create digital vassal states* [Video; conversation with R. Guest at Forum 2000, October 2026]. YouTube. <https://www.youtube.com/watch?v=kziBrxxE0U0>
 - Lakhani, K. R. (2026, October 30). *Harvard AI professor: The people most at risk from AI aren't who you think* [Video interview]. Silicon Valley Girl. <https://www.youtube.com/watch?v=vFOnDsy58NU>
 - Maranhão Filho, É. (2025, August 5). *The best hacks for a product person using a coding agent*. efrem.io. <https://efrem.io/blog/en/the-best-hacks-for-a-product-person-using-a-coding-agent/>

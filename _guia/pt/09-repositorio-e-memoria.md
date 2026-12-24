@@ -4,23 +4,31 @@ subtitle: "Repositório, versões e integração."
 description: "Git e GitHub para quem não é dev: a máquina do tempo que deixa você errar sem medo e o lugar onde o contexto do projeto mora — independente de qual IA você usa."
 lang: pt-BR
 ref: repo-memory
-order: 11
+order: 9
 part: 2
 permalink: /ia/repositorio-e-memoria/
 interactive: "linha do tempo de branches + anatomia do repositório"
 piece: "o repositório com as decisões registradas"
-last_modified: 2026-12-17
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**A jornada da Lia** · cena 11
+**A jornada da Lia** · cena 9
 
-Na segunda-feira, as transferências voltaram a ser contadas em dobro. Lia tinha enviado à secretaria uma cópia do script anterior à revisão de Bia. Caio corrigira outra parte no fim de semana; as duas mudanças estavam certas separadamente, mas não estavam juntas. "Então só uma pessoa mexe", sugeriu Lia. Bia discordou: se tudo esperasse uma pessoa, continuariam perdendo visitas. Pediu ao agente que comparasse as cópias; Caio revisou as diferenças e encontrou a correção perdida. No meio disso, Iara perguntou de onde vinha o limite de cinco faltas. Lia tinha documentado como contar, não por que aquele limite existia. Como guardar tanto o que mudou quanto o que ninguém ainda sabe explicar?
+Última semana antes do recesso. Uma dupla atravessa a cidade, na chuva, para visitar uma estudante que mudou de escola em abril. A mãe mostra a declaração de transferência: "eu já falei isso com vocês".
+
+O script contava transferência uma vez só. Mas a lista daquela semana tinha saído da cópia da Lia, anterior à correção. E Caio tinha arrumado outra parte no fim de semana, no computador dele. As duas mudanças estavam certas. Não estavam juntas.
+
+"Então só uma pessoa mexe", diz Lia. "E quando essa pessoa estiver em reunião?", pergunta Bia. Foi ela, que em maio não queria mais uma ferramenta, quem propôs usar o repositório. Pediu ao agente que comparasse as cópias; Caio leu as diferenças e achou a correção perdida.
+
+No meio disso, chega uma mensagem de Iara: "o secretário perguntou por que cinco faltas, e não quatro". Lia procura em tudo. Estava escrito como contar. Não estava escrito por quê. Onde se guarda uma coisa que ninguém sabe explicar?
 </div>
 
 A primeira coisa que eu recomendo para quem começa a construir qualquer coisa com IA — produto, automação, um livro, até um agente pessoal — não é uma ferramenta de IA. É criar um repositório. É o primeiro passo da lista do [capítulo 1](/ia/o-que-e-ia/), para quando a primeira versão vai continuar.
 
-Parece conselho de programador para programador. Não é. Se o [capítulo 8](/ia/contexto/) disse que as decisões do projeto precisam chegar à janela, este responde à pergunta seguinte: **onde fica guardado tudo o que precisa voltar para a janela amanhã?**
+Então por que este capítulo só chega agora? Pela razão da Bia: no começo, parece só mais uma ferramenta para aprender. O time adiou, e a conta chegou na chuva, na porta de uma família que já tinha avisado da mudança.
+
+Parece conselho de quem programa para quem programa. Não é. Se o [capítulo 2](/ia/contexto/) disse que as decisões do projeto precisam chegar à janela, este responde à pergunta seguinte: **onde fica guardado tudo o que precisa voltar para a janela amanhã?**
 
 ## Precisa ter código para ser um projeto?
 
@@ -65,7 +73,7 @@ O vocabulário mínimo:
 
 **Porque funciona em time.** Sozinho, quase tudo funciona. Os problemas de sempre do software aparecem quando entra a segunda pessoa: quem mudou o quê, qual versão vale, o que fazer quando duas mudanças brigam. Pessoas e agentes trabalhando no mesmo projeto precisam de um lugar em que ninguém pisa no trabalho de ninguém e toda mudança passa por alguém antes de valer.
 
-No meu trabalho, hoje, é assim: a gente discute a estratégia e divide usando os cortes do [capítulo 7](/ia/pensamento-computacional/). Uma pessoa fica com um domínio ou uma camada (por exemplo, a regra de sincronização no banco), outra fica com outro (a tela de revisão). Cada pessoa trabalha na sua branch com os seus agentes, em arquivos separados, para ninguém atropelar o código de ninguém. Eu reviso o pull request do meu colega; ele revisa o meu.
+No meu trabalho, hoje, é assim: a gente discute a estratégia e divide usando os cortes que o [capítulo 10](/ia/quem-cuida-do-longo-prazo/) explica. Uma pessoa fica com um domínio ou uma camada (por exemplo, a regra de sincronização no banco), outra fica com outro (a tela de revisão). Cada pessoa trabalha na sua branch com os seus agentes, em arquivos separados, para ninguém atropelar o código de ninguém. Eu reviso o pull request do meu colega; ele revisa o meu.
 
 **Porque é a sua memória.** Este é o ponto menos óbvio e mais valioso.
 
@@ -109,7 +117,7 @@ Passagens de bastão: onde eu parei, o que falta, o que estava no meio. Escritas
 
 #### docs/runbooks/
 
-Os roteiros e scripts de tarefas que se repetem: publicar uma versão, gerar o relatório mensal, cadastrar um cliente novo. É a parte determinística do [capítulo 10](/ia/pedir-o-script/), guardada onde todo mundo acha.
+Os roteiros e scripts de tarefas que se repetem: publicar uma versão, gerar o relatório mensal, cadastrar um cliente novo. É a parte determinística do [capítulo 8](/ia/pedir-o-script/), guardada onde todo mundo acha.
 
 #### docs/erros/
 
@@ -143,13 +151,13 @@ Sim. O [projeto deste site e deste guia](https://github.com/efremfilho/efrem.io)
 
 A estrutura de `docs/` acima é um exemplo de organização, não uma receita de pastas obrigatórias. Aqui, parte do material de trabalho está em `temp/`. **Estar na pasta do projeto não significa estar publicado.** As regras deste projeto deixam essa diferença explícita; o nome da pasta sozinho não faz isso.
 
-Uma decisão editorial concreta: português primeiro, inglês como espelho. Isso está nas instruções, em vez de depender de eu lembrar de repetir a cada pedido. Outra: referências são geradas a partir de uma base comum. O agente pode trabalhar no texto e executar os scripts de conferência no mesmo projeto. É desenvolvimento a serviço de um livro. O texto também nasce em conversa: eu vou falando, e o agente me ajuda a definir o que escrever, quase como um biógrafo ([capítulo 8](/ia/contexto/)).
+Uma decisão editorial concreta: português primeiro, inglês como espelho. Isso está nas instruções, em vez de depender de eu lembrar de repetir a cada pedido. Outra: referências são geradas a partir de uma base comum. O agente pode trabalhar no texto e executar os scripts de conferência no mesmo projeto. É desenvolvimento a serviço de um livro. O texto também nasce em conversa: eu vou falando, e o agente me ajuda a definir o que escrever, quase como um biógrafo ([capítulo 2](/ia/contexto/)).
 
 E tem um limite importante: documento guardado não é documento lido. O agente precisa localizar o registro pertinente e trazê-lo para a tarefa. O repositório conserva o caminho; o contexto põe a parte necessária desse caminho na mesa.
 
 ## E se a ferramenta da moda mudar amanhã?
 
-Como o conhecimento mora em arquivos de texto simples, em um repositório que é meu, **eu posso trocar de IA quando quiser**. Eu testo várias, e mudar me custa algumas horas de estranhamento: qualquer uma abre o projeto, lê os mesmos arquivos e continua o trabalho. Isso não quer dizer viver trocando — prefiro ser muito bom em uma a ser mediano em todas. A liberdade está em poder sair, não em sair toda semana.
+Como o conhecimento mora em arquivos de texto simples, em um repositório que é meu, **eu posso trocar de IA quando quiser**. Eu testo várias, e mudar me custa algumas horas de estranhamento: qualquer uma abre o projeto, lê os mesmos arquivos e continua o trabalho. Isso não quer dizer viver trocando ([capítulo 13](/ia/custo-fisico/)). A liberdade está em poder sair, não em sair toda semana.
 
 Para mim, os modelos viraram *commodity* — [eu já dizia isso há um tempo](/blog/pt/agentkit-wont-kill-the-ipaas/), comparando com o que aconteceu com a nuvem: a diferença entre os melhores é mais de gosto do que de capacidade. Quando resolvi [testar essa troca na prática por alguns meses](/blog/pt/coding-agents-are-becoming-a-commodity/), saindo da minha ferramenta principal para duas concorrentes — inclusive uma que eu antes odiava —, vi que os próprios **agentes de código** estão seguindo o mesmo caminho. O que tornou a mudança possível foi padronizar as instruções no `AGENTS.md`, registrar decisões e aprendizados na pasta `docs/` e me adaptar à linha de comando e ao ambiente web de cada ferramenta. O que não é commodity é o contexto do seu projeto — e esse não deveria morar dentro da conta de um fornecedor, nem dentro de um framework de agente específico. Se a ferramenta da moda mudar amanhã, você conecta a próxima no mesmo repositório.
 
@@ -159,17 +167,29 @@ Vale para gente também. Entrou uma pessoa nova no time? Libera o acesso ao repo
 **Por onde começar:** crie uma conta no GitHub, depois uma **organização** para a sua empresa ou projeto (separada do seu perfil pessoal), e dentro dela um repositório **privado**. Peça ao seu assistente de IA para criar a estrutura acima. Comece hoje — é muito mais fácil documentar desde o início do que reconstruir depois.
 </div>
 
+<figure class="g-peca">
+<div class="g-peca-title">Desenho da volta <span>Três cópias, dois acertos, nenhum lugar comum</span></div>
+<div class="gp-cols n3">
+<div class="gp-box bad"><span class="gp-k">Cópia da Lia</span><p>transferência em dobro<br>datas quebradas</p><p class="gp-hand">a lista da semana saiu daqui</p></div>
+<div class="gp-box"><span class="gp-k">Cópia da Bia</span><p><strong>transferência uma vez</strong><br>datas quebradas</p></div>
+<div class="gp-box"><span class="gp-k">Cópia do Caio</span><p>transferência em dobro<br><strong>datas arrumadas</strong></p></div>
+</div>
+<p class="gp-down">↓ comparar, juntar e revisar ↓</p>
+<div class="gp-box ok"><span class="gp-k">Repositório</span><p><strong>transferência uma vez · datas arrumadas</strong><br>quem mudou, quando e por quê, em cada linha</p><p class="gp-hand">por que cinco faltas? não sabemos; herdamos</p></div>
+<figcaption>Cada correção estava certa. Faltava um lugar onde as duas se encontrassem antes de a lista sair para a rua.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** um número levado a uma reunião estava errado. O time avisou, adotou o script de contagem proposto por Caio e montou com Bia dez casos de teste, incluindo transferência; Lia registrou o que a contagem incluía. A correção chegou depois da reunião, e Iara teve de voltar ao assunto.
-- **Em disputa:** Centralizar evita algumas colisões e cria espera. Dividir permite avançar, mas exige combinar como as partes se encontram. Onde ficam os porquês?
+- **Onde estávamos:** o assistente deu dois números para a mesma lista. O time trocou a pergunta por um script com dez casos de teste e definiu que se conta pessoa, na escola atual. A correção chegou depois da reunião do secretário.
+- **Em disputa:** centralizar evita colisão e cria espera; dividir adianta o trabalho e exige combinar como as partes se encontram. E onde ficam os porquês?
 - **Caminhos na mesa:**
-  - *Lia:* uma pessoa mantém a versão que vai ao ar. Simplifica a coordenação, mas concentra trabalho e dependência nela.
-  - *Caio:* separar as partes e combinar horários de integração. Preserva autonomia, mas as regras compartilhadas ainda podem entrar em conflito.
-  - *Bia:* usar o repositório que Caio sugerira no começo, com propostas de mudança e revisão de outra pessoa. Permite comparar e recuperar versões salvas, mas exige aprender a rotina que ela tinha adiado e reservar tempo para revisar.
-- **O que o time fez, por enquanto:** adotou a proposta de Bia. Guardou o script, os testes, as instruções dos agentes e as decisões no repositório. Caio reuniu as correções; Bia revisou; Lia substituiu a cópia enviada. Sobre as cinco faltas, registraram "não sabemos; herdamos". O histórico começava ali, com essa lacuna.
+  - *Lia:* uma pessoa mantém a versão que vai para a rua. É simples de coordenar, mas tudo depende dela.
+  - *Caio:* cada pessoa cuida da sua parte, e as partes se juntam toda sexta. Dá autonomia, mas o erro de segunda só aparece na sexta.
+  - *Bia:* um repositório, com proposta de mudança e revisão de outra pessoa. Dá para comparar e voltar atrás, mas o time precisa aprender a rotina que ela mesma tinha adiado.
+- **O que o time fez, por enquanto:** a proposta da Bia. Script, casos de teste, página de instruções e decisões foram para o repositório. Sobre as cinco faltas, registraram: "não sabemos; herdamos". O histórico começa ali, com essa lacuna.
+- **Saldo da volta:** ficou pronto o repositório. Custou 2 visitas: a que foi à casa errada e a que deixou de acontecer por causa dela.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">

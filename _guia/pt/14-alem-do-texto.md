@@ -9,15 +9,19 @@ part: 3
 permalink: /ia/alem-do-texto/
 interactive: "quatro conversões e o que perguntar a cada uma"
 piece: "a regra do que pode ser gravado e por quanto tempo fica guardado"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
 **A jornada da Lia** · cena 14
 
-O teste de comunicação reservado lá atrás não escolheu um formato vencedor: uma família pediu áudio para ouvir depois; outra preferiu uma mensagem curta que pudesse encaminhar. Bia queria manter as duas saídas; Caio lembrou que cada versão precisava acompanhar as mudanças de orientação. Para ganhar tempo depois das visitas — já que preencher o novo formulário tinha custado um contato —, Bia passou a gravar também as próprias notas de voz.
+Setembro. Das dez famílias do teste, quatro viram o vídeo e oito ouviram o áudio. Bia gosta da ideia e aplica nela mesma: em vez de preencher formulário, grava as próprias notas no carro, entre uma porta e outra. Lia pede a um agente a transcrição e um resumo por família.
 
-Lia pediu a um agente transcrições e resumos por família. Caio revisou um deles com Bia: onde ela dizia "talvez tenha mudado de turno", o resumo afirmava que a estudante tinha mudado; outra frase aparecia como fala da mãe, mas era uma interpretação de Bia. Voltar ao áudio resolveu aquelas dúvidas. Resolveria as dos registros que ninguém conseguisse revisar naquele dia? Bia queria manter a voz para não perder contexto; Caio queria um registro curto para o atendimento seguir. O que precisava chegar à próxima pessoa: o que foi dito, o que foi entendido ou o que ficou por conferir?
+Na nota, Bia diz: "a mãe acha que talvez ela volte na segunda, se a creche abrir". O resumo diz: "retorno confirmado para segunda". No aplicativo, o caso aparece resolvido, e a família sai da fila. Na quinta seguinte, a escola liga: a estudante não apareceu, e ninguém tinha ido saber por quê.
+
+Caio volta ao áudio e acha o "talvez". Pergunta quantos outros sumiram do mesmo jeito. Para saber, alguém teria de ouvir tudo de novo.
+
+No mesmo dia, outra mãe vê o celular na mão da Bia. "Anotar, pode. Gravar, não. Da última vez, a informação do meu filho foi parar na internet." O que precisa chegar à próxima pessoa: o que foi dito, o que foi entendido ou o que ficou por conferir?
 </div>
 
 Por muito tempo eu só consegui usar IA generativa profissionalmente com texto — cheguei a [perguntar em público se estava perdendo alguma coisa](/blog/pt/am-i-missing-out-on-multimodal-ai/). Hoje [gravo conversas para pensar depois](/blog/pt/recording-calls-to-think-with-claude/). Falar com a máquina, para mim, depende do momento do trabalho. [Passei a falar bem mais com agentes](/blog/pt/coding-agents-are-becoming-a-commodity/) e fui encontrando meu processo multimodal: falo para fazer *brainstorm*, e paro para escrever quando preciso pensar antes de enviar — principalmente em revisões. A máquina passou a aceitar o mundo no formato em que ele acontece. O uso que mais me serve é dos mais simples: compartilho a tela com um assistente de voz e peço que me guie numa configuração que eu não domino. "Clique no menu da esquerda. Está vendo o botão à direita?" É um suporte técnico que enxerga o que eu estou enxergando.
@@ -26,11 +30,11 @@ Isso tem nome — modelos **multimodais** — e levanta uma pergunta antes de qu
 
 ## O que muda quando a entrada não é texto?
 
-Uma imagem pode ser representada como uma grade de números ([capítulo 2](/ia/como-a-maquina-aprende/)); um áudio, como medidas da onda sonora. Isso permite levar os materiais à computação. Não quer dizer que toda ferramenta use a mesma engrenagem para tudo.
+Uma imagem pode ser representada como uma grade de números ([capítulo 4](/ia/como-a-maquina-aprende/)); um áudio, como medidas da onda sonora. Isso permite levar os materiais à computação. Não quer dizer que toda ferramenta use a mesma engrenagem para tudo.
 
 Há sistemas de transcrição treinados para [prever texto a partir de áudio](https://arxiv.org/abs/2212.04356). Há geradores de imagem que [aprendem a remover ruído em etapas](https://arxiv.org/abs/2006.11239): pense numa imagem surgindo de um chuvisco, uma analogia para o processo, não uma fotografia escondida lá dentro. Não precisa dominar essas contas para usar; precisa perceber que pedir uma transcrição, ler uma imagem e gerar outra imagem são tarefas diferentes.
 
-A pergunta prática continua: o que foi capturado do original e o que foi acrescentado ou interpretado? O [capítulo 3](/ia/por-dentro-do-modelo/) ajuda a desconfiar da fluência; ela também não prova fidelidade quando a entrada é voz ou imagem.
+A pergunta prática continua: o que foi capturado do original e o que foi acrescentado ou interpretado? O [capítulo 5](/ia/por-dentro-do-modelo/) ajuda a desconfiar da fluência; ela também não prova fidelidade quando a entrada é voz ou imagem.
 
 <div class="g-lia g-lia-missao" markdown="1">
 **Provocação:** antes de abrir cada aba, responda: se a transcrição de uma visita trouxer uma frase que ninguém disse, quem vai perceber — e quando?
@@ -58,7 +62,7 @@ A pergunta prática continua: o que foi capturado do original e o que foi acresc
 
 **O que se ganha.** Ilustração para um material, esboço de uma tela, variações de uma ideia em segundos.
 
-**Onde costuma errar.** Repete os estereótipos do treino ([capítulo 4](/ia/vies/)): peça "uma pessoa cientista" algumas vezes e observe quem aparece. Pode produzir algo que parece fotografia de uma pessoa real.
+**Onde costuma errar.** Repete os estereótipos do treino ([capítulo 6](/ia/vies/)): peça "uma pessoa cientista" algumas vezes e observe quem aparece. Pode produzir algo que parece fotografia de uma pessoa real.
 
 **A pergunta.** Quem vê essa imagem vai saber que ela foi gerada? Deveria saber?
 
@@ -66,7 +70,7 @@ A pergunta prática continua: o que foi capturado do original e o que foi acresc
 
 **O que se ganha.** Narração de um material, vídeo curto explicativo, acessibilidade para quem não lê.
 
-**Onde costuma errar.** É o uso que mais consome energia ([capítulo 6](/ia/custo-fisico/)). E é o que mais se aproxima de colocar palavras na boca de alguém.
+**Onde costuma errar.** É o uso que mais consome energia ([capítulo 13](/ia/custo-fisico/)). E é o que mais se aproxima de colocar palavras na boca de alguém.
 
 **A pergunta.** De quem é a voz e o rosto — e essa pessoa concordou?
 
@@ -94,14 +98,14 @@ Em um processo em que trabalhei que recebe fotos de documentos de identidade, le
 - **Algoritmos clássicos de visão**, que não são generativos, para procurar adulteração: bordas estranhas, uma foto colada por cima, sinais de edição.
 - **Consulta determinística** a um serviço de cadastro, para ver se o número do documento confere com o nome.
 
-Nenhuma dessas etapas, sozinha, prova que um documento é autêntico. Ali ficou claro para mim que "usar IA" não significa usar *um* modelo: significa escolher a técnica certa para cada pedaço — e, onde existe uma fonte confiável, consultar a fonte em vez de pedir opinião ([capítulo 10](/ia/pedir-o-script/)). Como o fluxo envolve dados pessoais e pode envolver dados sensíveis, vale o cuidado discutido no [capítulo 5](/ia/dados-e-privacidade/): finalidade e base legal aplicável, acesso mínimo e testes com dados fictícios quando não há necessidade de usar os reais.
+Nenhuma dessas etapas, sozinha, prova que um documento é autêntico. Ali ficou claro para mim que "usar IA" não significa usar *um* modelo: significa escolher a técnica certa para cada pedaço — e, onde existe uma fonte confiável, consultar a fonte em vez de pedir opinião ([capítulo 8](/ia/pedir-o-script/)). Como o fluxo envolve dados pessoais e pode envolver dados sensíveis, vale o cuidado discutido no [capítulo 3](/ia/dados-e-privacidade/): finalidade e base legal aplicável, acesso mínimo e testes com dados fictícios quando não há necessidade de usar os reais.
 
 ## Então o que é diferente do texto?
 
 Três coisas, e as três pedem mais cuidado, não menos:
 
 1. **Conferir dá mais trabalho.** Reler um parágrafo leva segundos; ouvir de novo dez minutos de áudio leva dez minutos. O que é trabalhoso de conferir tende a não ser conferido.
-2. **O dado é mais sensível.** Voz e rosto identificam uma pessoa de um jeito que o nome não identifica ([capítulo 5](/ia/dados-e-privacidade/)). Um áudio de visita traz, de quebra, a casa, as crianças ao fundo, o que a família contou em confiança.
+2. **O dado é mais sensível.** Voz e rosto identificam uma pessoa de um jeito que o nome não identifica ([capítulo 3](/ia/dados-e-privacidade/)). Um áudio de visita traz, de quebra, a casa, as crianças ao fundo, o que a família contou em confiança.
 3. **Custa mais**, em dinheiro e em energia.
 
 Uma pergunta que eu deixo sem resposta de propósito: transcrever tudo é registrar melhor o trabalho, ou é passar a guardar o que antes, por bons motivos, se perdia?
@@ -114,17 +118,24 @@ Uma pergunta que eu deixo sem resposta de propósito: transcrever tudo é regist
 4. **O que acontece se estiver errado?** Um resumo de reunião com um erro é diferente de um registro de visita com um erro.
 5. **Precisa mesmo?** Às vezes três linhas escritas por quem esteve lá valem mais que quarenta minutos transcritos.
 
+<figure class="g-peca">
+<div class="g-peca-title">Desenho da volta <span>Para onde foi o "talvez"?</span></div>
+<div class="gp-flow n3"><div><strong>Bia grava</strong> "a mãe acha que <mark>talvez</mark> ela volte na segunda, <mark>se a creche abrir</mark>"</div><div><strong>O resumo diz</strong> "retorno confirmado para segunda"</div><div class="bad"><strong>O aplicativo faz</strong> caso resolvido; a família sai da fila</div></div>
+<div class="gp-box ok"><span class="gp-k">Depois da correção</span><p>situação: não voltou ainda<br>próximo passo: ligar na segunda à tarde<br><strong>a confirmar:</strong> a creche abriu? ela foi à aula?</p><p class="gp-hand">campo aberto, ninguém sai da fila</p></div>
+<figcaption>A dúvida sumiu na passagem da fala para o resumo. O campo novo existe para ela ter onde morar.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** a entrega virou a lista do dia e um painel agregado mínimo, como Caio propôs. Bia testou a lista com duas pessoas, com dados fictícios, e Iara revisou o painel. O trabalho sem conexão ficou de fora, e essa dor de campo seguia sem solução.
-- **Em disputa:** Falar poupa tempo de registro, mas ouvir de novo e conferir também ocupa alguém. Quando uma interpretação passa a parecer uma declaração da família?
+- **Onde estávamos:** os créditos acabaram no meio do mês, e ninguém sabia dizer quem tinha gastado. O time separou pastas, chaves e contas por projeto, trocou por script o que não precisava de modelo e testou vídeo e áudio com dez famílias.
+- **Em disputa:** falar poupa tempo de registro, e conferir devolve esse tempo. Quando uma interpretação passa a parecer uma declaração da família?
 - **Caminhos na mesa:**
-  - *Bia:* guardar as notas de voz e consultar quando houver dúvida. Preserva detalhes, mas acumula informações sobre famílias e exige escuta posterior.
-  - *Caio:* registrar só situação, próximo passo e dúvida pendente. Facilita o uso, mas pode apagar contexto necessário para interpretar o caso.
-  - *Lia:* transcrever e manter cada resumo ligado ao trecho de origem. Ajuda a conferir, mas multiplica os registros e não corrige por si só uma interpretação equivocada.
-- **O que o time fez, por enquanto:** testou a proposta de Lia em dez notas, com revisão de quem fez a visita. Bia corrigiu a atribuição da fala; Caio marcou a mudança de turno como hipótese. O time definiu acesso e prazo de guarda. A transcrição andou rápido; a conferência consumiu parte da tarde, e o restante não entrou como fato confirmado.
+  - *Bia:* guardar os áudios e ouvir de novo quando houver dúvida. Preserva o que foi dito, mas acumula a vida das famílias numa pasta.
+  - *Caio:* registrar só três coisas: situação, próximo passo e dúvida. É rápido de ler, mas apaga o contexto que faria falta depois.
+  - *Lia:* manter o resumo ligado ao trecho do áudio de onde saiu. Ajuda a conferir, mas só se alguém tiver tempo de clicar.
+- **O que o time fez, por enquanto:** a proposta da Lia, com um acréscimo do Caio: "talvez" virou um campo próprio, "a confirmar", e caso com esse campo aberto não sai da fila. Grava-se só a nota de quem visitou, nunca a família; o áudio some em trinta dias. Quem foi à casa revisa o resumo.
+- **Saldo da volta:** ficou pronto o campo "a confirmar". Custou 2 visitas.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">

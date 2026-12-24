@@ -4,22 +4,24 @@ subtitle: "Produto, interface e operação."
 description: "Uma descrição vira software funcionando em minutos. Se construir deixou de ser a parte difícil, como eu sei que estou construindo a coisa certa?"
 lang: pt-BR
 ref: app-builders
-order: 13
-part: 3
+order: 12
+part: 2
 permalink: /ia/do-pedido-ao-aplicativo/
 interactive: "o que acontece quando você não diz?"
 piece: "lista do dia e painel agregado, com revisão de quem usa"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**A jornada da Lia** · cena 13
+**A jornada da Lia** · cena 12
 
-O script contava as faltas. Mas a lista ficava num computador, e quem visita passa o dia na rua. Bia pediu a um gerador um aplicativo para o celular e recebeu uma tela bonita, com nome completo, endereço e selo vermelho em cada estudante. Logo ela. A regra nº 1 estava no repositório; o gerador não a tinha lido. Caio revisou a tela com Bia, perguntou pelo selo e tiraram na hora.
+Sexta-feira, nove da manhã, dia da demonstração. Na sala estão Iara, Aída, Maia e Otávia, a representante da fornecedora, que pediu para assistir. Na véspera, Bia tinha pedido a um gerador um aplicativo com a lista do dia. Caio projeta. A tela é bonita, o botão é grande, e ao lado de cada nome completo há um selo vermelho: "RISCO ALTO".
 
-Na conversa seguinte, Iara pediu um painel agregado para defender a continuidade da parceria na secretaria. Bia preferia apenas a lista do dia, sem mais uma tela para alimentar na volta do campo. As duas tinham quem atender.
+Logo ela, que apagou aquela palavra em maio. A regra nº 1 estava no repositório; o gerador não a tinha lido, e ninguém abriu a tela antes da reunião.
 
-Maia reapareceu pedindo "mais impacto visual": o relatório para renovar o financiamento da organização parceira vencia naquela semana, e a diretoria queria telas que mostrassem escala. Ela ainda não tinha mandado o exemplo combinado nem aberto a versão que Bia enviara. Caio separou uma tarde para tentar traduzir o pedido. O aplicativo precisava resolver o trabalho de quem visita, o de quem sustenta a parceria e o financiamento, ou os dois?
+Otávia podia ter aproveitado. Mostrou a dela, rodada numa base sem nomes. Bia perguntou por um estudante com o padrão do Ian: posição 212. Com vinte e quatro visitas por semana, a vez dele chegaria em nove semanas. "Sexta-feira não é coluna", disse Caio, que tinha cometido o mesmo erro. Otávia anotou. Depois perguntou quem atendia quando ele tirasse férias. Também era uma boa pergunta.
+
+Lia pôs na mesa a folha da semana, com as sessenta e uma linhas e o que aconteceu em cada porta. Iara precisava levar alguma coisa ao secretário: a tela, o número ou a folha?
 </div>
 
 Existe uma família de ferramentas que recebe uma descrição em linguagem natural e devolve um aplicativo funcionando: tela, regras, banco de dados e um endereço para abrir no celular. Eu chamo de geradores de aplicativos; os nomes comerciais mudam todo semestre e não importam aqui.
@@ -38,7 +40,7 @@ Ele toma, no meu lugar, centenas de decisões de engenharia: que linguagem usar,
 
 Isso me permitiu fazer desenvolvimento sem ser quem escreve o código. Passei meses [apanhando e aprendendo](/blog/pt/chapter-5-a-product-person-can-build-with-lovable/) com uma dessas ferramentas e a conclusão foi outra: **eu virei uma pessoa de produto que sabe pedir muito bem para um time de engenharia. O time, no caso, é um agente.**
 
-Dá para qualquer pessoa? Ficou mais democrático construir. Não ficou simples. [A limitação dessas ferramentas é uma vantagem](/blog/pt/non-technical-people-are-better-off-in-lovable/) para quem não é da área: eu não quero decidir arquitetura, quero que isso esteja decidido, e bem. Mas quem entende o mínimo do [capítulo 7](/ia/pensamento-computacional/) — o que é uma função, onde mora o dado, o que uma camada pede à outra — pede melhor e percebe mais cedo quando algo saiu torto.
+Dá para qualquer pessoa? Ficou mais democrático construir. Não ficou simples. [A limitação dessas ferramentas é uma vantagem](/blog/pt/non-technical-people-are-better-off-in-lovable/) para quem não é da área: eu não quero decidir arquitetura, quero que isso esteja decidido, e bem. Mas quem entende o mínimo dos capítulos [7](/ia/pensamento-computacional/) e [10](/ia/quem-cuida-do-longo-prazo/) — o que é uma função, onde mora o dado, o que uma camada pede à outra — pede melhor e percebe mais cedo quando algo saiu torto.
 
 E repare no verbo: ele *decide*. O que acontece com as decisões que não são de engenharia?
 
@@ -61,7 +63,7 @@ Do jeito que eu pediria a um time de engenharia. "Muda o botão" é um pedido. "
 O que aprendi apanhando:
 
 - **O primeiro pedido é o que mais pesa.** Eu não começo no gerador. Começo debatendo com um assistente: o problema, quem usa, o que entra, o que sai. Saio de lá com um documento de algumas páginas, reviso e só então entrego. Já aconteceu de acertar de primeira.
-- **Pedido grande deixou de ser problema.** Os modelos aguentam documentos de várias páginas. O que continua sendo trabalho meu é organizar a solução e **fatiar o projeto** usando os cortes do [capítulo 7](/ia/pensamento-computacional/):
+- **Pedido grande deixou de ser problema.** Os modelos aguentam documentos de várias páginas. O que continua sendo trabalho meu é organizar a solução e **fatiar o projeto** usando os cortes do [capítulo 10](/ia/quem-cuida-do-longo-prazo/):
   1. *Fatiar por domínio:* em vez de pedir dez telas pela metade, peço um domínio completo por vez — primeiro só a lista de visitas da manhã; depois o registro do retorno; por último o painel agregado.
   2. *Fatiar por camada (dados → regras → frente):* começo garantindo onde o dado fica guardado e a regra que faz a conta bater; só depois capricho na tela.
   3. *Separar o que é código, serviço externo e IA:* conta repetida vira função determinística, consulta de fora vai por API e a IA entra só onde há texto aberto ou ambiguidade.
@@ -86,7 +88,7 @@ O que mais mudou para mim foi poder fazer e não travar. Uma primeira versão r�
 
 Em um produto em que trabalho, o quadro de acompanhamento ocupava pouco mais da metade da tela; o resto era menu e moldura. Para abrir um detalhe, a pessoa trocava de tela e perdia o fio. Descrevi o incômodo ao agente e pedi alternativas. Testei três ideias funcionando de verdade, no ambiente de desenvolvimento: arrastar e soltar entre colunas, uma gaveta lateral com o resumo do item e um caminho de navegação no topo para voltar sem se perder. Mandei o link para o time experimentar.
 
-A parte difícil ali não foi construir. Foi perceber que cada coluna daquele quadro é usada por um time diferente, e que portanto o que aparece ao passar o mouse precisa mudar de coluna para coluna. Isso é conhecimento de produto, e nenhum modelo adivinha. Um dos três experimentos eu não gostei — e voltei atrás com um comando, porque estava tudo em camadas e versionado ([capítulo 11](/ia/repositorio-e-memoria/)).
+A parte difícil ali não foi construir. Foi perceber que cada coluna daquele quadro é usada por um time diferente, e que portanto o que aparece ao passar o mouse precisa mudar de coluna para coluna. Isso é conhecimento de produto, e nenhum modelo adivinha. Um dos três experimentos eu não gostei — e voltei atrás com um comando, porque estava tudo em camadas e versionado ([capítulo 9](/ia/repositorio-e-memoria/)).
 
 Código ficou barato. Saber o que construir, não. Escrevi mais sobre isso em [Produto e UX nunca foram tão importantes](/blog/pt/product-and-ux-have-never-mattered-more/).
 
@@ -100,7 +102,7 @@ Guardo duas coisas dessa história. A primeira: **o que a pessoa pede é uma sol
 
 Por isso a ordem que eu sigo é **primeiro a coisa certa, depois da forma certa**. A primeira versão pode ser feia, ter passo feito à mão, custar mais do que deveria. Quem sabe programar olha e diz que ficou uma porcaria. Às vezes ficou — e serviu para descobrir o que eu precisava descobrir. Quando a coisa se prova, aquela porcaria vira dívida, e dívida é um ótimo motivo para refazer direito.
 
-A forma não fica só para depois; ela só não é o foco. Quando o débito aparece, a gente corrige. Há quem faça diferente. Matt Pocock, de quem falo no [capítulo 7](/ia/pensamento-computacional/), lembra que o código é o ambiente em que o agente trabalha: deixar a bagunça crescer é pôr o agente para trabalhar numa casa pegando fogo. Por isso ele melhora o código um pouco todo dia: uma rotina automática procura a melhoria mais importante e propõe a mudança. É uma abordagem defensável. Eu ainda prefiro a minha ordem.
+A forma não fica só para depois; ela só não é o foco. Quando o débito aparece, a gente corrige. O [capítulo 10](/ia/quem-cuida-do-longo-prazo/) mostra quem faça diferente e melhore a casa um pouco todo dia, para o agente não trabalhar num lugar pegando fogo. É defensável. Eu ainda prefiro a minha ordem.
 
 **Se eu não operei, eu não fiz nada.** E operar não é publicar: é pôr na mão de alguém e olhar. Num produto antigo meu, a tela de resgatar um prêmio tinha um único botão colorido. Para nós era óbvio. As pessoas chegavam ali e não sabiam o que fazer; teve gente dizendo que era golpe. É muito diferente o que está na nossa cabeça e o produto que funciona.
 
@@ -112,7 +114,7 @@ Depende, e a resposta começa pelo contexto. Eu gosto de testar em produção: p
 
 Então, em vez de regra, perguntas. Se der errado, quem sente? Dá para desfazer? De quem são os dados? Quanta gente depende disso hoje?
 
-Para o time da Lia, as respostas mudam o plano. Os dados são de adolescentes, e um endereço que vazou não volta. Dá para pôr a primeira versão na mão de quem visita já na primeira semana — é assim que se aprende —, usando exemplos fictícios para essa primeira investigação. Tirar nomes de registros reais, sozinho, não os torna anônimos. Não precisa ser um processo de manual. Precisa caber no contexto.
+Para o time da Lia, as respostas mudam o plano. Os dados são de adolescentes, e um endereço que vazou não volta: isso o time aprendeu em maio. Dá para pôr uma tela nova na mão de quem visita na mesma semana — é assim que se aprende —, com exemplos fictícios, enquanto a lista de verdade continua onde está protegida. Tirar nomes de registros reais, sozinho, não os torna anônimos. Não precisa ser um processo de manual. Precisa caber no contexto.
 
 ## Se o código não é a parte difícil, qual é?
 
@@ -120,7 +122,7 @@ Tudo o que vem depois de "funcionou na minha tela". Onde os dados ficam guardado
 
 Muita coisa que eu construo é só para mim. Gosto de construir como quem faz arte: não precisa ter função, precisa existir no mundo. Para isso, estamos numa fase parecida com a dos primeiros sites feitos em casa — [e isso é bom](/blog/pt/the-webmaster-era-of-vibe-coding/).
 
-O limite aparece quando entra a segunda pessoa. Aí voltam, de uma vez, os problemas de sempre do software: quem mudou o quê, qual é a versão que vale, o que fazer quando duas mudanças brigam. É o assunto do [capítulo 11](/ia/repositorio-e-memoria/).
+O limite aparece quando entra a segunda pessoa. Aí voltam, de uma vez, os problemas de sempre do software, que são o assunto do [capítulo 9](/ia/repositorio-e-memoria/).
 
 ## Quando eu chamo alguém?
 
@@ -141,20 +143,29 @@ E chamo cedo. Numa empresa em que trabalhei, levamos anos para enxergar um padr�
 2. Gere, olhe e pergunte ao gerador o que ele presumiu.
 3. Ponha na mão de alguém e observe, sem explicar. Decida, pelo contexto, com que dados.
 4. Responda: usam? Estão satisfeitas? Voltam?
-5. Guarde o projeto em um repositório ([capítulo 11](/ia/repositorio-e-memoria/)).
+5. Guarde o projeto em um repositório ([capítulo 9](/ia/repositorio-e-memoria/)).
 6. Deu certo e ficou feio? Agora refaça direito — e chame quem entende.
 
+<figure class="g-peca">
+<div class="g-peca-title">Desenho da volta <span>A mesma lista, dois pedidos</span></div>
+<div class="gp-cols">
+<div class="gp-box bad"><span class="gp-k">O que o gerador entregou</span><div class="gp-phone"><div class="gp-card"><strong>Nome e sobrenome</strong><span>Rua, número, bairro</span><b class="gp-badge bad">RISCO ALTO</b><u>Enviar mensagem</u></div><div class="gp-card"><strong>Nome e sobrenome</strong><span>Rua, número, bairro</span><b class="gp-badge bad">RISCO ALTO</b><u>Enviar mensagem</u></div></div></div>
+<div class="gp-box ok"><span class="gp-k">Com as regras dentro do pedido</span><div class="gp-phone"><div class="gp-card"><strong>E-061 · noturno</strong><span>faltou nas 4 últimas sextas</span><b class="gp-badge">próximo contato: terça, 18h30</b><u>Registrar o que aconteceu</u></div><div class="gp-card"><strong>E-014 · diurno</strong><span>6 faltas seguidas</span><b class="gp-badge">próximo contato: terça, 9h</b><u>Registrar o que aconteceu</u></div></div></div>
+</div>
+<figcaption>Entre uma tela e outra, mudou o pedido. A segunda diz por que a pessoa está ali e o que fazer agora, sem dizer quem ela é.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** o time separou as pastas e trocou a chave compartilhada por acessos por projeto. Caio fazia um teste limitado, com dados fictícios, de uma ferramenta que funciona sem conexão; Bia seguia apoiando a atual. As novas cidades receberam uma demonstração, sem promessa de atendimento imediato.
-- **Em disputa:** Uma tela pode servir a uma decisão legítima e ainda não servir a quem está na rua. Quem usa, quem alimenta e quem fica sem atendimento se a entrega crescer?
+- **Onde estávamos:** duas duplas visitaram a avó do Ian na mesma semana, cada uma com um protocolo. O time montou uma consulta com documento, versão e página, que se cala quando há conflito e manda perguntar a Iara.
+- **Em disputa:** uma tela pode servir a uma decisão legítima e não servir a quem está na rua. Quem usa, quem alimenta e quem atende quando ela falhar?
 - **Caminhos na mesa:**
-  - *Iara:* um painel agregado para acompanhar a parceria e justificar recursos. Sustenta a operação, mas não resolve sozinho o dia de quem visita.
-  - *Bia:* a lista da manhã e um jeito simples de atualizar a situação. Ajuda em campo, mas deixa a prestação de contas dependendo de trabalho manual.
-  - *Caio:* as duas saídas a partir da mesma base. Evita redigitar, mas aumenta o que o time precisa conferir e manter.
-- **O que o time fez, por enquanto:** regenerou com as regras explícitas e adotou a proposta de Caio: lista do dia e um painel agregado mínimo. Bia testou a lista com duas pessoas, usando dados fictícios; Iara revisou o painel. A tarde gasta com as alterações de apresentação também saiu da conta. O trabalho sem conexão ficou fora dessa primeira entrega. Era a dor de campo que continuava sem solução.
+  - *Iara:* um painel com os totais, para defender a parceria na secretaria. Sustenta o trabalho, mas não muda o dia de quem visita.
+  - *Bia:* a lista da manhã e um botão para registrar o que aconteceu. Ajuda na rua, mas a prestação de contas continua à mão.
+  - *Caio:* as duas saídas a partir da mesma base. Ninguém digita duas vezes, mas o time tem mais uma coisa para conferir e manter.
+- **O que o time fez, por enquanto:** refez o pedido com as regras dentro e, na mesma tarde, a tela voltou com código, dia da falta e próximo contato. Ficou a proposta do Caio: lista do dia e um painel mínimo. Iara estendeu o teste até dezembro e pediu à Otávia uma proposta só de suporte. Usar sem sinal de celular, a maior queixa das duplas, ficou de fora.
+- **Saldo da volta:** ficou pronto o aplicativo com a lista do dia. Custou 5 visitas.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -202,7 +213,7 @@ Uma pessoa de outra dupla recebe o aplicativo e uma tarefa ("cadastre uma visita
 
 #### Notas
 
-Os casos são relatos do autor; nomes de pessoas, clientes e empresas foram omitidos. Os posts da série de construção documentam fases de aprendizagem, identificadas pelas datas nas referências. O pedido de diagnóstico sugerido no capítulo é um exemplo didático, não uma transcrição literal daqueles episódios. A abordagem de melhoria contínua de Matt Pocock está na entrevista citada no capítulo 7 (Pocock, 2026, minutos 7–8 e 1:02).
+Os casos são relatos do autor; nomes de pessoas, clientes e empresas foram omitidos. Os posts da série de construção documentam fases de aprendizagem, identificadas pelas datas nas referências. O pedido de diagnóstico sugerido no capítulo é um exemplo didático, não uma transcrição literal daqueles episódios.
 
 #### Referências
 
@@ -214,6 +225,5 @@ Os casos são relatos do autor; nomes de pessoas, clientes e empresas foram omit
 - MARANHÃO FILHO, Éfrem. **O código não é a parte difícil**. [*S. l.*]: efrem.io, 26 mar. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/code-is-not-the-hard-part/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Pessoas não técnicas estão melhor no Lovable do que em ferramenta de dev**. [*S. l.*]: efrem.io, 25 abr. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/non-technical-people-are-better-off-in-lovable/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Produto e UX nunca foram tão importantes**. [*S. l.*]: efrem.io, 27 out. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/product-and-ux-have-never-mattered-more/>. Acesso em: 17 nov. 2026.
-- POCOCK, Matt. **How to actually code with AI**. Entrevista ao canal NetworkChuck. [*S. l.*], 20 nov. 2026. 1 vídeo (122 min). Disponível em: <https://www.youtube.com/watch?v=mU8WKII1gpk>. Acesso em: 9 dez. 2026.
 
 </div>

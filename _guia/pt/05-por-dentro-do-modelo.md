@@ -4,18 +4,24 @@ subtitle: "Modelos de linguagem, atenção e geração."
 description: "Do texto ao número, do número à próxima palavra. O que acontece entre a sua pergunta e a resposta — e por que plausível não é o mesmo que verdadeiro?"
 lang: pt-BR
 ref: inside-llm
-order: 3
+order: 5
 part: 1
 permalink: /ia/por-dentro-do-modelo/
 interactive: "tokens + significado em contexto + a próxima palavra"
 piece: "as perguntas que nunca vão sem a fonte junto"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**A jornada da Lia** · cena 3
+**A jornada da Lia** · cena 5
 
-Lia descreveu a um assistente, sem nome, uma estudante que tinha parado de ir à escola. Recebeu três parágrafos seguros, com causas prováveis e recomendação. Bia reconheceu ali situações que encontrava nas visitas: "é bem isso". Caio pediu para ver de onde vinha cada afirmação. Não havia documento sobre aquela estudante. O texto tinha feito a passagem de "pode acontecer" para "aconteceu com ela" sem avisar. Lia já tinha copiado um trecho para o rascunho do relatório. Bia não queria jogar fora as perguntas que ele sugeria. Se uma explicação combina com o que o time acredita, fica mais fácil ou mais difícil perceber que ela não foi conferida?
+Iara pede uma página: "me explica por que vocês olham para um estudante que não está na lista". É para segunda. Lia descreve o caso a um assistente autorizado, sem nome: dezesseis anos, noturno, falta às sextas. Voltam três parágrafos seguros. O segundo diz: "o estudante demonstra desinteresse pela escola, agravado pela falta de acompanhamento familiar".
+
+"É bem isso que a gente vê", diz Bia.
+
+Caio pede para grifar de onde vem cada pedaço. Dezesseis anos: do pedido. Noturno: do pedido. Sextas: do pedido. Desinteresse: de lugar nenhum. Falta de acompanhamento: de lugar nenhum. Ninguém ali tinha conversado com Ian nem com a avó, com quem ele mora. O texto passou de "pode acontecer" para "aconteceu com ele" sem avisar.
+
+Lia já tinha colado o parágrafo no relatório. Bia não quer jogar fora as perguntas que ele sugere. Se uma explicação combina com o que o time já acreditava, fica mais fácil ou mais difícil perceber que ninguém a conferiu?
 </div>
 
 O [capítulo anterior](/ia/como-a-maquina-aprende/) mostrou uma rede como uma combinação de operações ajustadas pelo treino. Um *Transformer* é uma maneira de organizar uma rede dessas para relacionar partes de uma sequência. O nome parece peça de filme. A pergunta continua simples: *o que entra, o que muda pelo caminho e o que sai?*
@@ -99,7 +105,11 @@ Ao fim dessas etapas, sai uma distribuição: chances atribuídas às possíveis
 
 O controle que você mexeu chama-se **temperatura**. No experimento, baixá-la concentra as chances; aumentá-la dá mais espaço a alternativas. É um controle de variedade. Não é um botão de verdade. Repetir a mesma resposta errada com mais consistência continua sendo errar.
 
-Volte à cena da Lia. O assistente recebeu uma descrição curta; não recebeu nem buscou registros que sustentassem as causas que acrescentou. Podia produzir uma explicação que combinasse com o assunto; não tinha evidência para atribuí-la àquela pessoa. Eu costumo dizer que ele não fala a verdade: fala a próxima palavra que você quer ouvir. É uma provocação. O mecanismo não é ler seu desejo, e uma resposta pode estar correta. O problema é que fluência, sozinha, não mostra de onde veio a afirmação.
+Volte à cena da Lia. O assistente recebeu três informações: a idade, o turno e o dia da falta. Não recebeu nem buscou registros que sustentassem as causas que acrescentou. Podia produzir uma explicação que combinasse com o assunto; não tinha evidência para atribuí-la àquela pessoa.
+
+E a explicação combinava até demais. Uma [avaliação da Busca Ativa Escolar](https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf), estratégia de verdade usada em todo o Brasil, achou "desinteresse pela escola ou estudo" em 45,2% dos registros de motivo. Ali quem escreveu foi gente, e a própria avaliação desconfia: o número foge das tendências nacionais e pode indicar limites na coleta. "Desinteresse" é a palavra que sai fácil, para o modelo e para nós.
+
+Eu costumo dizer que ele não fala a verdade: fala a próxima palavra que você quer ouvir. É uma provocação. O mecanismo não é ler seu desejo, e uma resposta pode estar correta. O problema é que fluência, sozinha, não mostra de onde veio a afirmação.
 
 Um erro que me custou trabalho foi menos espetacular do que inventar uma biografia. [Ao migrar uma aplicação](/blog/pt/migrating-to-gpt-5-has-been-painful/), os agentes não reconheciam o serviço novo que eu queria usar. Tratavam a mudança como erro, desfaziam a implementação e voltavam ao padrão conhecido. Quebraram a aplicação tentando "corrigir" o que não conheciam. Precisei levar a documentação atual para o projeto. Em mudanças seguintes, o problema podia voltar. Uma resposta familiar para o modelo pode estar velha para o meu trabalho.
 
@@ -135,22 +145,34 @@ Quatro perguntas passam a acompanhar qualquer uso:
 
 1. **De onde veio essa afirmação?** Se depende de um fato da sua organização, ele foi fornecido, encontrado numa fonte ou apenas inferido? Uma hipótese não vira fato porque ficou bem escrita.
 2. **A informação está atualizada?** O treino não se atualiza sozinho a cada acontecimento. O assistente pode buscar dados recentes, mas preciso conferir se buscou e em qual fonte.
-3. **Preciso aplicar uma regra exata?** Então vale separar geração de texto de cálculo verificável, como no [capítulo 10](/ia/pedir-o-script/).
+3. **Preciso aplicar uma regra exata?** Então vale separar geração de texto de cálculo verificável, como no [capítulo 8](/ia/pedir-o-script/).
 4. **Cabe?** Tudo é contado em tokens: o que você escreve, o que anexa, o que ele responde.
 
 É o que eu repito em todo treinamento: [antes de qualquer técnica sofisticada, o básico](/blog/pt/before-rag-and-mcp-learn-the-basics/). Entender como o modelo funciona, saber escolher e saber o que colocar na entrada resolve a maior parte dos problemas.
 
+<figure class="g-peca">
+<div class="g-peca-title">Desenho da volta <span>O parágrafo grifado pelo Caio</span></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Trecho do texto</th><th>De onde veio</th><th>O que o time fez</th></tr></thead><tbody>
+<tr><td>"dezesseis anos, noturno"</td><td class="g">pedido da Lia</td><td>fica</td></tr>
+<tr><td>"faltas às sextas-feiras"</td><td class="g">pedido da Lia</td><td>fica</td></tr>
+<tr><td>"demonstra desinteresse"</td><td class="x">sem origem</td><td>vira pergunta: o que acontece às sextas?</td></tr>
+<tr><td>"falta de acompanhamento familiar"</td><td class="x">sem origem</td><td>vira pergunta: com quem ele mora, e alguém já falou com essa pessoa?</td></tr>
+<tr class="new"><td></td><td></td><td>pergunta a mais: o que mais poderia explicar?</td></tr>
+</tbody></table></div>
+<figcaption>O que era verdade no texto já estava no pedido. O que era novo ninguém tinha contado ao modelo.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** o modelo de previsão foi para a gaveta. Em algumas visitas, o time testava o registro de motivos proposto por Bia, e Caio guardou a comparação entre turnos para revisão. Ouvir melhor tinha custado um contato remarcado.
-- **Em disputa:** Uma hipótese útil pode virar um fato inventado na próxima cópia. Como manter a pergunta sem transformar uma pessoa em personagem da resposta?
+- **Onde estávamos:** o modelo de previsão foi para a gaveta: acertava 95% porque quase ninguém sai, e dava nota baixa ao Ian. Bia começou a fazer três perguntas em algumas visitas, e nove famílias deixaram de abrir a porta depois do aviso do vazamento.
+- **Em disputa:** uma hipótese útil pode virar fato na próxima cópia. Como guardar a pergunta sem transformar uma pessoa em personagem da resposta?
 - **Caminhos na mesa:**
-  - *Lia:* tirar a IA da redação do relatório por enquanto. Reduz esse caminho para o erro, mas devolve toda a escrita ao time.
-  - *Bia:* aproveitar as hipóteses como perguntas para as visitas. Pode ajudar a ouvir, mas também induzir o time a procurar só o que confirma a resposta.
-  - *Caio:* exigir a origem de cada afirmação sobre um caso. Mantém parte do apoio à escrita, mas cria trabalho de conferência e não garante que a fonte esteja certa.
-- **O que o time fez, por enquanto:** retirou o parágrafo do relatório. Bia guardou as perguntas em uma seção de hipóteses, incluindo "o que mais poderia explicar?"; Caio revisou a separação entre relato e suposição. Lia teria de reescrever o trecho antes da reunião.
+  - *Lia:* tirar a IA da redação do relatório por enquanto. Fecha esse caminho para o erro, mas devolve toda a escrita ao time.
+  - *Bia:* levar as hipóteses como perguntas para as visitas. Ajuda a ouvir, mas pode fazer a dupla procurar só o que confirma.
+  - *Caio:* só entra no relatório frase com origem. Mantém o apoio à escrita, mas alguém precisa conferir, e a origem também pode estar errada.
+- **O que o time fez, por enquanto:** ficou com a regra do Caio. O parágrafo saiu do relatório e virou uma folha de perguntas, com uma a mais no fim: "o que mais poderia explicar?". Iara recebeu meia página, com o que se sabia e o que faltava saber.
+- **Saldo da volta:** ficou pronta a regra "frase sem origem vira pergunta". Custou 1 visita.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -214,6 +236,8 @@ Recorte das trajetórias documentadas nas fontes consultadas em 15 de novembro d
 | Łukasz Kaiser | Foi para a [OpenAI](https://forum.openai.com/public/events/virtual-event-learning-powerful-models-from-transformers-to-reasoners-and-beyond-dxm2qrm1au), onde a biografia do evento de 2025 o apresenta como pesquisador de aprendizado profundo. |
 | Illia Polosukhin | Cofundou o projeto de blockchain NEAR e a [NEAR AI](https://near.ai/company), cuja proposta é uma IA controlada por quem usa. |
 
+O número da avaliação da Busca Ativa Escolar: "desinteresse pela escola ou estudo" responde por 45,2% dos motivos registrados na plataforma. O relatório chama isso de sobrerrepresentação, diz que diverge das tendências nacionais e levanta dúvidas sobre como os motivos são categorizados (UNICEF; Undime, 2025). O estudante da cena é inventado.
+
 #### Referências
 
 - 3BLUE1BROWN. **Neural networks**. [*S. l.*], [2017-]. Série de vídeos. Disponível em: <https://www.3blue1brown.com/topics/neural-networks>. Acesso em: 13 nov. 2026.
@@ -238,6 +262,7 @@ Recorte das trajetórias documentadas nas fontes consultadas em 15 de novembro d
 - SANDERSON, Grant. **How might LLMs store facts**. Adaptação textual de Justin Sun. [*S. l.*]: 3Blue1Brown, 31 ago. 2024. Lição ilustrada. Disponível em: <https://www.3blue1brown.com/lessons/mlp/>. Acesso em: 15 nov. 2026.
 - SANDERSON, Grant. **Large language models explained briefly**. Adaptação textual de Justin Sun. [*S. l.*]: 3Blue1Brown, 20 nov. 2024. Lição ilustrada. Disponível em: <https://www.3blue1brown.com/lessons/mini-llm/>. Vídeo correspondente: <https://www.youtube.com/watch?v=LPZh9BOjkQs>. Acesso em: 15 nov. 2026.
 - SANDERSON, Grant. **Transformers, the tech behind LLMs**. Adaptação textual de Justin Sun. [*S. l.*]: 3Blue1Brown, 1 abr. 2024. Lição ilustrada. Disponível em: <https://www.3blue1brown.com/lessons/gpt/>. Vídeo correspondente: <https://www.youtube.com/watch?v=wjZofJX0v4M>. Acesso em: 15 nov. 2026.
+- UNICEF; UNDIME. **Avaliação consolidada Busca Ativa Escolar**: relatório final. [Brasília, DF], out. 2025. Disponível em: <https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf>. Acesso em: 24 dez. 2026.
 - USZKOREIT, Jakob. **Transformer: a novel neural network architecture for language understanding**. [*S. l.*]: Google Research, 31 ago. 2017. Disponível em: <https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/>. Acesso em: 15 nov. 2026.
 - VASWANI, Ashish *et al.* **Attention is all you need**. [*S. l.*]: arXiv, 2017. DOI: <https://doi.org/10.48550/arXiv.1706.03762>. Acesso em: 13 nov. 2026.
 

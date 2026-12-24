@@ -9,14 +9,35 @@ part: 3
 permalink: /ia/agentes-com-redea/
 interactive: "escada de acesso"
 piece: "as regras de acesso e de quem responde pelo quê"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
 **A jornada da Lia** · cena 15
 
-A fila de exceções da Lia cresceu. Enquanto ela estava em reunião, uma confirmação de visita não saiu; quando respondeu, a família já não podia receber o time. Bia pediu para o agente enviar os contatos já preparados. Caio mostrou que a lista não tinha um campo para suspender envios quando a situação mudasse. Lia autorizou a rotina mesmo assim: as mensagens tinham sido revisadas. De manhã, onze tinham saído. Uma cobrou retorno da mãe de um estudante internado; a informação nova estava no relato da visita, não na lista de envio. Aída perguntou quem tinha autorizado. Lia respondeu. Centralizar tudo tinha causado espera; liberar o envio tinha causado dano. Que mudança enfrentaria os dois problemas sem fingir que um deles não existia?
+Outubro. As exceções saíram da mesa da Lia no recesso. As mensagens às famílias, não: só saem depois que ela aprova, uma por uma. Na quinta, às sete da noite, onze esperam, e as visitas são de manhã. Bia, que em maio não queria nem planilha nova, é quem pede: "deixa o agente mandar. Eu já li as onze." Caio lembra que a lista não tem um campo para suspender um envio. Lia está entrando em outra reunião. Aprova pelo celular.
+
+Às nove da noite, a outra dupla grava uma nota de voz: o filho de uma dessas mães acabou de ser internado.
+
+Às sete da manhã, as onze mensagens saem. Dez são boas. A décima primeira cobra da mãe a presença do filho na escola. Ela responde com uma foto da pulseira do hospital.
+
+A informação existia. Estava na nota de voz, não na lista de envio. Aída pergunta quem autorizou, e dessa vez alguém sabe responder: Lia. Esperar a aprovação dela já tinha custado visitas; dispensar a aprovação custou aquilo. Que mudança enfrentaria os dois problemas sem fingir que um deles não existe?
 </div>
+
+<figure class="g-peca">
+<div class="g-peca-title">Desenho da volta <span>O que mudou entre a revisão e o envio</span></div>
+<ol class="gp-line">
+<li><strong>quinta, 19h</strong> Bia lê as onze mensagens. Lia aprova pelo celular.</li>
+<li class="hot"><strong>quinta, 21h</strong> A outra dupla grava uma nota: um dos filhos foi internado.</li>
+<li><strong>sexta, 7h</strong> O agente envia as onze.</li>
+</ol>
+<div class="gp-queue big" role="img" aria-label="Onze mensagens: dez sem problema e uma que cobrou a mãe de um estudante internado"><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="b"></i></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Onde estava a notícia da internação</th><th>Quem lia</th></tr></thead><tbody>
+<tr><td class="g">nota de voz da dupla</td><td>quem a gravou</td></tr>
+<tr><td class="x">lista de envio</td><td>o agente</td></tr>
+</tbody></table></div>
+<figcaption>A revisão valeu às sete da noite. Doze horas depois, o texto era o mesmo, e o caso não.</figcaption>
+</figure>
 
 Numa demonstração, pedi a um agente com acesso à minha agenda e ao meu e-mail que marcasse um almoço com uma colega, na segunda-feira. Ele entendeu de qual segunda eu falava, achou um horário livre, criou o evento e mandou o convite. Mandou duas vezes. Escreveu um texto que eu não pedi, da cabeça dele. E a conversa terminou com uma mensagem de erro, enquanto o registro marcava tudo como concluído.
 
@@ -30,7 +51,7 @@ O nome da ferramenta não resolve a distinção. Um agente pode me assistir enqu
 
 Também são duas perguntas diferentes: a IA participou **da construção** ou participa **de cada entrega**? O agente de Caio escreve o script; depois, a contagem pode rodar sem modelo. Já o resumo das notas de Bia consulta um modelo a cada novo relato. Ambos exigem pensamento computacional: entrada definida, etapas conectadas, saída utilizável e um jeito de descobrir onde falhou.
 
-Assistência não é uma fase inferior que precisa acabar. Automatizar pode liberar atenção para outro problema; pode também criar uma fila de conferência maior do que a tarefa original. Na mensagem enviada à família, o texto estava revisado. A situação já tinha mudado. O que o time precisaria observar entre preparar e enviar?
+Assistência não é uma fase inferior que precisa acabar. Automatizar pode liberar atenção para outro problema; pode também criar uma fila de conferência maior do que a tarefa original. Na décima primeira mensagem, o texto estava revisado. A situação já tinha mudado. O que o time precisaria observar entre preparar e enviar?
 
 ## Quanto acesso é acesso demais?
 
@@ -46,9 +67,9 @@ Eu vivo entre os degraus 2 e 4. Cada um tem um porquê.
 
 Na mudança de campos do sistema da prefeitura, pedi à IA que estudasse as regras e preenchesse. Antes de emitir, mandei o resultado para meu contador: o assunto não é minha área. Só depois da conferência virou rotina. Liberar uma aba limitava o alcance da ferramenta; não me dava conhecimento tributário. São controles sobre problemas diferentes.
 
-**Um repositório.** O padrão do [capítulo 11](/ia/repositorio-e-memoria/). Trabalho e histórico ficam juntos. Para limitar o agente àquele projeto, preciso também das permissões do ambiente; Git recupera versões salvas, não desfaz um e-mail enviado.
+**Um repositório.** O padrão do [capítulo 9](/ia/repositorio-e-memoria/). Trabalho e histórico ficam juntos. Para limitar o agente àquele projeto, preciso também das permissões do ambiente; Git recupera versões salvas, não desfaz um e-mail enviado.
 
-**Um ambiente na nuvem com cerca.** O do [capítulo 12](/ia/como-organizo/): máquina descartável, segredos só daquele projeto, lista de domínios permitidos.
+**Um ambiente na nuvem com cerca.** O do [capítulo 13](/ia/custo-fisico/): máquina descartável, segredos só daquele projeto, lista de domínios permitidos.
 
 **A máquina inteira.** Quem faz isso do jeito certo usa um computador isolado, separado da máquina pessoal. É um bom começo. Mas repare: para o agente ser útil, você acaba entregando o e-mail, o mensageiro, as contas. A máquina está isolada; **você** não está.
 
@@ -86,7 +107,7 @@ Na empresa, temos um agente de suporte em um canal de mensagens. Funciona assim:
 
 O agente escreve "encontrei três chamados duplicados; posso encerrar o segundo e o terceiro?", e só age depois de um "ok" de quem tem autoridade. Todo mundo ganha velocidade para entender; ninguém ganha um atalho para mudar produção.
 
-Esse desenho — **muitos podem pedir, poucos podem aprovar, o agente nunca aprova a si mesmo** — vale para quase qualquer processo. É o pull request do capítulo 11 aplicado a operações.
+Esse desenho — **muitos podem pedir, poucos podem aprovar, o agente nunca aprova a si mesmo** — vale para quase qualquer processo. É o pull request do [capítulo 9](/ia/repositorio-e-memoria/) aplicado a operações.
 
 <figure class="g-board">
 	<div class="g-board-title">Quadro de arquitetura · Rédeas para agentes <span>Trifeta letal e funil de aprovação em operações</span></div>
@@ -133,13 +154,14 @@ Achei excelente, por dois motivos. Primeiro, a empresa do outro lado foi esperta
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** o time testou em dez notas a proposta de Lia: transcrever as notas de voz e ligar cada resumo ao trecho de origem, com revisão de quem fez a visita. Bia corrigiu a atribuição de uma fala, Caio marcou a mudança de turno como hipótese, e ficaram definidos acesso e prazo de guarda. Conferir tomou parte da tarde, e o que não foi conferido não entrou como fato.
-- **Em disputa:** Revisar o texto basta quando o caso muda depois? Qual espera o time consegue reduzir, e qual decisão não cabe delegar com as informações que tem?
+- **Onde estávamos:** um "talvez" virou certeza num resumo, e uma família saiu da fila antes da hora. O time criou o campo "a confirmar", passou a ligar cada resumo ao trecho do áudio e parou de gravar famílias.
+- **Em disputa:** revisar o texto basta quando o caso muda depois da revisão? Que espera dá para reduzir, e que decisão não cabe delegar com a informação que o agente tem?
 - **Caminhos na mesa:**
-  - *Bia:* suspender o envio automático e voltar à confirmação por uma pessoa. Evita repetir o erro pelo mesmo caminho, mas devolve o atraso que a fez pedir autonomia.
-  - *Caio:* criar uma condição explícita de suspensão e testar antes de reabrir o envio. Pode tratar a falha encontrada, mas depende de informação atualizada e não cobre toda exceção futura.
-  - *Lia:* dividir as autorizações em um rodízio. Reduz a dependência dela, mas tira tempo de outras tarefas e exige que mais gente leia o caso.
-- **O que o time fez, por enquanto:** retirou o acesso de envio do agente e adotou um rodízio de revisão. Caio ficou com o teste da suspensão; Bia conferiria os casos. Lia ligou para a mãe e registrou a autorização que dera. Naquela manhã saíram menos contatos. A fila diminuiu depois, mas o trabalho de revisar continuou existindo.
+  - *Bia:* manter o envio automático, com uma conferência de última hora às seis e meia. Tira a espera, mas alguém acorda cedo todo dia.
+  - *Caio:* tirar do agente o acesso de envio até existir um jeito testado de suspender. Evita repetir o erro, mas devolve o atraso.
+  - *Lia:* um rodízio de aprovação, para não depender dela. Divide o peso, mas mais gente precisa conhecer cada caso.
+- **O que o time fez, por enquanto:** o agente perdeu o acesso de envio no mesmo dia, e a aprovação entrou em rodízio. Caio construiu o botão de suspender e um teste: nota nova sobre a família, nenhuma mensagem sai. Lia ligou para a mãe, sem roteiro, e registrou no repositório que a autorização tinha sido dela.
+- **Saldo da volta:** ficou pronto o botão de suspender, com teste. Custou 4 visitas.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">

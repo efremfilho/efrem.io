@@ -4,23 +4,31 @@ subtitle: "Repositories, versions, and integration."
 description: "Git and GitHub for non-devs: the time machine that lets you make mistakes without fear, and the place where your project's context lives — whichever AI you use."
 lang: en
 ref: repo-memory
-order: 11
+order: 9
 part: 2
 permalink: /ai/repository-as-memory/
 interactive: "branch timeline + repository anatomy"
 piece: "the repository with the decisions on record"
-last_modified: 2026-12-17
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**Lia's journey** · scene 11
+**Lia's journey** · scene 9
 
-On Monday, transfers were being counted twice again. Lia had sent the department a copy of the script from before Bia's review. Caio had corrected another part over the weekend; both changes were right separately, but they weren't together. "Then only one person edits," Lia suggested. Bia disagreed: if everything waited for one person, they would keep losing visits. She asked the agent to compare the copies; Caio reviewed the differences and found the missing fix. In the middle of it, Iara asked where the five-absence threshold came from. Lia had documented how to count, not why that threshold existed. How could they keep both what changed and what nobody could yet explain?
+Last week before the recess. A pair crosses the city, in the rain, to visit a student who changed schools in April. Her mother shows them the transfer certificate: "I already told you people this."
+
+The script counted transfers only once. But that week's list had come from Lia's copy, made before the fix. And Caio had tidied up another part over the weekend, on his own computer. Both changes were right. They weren't together.
+
+"Then only one person touches it," says Lia. "And when that person is in a meeting?" asks Bia. She, who in May didn't want one more tool, was the one who proposed using the repository. She asked the agent to compare the copies; Caio read the differences and found the lost fix.
+
+In the middle of all this, a message arrives from Iara: "the secretary asked why five absences and not four." Lia looks everywhere. How to count was written down. Why wasn't. Where do you keep something nobody can explain?
 </div>
 
 The first thing I recommend to anyone starting to build anything with AI — a product, an automation, a book, even a personal agent — isn't an AI tool. It's creating a repository. It's the first step on the list in [chapter 1](/ai/what-is-ai/), for when the first version is going to continue.
 
-It sounds like advice from one programmer to another. It isn't. If [chapter 8](/ai/context/) said project decisions need to reach the window, this one answers the next question: **where do you keep everything that needs to go back into the window tomorrow?**
+So why does this chapter only arrive now? For Bia's reason: at the start, it looks like just one more tool to learn. The team put it off, and the bill came in the rain, at the door of a family that had already reported the move.
+
+It sounds like advice from people who code to people who code. It isn't. If [chapter 2](/ai/context/) said project decisions need to reach the window, this one answers the next question: **where do you keep everything that needs to go back into the window tomorrow?**
 
 ## Does a project need code?
 
@@ -65,7 +73,7 @@ The minimum vocabulary:
 
 **Because it works for teams.** Working alone, almost everything works. Software's usual problems show up when the second person joins: who changed what, which version counts, what to do when two changes clash. Humans and agents working on the same project need a place where nobody steps on anybody else's work and every change goes through someone before it takes effect.
 
-At my job, today, it goes like this: we discuss the strategy and split it up using the cuts from [chapter 7](/ai/computational-thinking/). One person takes one domain or layer (for example, the sync rule in the database), another takes a different one (the review screen). Each person works on their own branch with their own agents, in separate files, so nobody steps on anyone else's code. I review my teammate's pull request; they review mine.
+At my job, today, it goes like this: we discuss the strategy and split it up using the cuts [chapter 10](/ai/who-looks-after-the-long-term/) explains. One person takes one domain or layer (for example, the sync rule in the database), another takes a different one (the review screen). Each person works on their own branch with their own agents, in separate files, so nobody steps on anyone else's code. I review my teammate's pull request; they review mine.
 
 **Because it's your memory.** This is the least obvious point and the most valuable.
 
@@ -109,7 +117,7 @@ Handoff notes: where I stopped, what's left, what was half-done. Written at the 
 
 #### docs/runbooks/
 
-The step-by-step guides and scripts for tasks that repeat: publishing a release, generating the monthly report, registering a new client. It's the deterministic part from [chapter 10](/ai/ask-for-the-script/), kept where everyone can find it.
+The step-by-step guides and scripts for tasks that repeat: publishing a release, generating the monthly report, registering a new client. It's the deterministic part from [chapter 8](/ai/ask-for-the-script/), kept where everyone can find it.
 
 #### docs/mistakes/
 
@@ -143,13 +151,13 @@ Yes. The [project for this site and guide](https://github.com/efremfilho/efrem.i
 
 The `docs/` structure above is an example of organization, not a recipe of required folders. Here, some working material lives in `temp/`. **Being in the project folder doesn't mean being published.** This project's rules make the distinction explicit; the folder name alone doesn't do that.
 
-One concrete editorial decision: Portuguese first, English as its mirror. That's in the instructions instead of depending on me remembering to repeat it with each request. Another: references are generated from a shared source list. The agent can work on the text and run the checking scripts in the same project. It's development in service of a book. The text is born in conversation too: I keep talking, and the agent helps me define what to write, almost like a biographer ([chapter 8](/ai/context/)).
+One concrete editorial decision: Portuguese first, English as its mirror. That's in the instructions instead of depending on me remembering to repeat it with each request. Another: references are generated from a shared source list. The agent can work on the text and run the checking scripts in the same project. It's development in service of a book. The text is born in conversation too: I keep talking, and the agent helps me define what to write, almost like a biographer ([chapter 2](/ai/context/)).
 
 And there's an important limit: a stored document isn't necessarily a read document. The agent needs to locate the relevant record and bring it into the task. The repository preserves the path; context puts the necessary part of that path on the desk.
 
 ## What if the trendy tool changes tomorrow?
 
-Because the knowledge lives in plain text files, in a repository that's mine, **I can switch AIs whenever I want**. I test several, and switching costs me a few hours of awkwardness: any of them opens the project, reads the same files, and carries on with the work. That doesn't mean switching all the time — I'd rather be very good at one than mediocre at all of them. The freedom is in being able to leave, not in leaving every week.
+Because the knowledge lives in plain text files, in a repository that's mine, **I can switch AIs whenever I want**. I test several, and switching costs me a few hours of awkwardness: any of them opens the project, reads the same files, and carries on with the work. That doesn't mean switching all the time ([chapter 13](/ai/physical-cost/)). The freedom is in being able to leave, not in leaving every week.
 
 For me, models have become a *commodity* — [I was already saying so a while back](/blog/en/agentkit-wont-kill-the-ipaas/), comparing it with what happened to the cloud: the difference between the best ones is more a matter of taste than of capability. When I decided to [put that switch to the test for a few months](/blog/en/coding-agents-are-becoming-a-commodity/), stepping away from my main tool to try two competitors — including one I used to hate —, I saw that **coding agents themselves** are heading the same way. What made the move work was standardizing standing instructions in `AGENTS.md`, recording decisions and learnings in the `docs/` folder, and adapting to each tool's command line and web environment. What isn't a commodity is your project's context — and that shouldn't live inside a vendor's account, or inside a specific agent framework. If the trendy tool changes tomorrow, you plug the next one into the same repository.
 
@@ -159,17 +167,29 @@ The same goes for people. Someone new joined the team? Give them access to the r
 **Where to start:** create a GitHub account, then an **organization** for your company or project (separate from your personal profile), and inside it a **private** repository. Ask your AI assistant to create the structure above. Start today — it's much easier to document from the beginning than to reconstruct later.
 </div>
 
+<figure class="g-peca">
+<div class="g-peca-title">Drawing of the round <span>Three copies, two fixes, no common place</span></div>
+<div class="gp-cols n3">
+<div class="gp-box bad"><span class="gp-k">Lia's copy</span><p>transfers counted twice<br>broken dates</p><p class="gp-hand">this week's list came from here</p></div>
+<div class="gp-box"><span class="gp-k">Bia's copy</span><p><strong>transfers counted once</strong><br>broken dates</p></div>
+<div class="gp-box"><span class="gp-k">Caio's copy</span><p>transfers counted twice<br><strong>dates fixed</strong></p></div>
+</div>
+<p class="gp-down">↓ compare, merge, and review ↓</p>
+<div class="gp-box ok"><span class="gp-k">Repository</span><p><strong>transfers counted once · dates fixed</strong><br>who changed it, when, and why, on every line</p><p class="gp-hand">why five absences? we don't know; we inherited it</p></div>
+<figcaption>Each fix was right. What was missing was a place for the two to meet before the list went out into the field.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** a number taken to a meeting was wrong. The team said so, adopted the counting script Caio proposed, and built ten test cases with Bia, including a transfer; Lia wrote down what the count included. The fix arrived after the meeting, and Iara had to bring the subject up again.
-- **In dispute:** Centralizing avoids some collisions and creates waiting. Dividing work lets people advance, but requires agreement on how the pieces meet. Where do the reasons live?
+- **Where we were:** the assistant gave two numbers for the same list. The team replaced the question with a script that has ten test cases, and settled that it counts people, at their current school. The correction arrived after the secretary's meeting.
+- **In dispute:** centralizing avoids collisions and creates waiting; splitting speeds the work up and means agreeing on how the parts meet. And where do the reasons live?
 - **Paths on the table:**
-  - *Lia:* one person maintains the version that goes live. That simplifies coordination, but concentrates work and dependence on that person.
-  - *Caio:* separate components and schedule integration. That preserves autonomy, but shared rules can still conflict.
-  - *Bia:* use the repository Caio had suggested at the start, with proposed changes and review by someone else. That lets them compare and recover saved versions, but requires learning the routine she had put off and setting aside review time.
-- **What the team did, for now:** adopted Bia's proposal. It put the script, tests, agent instructions, and decisions in the repository. Caio combined the fixes; Bia reviewed them; Lia replaced the copy she had sent. For five absences, they recorded "we don't know; we inherited it." The history began there, with that gap.
+  - *Lia:* one person keeps the version that goes out into the field. It's simple to coordinate, but everything depends on her.
+  - *Caio:* each person looks after their part, and the parts come together every Friday. It gives autonomy, but Monday's mistake only shows up on Friday.
+  - *Bia:* one repository, with proposed changes and review by someone else. You can compare and go back, but the team has to learn the routine she herself had put off.
+- **What the team did, for now:** Bia's proposal. Script, test cases, instruction page, and decisions went into the repository. About the five absences, they wrote: "we don't know; we inherited it." The history starts there, with that gap.
+- **Balance of the round:** the repository is ready. It cost 2 visits: the one that went to the wrong home and the one that didn't happen because of it.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">

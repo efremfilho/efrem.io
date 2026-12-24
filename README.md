@@ -39,7 +39,7 @@ A abertura oferece uma primeira volta curta: vontade ou hipótese, pedido, uso e
 
 ### Como o guia conecta história e conceitos
 
-A abertura traz um TL;DR dos dois letramentos e dos usos de IA como assistência e como parte da operação. Na versão livro, o quadro do TL;DR (até o marcador `<!-- guia-fim-tldr -->` em `ia/index.md` e `ai/index.md`) sai da Apresentação e vem antes dela, em seção própria. Os títulos dos capítulos são perguntas da jornada; o campo `subtitle` explicita os conceitos no índice, no capítulo e no sumário do livro. Os atos agrupam os capítulos 1–6, 7–12 e 13–17. O primeiro já entrega uma lista utilizável; o segundo acompanha a construção coletiva; o terceiro retoma o serviço em uso e a próxima decisão, sem encerrar o projeto da Lia.
+A abertura traz um TL;DR dos dois letramentos e dos usos de IA como assistência e como parte da operação. Na versão livro, o quadro do TL;DR (até o marcador `<!-- guia-fim-tldr -->` em `ia/index.md` e `ai/index.md`) sai da Apresentação e vem antes dela, em seção própria. Os títulos dos capítulos são perguntas da jornada; o campo `subtitle` explicita os conceitos no índice, no capítulo e no sumário do livro. Os atos agrupam os capítulos 1–6, 7–12 e 13–17. O primeiro começa com uma planilha em uso no primeiro dia; o segundo acompanha a construção coletiva; o terceiro retoma o serviço em uso e a próxima decisão, sem encerrar o projeto da Lia.
 
 Os casos pessoais aparecem junto dos conceitos que ajudam a discutir. O capítulo 16 trata da promessa do serviço, do uso observado e de serviço como software; suas referências de mercado são apresentadas como teses de partes interessadas. Assistência, automação e presença de IA durante a execução são escolhas relacionadas, mas diferentes.
 
@@ -70,7 +70,8 @@ slides: "https://..."
 | O que | Como escrever |
 |---|---|
 | Widget interativo | `<div data-widget="nome"></div>` — nomes: `quiz-ia`, `pixels`, `treino`, `tokens`, `proxima`, `vies`, `privacidade`, `energia`, `fluxo`, `camadas`, `loop`, `contexto`, `busca`, `dado`, `git`, `pedido`, `acesso` |
-| Jornada da Lia | `<div class="g-lia" markdown="1">` (cena, no topo, termina em pergunta), `<div class="g-lia g-lia-missao" markdown="1">` (provocação, antes do experimento) e `<div class="g-lia g-lia-diario" markdown="1">` (diário de bordo: a partir do capítulo 2, abre com "Onde estávamos", o que o time tinha decidido no capítulo anterior; depois, o que ficou em disputa, os caminhos na mesa — um por personagem, com o custo de cada — e o que o time fez, por enquanto) |
+| Jornada da Lia | `<div class="g-lia" markdown="1">` (cena, no topo, termina em pergunta), `<div class="g-lia g-lia-missao" markdown="1">` (provocação, antes do experimento) e `<div class="g-lia g-lia-diario" markdown="1">` (diário de bordo: a partir do capítulo 2, abre com "Onde estávamos", o que o time tinha decidido no capítulo anterior; depois, o que ficou em disputa, os caminhos na mesa — dois ou três, cada um defendido por alguém, com o custo de cada —, o que o time fez, por enquanto, e o saldo da volta) |
+| Desenho da volta | `<figure class="g-peca">`, um por capítulo, com `.g-peca-title`, caixas `.gp-box` e `figcaption`: mostra o que estava na mesa (a planilha, a mensagem, a conta). Texto em HTML, sem imagem, para valer na web, no celular e no papel |
 | Abas a partir do texto | `<div data-widget="tabs" data-title="..." markdown="1">` com um `#### Título` por aba (`data-layout="tree"` para o formato de árvore de arquivos) |
 | Checklist com memória | `<div data-widget="checklist" data-key="chave-unica" data-title="..." markdown="1">` com itens `- [ ] ...` |
 | Caixa de destaque | `<div class="g-box g-key" markdown="1">` (`g-key` = para guardar, `g-warn` = atenção, `g-mine` = como eu faço) |

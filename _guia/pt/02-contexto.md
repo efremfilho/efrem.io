@@ -4,23 +4,29 @@ subtitle: "Contexto e instruções compartilhadas."
 description: "O que veio do treino encontra o que você põe na janela. Cuidar desse contexto é parte central de saber pedir — e de entender o que voltou."
 lang: pt-BR
 ref: context
-order: 8
-part: 2
+order: 2
+part: 1
 permalink: /ia/contexto/
 interactive: "monte uma janela de contexto + três prompts"
 piece: "o arquivo de instruções do projeto"
-last_modified: 2026-12-17
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**A jornada da Lia** · cena 8
+**A jornada da Lia** · cena 2
 
-Três pessoas, três agentes, três comportamentos. O agente do Caio escrevia "aluno de risco" em toda tela que gerava: ninguém tinha contado a ele a regra nº 1. O primeiro pedido da Bia foi "me ajude a reduzir a evasão escolar", e voltaram dez tópicos corretos e inúteis, os mesmos de qualquer cartilha. Lia exagerou para o outro lado: anexou o manual de trezentas páginas da rede, três atas e a planilha inteira, e recebeu, com toda a segurança, um procedimento que a rede tinha abandonado anos antes. Caio defendeu a própria saída: "mas o meu agente disse que é melhor assim". Bia abriu a tela e mostrou o rótulo que tinham combinado retirar. O problema não se resolvia contando páginas: faltavam objetivo, vigência e decisões compartilhadas. Onde isso deveria estar escrito — e quem conferiria que cada agente estava trabalhando com o mesmo acordo?
+Na quarta, três pessoas pedem a três agentes a mesma coisa: preparar a visita das nove. Bia escreve "me ajude a reduzir a evasão escolar" e recebe dez tópicos corretos e inúteis, os mesmos de qualquer cartilha. Lia anexa o manual de trezentas páginas da rede, três atas e a planilha inteira; volta, com toda a segurança, um procedimento que a rede abandonou anos antes. O agente de Caio devolve o melhor dos três: um roteiro de uma página, com perguntas simples, na ordem certa. Ele imprime e entrega à dupla.
+
+Às onze, o telefone toca. A dupla tinha lido o título em voz alta, na porta da família: "Roteiro para aluno de risco".
+
+"Mas a gente tirou essa palavra na segunda", diz Bia. Tirou da planilha. "O meu agente disse que assim ficava mais claro", defende Caio. "O seu agente não estava na sala."
+
+Lia pega uma folha e escreve no alto: "o que todo mundo aqui sabe e nenhum agente sabe". A primeira linha sai fácil: ninguém é "de risco". Vira a regra nº 1. Na terceira linha ela para. O que mais era óbvio para o time e não estava escrito em lugar nenhum?
 </div>
 
 Se eu tivesse que escolher uma única ideia para alguém levar deste guia, seria esta: **não conte com o modelo adivinhando as decisões do seu projeto. Dê a ele o contexto de que precisa, agora.**
 
-Ele traz padrões e conhecimentos do treino, como vimos no [capítulo 3](/ia/por-dentro-do-modelo/). Outra coisa é saber o que o time decidiu ontem. A memória do produto, os arquivos e as buscas podem trazer isso para a conversa. Usar essa informação não exige mudar os pesos do modelo. Quando digo "ele só sabe o que está na janela", é desse contexto específico que estou falando — não de apagar o que veio do treino.
+Ele traz padrões e conhecimentos do treino, uma caixa que os capítulos [4](/ia/como-a-maquina-aprende/) e [5](/ia/por-dentro-do-modelo/) abrem. Outra coisa é saber o que o time decidiu ontem. A memória do produto, os arquivos e as buscas podem trazer isso para a conversa. Usar essa informação não exige mudar os pesos do modelo. Quando digo "ele só sabe o que está na janela", é desse contexto específico que estou falando — não de apagar o que veio do treino.
 
 ## O que o modelo enxerga quando você pergunta?
 
@@ -67,7 +73,9 @@ Eu já fiz o contrário: [levei um documento longo de projeto e tive mais result
 
 É o que eu quero dizer quando [defendo saber escrever](/blog/pt/knowing-how-to-write-is-an-underrated-skill/): conseguir expressar o pedido e organizar as ideias. Não é escrever bonito. Pode ser um pedido grande; precisa ter uma organização que ajude a trabalhar.
 
-Um exemplo de casa. A memória do assistente ficou ligada numa conta que mais gente da família usa. Ele passou a achar que eu estudava uma área que não é a minha, guardou um planejamento que não era meu — e começou a me responder pior, por causa de um contexto que eu nunca pedi. Os agentes estão aprendendo a lidar com excesso. Mesmo assim, contexto demais custa mais do que precisa e ainda pode atrapalhar. Prefiro dar o contexto todo, toda vez, a deixar ele tentar adivinhar.
+Um exemplo de casa. A memória do assistente ficou ligada numa conta que mais gente da família usa. Ele passou a achar que eu estudava uma área que não é a minha, guardou um planejamento que não era meu — e começou a me responder pior, por causa de um contexto que eu nunca pedi. Os agentes estão aprendendo a lidar com excesso. Mesmo assim, material demais custa mais do que precisa e ainda pode atrapalhar.
+
+Por isso eu separo duas coisas. **A situação eu conto inteira**, toda vez: prefiro isso a deixar o modelo tentar adivinhar. **O documento eu escolho:** entra o que vale hoje e serve a esta tarefa; as três versões antigas do contrato ficam de fora.
 
 <div class="g-lia g-lia-missao" markdown="1">
 **Provocação:** monte uma janela de contexto para a pergunta da Lia. O que você tiraria primeiro — e como sabe que não vai fazer falta?
@@ -149,7 +157,7 @@ Essa ordem muda conforme os modelos mudam. Dar um papel ao modelo ("você é esp
 
 Um caso de contexto faltando. Num semestre avisei à turma que as atividades seriam corrigidas com IA. A turma descobriu rápido que dava para entregar a atividade da semana anterior e tirar dez: a IA só conferia se estava certa. Ninguém tinha contado a ela em que semana estávamos.
 
-E pedir é metade. A outra metade é ler o que voltou para decidir o próximo pedido.
+E pedir é metade. A outra metade é ler o que voltou para decidir o próximo pedido. Docente também escorrega aí. Numa formação para colegas, pedi um exercício. A turma colou a instrução que a ferramenta gerou, sem ler, e se espantou com o formato da resposta. Alguém resumiu melhor do que eu: fizemos exatamente o que criticamos em estudantes.
 
 ## Eu levo a solução ou a situação?
 
@@ -157,7 +165,7 @@ Sherif Mansour, que lidera IA e a área de produto numa empresa que vende ferram
 
 Eu passo muito mais contexto do que solução. Chego dizendo o que eu quero, e dali desce todo o contexto necessário: a situação inteira, o problema como um todo. Dou as ferramentas também, mas o que mais pesa é o contexto.
 
-Aí a gente conversa sobre qual é o problema e quais são as soluções possíveis. Os assistentes me ajudam a pensar se aquela é mesmo a pergunta que eu quero fazer, porque às vezes o que eu quero não é o que eu estou sabendo escrever. A IA, principalmente os agentes que programam, me ajuda bastante a definir o problema e a pensar a solução. É a história do painel do [capítulo 13](/ia/do-pedido-ao-aplicativo/) virada para mim: o que eu peço é uma solução; o que eu tenho é um problema.
+Aí a gente conversa sobre qual é o problema e quais são as soluções possíveis. Os assistentes me ajudam a pensar se aquela é mesmo a pergunta que eu quero fazer, porque às vezes o que eu quero não é o que eu estou sabendo escrever. A IA, principalmente os agentes que programam, me ajuda bastante a definir o problema e a pensar a solução. É a história do painel do [capítulo 12](/ia/do-pedido-ao-aplicativo/) virada para mim: o que eu peço é uma solução; o que eu tenho é um problema.
 
 O próprio Mansour faz um contraponto: às vezes, começar pela solução é o melhor caminho. Concordo, e é por isso que eu chamo tudo isso de contexto. Muitas vezes o que eu tenho na cabeça é uma solução, não um problema separado dela. É aí que os assistentes ajudam: a pensar problema e solução juntos. Por isso eu chamo esse contexto de **situação problemática**: problema e solução, tudo misturado.
 
@@ -171,34 +179,40 @@ O cuidado é não transformar a conversa em procura por confirmação. Reformula
 
 Ouvir quem usa é a parte mais importante de construir qualquer coisa, e a mais difícil de conseguir: as pessoas não têm agenda e, quando têm, muitas vezes respondem o que acham que você quer ouvir. Uma designer com quem trabalhei teve a ideia antes de mim: pegou as transcrições de entrevistas de verdade e pediu a um assistente que continuasse a conversa no papel daquela pessoa. Hoje eu uso o mesmo recurso para ensaiar antes de uma conversa difícil.
 
-Funciona melhor do que eu esperava. Às vezes rende mais do que a entrevista, porque a persona não tem vergonha de responder. Mas tem limites que eu não esqueço: ela é muito mais simpática do que qualquer cliente; é uma continuação plausível, não uma pessoa ([capítulo 3](/ia/por-dentro-do-modelo/)); e não substitui conversar com gente de verdade — complementa. Uma pergunta que eu me faço cada vez mais: quem deu a entrevista sabe que a fala dela continua sendo usada?
+Funciona melhor do que eu esperava. Às vezes rende mais do que a entrevista, porque a persona não tem vergonha de responder. Mas tem limites que eu não esqueço: ela é muito mais simpática do que qualquer cliente; é uma continuação plausível, não uma pessoa ([capítulo 5](/ia/por-dentro-do-modelo/)); e não substitui conversar com gente de verdade — complementa. Uma pergunta que eu me faço cada vez mais: quem deu a entrevista sabe que a fala dela continua sendo usada?
 
 Quem pesquisa experiência de uso refez estudos reais com participantes sintéticos e achou as respostas rasas e favoráveis demais ([Rosala; Moran, 2024](https://www.nngroup.com/articles/synthetic-users/)): serve para levantar hipóteses, não para decidir. Já quem fundou uma empresa que vende justamente esse tipo de pesquisa — parte interessada, claro — responde que pesquisa existe para reduzir risco e decidir melhor, não para cumprir um método, e que muita gente critica sem ter testado. Mesmo ele não recomenda apostar a empresa numa resposta sintética: fala em achar o ponto em que isso acelera e o que continua sendo só de gente ([Alves, 2026](https://www.youtube.com/watch?v=W87q8M9Gl-0)). Os dois chegam perto do que eu vivi: complementa, não substitui.
-
-## Quem está lendo o pedido?
-
-E docente não está imune. Numa formação para colegas, pedi um exercício. A turma colou a instrução que a ferramenta gerou, sem ler, e se espantou com o formato da resposta. Alguém resumiu melhor do que eu: fizemos exatamente o que criticamos em estudantes.
 
 ## E no dia a dia?
 
 - **Explico o porquê, não só o quê.** "Responda curto porque a pessoa lê no celular entre duas reuniões" funciona melhor que "responda curto".
 - **Separo as partes.** Títulos em Markdown ou marcações como `<contexto>` ajudam o modelo a não misturar instrução com documento.
-- **Trago só o trecho.** Em vez do manual de 300 páginas, as três páginas que importam. Se eu não sei quais são, esse é o primeiro pedido: "ache os trechos sobre X".
+- **Do documento, trago só o trecho.** Em vez do manual de 300 páginas, as três páginas que importam. Se eu não sei quais são, esse é o primeiro pedido: "ache os trechos sobre X".
 - **Começo conversa nova quando muda o assunto.** O modelo não guarda uma conversa aberta na cabeça: a cada nova mensagem que você envia, o histórico inteiro daquela sessão é reenviado desde a primeira linha. Na 99ª mensagem, a conversa ficou cara, lenta e viciada nos próprios erros anteriores. Se preciso levar algo adiante, peço um resumo e colo no começo de uma conversa limpa.
 - **Ligo poucas ferramentas.** Cada conector ocupa espaço na janela só por existir. E eu fico de olho no medidor que a ferramenta mostra: quando uma sessão passa de dois terços da janela ocupada, já estou pensando em fechar e começar outra.
-- **Guardo o contexto fora da conversa.** Tudo o que eu não quero explicar de novo vira arquivo no repositório do projeto — assunto do [capítulo 11](/ia/repositorio-e-memoria/).
+- **Guardo o contexto fora da conversa.** Tudo o que eu não quero explicar de novo vira arquivo no repositório do projeto — assunto do [capítulo 9](/ia/repositorio-e-memoria/).
 
+<figure class="g-peca">
+<div class="g-peca-title">Desenho da volta <span>A página que vai no início de todo pedido</span></div>
+<div class="gp-sheet">
+<p class="gp-sheet-t">O que todo mundo aqui sabe e nenhum agente sabe</p>
+<ol><li><strong>Regra nº 1:</strong> ninguém é "de risco". Descreva a situação, nunca a pessoa.</li><li><strong>Para que serve:</strong> a dupla precisa saber quem procurar amanhã e o que perguntar.</li><li><strong>O que temos:</strong> doze escolas, duas duplas, vinte e quatro visitas por semana.</li><li><strong>Quem decide:</strong> procurar uma família é sempre decisão de alguém do time.</li><li><strong>Se faltar informação:</strong> pergunte. Não complete.</li><li class="cut"><s>De onde veio cada regra</s></li><li class="cut"><s>Qual protocolo vale em cada caso</s></li></ol>
+<p class="gp-hand">cortei as duas últimas para caber numa folha — Lia</p>
+</div>
+<figcaption>Uma página, a mesma para os três agentes. Guarde as duas linhas cortadas: elas vão fazer falta.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** o fluxo e o mini-PRD estavam registrados, com a proposta de Lia ainda contestada por Bia. O trabalho foi dividido: Caio na contagem, Bia no uso pelo celular, Lia nas regras, e uma pessoa revisando a entrega da outra. As exceções do dia a dia ficaram com Lia, mesmo quando ela não estivesse.
-- **Em disputa:** o que é óbvio para o time e não está escrito em lugar nenhum? Como perceber que há contexto demais? Instrução longa protege ou atrapalha?
+- **Onde estávamos:** o time saiu da primeira semana com uma planilha de "próximo contato" e doze semanas para mostrar uma versão própria. Iara manteve a proposta da fornecedora na mesa, e cada pessoa trabalhava com o próprio agente e os próprios arquivos.
+- **Em disputa:** o que precisa estar escrito para três agentes trabalharem com o mesmo acordo? Instrução longa protege ou atrapalha?
 - **Caminhos na mesa:**
-  - *Caio:* instrução mínima, com objetivo e limites. Dá espaço para resolver, mas deixa mais escolhas para o agente inferir.
-  - *Bia:* manter regras e exemplos no pedido. Expõe as exceções, mas aumenta o trabalho de atualizar e localizar o que importa.
-  - *Lia:* resumir o que alguém precisa saber ao chegar. Facilita a leitura, mas coloca nas mãos de quem resume a decisão sobre o que pode sumir.
-- **O que o time fez, por enquanto:** um arquivo de instruções compartilhado. Lia preparou a versão curta e Caio testou no agente; Bia pediu que preservassem a origem das regras. A versão curta seguiu para o uso antes de essa revisão terminar.
+  - *Caio:* o mínimo, com objetivo e limites. Dá espaço para o agente resolver, mas deixa mais coisa para ele supor.
+  - *Bia:* as regras com exemplo e com a origem de cada uma. Protege as exceções, mas alguém precisa manter tudo em dia.
+  - *Lia:* uma página, com o que uma pessoa nova precisaria saber para trabalhar amanhã. Todo mundo lê, mas quem resume decide sozinho o que some.
+- **O que o time fez, por enquanto:** a página da Lia. Caio refez o pedido com ela no início, e o roteiro voltou sem a palavra. Para caber numa folha, Lia cortou duas linhas: de onde veio cada regra e qual protocolo vale em cada caso. Bia pediu que voltassem; a versão curta entrou em uso antes de alguém responder.
+- **Saldo da volta:** ficou pronta a página de instruções, a mesma para três agentes. Custou 2 visitas: a que terminou na porta e a que a dupla teve de refazer para pedir desculpas.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">

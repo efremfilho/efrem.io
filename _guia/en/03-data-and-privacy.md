@@ -4,21 +4,29 @@ subtitle: "Privacy, purpose, and access."
 description: "The difference between public data, personal data, and sensitive data, and the habit of cropping, blurring, and minimizing before you hit send."
 lang: en
 ref: data-privacy
-order: 5
+order: 3
 part: 1
 permalink: /ai/data-and-privacy/
 interactive: "what to blur in the photo + checklist"
 piece: "working spreadsheet with codes, and a fictional copy for testing"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**Lia's journey** · scene 5
+**Lia's journey** · scene 3
 
-Eleven at night, the day before a meeting with Iara. Caio posted in the group chat: "summary's done, I dropped the spreadsheet into a free assistant and it cleaned everything up." The spreadsheet: name, date of birth, address, the mother's phone number, whether the family receives social benefits. Lia read it three times. That data wasn't Caio's, and it wasn't hers. It belonged to teenagers, and to families who never knew they were in a spreadsheet. In the morning, the call didn't come from Iara. It came from Aída, from the education department's technology team, wanting to know who had authorized that. Who had?
+Thursday, eleven at night. Caio writes in the group chat: "I dropped the spreadsheet into a free assistant and it cleaned everything up in two minutes." Lia opens the file. Thirty-seven rows: name, date of birth, address, the mother's phone number, whether the family receives benefits, reason for the absence. On row 12 someone had noted "pregnancy." She reads it three times. That data wasn't Caio's, and it wasn't hers. It belonged to teenagers, and to families who never knew they were in a spreadsheet.
+
+Lia calls Iara at eleven thirty. Iara doesn't scold her; she gives her a phone number. The person who answers, at seven in the morning, is Aída, from the department's technology team. Aída has two questions: who authorized it, and at what time did you find out.
+
+"Why the time?"
+
+"Because that's when the clock starts." It's [three business days](https://www.normasbrasil.com.br/norma/resolucao-15-2024_458235.html). Thursday night, Friday, Monday: it runs out on Tuesday.
+
+Caio suggests deleting the account and telling the families only if some problem comes up. Bia thinks about the doors she'll be knocking on come Monday. What do you say to a mother who opened her door in good faith?
 </div>
 
-If the model learns from data, the next question is obvious and almost never asked: **whose data?** This chapter is about the line worth drawing before uploading anything to any tool.
+If the answer depends on what I bring to the window, the next question is obvious and almost never asked: **whose data?** This chapter is about the line worth drawing before uploading anything to any tool.
 
 I'm not a lawyer. Here I want to help identify the questions a project needs to take to the people responsible, without turning a rule of thumb into legal advice.
 
@@ -43,7 +51,7 @@ I'm not a lawyer. Here I want to help identify the questions a project needs to 
 Collecting and using personal data requires an applicable legal basis. **Consent is one possibility, without automatic priority over the others**, as [ANPD explains](https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd). Other grounds include legal obligations, contract performance, and public policies, with their own requirements; sensitive data has specific rules. The [official list](https://www.gov.br/anpd/pt-br/acesso-a-informacao/perguntas-frequentes) helps start that conversation. "The person allowed it" doesn't end the need to consider purpose, necessity, and protection.
 
 <div class="g-lia g-lia-missao" markdown="1">
-**Provocation:** in the scene below, find everything that would identify someone. Then think about Lia's spreadsheet: what in it is necessary for the task, and what is only there because it always has been?
+**Provocation:** in the scene below, find everything that would identify someone. Then go back to Caio's spreadsheet: what in it is needed to schedule a visit, and what is only there because it always has been?
 </div>
 
 <div data-widget="privacidade"></div>
@@ -90,17 +98,40 @@ Builders can add **filters** before the model, for example to block patterns res
 **How I do it:** the memory of the assistant I use stays off. One day I ran the test of asking "what do you know about me?" It's a little scary. I turned it off. And to test an idea, fictional data in the same format as the real thing works almost every time: it takes thirty seconds to ask the AI to generate it.
 </div>
 
+## What if the data is already out?
+
+The three moves are for before. Lia found out afterward, at eleven at night, and one of Aída's two questions was what time. In Brazil, the ANPD, the authority that oversees the LGPD, the national data protection law, gives an organization [three business days](https://www.normasbrasil.com.br/norma/resolucao-15-2024_458235.html) to report the incident, both to the authority and to the people affected, when it may bring relevant risk or harm. The count starts when the organization learns that the case involved personal data.
+
+(The warning at the beginning counts double here. The story is a teaching example and this isn't my field: whoever handles data protection and the legal department in your organization are the ones to say whether a case qualifies, and what to report.)
+
+The product question comes before the incident: if it happens tonight, does the team know who to call?
+
+<figure class="g-peca">
+<div class="g-peca-title">Drawing of the round <span>One night, one deadline, and five fewer columns</span></div>
+<ol class="gp-line">
+<li class="hot"><strong>Thursday, 11 p.m.</strong> Caio posts in the group. The team finds out, and the clock starts.</li>
+<li><strong>Thursday, 11:30 p.m.</strong> Lia calls Iara.</li>
+<li><strong>Friday, 7 a.m.</strong> Aída asks who authorized it and at what time they found out.</li>
+<li class="hot"><strong>Tuesday</strong> The three-business-day deadline to notify runs out.</li>
+</ol>
+<div class="gp-cols">
+<div class="gp-box bad"><span class="gp-k">Before: 9 columns</span><p class="gp-chips"><span class="bad">name</span> <span class="bad">date of birth</span> <span class="bad">address</span> <span class="bad">mother's phone</span> <span class="bad">benefits</span> <span class="bad">reason for absence</span> <span class="">shift</span> <span class="">absences in a row</span> <span class="">next contact</span></p></div>
+<div class="gp-box ok"><span class="gp-k">After: 4 columns</span><p class="gp-chips"><span class="ok">code</span> <span class="">shift</span> <span class="">absences in a row</span> <span class="">next contact</span></p></div>
+</div>
+<figcaption>In red, what nobody needed in order to schedule a visit. The address stays with the school; the pair asks for it before heading out.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** the team wrote rule no. 1, no "risk" label on any student, kept the score out of the queue, and held on, for now, to the five-absence trigger. A student with four absences depended on someone asking for an exception.
-- **In dispute:** who authorized each column in this spreadsheet? If a mother asked to see what's in there about her child, would anyone be able to show it — and explain it? Can what already went out be taken back?
+- **Where we were:** the three agents began receiving the same instruction page, with rule #1: nobody is "at risk." The short version went into use without the origin of the rules, which Bia wanted to keep.
+- **In dispute:** who authorized each column of that spreadsheet? If a mother asked to see what's held about her child, could anyone show it and explain it? Is there any taking back what has already gone out?
 - **Paths on the table:**
-  - *Aída:* suspend use of the data and investigate the upload. That limits new exposure, but interrupts testing with the real situation.
-  - *Caio:* continue with fictional data until the issue is settled. That allows building, but does not reveal every problem in the real records.
-  - *Lia:* reduce columns and replace names with codes inside the approved environment. That continues some work, but requires reviewing access and does not undo the earlier upload.
-- **What the team did, for now:** stopped using that assistant with real data and took the incident to Aída. To keep building, it adopted Caio's fictional copy. The reduced spreadsheet awaited review; Iara would see a demonstration using invented examples.
+  - *Aída:* notify the authority and the families, and stop everything until the inquiry closes. It protects those who were exposed, but the week stops, and some doors may never open again.
+  - *Caio:* delete whatever can be deleted and carry on with fictional data only. Building can continue, but the families are left in the dark.
+  - *Lia:* tell the families and carry on with a smaller spreadsheet, with codes in place of names. The visits go on, but none of it undoes Thursday's upload.
+- **What the team did, for now:** it told the thirty-seven families, one by one, and Aída handled the notice to the authority. The free assistant was dropped. The spreadsheet went from nine columns to four; the old sheet, with names, went into the shredder. Caio made a copy with fictional data to build with, and from then on was the one who most often asked "are we allowed to do this?"
+- **Balance of the round:** a four-column spreadsheet is ready, with nobody's name in it. It cost 6 visits, swapped for phone calls to explain what had happened.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -144,10 +175,13 @@ Ask each person to open their phone's photo gallery, pick a photo taken on the s
 
 The app mentioned is Ever; the authority is the U.S. Federal Trade Commission. ANPD clarifies that consent has no priority over other legal grounds. The applicable basis depends on the purpose and conditions of processing; sensitive data has specific grounds.
 
+The three-business-day deadline is in articles 6 (notifying ANPD) and 9 (notifying the people affected) of Resolution CD/ANPD No. 15 (2024), counted from the moment the controller learns that the incident affected personal data. Notification is mandatory when the incident may cause relevant risk or harm. The text was read in the copy on the Normas Brasil website. Lia's scene is invented and does not replace legal advice: law is not the author's field.
+
 #### References
 
 - Agência Nacional de Proteção de Dados. (2026). *Perguntas frequentes* [Frequently asked questions], sections 2.5–2.6. <https://www.gov.br/anpd/pt-br/acesso-a-informacao/perguntas-frequentes>
 - Agência Nacional de Proteção de Dados. (n.d.). *Denúncia / Petição de Titular referente à LGPD* [Complaints and data subject petitions under the LGPD]. <https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd>
+- Autoridade Nacional de Proteção de Dados. (2024). *Resolução CD/ANPD nº 15, de 24 de abril de 2024* [Security incident communication regulation]. <https://www.normasbrasil.com.br/norma/resolucao-15-2024_458235.html>
 - Brazil. (2018). *Lei nº 13.709, de 14 de agosto de 2018: Lei Geral de Proteção de Dados Pessoais (LGPD)* [General Data Protection Law]. <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>
 - Federal Trade Commission. (2021a, January). *California company settles FTC allegations it deceived consumers about use of facial recognition in photo storage app*. <https://www.ftc.gov/news-events/news/press-releases/2021/01/california-company-settles-ftc-allegations-it-deceived-consumers-about-use-facial-recognition-photo>
 - Federal Trade Commission. (2021b, May). *FTC finalizes settlement with photo app developer related to misuse of facial recognition technology*. <https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-finalizes-settlement-photo-app-developer-related-misuse-facial-recognition-technology>

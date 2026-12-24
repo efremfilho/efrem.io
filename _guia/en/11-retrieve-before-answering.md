@@ -4,21 +4,27 @@ subtitle: "Source lookup, retrieval, and authority."
 description: "The model hasn't read your organization's documents. How do you get it to look at the right page at the right time — and say so when it didn't find it?"
 lang: en
 ref: retrieval
-order: 9
+order: 11
 part: 2
 permalink: /ai/retrieve-before-answering/
 interactive: "which excerpts would you bring?"
 piece: "the ten most repeated questions, with the page that answers each one"
-last_modified: 2026-12-15
+last_modified: 2026-12-24
 ---
 
 <div class="g-lia" markdown="1">
-**Lia's journey** · scene 9
+**Lia's journey** · scene 11
 
-Iara called: a family had received two visits in the same week, each visitor following "the protocol." Lia had shortened the project instructions and cut the indication of which document applied in each situation. Bia used the form she knew from fieldwork; Caio found a newer version that did not mention the paper appendix. He asked the agent: "compare the instructions and show where they differ, with page numbers." Bia reviewed it and found an exception the comparison had missed. Retrieval helped expose the dispute. It did not decide who could settle it. While Iara checked with the department, who would answer the next school?
+Week twelve, classes are back. On Tuesday, a pair goes to Ian's home to find out what happened with Fridays. On Thursday, the other pair knocks on the same door, with the same questions. His grandmother answers: "don't you people talk to each other?"
+
+Both were following "the protocol." One had the field form, in which the same pair stays with a family to the end. The other had the newest version, in which whoever is closest goes. The instruction page didn't say which one applied: that was one of the lines Lia cut in May to fit it on one sheet.
+
+Caio asks the agent: "compare the two sets of guidance and show where they diverge, with the page." Three differences come back. Bia checks and finds a fourth, in a paper annex that was never digitized.
+
+The search showed the fight. It didn't say who could end it: that's up to the department, and the answer only comes next week. Tomorrow, at eight, a school is expecting guidance. What do they tell it?
 </div>
 
-Two earlier chapters left a problem set up. [Chapter 3](/ai/inside-a-language-model/) showed that the model fills in with what is plausible when it doesn't have the fact. [Chapter 8](/ai/context/) showed why organizing documents matters even when they all fit in the window. That leaves the question: how do you hand over only the right piece, at the moment it's needed?
+Two earlier chapters left a problem set up. [Chapter 5](/ai/inside-a-language-model/) showed that the model fills in with what is plausible when it doesn't have the fact. [Chapter 2](/ai/context/) showed why organizing documents matters even when they all fit in the window. That leaves the question: how do you hand over only the right piece, at the moment it's needed?
 
 ## Where does the model get what it knows?
 
@@ -38,7 +44,7 @@ Which of the two columns would you want answering a question about your school s
 That's the idea that became known by the acronym RAG (*retrieval-augmented generation*), a name that comes from an [academic paper](https://arxiv.org/abs/2005.11401). Setting the name aside, it's four steps:
 
 1. **Cut** the documents into excerpts.
-2. **Represent** each excerpt as a vector — the *embedding* from chapter 3 — so that excerpts on similar subjects end up close together.
+2. **Represent** each excerpt as a vector — the *embedding* from [chapter 5](/ai/inside-a-language-model/) — so that excerpts on similar subjects end up close together.
 3. **Search**, for each question, for the excerpts closest to it.
 4. **Answer** with those excerpts inside the context window, asking the model to say which one each claim came from.
 
@@ -99,17 +105,32 @@ Maybe not, and that's an honest question to ask before building anything. If the
 
 If you can answer all five, the technical part is the smallest part. If you can't, no technique will fix it.
 
+<figure class="g-peca">
+<div class="g-peca-title">Drawing of the round <span>Two protocols at the same door</span></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th></th><th>Field form</th><th>Newest version</th></tr></thead><tbody>
+<tr><td class="gp-th">who goes back to the family</td><td>the same pair, to the end</td><td>whoever is closest</td></tr>
+<tr><td class="gp-th">when to go back</td><td>within 7 days</td><td>within 15 days</td></tr>
+<tr><td class="gp-th">where to record it</td><td>on paper, then in the spreadsheet</td><td>in the spreadsheet only</td></tr>
+<tr class="new"><td class="gp-th">paper annex</td><td>required</td><td>not mentioned <em>(found by Bia)</em></td></tr>
+</tbody></table></div>
+<div class="gp-cols">
+<div class="gp-box"><span class="gp-k">Tuesday, Ian's home</span><p>pair 1, with the form</p></div>
+<div class="gp-box bad"><span class="gp-k">Thursday, same home</span><p>pair 2, with the new version</p><p class="gp-hand">"don't you people talk to each other?"</p></div>
+</div>
+<figcaption>Neither pair got the protocol in its hands wrong. The line that said which one applied had been cut in May.</figcaption>
+</figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** the team now had a shared instructions file for its agents. Lia's short version, tested by Caio, was already in use, although Bia had asked to keep track of where each rule came from and that review had not finished.
-- **In dispute:** Does finding a document settle the question or reveal conflicting versions? Who has the authority to say which one applies?
+- **Where we were:** during the recess, the team put the absence limit in a single place and took some of the exceptions off Lia: any pair can decide three situations, and the rest went into a rota. That left one week to put together the demonstration screen.
+- **In dispute:** does finding the document settle the question, or only show that there are two versions? Who has the authority to say which one applies?
 - **Paths on the table:**
-  - *Caio:* index all versions, clearly identified, to locate disagreements. That helps investigation, but an answer may still mix incompatible rules.
-  - *Bia:* provisionally retain the form field teams use. That preserves continuity, but may prolong an outdated instruction.
-  - *Lia:* pause disputed instructions until the department decides. That avoids choosing without authority, but leaves questions without an immediate answer.
-- **What the team did, for now:** built a reference for frequent questions, with page and version. For conflicts, it adopted Lia's proposed pause and requested a decision from Iara. One school had to wait for a reply; the cost of caution appeared in the schedule, not in retrieval quality.
+  - *Caio:* put every version into the search, each one labeled. It shows the divergences, but an answer can still mix two rules.
+  - *Bia:* the field form applies until the department decides. Nobody stops, but it may prolong outdated guidance.
+  - *Lia:* where there's a conflict, the search doesn't answer and says to ask Iara. It doesn't fake authority, but it leaves schools waiting.
+- **What the team did, for now:** a search that shows document, version, and page, with the stop Lia proposed. The deleted line went back onto the instruction page. The eight o'clock school waited two days. Someone from the pair called Ian's grandmother and apologized.
+- **Balance of the round:** the protocol search is ready, with page and version. It cost 3 visits: the repeated one and two that waited for an answer.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
