@@ -14,7 +14,7 @@ Talking with Adrianno Esnarriaga — and how good it is to talk with someone who
 
 I say this because we have decades of experience building — deterministic — process systems, and we're not taking advantage of it. It's much simpler to have a more deterministic architecture defined inside a process tool than to try to recreate it in the #genAI world.
 
-Imagine... if the first agent is right 70% of the time and hands off to another agent that's right 90%, and then to another that's right 98%, this multi-agent system will be right about 61% of the time! (if I still remember anything about probability lol)
+Imagine... if the first agent is right 70% of the time and hands off to another agent that's right 90%, and then to another that's right 98%, this multi-agent system will be right about 62% of the time! (if I still remember anything about probability lol)
 
 How about keeping whatever doesn't need anything that sophisticated as "recipe-like" as possible? Otherwise, build one single "big agent" and use that — its success rate may well be higher. :)
 
