@@ -15,18 +15,18 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **Lia's journey** · scene 1
 
-Monday, seven in the morning, first week of May. Lia has thirty-seven names on her screen and enough people for twenty-four visits this week. That's twelve schools and two pairs in the field: Bia plus three others. Thirteen families will wait; the spreadsheet doesn't say which ones.
+Monday, seven in the morning, second week of August. Lia has thirty-seven names on her screen and enough people for twenty-four visits this week. That's twelve schools and two pairs in the field: Bia plus three others. Thirteen families will wait; the spreadsheet doesn't say which ones.
 
-At ten, at the education department, a vendor demonstrates "AI that predicts who will drop out." Iara wants to sign before classes resume after the July recess: that gives them twelve weeks, and the offer includes training and support. "You already have the national platform, and it's free," Bia reminds her. "It looks after a case once somebody raises the alert," Iara answers. "I need to know who to raise it about." Caio says the team can build it. Bia asks who makes the visits in the meantime.
+At ten, at the education department, a vendor demonstrates "AI that predicts who will drop out." Iara wants to sign by the end of October: that gives them twelve weeks, and the offer includes training and support. "You already have the national platform, and it's free," Bia reminds her. "It looks after a case once somebody raises the alert," Iara answers. "I need to know who to raise it about." Caio says the team can build it. Bia asks who makes the visits in the meantime.
 
-On the way out, she shows Lia a name on her phone. Ian, sixteen, evening classes. He misses every Friday: twelve absences this year, never two in a row. "He's not on your list," she says. "And he never will be." The rule only looks for five absences in a row.
+On the way out, she shows Lia a name on her phone. Ian, sixteen, evening classes. He has missed every Friday since May: twelve absences, never two in a row. "He's not on your list," she says. "And he never will be." The rule only looks for five absences in a row.
 
 That afternoon, Caio asks his agent: "make a tracking spreadsheet with fictional data." It comes back with a column nobody asked for, "risk level." Bia deletes it and types over it: "next contact." Then she moves the thirty-seven names in and, at the bottom of the printed sheet, adds in pen one the rule didn't bring. Early tomorrow that sheet goes out into the street. What would the vendor's AI see that the rule doesn't? And who in that room had already seen it?
 </div>
 
 <figure class="g-peca">
 <div class="g-peca-title">Drawing of the round <span>What the rule sees and what Bia already knew</span></div>
-<div class="gp-box"><span class="gp-k">Ian's attendance through April</span><div class="gp-scroll"><table class="gp-t gp-freq"><thead><tr><th>week</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr></thead><tbody>
+<div class="gp-box"><span class="gp-k">Ian's attendance over the last twelve weeks of classes</span><div class="gp-scroll"><table class="gp-t gp-freq"><thead><tr><th>week</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr></thead><tbody>
 <tr><td class="gp-th">Mon</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td></tr>
 <tr><td class="gp-th">Tue</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td></tr>
 <tr><td class="gp-th">Wed</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td></tr>
@@ -73,7 +73,7 @@ I used spreadsheets a lot to explain this. With the attendance records of the tw
 <figcaption>One formula, repeated row by row. Made-up data, like everything in the story.</figcaption>
 </figure>
 
-Caio drags the formula down to the end, and the same question is repeated for every student in the twelve schools. Thirty-seven "look for" come out. On Ian's row, it says "no." The calculation didn't get it wrong: it did what was written. There is already a condition in there (is it five or more?) and a repetition (again, for the next person), two of the ideas all software is made of. They come back in every chapter, and [chapter 7](/ai/computational-thinking/) gives all of them names.
+Caio drags the formula down to the end, and the same question is repeated for every student in the twelve schools. Thirty-seven "look for" come out. On Ian's row, it says "no." The calculation didn't get it wrong: it did what was written. The `IF` says who to look for; it doesn't say the rest are fine. There is already a condition in there (is it five or more?) and a repetition (again, for the next person), two of the ideas all software is made of. They come back in every chapter, and [chapter 7](/ai/computational-thinking/) gives all of them names.
 
 AI can enter that spreadsheet in two ways. It writes the formula, and the spreadsheet works on its own. Or the request goes inside the cell, `=AI("summarize the visit note",E2)`, and a model answers on every row. You check the first by reading the rule; the second, by reading each answer. Which of the two would you let decide who gets a visit?
 
@@ -211,7 +211,13 @@ How can a tool act on its own while still following the same rule?
 
 ## What about your project?
 
-Choose something your project needs to do and ask for a first version, however small. What came ready to use? What depended on your decision? Mark where there is an explicit rule, a generated response, or something you still cannot distinguish. What question to the agent would help investigate that difference?
+Choose a problem that can last seventeen chapters. Three tests help: somebody feels this problem today; two people want different things about it; and there is something to count, week after week. A queue, a stock, a vacancy, a deadline, an absence: almost every organization has one.
+
+Ask for a first version today, even a small one. What came ready? What depended on a decision of yours? Mark where there is a written rule, where there is a generated answer, and where you still can't tell them apart.
+
+**This week's twist:** somebody shows you a ready-made product that promises to solve the same problem. What would you ask in the demonstration, before asking the price?
+
+From here on, each chapter brings a twist for this same problem. If you're working in a group, answer as a group: the discussion gets better.
 
 </div>
 
@@ -235,15 +241,28 @@ Which of these steps would you skip in your project, and what would you lose?
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity (15 min)
+Classes in this guide have three beats. **With AI**, at the computer: the problem is hard on purpose, because the agent does the heavy lifting. **Stop**, screens closed: how you used it, what you accepted, what you refused. **Defend**, no screen: whoever presents answers for what they presented.
 
-Ask each person to list five technologies they used today before lunch. In pairs, investigate: what runs without intervention at every step? Did its behavior come from written rules, a model trained for one task, a generalist model, or a combination? What do you know and what are you assuming? Choose one uncertainty and look for an explanation of how that tool works. "I don't know yet" belongs in the table too.
+#### With AI (35 min): three ways to solve the same thing
+
+Choose a problem that can last the semester. Ask the agent for two hundred made-up cases and three solutions for them: a written rule, a model trained on that data, and an open request to an assistant, case by case. Run all three on the same two hundred. In how many cases do they disagree?
+
+#### Stop (10 min): who decided that?
+
+Before speaking, each person writes: which decision did the agent make without saying so? Where did the number in the rule come from? Who chose the examples?
+
+#### Defend (25 min): who should decide?
+
+Pick five cases where the three disagree. For each one, the group defends which of the three should prevail. **The twist:** a person drawn at random walks in selling a fourth, ready-made solution. The class asks until it finds out what in it is a rule, what was learned, and what is a promise.
+
+For those taking calculus: what, in this problem, changes over time? In what unit?
 
 #### Discussion questions
 
+- Choose a technology you used today before lunch. What in it is a written rule, and what was learned? How would you find out?
 - If a system is autonomous but not adaptive, who answers for its mistakes? What if it's adaptive?
 - Why do we say "the AI decided" and never "the spreadsheet decided"? What does that choice of words hide?
-- Is a system that learned from data from five years ago and was never updated again still adaptive?
+- Buy or build? What would need to be true for you to switch sides?
 
 </details>
 

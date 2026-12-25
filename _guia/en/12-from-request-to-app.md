@@ -17,11 +17,11 @@ last_modified: 2026-12-25
 
 Friday, nine in the morning, demonstration day. In the room are Iara, Aída, Maia, and Otávia, the vendor's representative, who asked to watch. The day before, Bia had asked a generator for an app with the day's list. Caio puts it on the projector. The screen is beautiful, the button is big, and next to each full name there's a red badge: "HIGH RISK."
 
-Bia, of all people, who deleted that word in May. Rule #1 was in the repository; the generator hadn't read it, and nobody opened the screen before the meeting.
+Bia, of all people, who deleted that word in August. Rule #1 was in the repository; the generator hadn't read it, and nobody opened the screen before the meeting.
 
 Otávia could have taken advantage. She showed hers, run on a dataset with no names. Bia asked about a student with Ian's pattern: position 212. At twenty-four visits a week, his turn would come in nine weeks. "Friday isn't a column," said Caio, who had made the same mistake. Otávia took a note. Then she asked who picked up when he went on vacation. That was a good question too.
 
-Lia put the week's sheet on the table, with the sixty-one names and what happened at each door. Iara had to take something to the secretary: the screen, the number, or the sheet?
+Lia put the week's sheet on the table, with what happened at each door. Iara had to take something to the secretary: the screen, the number, or the sheet?
 </div>
 
 There's a family of tools that takes a description in natural language and hands back a working app: screen, rules, database, and an address to open on your phone. I call them app builders; the commercial names change every semester and don't matter here.
@@ -118,7 +118,7 @@ It depends, and the answer starts with the context. I like testing in production
 
 So, instead of a rule, questions. If it goes wrong, who feels it? Can it be undone? Whose data is it? How many people depend on this today?
 
-For Lia's team, the answers change the plan. The data belongs to teenagers, and an address that has leaked doesn't come back: the team learned that in May. A new screen can go into the hands of the people who do the visits that same week — that's how you learn — with fictional examples, while the real list stays where it's protected. Removing names from real records does not by itself make them anonymous. It doesn't have to be a textbook process. It has to fit the context.
+For Lia's team, the answers change the plan. The data belongs to teenagers, and an address that has leaked doesn't come back: the team learned that in August. A new screen can go into the hands of the people who do the visits that same week — that's how you learn — with fictional examples, while the real list stays where it's protected. Removing names from real records does not by itself make them anonymous. It doesn't have to be a textbook process. It has to fit the context.
 
 ## How confident am I that this works?
 
@@ -182,7 +182,7 @@ And I call early. At a company where I worked, it took us years to see a pattern
   - *Iara:* a dashboard with the totals, to defend the partnership inside the department. It sustains the work, but doesn't change the day of whoever makes the visits.
   - *Bia:* the morning list and one button to record what happened. It helps out on the street, but reporting stays manual.
   - *Caio:* both outputs from the same base. Nobody types things twice, but the team has one more thing to check and maintain.
-- **What the team did, for now:** it redid the request with the rules inside and, that same afternoon, the screen came back with code, day of absence, and next contact. Caio's proposal won: a daily list and a minimal dashboard. Iara extended the trial until December and asked Otávia for a support-only proposal. Working without a phone signal, the pairs' biggest complaint, was left out.
+- **What the team did, for now:** it redid the request with the rules inside and, that same afternoon, the screen came back with code, day of absence, and next contact. Caio's proposal won: a daily list and a minimal dashboard. Iara extended the trial until December, asked Otávia for a support-only proposal and, to defend the idea, promised the same list to two neighboring regional offices. Nobody asked whether their rules were the same. Working without a phone signal, the pairs' biggest complaint, was left out.
 - **Balance of the round:** the app with the day's list is ready. It cost 5 visits.
 </div>
 
@@ -202,24 +202,31 @@ How would you distinguish an implementation problem from an app that correctly d
 
 ## What about your project?
 
-Put a delivery in the hands of someone who would do that task, under the test conditions the context allows. It can be a screen, a file, or a service with a manual component. Where did the person stop, improvise, or ignore what you thought was essential? Is your next request to the agent still the one you would have made before observing?
+**This week's twist:** the person you built it for uses your delivery in a way you didn't foresee. Or doesn't use it.
+
+Put a version in the hands of someone who would do that task: a screen, a file, or a service with a manual part, under the testing conditions the context allows. Stay silent and note where the person stopped, improvised, or walked straight past what you thought was essential.
+
+Then ask an agent to explain why they did that and compare it with what they say themselves. Which of the two explanations became the next request?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity (50 min, in the lab) — someone else's request
+#### With AI (45 min): someone else's request
 
-Each pair writes the request for a small solution to a real problem. The pairs **swap** requests and generate the app from the text they received, without talking to whoever wrote it. At the end, the writers evaluate the result and list everything the app builder had to guess.
+Each group writes the request for a solution to the project's problem. Swap only the texts: each group generates the other's app, without talking to whoever wrote it, and asks the generator for a list of everything it assumed. Put side by side the app that came out, what the writers imagined, and the list. What was missing from all three?
 
-#### Activity (15 min) — watching without explaining
+#### Stop (10 min): why did it look ready?
 
-A person from another pair gets the app and a task ("log a visit"). The people who built it only watch: no explaining, no pointing, no correcting. They note where the person got stuck.
+What did the generator guess right, and why do you think it did? What did you let through because the screen was pretty?
+
+#### Defend (30 min): the demonstration
+
+First, someone from another group gets the app and a task ("log a visit"). The people who built it only watch: no explaining, no pointing, no correcting. Then, four chairs: whoever uses it in the street, whoever reports to the funders, whoever sells a competing product, and whoever looks after the data. **The twist:** with the screen projected, someone finds something the project's own rule forbids. Does the demonstration go on?
 
 #### Discussion questions
 
-- What did the app builder guess right? Why do you think it got it right?
 - Was what was written in the request a problem, or was it already a solution?
 - Where did the person testing it get stuck? Would you have predicted that?
 - Could the app be used tomorrow by a real organization? With what data? What would change your answer?

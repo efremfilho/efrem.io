@@ -611,7 +611,16 @@ main { animation-fill-mode: backwards; }
 .gw-ctx-group b { font-size: .88rem; }
 .gw-ctx-opts { display: flex; flex-wrap: wrap; gap: .4rem; }
 
-/* tabs genéricas */
+/* Lógica: quem entra na lista */
+.gw-logic-c { margin: .9rem 0 .7rem; font-size: .88rem; }
+.g-content .gw code.gw-logic-f { display: block; padding: .55rem .75rem; border: 1px solid var(--border); border-radius: .6rem; background: var(--surface-hover); font: 600 .86rem/1.5 var(--g-mono); overflow-wrap: anywhere; }
+.gw-logic-t { overflow-x: auto; margin-top: .7rem; }
+@media (max-width: 600px) { .gw-logic-t th, .gw-logic-t td { padding: .4rem .3rem !important; font-size: .8rem; letter-spacing: 0; } }
+.gw-logic-t .hit { color: var(--g-warn); font-weight: 700; }
+.gw-logic-d { margin: .3rem 0 0; padding-left: 1.3rem; font-size: .9rem; }
+.gw-logic-d li { margin: .25rem 0; }
+.gw-logic-d li.ok { color: var(--g-ok); font-weight: 600; }
+
 .gw-tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .8rem; }
 .gw-panel > :first-child { margin-top: 0; }
 .gw-panel > :last-child { margin-bottom: 0; }
@@ -1251,6 +1260,7 @@ main { animation-fill-mode: backwards; }
 .g-peca i.w.n { background: repeating-linear-gradient(45deg, var(--g-bad) 0 2px, transparent 2px 6px); }
 .gp-out { padding: .45rem .7rem; border: 1.5px dashed var(--accent); border-radius: .6rem; color: var(--accent); background: var(--bg); font-weight: 600; }
 .gp-flow { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.1rem; }
+.gp-flow + .gp-flow { margin-top: .8rem; }
 .gp-flow.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .gp-flow.n4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .gp-flow > div { position: relative; padding: .5rem .6rem; border: 1px solid var(--border-focus); border-radius: .6rem; background: var(--bg); font-size: .82rem; line-height: 1.38; }

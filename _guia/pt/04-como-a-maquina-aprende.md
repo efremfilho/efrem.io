@@ -214,21 +214,39 @@ Se o treino vai bem e o uso vai mal, que parte você investigaria primeiro — e
 
 ## E no seu projeto?
 
-Escolha um comportamento que o seu projeto já registra e que você gostaria de prever: quantas solicitações chegam por semana, quanto tempo um pedido leva para ser atendido, quais orçamentos ficam sem resposta. Antes de pensar em algoritmo, pense no modelo: que números você acha que explicam esse comportamento, e de que jeito? Escreva a sua aposta, como a reta do experimento: "quanto mais isto, mais aquilo". Depois dê à IA alguns exemplos reais, peça que ela ajude a montar a conta e que explique em linguagem simples o que fez. Guarde alguns casos de fora e compare a previsão com o que aconteceu. Onde ela acerta? Onde erra, e o que você sabia que a conta não sabia?
+Escolha um comportamento que o seu projeto já registra e que você gostaria de prever: quantas solicitações chegam por semana, quanto tempo um pedido leva para ser atendido, quais orçamentos ficam sem resposta. Antes de pensar em algoritmo, pense no modelo: que números você acha que explicam esse comportamento, e de que jeito? Escreva a sua aposta, como a reta do experimento: "quanto mais isto, mais aquilo".
+
+Depois dê à IA alguns exemplos reais, peça que ela ajude a montar a conta e que explique em linguagem simples o que fez. Guarde alguns casos de fora e compare a previsão com o que aconteceu.
+
+**A virada desta semana:** alguém compara a sua previsão com a aposta mais boba possível: "vai ser igual à semana passada". Quanto a sua acerta a mais? Se for pouco, o que falta entrar na conta, e o que nunca vai virar coluna?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade (20 min) — o modelo humano
+#### Para aquecer (10 min): o modelo humano
 
-Distribua 10 cartões com frutas desenhadas (ou projete fotos). Peça que a turma escolha **apenas duas características numéricas** (ex.: tamanho de 1 a 5, quão vermelha de 1 a 5) e posicione cada fruta em um plano cartesiano no quadro. Depois apresente uma fruta nova e peça para classificarem só pela vizinhança. Discuta quais frutas ficaram "erradas" e que característica faltou.
+Dez frutas em fotos. A turma escolhe *só duas* características numéricas, como tamanho de 1 a 5 e quão vermelha de 1 a 5, e põe cada fruta num plano no quadro. Entra uma fruta nova: classifiquem só pela vizinhança. Que característica faltou?
+
+#### Com IA (35 min): um modelo contra uma aposta boba
+
+Treinem com o agente um modelo para um número do projeto, deixando um quinto dos casos de fora. Calculem também a aposta boba: "vai ser igual à semana passada". Quanto o modelo acerta a mais nos casos que nunca viu? Achem os cinco piores erros e expliquem cada um com alguma coisa que não está em nenhuma coluna.
+
+#### Parar (10 min): conte de novo, sem a palavra do agente
+
+O que vocês aceitaram sem entender? Escolham uma frase da explicação que voltou e digam a mesma coisa com palavras suas. Onde travou é onde falta estudar.
+
+#### Defender (25 min): a banca dos modelos
+
+Dois minutos por grupo. Quem pergunta só pode começar com "o que acontece com essa linha se…?" **A virada:** dobrem o maior valor da base. A linha anda. Aquele ponto é um erro ou é a informação mais importante?
+
+Para quem está em cálculo: que erro a linha está diminuindo? O que a inclinação diz, em palavras, sobre o problema de vocês?
 
 #### Perguntas de discussão
 
 - Na analogia da prova, o que seria "decorar o gabarito"? (É o *overfitting*: ir bem no treino e mal no mundo.)
-- Quem escolheu as características do seu modelo de frutas? O que essa escolha deixou de fora?
+- Que número alto do seu trabalho esconde uma aposta boba, como os noventa e cinco por cento do Caio?
 - Se o modelo só reduz erro em relação aos exemplos, o que acontece quando os exemplos estão errados?
 - Que número do seu dia a dia funciona como a moedinha do experimento de reforço: fácil de juntar e longe do objetivo?
 

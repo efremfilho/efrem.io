@@ -14,13 +14,17 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **Lia's journey** · scene 16
 
-November. Ian is back: he has shown up five Fridays running. The one who solved it was Naiara, the principal. She called the owner of the market and got his Friday swapped for Saturday morning. The app had nothing to do with it.
+Week sixteen. Ian is back: he has shown up five Fridays running. The one who solved it was Naiara, the principal. She called the owner of the market and got his Friday swapped for Saturday morning. The app had nothing to do with it.
 
-In the app, in fact, he's still on the list. When the pair knocks again, he's the one who answers. "If I'm already back and I'm still on the list, who do I talk to?"
+In the app, in fact, he's still on the list. On Monday, the pair knocks again, and he's the one who answers. "If I'm already back and I'm still on the list, who do I talk to?"
 
-Caio asks the agent to explain, in plain language, when someone leaves the list. The answer is short: there's no such rule. How to get in was written down. The Friday count looks at the whole year, and April still counts. Bia asks for the number: twenty-three people in the same situation, almost a week of visits.
+Caio asks the agent to explain, in plain language, when someone leaves the list. The answer is short: there's no such rule. How to get in was written down. The Friday count looks at the whole year, and August still counts. Bia asks for the number: twenty-three people in the same situation, almost a week of visits.
 
-That same afternoon, Iara brings three pieces of paper: Otávia's support proposal, the invitation to track cases on the free national platform, and the bill for carrying on with what Caio built. In which of the three would there be someone to pick up when Ian asked?
+On Tuesday, the team writes the way out: four weeks without missing that day. On Wednesday, the twenty-three disappear from the list. On Thursday, nine are back, Ian among them. They came in through Laila's rule: in her schools, missing the first class counts as an absence, and anyone who works until six arrives late. There's one dashboard and three rules, and each one is right in the school where it was born.
+
+Iara wants a single rule, posted on the wall of every school by Friday. "Last time we published the rule," Bia reminds her, "the school learned to count to four."
+
+Ian has a right to know why he's on a list. What happens to the list when everyone knows?
 </div>
 
 An issued list, a completed visit, and a student returning to school are different events. The system can record the first perfectly without producing the others. It can help with the second without resolving the reason for the absence. Ian's question reveals another limit: the team had written how someone gets on the list and never wrote how they get off it. And what brought him back was a phone call the system didn't even record.
@@ -63,11 +67,25 @@ A request to the agent might be: "propose alternative explanations for this patt
 
 ## Who wrote down how you leave the list?
 
-Nobody. The team had three rules for getting in and none for getting out. A case goes through **states**: it entered the list, had a visit, is being followed up, came back. Draw each state in a box and ask the same question of every one: what gets someone out of here? A box with no arrow out is a door that only opens inward.
+Nobody, until week sixteen. The team had three rules for getting in and none for getting out. A case goes through **states**: it entered the list, had a visit, is being followed up, came back. Draw each state in a box and ask the same question of every one: what gets someone out of here? A box with no arrow out is a door that only opens inward.
+
+Writing the way out looks easy: it's the way in turned inside out. And there's a catch in that. The opposite of "missed Monday **or** Friday" isn't "came on Monday or Friday." It's "came on Monday **and** Friday." When NOT goes inside the parentheses, OR becomes AND:
+
+```
+out IF NOT (rule 1 OR rule 2 OR rule 3)
+```
+
+is the same as
+
+```
+out IF NOT rule 1 AND NOT rule 2 AND NOT rule 3
+```
+
+In logic, this has a name: **De Morgan's law**. Out in the street, it's the difference between leaving when *one* of the reasons is gone and leaving when *none* is left. The team wrote the way out looking at a single rule, the Friday one. The others still applied, and Laila's brought nine people back the next day.
 
 This holds for every service that accumulates people: waiting lists, registries, the access of someone who has already left the organization. On a computer, a loop with no stopping condition freezes the screen, and someone notices. In a service, it keeps running, and the one who notices is Ian, opening the door.
 
-An agent finds this quickly, if someone asks: "list how you get into and out of each state, and show where there's no way out."
+An agent finds this quickly, if someone asks: "list how you get into and out of each state, show where there's no way out, and whether anyone can leave by one rule and come back through another."
 
 ## Who warns you when nobody is looking?
 
@@ -78,7 +96,7 @@ Ian did. It shouldn't be his job. And the information was in the file: who is on
 <div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th class="out"></th></tr></thead><tbody>
 <tr class="h"><th>1</th><td>Signal</td><td>Today</td><td>Agreed</td><td class="out">who gets it</td></tr>
 <tr class="miss"><th>2</th><td>came back, still listed</td><td>23</td><td>0</td><td class="out">the pair, before leaving</td></tr>
-<tr class=""><th>3</th><td>time the list came out</td><td>7:10</td><td>by 8:00</td><td class="out">whoever runs the routine</td></tr>
+<tr class=""><th>3</th><td>time the list came out</td><td>6:10</td><td>by 7:00</td><td class="out">whoever runs the routine</td></tr>
 <tr class=""><th>4</th><td>change since last week</td><td>4%</td><td>up to 30%</td><td class="out">whoever is on the rota</td></tr>
 </tbody></table></div>
 <figcaption>How it could have been, on the Monday before the visit to Ian. Three signals, each with an agreement and an owner.</figcaption>
@@ -110,24 +128,29 @@ The next round may change the hypothesis, interface, division of work, or what i
 
 <figure class="g-peca">
 <div class="g-peca-title">Drawing of the round <span>A list with a way in and no way out</span></div>
-<div class="gp-flow n4"><div><strong>Gets in</strong> 5 in a row, 7 non-consecutive, or same day of the week</div><div><strong>Is on the list</strong> the pair visits</div><div><strong>Goes back to class</strong> five Fridays running</div><div class="bad"><strong>Gets out</strong> <em>nobody wrote down when</em></div></div>
+<div class="gp-flow n4"><div><strong>Gets in</strong> 4 in 5 days, 7 non-consecutive, or same day of the week</div><div><strong>Is on the list</strong> the pair visits</div><div><strong>Goes back to class</strong> five Fridays running</div><div class="bad"><strong>Gets out</strong> <em>nobody wrote down when</em></div></div>
 <div class="gp-cols">
 <div class="gp-box bad"><span class="gp-k">In that situation</span><p class="gp-big">23 people</p><p>almost a week of visits to people who were already back</p></div>
-<div class="gp-box ok"><span class="gp-k">What the team wrote</span><p>four weeks without missing that day: <strong>out</strong><br>the person asked for a review: <strong>the rota's phone rings</strong></p></div>
+<div class="gp-box ok"><span class="gp-k">What the team wrote</span><p>four weeks without fitting <strong>any</strong> of their own school's rules: <strong>out</strong><br>the person asked for a review: <strong>the rota's phone rings</strong></p></div>
 </div>
-<figcaption>The script did what was written. What was missing was a question nobody had asked until Ian opened the door.</figcaption>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Ian's Friday, counted by</th><th>What counts as an absence</th><th>Was he absent?</th></tr></thead><tbody>
+<tr><td class="gp-th">Lia's team</td><td>didn't show up that day</td><td class="g">no</td></tr>
+<tr><td class="gp-th">Elias</td><td>didn't show up, and the bus ran</td><td class="g">no</td></tr>
+<tr><td class="gp-th">Laila</td><td>missed any class that day</td><td class="x">yes, the first one</td></tr>
+</tbody></table></div>
+<figcaption>The same Friday, three answers. The script did what was written. The way out was missing, and so was an agreement on what an absence is.</figcaption>
 </figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** an automatic message pressed the mother of a student in the hospital. The agent lost its sending access, approval went into a rota, and the team created a hold button. Lia recorded that the authorization had been hers.
-- **In dispute:** what does the team need to have as its own: the code, the rule, or someone who picks up? And who corrects the list when the person on it says it's wrong?
+- **Where we were:** a message pressed the mother of a student in the hospital. The row was on hold in the list, and the agent that sends was working on a copy. Now it asks the list before each message, and with no answer nothing goes out.
+- **In dispute:** who decides when someone stops being a case? And should a rule that can be gamed be public?
 - **Paths on the table:**
-  - *Iara:* sign the vendor's support deal. Someone answers the phone, but the rules start to depend on a contract.
-  - *Caio:* move the cases to the national platform and keep only the list. There's less to sustain, but the pairs change tools in November.
-  - *Bia:* stay until December with what the pairs already know how to use. Nobody stops, but the dependence on Caio remains.
-- **What the team did, for now:** before choosing, it wrote the missing rule: four weeks without missing that day, and the person leaves. Anyone on the list can ask for a review, and the request rings the rota's phone. Bia checked all twenty-three. She called Ian and told him he was off it. The choice among the three pieces of paper was left for December.
+  - *Iara:* one rule for the network, on the wall. Any family can check it, but it fits some school badly, and the whole network learns the number.
+  - *Laila:* each person gets in and out by their own school's rule. It respects each place's reality, but two families in the same situation get different answers.
+  - *Caio:* publish the reason, without the number: "you're on the list because of Fridays." It explains their own case to each person, but asks them to trust the calculation.
+- **What the team did, for now:** Laila's proposal for the calculation and Caio's for the conversation. The way out became the way in turned inside out, within the same school. Anyone on the list can ask for the reason and request a review, and the request rings the rota's phone. Only the phone number went on the wall; the full rule stays at the department, for whoever asks. Iara didn't like it. Bia called Ian and told him he was off it, again. Otávia's support proposal arrived, and the choice among it, the free national platform, and what Caio built was left for December.
 - **Balance of the round:** the exit rule is ready. It cost 3 visits.
 </div>
 
@@ -137,6 +160,7 @@ The next round may change the hypothesis, interface, division of work, or what i
 
 - **Delivery and outcome:** issuing a list, making contact, and resolving a difficulty are different events; one does not prove the other.
 - **Service-as-software:** thinking about work delivered requires combining software, people, and exception handling. Assistance and automation can coexist.
+- **Way in and way out:** whoever writes how people get in needs to write how they get out. An OR turned inside out is an AND.
 - **Warning:** a signal, an agreement, and an owner. Without that, the one who finds the error is the one who suffers from it.
 - **Build or buy:** autonomy belongs in the calculation alongside maintenance, support, and the ability to check what you do not know.
 
@@ -148,22 +172,35 @@ If the count is correct and Ian is still on the list after coming back, which pa
 
 ## What about your project?
 
-Return to the hypothesis or intention you wrote down at the start. What observed use strengthened or challenged it? Choose a question that only emerged after operating and compare options: adjust the delivery, change the bet, or investigate further before making changes. Who gains and who waits with each option?
+**This week's twist:** someone who has already solved the problem is still on your list, in your records, or in your queue, and asks how to get out.
+
+Ask the agent: "list how you get into and out of each state, show where there's no way out, and whether anyone can leave by one rule and come back through another." Write the exit as the entry turned inside out and test it with ten cases. Does anyone leave by one rule and come back through another?
+
+Now decide whether the full rule will be public. Write two versions: the one that explains everything and the one that explains only that person's case. Who gains from each? Which would you have the courage to put on the wall?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity (30 min) — what is the promise?
+#### With AI (40 min): a thousand people, thirty weeks
 
-Choose a problem from your project. Describe one delivery that helps someone do the work and another that takes on part of it. For each proposal, specify what the person receives, what they still do, how they notice a failure, and whom they turn to. In groups of three, defend different proposals, including the cost of each choice. Then switch positions.
+Draw the project's states, with the ways in and out. Ask the agent to run a thousand made-up people through them for thirty weeks. Look for two groups: those who got in and never left, and those who left by one rule and came back through another. Fix the rule until both groups are gone. Did the fix create a third?
+
+#### Stop (10 min): what convinced you?
+
+The agent said it was fixed. What evidence made you believe it? What kind of person wasn't among the thousand?
+
+#### Defend (30 min): the rule on the wall
+
+Four chairs. Iara wants the whole rule on the wall. Laila wants one rule per regional office. Caio wants to tell each person only their own reason. Ian wants to know why he stayed on the list. Halfway through, swap. **The twist:** a local newspaper publishes the full rule. What does the team change on Monday: the rule, the conversation, or nothing?
 
 #### Discussion questions
 
 - What improvement would justify keeping the list, even without a new app?
-- If the target were the number of contacts, what might the team overlook?
-- What change in your circumstances would make buying more appealing than building — or the reverse?
+- If the goal were the number of contacts, what might the team stop seeing?
+- Compare a delivery that helps someone do the work with one that takes on part of it. What changes when it goes wrong?
+- What change in your reality would make hiring more interesting than building? Or the opposite?
 
 </details>
 

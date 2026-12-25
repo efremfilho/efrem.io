@@ -1931,6 +1931,64 @@
 		paint();
 	};
 
+	/* ---------- Lógica: E, OU e NÃO numa lista de verdade ---------- */
+	W.logica = function (el) {
+		const t = L({
+			pt: {
+				title: 'Quem entra na lista?', sub: 'Ligue e desligue as regras, troque o OU por E, vire a frase do avesso. Antes de cada clique, tente adivinhar quem entra.',
+				rules: ['5 ou mais faltas seguidas', '7 ou mais em 30 dias', '4 ou mais semanas, no mesmo dia'], and: 'E', or: 'OU', not: 'NÃO (virar do avesso)', join: 'Ligar as regras com:',
+				cols: ['Código', 'Seguidas', 'Em 30 dias', 'Mesmo dia', 'Entra?'], yes: 'entra', no: 'fora', ian: 'Ian', none: 'Escolha pelo menos uma regra.',
+				out: (n) => n === 0 ? 'Não entra ninguém.' : n === 1 ? 'Entra uma pessoa.' : `Entram ${n} pessoas.`, dares: 'Três desafios', fn: ['E', 'OU', 'NÃO'], sep: ';',
+				d: ['Monte a lista do time: quem se encaixa em pelo menos uma das três regras.', 'Troque uma palavra só e deixe uma única pessoa na lista.', 'Agora a saída: monte a frase que aponta quem não se encaixa em regra nenhuma.']
+			},
+			en: {
+				title: 'Who gets on the list?', sub: 'Switch the rules on and off, swap OR for AND, turn the sentence inside out. Before each click, try to guess who gets in.',
+				rules: ['5 or more absences in a row', '7 or more in 30 days', '4 or more weeks, same day'], and: 'AND', or: 'OR', not: 'NOT (turn it inside out)', join: 'Join the rules with:',
+				cols: ['Code', 'In a row', 'In 30 days', 'Same day', 'In?'], yes: 'in', no: 'out', ian: 'Ian', none: 'Pick at least one rule.',
+				out: (n) => n === 0 ? 'Nobody gets in.' : n === 1 ? 'One person gets in.' : `${n} people get in.`, dares: 'Three challenges', fn: ['AND', 'OR', 'NOT'], sep: ',',
+				d: ['Build the team\'s list: anyone who fits at least one of the three rules.', 'Change a single word and leave only one person on the list.', 'Now the way out: build the sentence that finds who fits no rule at all.']
+			}
+		});
+		frame(el, t.title, t.sub);
+		const ROWS = [['E-014', 6, 6, 2], ['E-037', 2, 8, 2], ['E-061', 1, 4, 4], ['E-083', 1, 1, 1], ['E-102', 5, 9, 4], ['E-118', 0, 0, 0], ['E-126', 2, 7, 4], ['E-140', 3, 3, 1]];
+		const LIM = [5, 7, 4], COL = ['B', 'C', 'D'];
+		const on = [true, false, false], won = [false, false, false];
+		let or = true, not = false;
+		const enters = (r) => { const v = LIM.map((l, k) => r[k + 1] >= l).filter((x, k) => on[k]); const b = or ? v.some(Boolean) : v.every(Boolean); return not ? !b : b; };
+		const formula = () => {
+			const p = COL.map((c, k) => `${c}2>=${LIM[k]}`).filter((x, k) => on[k]);
+			let f = p.length > 1 ? `${t.fn[or ? 1 : 0]}(${p.join(t.sep)})` : p[0];
+			if (not) f = `${t.fn[2]}(${f})`;
+			return '=' + f;
+		};
+		const tick = (label, get, set) => { const i = h('input', { type: 'checkbox' }); i.checked = get(); i.addEventListener('change', () => { set(i.checked); paint(); }); return h('label', null, [i, h('span', { text: label })]); };
+		const bOr = btn(t.or, () => { or = true; paint(); }), bAnd = btn(t.and, () => { or = false; paint(); });
+		const code = h('code', { class: 'gw-logic-f' }), tbody = h('tbody'), out = h('div', { class: 'gw-out', 'aria-live': 'polite' }), dares = h('ol', { class: 'gw-logic-d' });
+		function paint() {
+			const n = on.filter(Boolean).length;
+			[[bOr, or], [bAnd, !or]].forEach(([b, x]) => { b.classList.toggle('active', x); b.setAttribute('aria-pressed', String(x)); b.disabled = n < 2; });
+			code.textContent = n ? formula() : '=?';
+			tbody.textContent = '';
+			let c = 0;
+			ROWS.forEach((r) => {
+				const x = n > 0 && enters(r); if (x) c++;
+				tbody.appendChild(h('tr', { class: x ? 'cur' : null }, [h('td', { text: r[0] === 'E-061' ? `${r[0]} (${t.ian})` : r[0] }), ...LIM.map((l, k) => h('td', { class: on[k] && r[k + 1] >= l ? 'hit' : null, text: String(r[k + 1]) })), h('td', { class: x ? 'gw-ok' : null, text: x ? t.yes : t.no })]));
+			});
+			out.textContent = n ? t.out(c) : t.none;
+			if (n === 3) { if (or && !not) won[0] = true; if (!or && !not) won[1] = true; if (or && not) won[2] = true; }
+			dares.textContent = '';
+			t.d.forEach((d, k) => dares.appendChild(h('li', { class: won[k] ? 'ok' : null, text: (won[k] ? '✓ ' : '') + d })));
+		}
+		el.appendChild(h('div', { class: 'gw-checks' }, t.rules.map((r, k) => tick(r, () => on[k], (v) => { on[k] = v; }))));
+		el.appendChild(h('div', { class: 'gw-row gw-logic-c' }, [h('span', { text: t.join }), bOr, bAnd, h('span', { class: 'gw-checks' }, [tick(t.not, () => not, (v) => { not = v; })])]));
+		el.appendChild(code);
+		el.appendChild(h('div', { class: 'gw-logic-t' }, [h('table', { class: 'gw-table' }, [h('thead', null, [h('tr', null, t.cols.map((c) => h('th', { text: c })))]), tbody])]));
+		el.appendChild(out);
+		el.appendChild(h('p', { class: 'gw-note', text: t.dares }));
+		el.appendChild(dares);
+		paint();
+	};
+
 	/* ---------- Cap. 6: em que camada mora? ---------- */
 	W.camadas = function (el) {
 		const t = L({

@@ -15,18 +15,18 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **A jornada da Lia** · cena 1
 
-Segunda-feira, sete da manhã, primeira semana de maio. Lia tem trinta e sete nomes na tela e gente para vinte e quatro visitas na semana. São doze escolas e duas duplas em campo: Bia e mais três pessoas. Treze famílias vão esperar; a planilha não diz quais.
+Segunda-feira, sete da manhã, segunda semana de agosto. Lia tem trinta e sete nomes na tela e gente para vinte e quatro visitas na semana. São doze escolas e duas duplas em campo: Bia e mais três pessoas. Treze famílias vão esperar; a planilha não diz quais.
 
-Às dez, na secretaria, uma fornecedora mostra "uma IA que prevê quem vai evadir". Iara quer contratar antes da volta do recesso: são doze semanas, e a proposta inclui treinamento e suporte. "Vocês já têm a plataforma nacional, que é gratuita", lembra Bia. "Ela cuida do caso depois que alguém avisa", responde Iara. "Eu preciso saber de quem avisar." Caio diz que o time consegue construir. Bia pergunta quem faz as visitas enquanto isso.
+Às dez, na secretaria, uma fornecedora mostra "uma IA que prevê quem vai evadir". Iara quer contratar até o fim de outubro: são doze semanas, e a proposta inclui treinamento e suporte. "Vocês já têm a plataforma nacional, que é gratuita", lembra Bia. "Ela cuida do caso depois que alguém avisa", responde Iara. "Eu preciso saber de quem avisar." Caio diz que o time consegue construir. Bia pergunta quem faz as visitas enquanto isso.
 
-Na saída, ela mostra um nome no celular. Ian, dezesseis anos, noturno. Falta toda sexta: doze faltas no ano, nunca duas seguidas. "Ele não está na sua lista", diz a Lia. "Nem vai estar." A regra só olha cinco faltas seguidas.
+Na saída, ela mostra um nome no celular. Ian, dezesseis anos, noturno. Falta toda sexta desde maio: doze faltas, nunca duas seguidas. "Ele não está na sua lista", diz a Lia. "Nem vai estar." A regra só olha cinco faltas seguidas.
 
 À tarde, Caio pede ao agente: "monte uma planilha de acompanhamento com dados inventados". Volta com uma coluna que ninguém pediu, "grau de risco". Bia apaga e escreve por cima: "próximo contato". Depois passa para lá os trinta e sete nomes e, no pé da folha impressa, anota à caneta um que a regra não trouxe. Amanhã cedo essa folha sai para a rua. O que a IA da fornecedora veria que a regra não vê? E quem ali já tinha visto?
 </div>
 
 <figure class="g-peca">
 <div class="g-peca-title">Desenho da volta <span>O que a regra vê e o que a Bia já sabia</span></div>
-<div class="gp-box"><span class="gp-k">A frequência do Ian até abril</span><div class="gp-scroll"><table class="gp-t gp-freq"><thead><tr><th>semana</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr></thead><tbody>
+<div class="gp-box"><span class="gp-k">A frequência do Ian nas últimas doze semanas de aula</span><div class="gp-scroll"><table class="gp-t gp-freq"><thead><tr><th>semana</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr></thead><tbody>
 <tr><td class="gp-th">seg</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td></tr>
 <tr><td class="gp-th">ter</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td></tr>
 <tr><td class="gp-th">qua</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td><td class="o">·</td></tr>
@@ -73,7 +73,7 @@ Eu usava muito planilha para explicar isso. Com a frequência das doze escolas a
 <figcaption>Uma fórmula, repetida linha por linha. Dados inventados, como tudo na história.</figcaption>
 </figure>
 
-Caio puxa a fórmula até o fim, e a mesma pergunta se repete para cada estudante das doze escolas. Saem trinta e sete "procurar". Na linha do Ian, sai "não". A conta não errou: fez o que estava escrito. Já há aí uma condição (é cinco ou mais?) e uma repetição (de novo, para a próxima pessoa), duas das ideias de que todo software é feito. Elas voltam em cada capítulo, e o [capítulo 7](/ia/pensamento-computacional/) dá nome a todas.
+Caio puxa a fórmula até o fim, e a mesma pergunta se repete para cada estudante das doze escolas. Saem trinta e sete "procurar". Na linha do Ian, sai "não". A conta não errou: fez o que estava escrito. O `SE` diz quem procurar; não diz que o resto está bem. Já há aí uma condição (é cinco ou mais?) e uma repetição (de novo, para a próxima pessoa), duas das ideias de que todo software é feito. Elas voltam em cada capítulo, e o [capítulo 7](/ia/pensamento-computacional/) dá nome a todas.
 
 A IA pode entrar nessa planilha de dois jeitos. Ela escreve a fórmula, e a planilha trabalha sozinha. Ou o pedido vai dentro da célula, `=IA("resuma a anotação da visita";E2)`, e um modelo responde a cada linha. A primeira se confere lendo a regra; a segunda, lendo cada resposta. Qual das duas você deixaria decidir quem recebe a visita?
 
@@ -187,7 +187,7 @@ Paro a linha do tempo aí. O resto é o presente — e o trabalho deste guia é 
 
 - **Em disputa:** Comprar ou construir? Quem faz as visitas enquanto o time aprende? E o que exatamente foi chamado de IA naquela reunião?
 - **Caminhos na mesa:**
-  - *Iara:* contratar a fornecedora antes da volta do recesso. Vem com treinamento e com alguém para atender o telefone, mas também com regras que ninguém ali examinou.
+  - *Iara:* contratar a fornecedora até o fim de outubro. Vem com treinamento e com alguém para atender o telefone, mas também com regras que ninguém ali examinou.
   - *Caio:* construir com agentes, a partir da planilha de hoje. O time muda a regra quando quiser, mas assume a manutenção e tira horas da rua.
   - *Bia:* ficar na planilha e pedir à fornecedora uma demonstração com um caso conhecido, o do Ian. Protege as visitas de amanhã, mas adia uma possível melhora.
 - **O que o time fez, por enquanto:** ficou com a planilha e com doze semanas para mostrar uma versão própria. Lia assumiu a demonstração; Iara manteve a proposta da fornecedora na mesa. Caio quis abrir um repositório antes do primeiro pedido; Bia achou que era mais uma ferramenta para aprender enquanto as visitas esperavam, e cada pessoa seguiu com os próprios arquivos.
@@ -211,7 +211,13 @@ Como uma ferramenta pode agir sozinha e continuar seguindo a mesma regra?
 
 ## E no seu projeto?
 
-Escolha algo que seu projeto precisa fazer e peça uma primeira versão, mesmo pequena. O que veio pronto? O que dependeu de uma decisão sua? Marque onde há uma regra explícita, onde há uma resposta gerada e onde você ainda não sabe distinguir. Que pergunta ao agente ajudaria a investigar essa diferença?
+Escolha um problema que aguente dezessete capítulos. Três testes ajudam: alguém sente esse problema hoje; duas pessoas querem coisas diferentes sobre ele; e existe alguma coisa para contar, semana a semana. Fila, estoque, vaga, prazo, falta: quase toda organização tem um.
+
+Peça uma primeira versão ainda hoje, mesmo pequena. O que veio pronto? O que dependeu de uma decisão sua? Marque onde há uma regra escrita, onde há uma resposta gerada e onde você ainda não sabe distinguir.
+
+**A virada desta semana:** alguém mostra um produto pronto que promete resolver o mesmo problema. O que você perguntaria na demonstração, antes de perguntar o preço?
+
+Daqui em diante, cada capítulo traz uma virada para esse mesmo problema. Se você estiver em grupo, troque "você" por "vocês": a discussão fica melhor.
 
 </div>
 
@@ -235,15 +241,28 @@ Qual desses passos você pularia no seu projeto, e o que perderia com isso?
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade (15 min)
+As aulas deste guia têm três tempos. **Com IA**, no computador: o problema é difícil de propósito, porque o agente faz o trabalho pesado. **Parar**, de telas fechadas: como vocês usaram, o que aceitaram, o que recusaram. **Defender**, sem tela: quem apresenta responde pelo que apresentou.
 
-Peça para cada pessoa listar cinco tecnologias que usou hoje antes do almoço. Em duplas, investiguem: o que executa sem intervenção a cada passo? O comportamento veio de regras escritas, de um modelo treinado para uma tarefa, de um modelo generalista ou de uma combinação? O que vocês sabem e o que estão supondo? Escolham uma dúvida e procurem uma explicação de como aquela ferramenta funciona. "Ainda não sei" também cabe no quadro.
+#### Com IA (35 min): três jeitos de resolver a mesma coisa
+
+Escolham um problema que aguente o semestre. Peçam ao agente duzentos casos inventados e três soluções para eles: uma regra escrita, um modelo treinado nesses dados e um pedido aberto a um assistente, caso a caso. Rodem as três nos mesmos duzentos. Em quantos casos elas discordam?
+
+#### Parar (10 min): quem decidiu isso?
+
+Antes de falar, cada pessoa escreve: que decisão o agente tomou sem avisar? De onde veio o número da regra? Quem escolheu os exemplos?
+
+#### Defender (25 min): quem deveria decidir?
+
+Separem cinco casos em que as três discordam. Para cada um, o grupo defende qual das três deveria valer. **A virada:** uma pessoa sorteada chega vendendo uma quarta solução, pronta. A turma pergunta até descobrir o que ali é regra, o que foi aprendido e o que é promessa.
+
+Para quem está em cálculo: o que, nesse problema, muda com o tempo? Em que unidade?
 
 #### Perguntas de discussão
 
+- Escolha uma tecnologia que você usou hoje antes do almoço. O que nela é regra escrita, e o que foi aprendido? Como você descobriria?
 - Se um sistema é autônomo mas não adaptativo, quem responde pelos erros dele? E se for adaptativo?
 - Por que dizemos "a IA decidiu" e nunca "a planilha decidiu"? O que essa escolha de palavras esconde?
-- Um sistema que aprendeu com dados de cinco anos atrás e nunca mais foi atualizado ainda é adaptativo?
+- Comprar pronto ou construir? O que precisaria ser verdade para você mudar de lado?
 
 </details>
 

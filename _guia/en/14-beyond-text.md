@@ -15,13 +15,15 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **Lia's journey** · scene 14
 
-September. Of the ten families in the trial, four watched the video and eight listened to the audio. Bia likes the idea and applies it to herself: instead of filling in the form, she records her own notes in the car, between one door and the next. Lia asks an agent for the transcript and a summary per family.
+Week fourteen. Of the ten families in the trial, four watched the video and eight listened to the audio. Bia likes the idea and applies it to herself: instead of filling in a form, she records her own notes in the car, between one door and the next. Lia asks an agent for the transcript and a summary per family.
 
 In the note, Bia says: "the mother thinks maybe she'll be back on Monday, if the daycare opens." The summary says: "return confirmed for Monday." In the app, the case shows as resolved, and the family leaves the queue. The following Thursday, the school calls: the student hadn't come back, and nobody had gone to find out why.
 
-Caio goes back to the audio and finds the "maybe." He asks how many others vanished the same way. To know, someone would have to listen to everything again.
+Caio goes back to the audio looking for other "maybes" and stops at one that isn't from a family. It's a teacher, on Bia's phone: "I mark them present on the fifth day. Otherwise it turns into a visit, it turns into child protection, and that mother has enough problems already." The summary of that audio says: "school reports improved attendance."
 
-That same day, another mother sees the phone in Bia's hand. "You can write it down. Don't record it. Last time, my son's information ended up on the internet." What needs to reach the next person: what was said, what was understood, or what's left to check?
+He opens the count. The five-absence rule, which found thirty-seven names in September, finds nineteen. The other two rules catch part of the rest, a week or two later. The network's total absences have barely changed. What changed was the message sent during the recess, the one that taught the twelve schools which number to avoid.
+
+The teacher spoke in confidence. What do you do with what you heard: fix the calculation, change the rule, or protect the person who told you?
 </div>
 
 For a long time I could only use generative AI professionally with text — I even [asked in public whether I was missing something](/blog/en/am-i-missing-out-on-multimodal-ai/). Today I [record conversations to think about later](/blog/en/recording-calls-to-think-with-claude/). Talking to the machine, for me, depends on the stage of the work. [I started talking a lot more with agents](/blog/en/coding-agents-are-becoming-a-commodity/) and have been finding my multimodal process: I talk to brainstorm, and I stop to write when I need to think before I send — especially in reviews. The machine now accepts the world in the format it happens in. The use that serves me best is one of the simplest: I share my screen with a voice assistant and ask it to guide me through a setup I haven't mastered. "Click the menu on the left. See the button on the right?" It's tech support that sees what I'm seeing.
@@ -114,6 +116,8 @@ A question I'm leaving unanswered on purpose: is transcribing everything a bette
 
 Every spreadsheet column has a type, even when nobody chose it: date, number, text, yes or no. Whoever creates the column decides what can be said in it. In Lia's app, a case was resolved or it wasn't. Bia's note had a doubt and a condition. One of the two had to give, and it was the note.
 
+The logic of [chapter 7](/ai/computational-thinking/) only knows true and false. "Maybe" is neither: it's *I don't know yet*. If the form has no place for it, someone picks one of the other two without saying so.
+
 Transcribing, summarizing, and filling in the field are three functions, one after the other, and each leaves something behind. In a single request, "listen and update the case," the loss happens where nobody sees it. Kept apart, you can check each step and keep track of which part of the audio each line came from.
 
 It's worth writing the output format before asking:
@@ -127,6 +131,18 @@ where from:      minute of the audio
 
 The third field isn't a screen detail. It's what allows the model to say it doesn't know.
 
+## Did the number improve, or did people learn to improve the number?
+
+The list fell from thirty-seven to nineteen, and the absences didn't move. Nobody broke into any system. The calculation was right, the ten test cases passed, and a reasonable person, trying to protect a family, marked someone present.
+
+In 1976, the psychologist Donald Campbell wrote the sentence that became a law with his name on it. Paraphrasing: [the more an indicator is used to make decisions](https://journals.sfu.ca/jmde/index.php/jmde_1/article/view/297), the more it is subject to pressures that corrupt it, and the more it distorts the very thing it was supposed to follow. One of the examples he discusses is school tests.
+
+Decades later, two economists went looking for this in the data of Chicago's schools, where test scores had started to matter a great deal. They estimated that adults tampered with the answers in [at least four to five percent of classrooms](https://doi.org/10.1162/00335530360698441) a year. And the frequency changed with small shifts in what was at stake.
+
+Public policy evaluation isn't my field, so take this for what it is, a provocation from someone who builds systems: the rule you automate is also read by the people it measures. AI speeds up the calculation. It doesn't change that.
+
+What helps is cheap. Choose a second number, one that should move along with the first, and look at both. If the list falls and the absences stay, one of the two isn't what you think it is. The team had had both numbers in the same spreadsheet since September.
+
 ## What should you decide before recording or photographing?
 
 1. **Whose** voice, face, handwriting is it? Does that person know?
@@ -136,23 +152,27 @@ The third field isn't a screen detail. It's what allows the model to say it does
 5. **Is it really needed?** Sometimes three lines written by someone who was there are worth more than forty transcribed minutes.
 
 <figure class="g-peca">
-<div class="g-peca-title">Drawing of the round <span>Where did the "maybe" go?</span></div>
+<div class="g-peca-title">Drawing of the round <span>Two audios, two summaries that were too sure</span></div>
 <div class="gp-flow n3"><div><strong>Bia records</strong> "the mother thinks <mark>maybe</mark> she'll be back on Monday, <mark>if the daycare opens</mark>"</div><div><strong>The summary says</strong> "return confirmed for Monday"</div><div class="bad"><strong>The app does</strong> case resolved; the family leaves the queue</div></div>
-<div class="gp-box ok"><span class="gp-k">After the fix</span><p>situation: not back yet<br>next step: call on Monday afternoon<br><strong>to confirm:</strong> did the daycare open? did she go to class?</p><p class="gp-hand">field still open, nobody leaves the queue</p></div>
-<figcaption>The doubt vanished between the speech and the summary. The new field exists to give it somewhere to live.</figcaption>
+<div class="gp-flow n3"><div><strong>The teacher says</strong> "I mark them present <mark>on the fifth day</mark>, otherwise it turns into a visit"</div><div><strong>The summary says</strong> "school reports improved attendance"</div><div class="bad"><strong>The team understands</strong> it's working</div></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th></th><th>September</th><th>Week 11</th><th>Week 14</th></tr></thead><tbody>
+<tr><td class="gp-th">names found by the five-absence rule</td><td>37</td><td>31</td><td class="x">19</td></tr>
+<tr><td class="gp-th">absences recorded that week, in the twelve schools</td><td>1,240</td><td>1,231</td><td>1,226</td></tr>
+</tbody></table></div>
+<figcaption>Figures invented for the story. The first row fell by half; the second barely moved. The team was only looking at the first.</figcaption>
 </figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** the credits ran out mid-month, and nobody could say who had spent them. The team separated folders, keys, and accounts by project, replaced with a script what didn't need a model, and tried video and audio with ten families.
-- **In dispute:** speaking saves time on recording, and checking gives that time back. When does an interpretation start to look like something the family declared?
+- **Where we were:** three agents spent a night waking each other up, and in the morning there was no list. Each regional office got its own folder, key, and limit, and the count started coming out at six, by script. The team sent video and audio to ten families, to compare.
+- **In dispute:** the list improved, and the absences didn't. The team only knows that because a teacher trusted Bia. How much of what she said can be used without exposing who said it?
 - **Paths on the table:**
-  - *Bia:* keep the audio and listen again when there's doubt. It preserves what was said, but piles up families' lives in a folder.
-  - *Caio:* record just three things: situation, next step, and doubt. It's quick to read, but erases the context you'd miss later.
-  - *Lia:* keep the summary tied to the stretch of audio it came from. It helps with checking, but only if someone has time to click.
-- **What the team did, for now:** Lia's proposal, with an addition from Caio: "maybe" became a field of its own, "to confirm," and a case with that field open doesn't leave the queue. Only the note of whoever visited gets recorded, never the family; the audio is gone in thirty days. Whoever went to the home reviews the summary.
-- **Balance of the round:** the "to confirm" field is ready. It cost 2 visits.
+  - *Caio:* change the rule without announcing it: four absences in five days also get in. It goes back to finding early whoever vanished from the list, but the schools will find out, and next time nobody tells them anything.
+  - *Bia:* talk with the schools about the fear of child protection before touching the calculation. It looks after the cause, but it takes weeks, and until then the list stays wrong.
+  - *Lia:* tell Iara everything, with the audio. Nobody gets caught by surprise, but the person who tried to protect a family may have to answer for it.
+- **What the team did, for now:** Caio's rule, Bia's way. Naiara brought the twelve principals together, without naming anyone, explained what the child protection council does and doesn't do, and announced the change: four absences in five days. Iara learned that the record was stopping at four, and not through whom. The teacher's audio was deleted; the sentence stayed, with no name. In the summaries, "maybe" got a field of its own, "to confirm," and a case with that field open doesn't leave the queue. Only the note of whoever visited gets recorded, never the family, and the audio is gone in thirty days.
+- **Balance of the round:** the "to confirm" field and the new rule are ready. It cost 2 visits.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -161,6 +181,7 @@ The third field isn't a screen detail. It's what allows the model to say it does
 
 - **Representation and transformation:** audio, images, and text can pass through different models and processes.
 - **Fidelity:** transcription, summarization, and content generation are distinct tasks. A polished output can omit, add, or change information.
+- **Indicator:** a number that decides something also changes the behavior of the people it measures. A second number, read alongside it, helps you notice.
 - **Checking:** the choice of medium also depends on being able to compare it with the original and on who would be affected by an error.
 
 What changes between checking a transcript and checking a summary made from it?
@@ -171,23 +192,41 @@ What changes between checking a transcript and checking a summary made from it?
 
 ## What about your project?
 
-Choose material of your own that you can use in the experiment: a spoken note, a drawing, or an image. Transform it into another medium and compare it with the original. What became easier to understand? What uncertainty became a certainty, and what detail disappeared or was added? How would the next person know what still needs checking?
+**This week's twist:** your indicator improved. Somebody tells you, in confidence, what they did to improve it.
+
+Take the number you track and look for a second one that should have moved with it. Ask the agent for the chart of both. Did they move together? If only one did, write three explanations, and make sure at least one of them isn't good for you.
+
+Then record a short conversation, with permission, with someone who lives the problem. Transcribe it, summarize it, and compare it with the audio. What was a doubt and became a certainty? What did the person say that you can't use with their name on it?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity (30 min) — hunting the well-formatted error
+#### With AI (40 min): in which schools does the record stop at four?
 
-In groups: (1) record one minute of conversation with at least three proper names, two numbers, and one long pause, and transcribe it with a tool; (2) photograph a handwritten table with ten rows and ask for it to be converted into a spreadsheet. Mark every error. Then swap the results **without the originals** with another group: how many errors can the other group find just by looking at the output?
+One group asks the agent for the made-up attendance of twelve schools over sixteen weeks and secretly chooses in which of them someone started marking presence on the fifth day from week ten on. Another group gets only the data and has twenty-five minutes to find out which ones. Hand in a list of schools, with how sure you are about each.
+
+#### Stop (10 min): proof or suspicion?
+
+Compare it with the answer. Which school did you accuse that was innocent? What did the data prove, and what did it only suggest? Did the agent make that distinction, or did you?
+
+#### Defend (30 min): the teacher told us
+
+Five chairs: the teacher, the mother, Bia, Iara, and someone from the child protection council. The team knows the fifth-day presence is made up. Each chair says what it wants to happen, and to whom. **The twist:** by the team's own rule, the audio must be deleted today. Iara asks for it to be handed over. Who decides?
+
+#### To compare later (10 min)
+
+Record two minutes of the defense, with everyone's permission. Ask for the transcript and compare it with what the group had researched. What was said out loud that wasn't in the research? What was in the research and nobody used?
+
+For those taking calculus: draw the two charts, names on the list and absences in the network. What shape does each have, and what does the distance between them measure?
 
 #### Discussion questions
 
-- Which errors only showed up when you compared with the original? What does that say about keeping or deleting the original?
-- In what situation in your work would a transcribed recording become an official document? Who should sign off on it?
-- Would you want to be told when the voice on a service call is synthetic? Why?
+- The teacher wrote something false to protect a family. The team taught her which number to avoid. Who was wrong first, and does it matter?
+- In what situation at your work would a transcribed audio become an official document? Who should sign it?
 - What content would you decide never to record, even if the technology allowed it?
+- Would you like to be told when the voice serving you is synthetic? Why?
 
 </details>
 
@@ -197,9 +236,13 @@ In groups: (1) record one minute of conversation with at least three proper name
 
 Radford et al. (2022) and Ho, Jain, and Abbeel (2020) illustrate different mechanisms for transcription and image generation. Static is a teaching analogy for denoising. The overengineering account is documented in the author's post, cited in the references.
 
+Campbell's sentence in full: "The more any quantitative social indicator is used for social decision-making, the more subject it will be to corruption pressures and the more apt it will be to distort and corrupt the social processes it is intended to monitor" (p. 34 of the 2011 reprint; the text is from 1976). For Jacob and Levitt (2003), the abstract and introduction were read; in their words: "serious cases of teacher or administrator cheating on standardized tests occur in a minimum of 4–5 percent of elementary school classrooms annually". The data are from Chicago, and the study is about tests, not attendance. The teacher's case is made up.
+
 #### References
 
+- Campbell, D. T. (2011). Assessing the impact of planned social change. *Journal of MultiDisciplinary Evaluation*, *7*(15), 3–43. <https://journals.sfu.ca/jmde/index.php/jmde_1/article/view/297> (Original work published 1976)
 - Ho, J., Jain, A., & Abbeel, P. (2020). *Denoising diffusion probabilistic models*. arXiv. <https://arxiv.org/abs/2006.11239>
+- Jacob, B. A., & Levitt, S. D. (2003). Rotten apples: An investigation of the prevalence and predictors of teacher cheating. *The Quarterly Journal of Economics*, *118*(3), 843–877. <https://doi.org/10.1162/00335530360698441>
 - Koenecke, A., Choi, A. S. G., Mei, K. X., Schellmann, H., & Sloane, M. (2024). *Careless Whisper: Speech-to-text hallucination harms*. arXiv. <https://doi.org/10.48550/arXiv.2402.08021>
 - Maranhão Filho, É. (2025, January 17). *A speech-to-text slip that shows where the training came from*. efrem.io. <https://efrem.io/blog/en/a-speech-to-text-slip/>
 - Maranhão Filho, É. (2025, January 27). *Am I missing out on multimodal AI?*. efrem.io. <https://efrem.io/blog/en/am-i-missing-out-on-multimodal-ai/>

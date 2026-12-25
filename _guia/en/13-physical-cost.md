@@ -8,7 +8,7 @@ order: 13
 part: 3
 permalink: /ai/physical-cost/
 interactive: "energy calculator + anatomy of an environment"
-piece: "folders, keys, and accounts separated by project"
+piece: "folders, keys, and limits separated by team"
 redirect_from:
   - /ai/how-i-organize/
 last_modified: 2026-12-25
@@ -17,13 +17,17 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **Lia's journey** · scene 13
 
-August. With the app out in the field, the requests change size. Bia wants a video for each of the six hundred families that have ever received a letter from the school: "they don't read what we send." Caio asks the agent for an estimate. Made with the model the team uses for everything, the batch costs as much as forty visits. Bia crosses it out herself: "almost two weeks on the street."
+Week thirteen, early November. The demonstration went down so well that Iara promised the same list to two neighboring regional offices. Lia creates one folder for the three teams, "we'll sort it out later," and the access key to the service ends up in the group chat.
 
-Two neighboring regional offices ask for the same list. Lia puts everything in one folder, "we'll sort it out later," and the access key to the service ends up in the group chat, for everyone to use.
+Elias looks after rural schools. When it rains, the bus doesn't run and the whole school is absent: his list has to be redone every morning. Laila has full-time schools, which record absences by class: seven rows per student, per day. Each regional office brought its own rule and its own agent.
 
-On the 19th, the month's credits run out. Caio asks who spent them. Nobody knows: there are three teams and one key. He opens the log and finds his own name in the middle. For three weeks, he had used the most capable model to change the format of dates.
+On Tuesday, at six in the evening, the three agents start working in the same folder. Each one's instruction is sensible: *if something changes here, redo your list*. Elias's saves his. The folder changed. Laila's redoes hers. The folder changed. Caio's redoes the team's.
 
-The video that never got made, the big model on the small task, the key that belonged to everyone: which of those costs did the budget show?
+On Wednesday, at eight, the day's list doesn't come out. November's credits ran out on the 4th. The log shows eight hundred and forty lists in one night, all with the same key.
+
+Laila offers to pay the whole bill, if her schools come first. Elias answers that the rain doesn't wait its turn. Bia is at the gate with a pair and last week's sheet: "and today's, who's making it?"
+
+Each agent did exactly what it was asked. Who should have done the math for the three together?
 </div>
 
 "Cloud" is one of the best marketing moves in the history of technology. It sounds light, clean, and free of any address. In practice, it's a warehouse the size of several soccer fields, full of machines that run hot, plugged into the power grid and, often, into a river.
@@ -52,7 +56,7 @@ It's easy to fall for an exaggerated headline in either direction here, so it's 
 - **The impact is local.** A data center doesn't weigh on "the planet" in the abstract: it weighs on the power grid and the water of one specific city. That's why where to build, with what energy and with what water, is always a local question.
 
 <div class="g-lia g-lia-missao" markdown="1">
-**Provocation:** use the calculator to compare six hundred videos with six hundred text messages. Then answer: what does the family need to receive — and what is the smallest resource that delivers it?
+**Provocation:** Bia wants to replace the school's letter with a video for each of six hundred families: "they don't read what we send." Use the calculator to compare six hundred videos with six hundred text messages. Then answer: what does the family need to receive — and what is the smallest resource that delivers it?
 </div>
 
 <div data-widget="energia"></div>
@@ -86,9 +90,32 @@ It's not the only defensible answer. Someone who runs the same task thousands of
 - **Is this going to repeat?** If the same task is going to run a thousand times, it's worth asking for a script and running the script ([chapter 8](/ai/ask-for-the-script/)). The script uses almost nothing.
 - **Does it need to be an image or a video?** That's where consumption per request is highest.
 
-The third question hides a loop. `=AI("write this date as month/day/year",B2)` looks like any other formula. Drag it down to row six hundred, and that's six hundred calls to a model. `=TEXT(B2,"mm/dd/yyyy")` does the same thing without calling anyone. It was a swap like this that had Caio spending credits for three weeks without noticing: each call is cheap, and what weighs is the repetition.
+The third question hides a loop. `=AI("write this date as month/day/year",B2)` looks like any other formula. Drag it down to row six hundred, and that's six hundred calls to a model. `=TEXT(B2,"mm/dd/yyyy")` does the same thing without calling anyone. Caio spent three weeks changing dates the first way and only noticed when he opened that night's log. Each call is cheap; what weighs is the repetition.
 
 Before putting a model inside a repetition, it's worth doing the math with three numbers: how many rows, how many times a month, how much one costs. Often the way out is to take the AI out of the loop. It writes the formula once, and the spreadsheet does the repeating.
+
+## What about when one agent wakes another?
+
+You can see the loop in the spreadsheet: it's the formula dragged down to row six hundred. That Tuesday's loop wasn't written anywhere. Each agent had a rule with a beginning and an end. Together, the three became a repetition with no way out, because redoing the list also changes the folder.
+
+<figure class="g-sheet">
+<div class="g-sheet-bar"><span>D2</span><code>=B2*C2/SUMPRODUCT(B$2:B$4,C$2:C$4)</code></div>
+<div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th class="out">D</th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Agent of</td><td>Lists in the night</td><td>Rows per list</td><td class="out">Share of the bill</td></tr>
+<tr class=""><th>2</th><td>Caio</td><td>280</td><td>5,000</td><td class="out">11%</td></tr>
+<tr class=""><th>3</th><td>Elias</td><td>280</td><td>5,000</td><td class="out">11%</td></tr>
+<tr class="hit"><th>4</th><td>Laila</td><td>280</td><td>35,000</td><td class="out">78%</td></tr>
+</tbody></table></div>
+<figcaption>Tuesday night, worked out on Wednesday. The three agents ran the same number of times. One of them read seven times more rows.</figcaption>
+</figure>
+
+The total fits in a short formula: `=3*20*14`. Three agents, twenty lists an hour each, fourteen hours until eight in the morning. Eight hundred and forty. None of the three numbers is scary on its own.
+
+And the bill doesn't grow in a straight line. With two agents, there are two ways for one to wake the other. With three, six. With one agent for each of the twelve schools, one hundred and thirty-two. Testing each agent separately, at that point, says little: all three would pass the test.
+
+A limit of sixty lists per team would have stopped everything at nine at night. The limit doesn't fix the loop; it forces someone to look before breakfast. Fixing it means writing what was missing from the rule: redo it if the folder changed **AND** the change did **NOT** come from another agent. Or, simpler, *once a day*.
+
+What's left is the part no formula solves. Split by three, the bill treats the same those who spent differently. Split by spending, it charges more to those who record absences more carefully. And if there isn't enough for all three, somebody goes without.
 
 So far, the bill that doesn't reach me. From here on, the one that does.
 
@@ -222,28 +249,29 @@ I'll admit the irony: a while back I [complained that we were going back to the 
 You **don't need** the terminal to apply anything in this guide. The same products have an app and a web version, and the logic is the same. I've been migrating myself: I use the web version, my phone, and [my voice](/blog/en/coding-agents-are-becoming-a-commodity/) more, which is the subject of the [next chapter](/ai/beyond-text/).
 
 <figure class="g-peca">
-<div class="g-peca-title">Drawing of the round <span>August's bill, in visits</span></div>
+<div class="g-peca-title">Drawing of the round <span>The same night, split two ways, in visits</span></div>
 <div class="gp-bars">
-<div class="gp-bar"><span>video for 600 families (never made)</span><b><i class="bad" style="width:100.0%"></i></b><em>40</em></div>
-<div class="gp-bar"><span>most capable model changing dates, 3 weeks</span><b><i class="warn" style="width:15.0%"></i></b><em>6</em></div>
-<div class="gp-bar"><span>video and audio for 10 families</span><b><i class="ok" style="width:2.5%"></i></b><em>1</em></div>
-<div class="gp-bar"><span>the same date change, with a script</span><b><i class="ok" style="width:0.0%"></i></b><em>0</em></div>
-<div class="gp-bar"><span>who spent the rest? three teams, one key</span><b><i class="q"></i></b><em>?</em></div>
+<div class="gp-bar"><span>by three · Caio's team</span><b><i class="ok" style="width:42.9%"></i></b><em>6</em></div>
+<div class="gp-bar"><span>by three · Elias</span><b><i class="ok" style="width:42.9%"></i></b><em>6</em></div>
+<div class="gp-bar"><span>by three · Laila</span><b><i class="ok" style="width:42.9%"></i></b><em>6</em></div>
+<div class="gp-bar"><span>by spending · Caio's team</span><b><i class="warn" style="width:14.3%"></i></b><em>2</em></div>
+<div class="gp-bar"><span>by spending · Elias</span><b><i class="warn" style="width:14.3%"></i></b><em>2</em></div>
+<div class="gp-bar"><span>by spending · Laila</span><b><i class="warn" style="width:100.0%"></i></b><em>14</em></div>
 </div>
-<figcaption>Figures invented for the story. The bar that worries the budget is the first; the one nobody can explain is the last.</figcaption>
+<figcaption>Figures invented for the story. Either way, the night cost the price of eighteen visits. Who would you invite to the meeting that chooses between the two?</figcaption>
 </figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** the demonstration began with a "HIGH RISK" badge on the screen and ended with the trial extended until December. The app shows the day's list to whoever makes the visits and a minimal dashboard to Iara, who asked the vendor for a support-only proposal.
-- **In dispute:** the cost shows up in the credits, in the work of checking, in time on the street, and in physical consumption. Who can see the whole bill?
+- **Where we were:** the demonstration began with a "HIGH RISK" badge on the screen and ended with the trial extended until December. The app shows the day's list to whoever makes the visits and a minimal dashboard to Iara, who asked the vendor for a support-only proposal. To defend the trial, she promised the same list to two regional offices.
+- **In dispute:** there is credit for part of what the three teams want. Who decides who goes without: whoever pays more, whoever spends less, or whoever has to redo the list when it rains?
 - **Paths on the table:**
-  - *Caio:* the capable model only for what's still uncertain; for what's proven, a script or a smaller model. It cuts spending, but someone has to test before switching.
-  - *Bia:* video for ten families before giving up on the format. It may prove her right, but eats into what's left.
-  - *Lia:* freeze the regional offices' request until folders, keys, and accounts are separated. It clears up the confusion, but keeps the people who asked for help waiting.
-- **What the team did, for now:** a bit of each. The shared key was revoked, each project got its own folder and account, and the date change became a script. Ten families received video and audio, to compare. The regional offices got a demonstration, with no promised date.
-- **Balance of the round:** folders and accounts separated by project are ready. It cost 2 visits.
+  - *Laila:* she pays for everything, and her schools come first. It solves the money today, but whoever has the bigger budget starts running the queue.
+  - *Caio:* take the agents out of the loop. One script, once a day, at six. It costs almost nothing, but rain at seven only gets into tomorrow's list.
+  - *Lia:* one folder, one key, and one limit for each team. Each one answers for what it spends; with equal limits, Elias's, which redoes the list every morning, stops first.
+- **What the team did, for now:** the group chat's key was revoked. Each team got its own folder, key, and limit. The lists come out at six, by script, and Elias's runs once more when the bus service sends word. Laila paid her share, with no priority, and asked in writing who decides the order. Iara hasn't answered yet. Of the videos Bia wanted, ten were made, along with an audio version, to compare.
+- **Balance of the round:** the folders, keys, and limits are ready, one of each per team. It cost 2 visits, the ones from the morning the list didn't come out.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -252,8 +280,9 @@ You **don't need** the terminal to apply anything in this guide. The same produc
 
 - **Training and execution:** preparing a model and using it have different costs; calls continue consuming resources.
 - **Task cost:** the total includes attempts, review, infrastructure, and work shifted to other people.
+- **Loops between agents:** rules that are sensible one by one can become, together, a repetition nobody wrote. Testing one part doesn't show it.
 - **Model choice:** I start with enough capability to discover what works, and compare alternatives once the task is proven. Smaller alone does not mean cheaper.
-- **Folder, key, and permission:** the folder organizes the work, the key says who spent, and the permission delimits access.
+- **Folder, key, limit, and permission:** the folder organizes the work, the key says who spent, the limit says when to stop, and the permission delimits access.
 - **Portability:** knowledge kept in files helps with changing tools; the move may still require adaptation and support.
 
 What needs to remain good for a cost reduction to be worthwhile?
@@ -264,30 +293,41 @@ What needs to remain good for a cost reduction to be worthwhile?
 
 ## What about your project?
 
-Take a task that already worked and compare another way to do it: another model, an existing routine, or a manual step. Include attempts and review time. Does what looks cheap in one run remain so when you actually use it? What deserves another attempt, and what can remain stable for now?
+**This week's twist:** another team wants to use what you built, with a rule different from yours. The budget is the same.
 
-Then imagine resuming the project in another tool, or with another person. What would need to come along: files, decisions, access, knowledge nobody wrote down?
+Ask an agent for the simulation: how much a month costs with one team, with two, with five. The input numbers are yours: how many rows, how many times a day, who wakes whom. Where does the bill grow in a straight line, and where does it curve? Which number did you put in there without being able to prove it?
+
+Now the budget isn't enough for everyone. Choose what stops first. Then find someone who would go without, explain the choice out loud, and write down what they answered.
+
+Did the choice survive the conversation, or only the spreadsheet?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity 1 (20 min) — the class's bill
+#### With AI (40 min): redo Tuesday night
 
-Using the calculator in this chapter, each person estimates their own daily use. Add up the class, then multiply by the number of students at your institution. Then look up: where does your city's power come from? Is there a data center announced or under construction in your state? Who is going to supply the water?
+Ask the agent for a simulation with three teams sharing a folder: each one redoes its list whenever the folder changes. Draw the chart of lists per hour. Then change three numbers: how many teams, how many lists per hour, how many rows in each. Find the *smallest* change in the rule that makes the night end, and the smallest one that splits the bill in a way you would defend.
 
-#### Activity 2 (20 min) — the map of your life
+#### Stop (10 min): which number didn't you accept at first?
 
-On paper, each person draws their ideal folder tree: what are your areas of work? Which projects exist in each one? For each project: who else needs access? Is there sensitive data? Then compare it with how each person's files are actually organized.
+Each person tells of a number the agent gave that seemed odd. What did you do to check it? If none seemed odd, what were you looking at?
+
+#### Defend (30 min): who goes without?
+
+Five chairs: Lia's team, Elias, Laila, the education department, and a family in the queue. There is credit for two thirds of what was requested, and each chair defends a split, out loud, without reading. **The twist:** the budget dropped by another third, and it's going to rain all week in Elias's schools. What changes in the calculation? What changes in the argument? Then each group defends the position it attacked.
+
+For those taking calculus: after how many teams does one more cost more than it helps? What curve did you have to invent to answer?
 
 #### Discussion questions
 
-- The per-prompt numbers come from the companies themselves. What would you like to see audited by someone on the outside?
+- No agent made a mistake, and nobody ordered that spending. Whose bill is it?
+- Can whoever pays more go first? And should whoever costs more go to the end?
+- Is an equal limit for everyone fair when one of the teams has to redo everything because it rained?
+- Who should decide whether a data center can be built in a region with little water? What does that question have in common with Lia's queue?
 - If each answer gets more efficient but total use grows faster, does consumption go down or up? (Look up the "Jevons paradox.")
-- Who should decide whether a data center can be built in a region with little water?
-- If an agent opened your "Documents" folder today, what would it understand? What shouldn't it see?
-- Does your organization pay for AI for its employees? If not, what are people using — and with what data?
+- The per-prompt numbers come from the companies themselves. What would you like to see audited by someone on the outside, and who would pay for that audit?
 
 </details>
 

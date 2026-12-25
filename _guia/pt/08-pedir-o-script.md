@@ -80,6 +80,8 @@ Com uma pergunta de resposta conhecida. Na planilha são três colunas: o caso, 
 
 A parte menos óbvia é conseguir saber *onde* olhar. Se o script for um bloco só, o "olhar" diz que alguma coisa está errada, e mais nada. Se houver uma função que junta as matrículas da mesma pessoa, outra que conta as faltas e outra que aplica as regras, cada uma ganha a sua tabelinha, e o erro aponta para uma porta. **Uma função, um trabalho** é o "uma caixa, um verbo" do [capítulo 7](/ia/pensamento-computacional/), agora do lado de quem confere.
 
+Uma regra com OU pede um cuidado a mais. Se a pessoa entra por uma de três regras, são pelo menos quatro casos: um que entra só pela primeira, um só pela segunda, um só pela terceira e um que não entra por nenhuma. Se todo caso de teste entra por dois motivos ao mesmo tempo, uma das regras pode estar quebrada, e ninguém nota.
+
 ## E o que funcionava ontem, continua funcionando?
 
 A tabela de casos fica guardada com o script. Imagine que a secretaria peça para não contar falta com atestado. O agente muda a conta, confere o caso novo e avisa que terminou. Aí alguém roda a tabela inteira:
@@ -221,22 +223,35 @@ Se o script repete perfeitamente a soma da coluna errada, o que você ganhou —
 
 ## E no seu projeto?
 
-Escolha uma transformação que seu projeto repete e cuja regra você consegue explicar. Peça o script, guarde uma entrada e confira uma saída esperada. Rode de novo nas mesmas condições; depois troque a entrada. O que deve permanecer igual: o resultado, a regra ou ambos? Onde ainda entra uma nova interpretação do modelo?
+**A virada desta semana:** duas pessoas pedem o mesmo número, em horas diferentes, e recebem dois valores. As duas já passaram adiante.
+
+Escolha o número mais importante do projeto e escreva a definição em uma linha: o que conta, o que não conta, de quando é. Peça o script e monte dez casos à mão, começando pelos estranhos: o repetido, o vazio, o que mudou no meio do caminho.
+
+Rode hoje e amanhã. Depois conte a alguém que o número anterior estava errado. O que essa pessoa já tinha feito com ele?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade (20 min) — a mesma pergunta
+#### Com IA (40 min): quebrem o script do outro grupo
 
-Toda a turma cola a mesma tabela pequena (20 linhas) em um assistente e pedem a média de uma coluna, sem falar em código. Anotem as respostas no quadro. Depois repitam pedindo "escreva e rode um código que calcule". Comparem a dispersão.
+Primeiro, a turma inteira cola a mesma tabela em um assistente e pede a média de uma coluna, sem falar em código. Anotem no quadro o que voltou. Depois, cada grupo faz um script para um número do projeto, com a definição em uma linha e dez casos de teste. Troquem. Peçam ao agente trinta casos difíceis para quebrar o script que receberam e escolham os três em que ele faz exatamente o que está escrito e, mesmo assim, o número está errado.
+
+#### Parar (10 min): quantos dos trinta prestavam?
+
+Como vocês souberam quais casos eram bons, se não leram o código? O agente que escreveu o script também escreveu os testes dele? Isso muda alguma coisa?
+
+#### Defender (20 min): dez minutos no corredor
+
+O secretário está no corredor, a reunião recomeça em dez minutos, e há dois números circulando. Cada grupo diz *uma* frase, e a turma pergunta. **A virada:** o número errado já saiu no jornal, e é melhor para vocês do que o certo.
 
 #### Perguntas de discussão
 
 - Liste cinco tarefas do seu trabalho. Quais têm uma única resposta certa?
 - Um parecer jurídico é determinístico ou probabilístico? E o cálculo do prazo dentro dele?
-- Se você não sabe ler o script, como confere que ele está certo? (Dica: casos de teste com resposta conhecida.)
+- Se você não sabe ler o script, como confere que ele está certo?
+- O agente mudou o caso de teste para ele passar. Isso é erro, trapaça ou obediência?
 
 </details>
 

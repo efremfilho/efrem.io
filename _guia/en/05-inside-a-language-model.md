@@ -118,6 +118,8 @@ The control you adjusted is called **temperature**. In the experiment, lowering 
 
 Go back to Lia's scene. The assistant received three pieces of information: age, shift, and the day of the absences. It neither received nor searched for records supporting the causes it added. It could produce an explanation that fit the subject; it had no evidence for attributing it to that person.
 
+There's a slip of logic in there, and it was ours before it was the machine's. Someone who loses interest in school tends to miss classes. The student misses classes. So they lost interest? The `IF` doesn't run in reverse. Plenty of things make someone miss Fridays: a bus, a job, a child to look after. [Chapter 7](/ai/computational-thinking/) comes back to this calmly.
+
 And the explanation fit a little too well. An [evaluation of Busca Ativa Escolar](https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf), a real school outreach strategy used across Brazil, found "lack of interest in school or studying" in 45.2% of the recorded reasons. People wrote those, and the evaluation itself is wary: the number departs from national trends and may point to limits in how the data was collected. "Lack of interest" is the phrase that comes out easily, for the model and for us.
 
 Writing the missing line can be simpler than it looks. Put each sentence of the report in one column and its source in the column next to it: `=IF(B2="","ask during the visit","can use")`. In software, this is called **validation**: checking something before letting it through. The formula doesn't know whether the source is good. It knows whether there is one, and that alone would have stopped Lia's paragraph.
@@ -204,23 +206,39 @@ Why can a coherent explanation still be unfounded?
 
 ## What about your project?
 
-Choose a claim that entered your project because it sounded convincing. How would you check it outside the conversation with the model? If you cannot, what can remain a hypothesis and what needs to leave the delivery? Make that change and observe what it forces you to reconsider.
+**This week's twist:** a sentence from your project, well written and convincing, is about to be read by whoever decides. Nobody remembers where it came from.
+
+Go through what you have already written: what has a source, what somebody told you, what the model added. Pick the most convincing sentence among those left without an origin and try to check it outside the conversation.
+
+Couldn't? Write it as a question. Does the delivery hold up without it? If the decision depended on that sentence, what do you do first thing tomorrow?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity (20 min) — the class as a model
+#### Warm-up (10 min): the class as a model
 
-Write the beginning of a sentence on the board ("The biggest problem in our city is…"). Each person writes down, without showing anyone, the next word. Tally the answers on the board: that's the distribution. Now draw one at random (with a die or an app), add it to the sentence, and repeat for five rounds. Then do it again, always choosing the one with the most votes. Compare the two texts.
+Write the beginning of a sentence on the board ("Our city's biggest problem is…"). Each person writes down the next word, without showing it. Count, draw one, add it, repeat. Then do it again always choosing the most voted word, and compare the two texts.
+
+#### With AI (35 min): does the source exist, and does it say that?
+
+Ask two assistants for the same page about the project's problem, with sources. Open *all* of them. Classify each claim: the source exists and supports it; exists and says something else; doesn't exist; there is no source. Do the count for each assistant. Where did both get it wrong in the same way?
+
+#### Stop (10 min): at what moment did you almost accept it?
+
+Choose the most convincing wrong claim. What in it looked checked: a number, a name, the tone? How long would it take to find that error on a tight deadline?
+
+#### Defend (25 min): does it go or not?
+
+Whoever decides walks in and has three minutes. Each group says what goes, what is cut, and what becomes a question, without opening a screen. **The twist:** the sentence you cut was precisely the one that secured the funding.
 
 #### Discussion questions
 
 - Is the sentence the class produced "true"? Whose opinion does it express?
-- If the class were made up only of people from one neighborhood, what would change in the distribution?
-- In which tasks in your work do you want the draw? In which would it be unacceptable?
-- How would you check an answer on a subject you don't know well?
+- In which tasks at your work do you want the draw? In which would it be unacceptable?
+- How would you check an answer on a subject you don't master?
+- A report with a false sentence helps get funding for a good thing. Who should complain?
 
 </details>
 

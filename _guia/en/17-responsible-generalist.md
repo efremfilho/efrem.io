@@ -15,27 +15,30 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **Lia's journey** · scene 17
 
-December, the day before the board that decides the funding. Maia sends the slides: "a proven solution for the whole network." Her number is still sixty-six.
+Week seventeen, December, the day before the board that decides the funding. Maia sends the slides: "a proven solution for the whole network." Her number is still sixty-six.
 
-Lia asks the agent for the year's summary, with the origin of each count. Two hundred and fourteen families sought out. Ninety-six students came back. Seventy-one were still attending in November. "Seventy-one!" says Maia. Iara asks how many would have come back without the team. The agent offers an estimate; Caio asks for the source, and there isn't one. Nobody knows.
+Lia asks the agent for the semester's summary, with the origin of each count. Two hundred and fourteen families sought out. Ninety-six students came back. Seventy-one were still attending at the end of November. "Seventy-one!" says Maia. Iara asks how many would have come back without the team. The agent offers an estimate; Caio asks for the source, and there isn't one.
 
-Bia had done another sum, of the balances in the logbook. Since May, the team had given up forty-three visits in order to build. Was it worth it? She doesn't know either.
+Bia asks another question: "attending according to whom?" According to the schools' record. The same one that, in November, was stopping at four.
 
-Iara wants to take it to the whole network in February, while there's budget. Otávia's proposal is waiting for a signature. The national platform is one sign-up away. Naiara sends word from the school: Ian asked whether they'll be there in February.
+It's four in the afternoon, and the board meets at nine in the morning. Seventy-one phone calls, three minutes each: it can be done, if everyone drops the rest. Laila offers a shortcut, the numbers from her schools, which are better. There, the count started three weeks ago and works differently.
+
+Bia had done a sum nobody asked for, of the balances in the logbook. Since August, the team had given up forty-three visits in order to build. Was it worth it? She doesn't know either. Naiara sends word from the school: Ian asked whether they'll be there in February.
 
 What can the team tell the board, and him, without promising what it doesn't know?
 </div>
 
 <figure class="g-peca">
-<div class="g-peca-title">Drawing of the round <span>The year in four bars and one sum</span></div>
+<div class="g-peca-title">Drawing of the round <span>The semester in five bars and one sum</span></div>
 <div class="gp-bars">
-<div class="gp-bar"><span>families sought out</span><b><i class="acc" style="width:100.0%"></i></b><em>214</em></div>
+<div class="gp-bar"><span>families sought out</span><b><i class="acc" style="width:100%"></i></b><em>214</em></div>
 <div class="gp-bar"><span>students who came back</span><b><i class="acc" style="width:44.9%"></i></b><em>96</em></div>
-<div class="gp-bar"><span>still attending in November</span><b><i class="ok" style="width:33.2%"></i></b><em>71</em></div>
-<div class="gp-bar"><span>would have come back without the team</span><b><i class="q"></i></b><em>?</em></div>
+<div class="gp-bar"><span>still attending, according to the record</span><b><i class="ok" style="width:33.2%"></i></b><em>71</em></div>
+<div class="gp-bar"><span>confirmed by phone, the day before</span><b><i class="ok" style="width:22.9%"></i></b><em>49</em></div>
+<div class="gp-bar"><span>would have come back without the team</span><b><i class="q" style="width:100%"></i></b><em>?</em></div>
 </div>
 <div class="gp-box"><span class="gp-k">Visits traded for building, round by round</span><p class="gp-sum">1 + 2 + 6 + 3 + 1 + 2 + 4 + 3 + 2 + 0 + 3 + 5 + 2 + 2 + 4 + 3 = <strong>43</strong></p></div>
-<figcaption>The last bar has no size. The numbers belong to the story and are invented; the question applies to any program that shows only who came back.</figcaption>
+<figcaption>Of the seventy-one, forty-nine confirmed by phone, four no longer attend, and eighteen didn't pick up: between 49 and 67. The last bar has no size. The numbers belong to the story and are invented; the question applies to any program that shows only who came back.</figcaption>
 </figure>
 
 I spent a good part of my career feeling like a duck: it swims, walks, and flies, but doesn't do any of the three very well. A bit of code, a bit of data, a bit of design, a lot of product. In a market that rewarded specialists, that looked like a flaw.
@@ -195,7 +198,7 @@ If you've made it this far — reading in order or jumping straight to whatever 
 | **3. Operate on a leash** *(Act 3)* | Ensure the core flow doesn't halt if AI fails; log every step; write down when to stop and how to get out, too; make it safe to repeat; warn whoever is in charge when it goes wrong | In voice, image, and video, separate what was captured from what the model deduced; fence agent access and isolate keys and accounts | Put it in users' hands and watch without explaining; many ask, few approve irreversible actions; create a path to challenge errors |
 | **4. Review and decide the next round** | Run every case, old ones included, after each change; revalidate scripts and tests (as deterministic as possible) when data changes; pay down technical debt on what proved useful | Compare cheaper models once a task is proven; review plans and outputs ("building by reading") | Measure whether it solved the real problem (not vanity metrics) and choose whether to improve, change the bet, buy support, or stop |
 
-Look at Lia's first spreadsheet and her last list side by side. Both have the same `IF`. Along the way, the team gave things names, separated the rule from the data, hid what nobody needed to see, wrote test cases, put each decision in a single place and, in November, discovered that an exit condition was missing. That is software engineering, done by people who were discussing visits. The agents wrote the code. The questions came from the team.
+Look at Lia's first spreadsheet and her last list side by side. Both have the same `IF`. Along the way, the team gave things names, separated the rule from the data, hid what nobody needed to see, wrote test cases, put each decision in a single place, learned to be suspicious of an OR and, in November, discovered that an exit condition was missing. That is software engineering, done by people who were discussing visits. The agents wrote the code. The questions came from the team.
 
 In [chapter 2](/ai/context/) I said that if I had to pick a single idea from this guide, it would be giving context. Reaching the end, I add one thing: what I want is context too. I come in with the goal, the rest flows down from it, and the conversation helps me see whether that's really the question. This guide was written that way, with me talking and an agent helping define what to write. It holds for every round of the table: bring the whole problematic situation, not a ready-made solution. Then read what came back. Human problems don't end, they evolve; that's why the table has rounds, not a finish line.
 
@@ -203,14 +206,14 @@ In [chapter 2](/ai/context/) I said that if I had to pick a single idea from thi
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** Ian came back on Fridays, thanks to a phone call from the principal, and was still on the list. The team wrote the exit rule, took twenty-three names off, and left for December the choice among the vendor, the national platform, and what Caio built.
-- **In dispute:** can the team say what worked, hear who was left out, and keep the service going if it loses a piece? Grow now, or find that out first?
+- **Where we were:** Ian came back on Fridays thanks to a phone call from the principal, and left the list twice. Each school kept its own rule for getting in and out, and anyone on the list can ask why. The choice among the vendor, the national platform, and what Caio built was left for December.
+- **In dispute:** what can you state with a number that depends on the people being measured? Grow now, or find that out first?
 - **Paths on the table:**
-  - *Iara:* the whole network in February. It uses the budget, but mistakes gain scale too.
-  - *Bia:* one more semester in the twelve schools, listening to the families. It fixes what's known, but the other schools wait.
-  - *Caio:* two regional offices on different dates, with the cases on the national platform and only the list kept by the team. It lets you compare those who started earlier with those who started later, but somebody starts later on purpose.
-- **What the team did, for now:** it changed the slide to "what we saw in twelve schools," with sixty-one in place of sixty-six and one blank line: "how many would have come back on their own." It took Caio's proposal, with the vendor's support still open. Iara will argue for it, without agreeing that waiting is better. The board answers in January, and that's what Bia told Ian. Before they wrapped up, a school warned that February's file will come in another format. Bia asked what drops out of the week to make room for that. The meeting ended without an answer.
-- **Balance of the round:** one page with what's known and what isn't is ready. Over the year, 43 visits traded for building; 214 families sought out, 96 returns, 71 still attending.
+  - *Iara:* take the seventy-one and ask for the whole network in February. It uses the budget, but if the number falls in January, it falls on everybody.
+  - *Bia:* phone as many as they can and take what they hear. It's the most honest data that fits in five hours, but whoever picks up the phone isn't just any family.
+  - *Caio:* take the number with the doubt written next to it, and propose that the next regional offices join on dates drawn at random. It lets you compare those who joined earlier with those who joined later, but someone joins later on purpose, and a tired board may read doubt as failure.
+- **What the team did, for now:** six people phoned until nine at night. Fifty-three families picked up: forty-nine confirmed, four said no. The slide became "what we saw in twelve schools," with September's sixty-one in place of sixty-six, "between 49 and 67" in place of seventy-one, and one blank line: "how many would have come back on their own." It took Caio's proposal, with the vendor's support still open. Iara will argue for it, without agreeing that waiting is better. The board answers in January, and that's what Bia told Ian. Before they wrapped up, a school warned that February's file will come in another format. Bia asked what drops out of the week to make room for that. The meeting ended without an answer.
+- **Balance of the round:** one page with what's known and what isn't is ready. Over the semester, 43 visits traded for building; 214 families sought out, 96 returns and, of the 71 the record shows as attending, 49 confirmed.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -230,16 +233,34 @@ What can you delegate now — and what do you still need to understand to answer
 
 ## What about your project?
 
-Look at the first attempt and at the delivery now. What can you explain, reproduce, and change that you could not before? Choose the next question and what needs to keep working while you investigate it. Improving, changing direction, maintaining, and stopping carry different costs. Which do you accept for now?
+**This week's twist:** tomorrow at nine, somebody who decides is going to ask whether your project worked. You have until tonight.
 
-If you want to discuss that round, [tell me what you tried and learned]({{ site.data.guia.conversation_url }}).
+Split it into three columns: what you can state, what is a hypothesis, and what you don't know. Next to each statement, write who measured it and what that person gains if the number is good. Ask the agent to attack the first column. What changed places?
+
+Then look at the first attempt and at today's delivery. What can you explain, reproduce, and change that you couldn't before? Improving, changing direction, keeping, and stopping have different costs. Which one do you accept for now?
+
+If you want to discuss this round, [tell me what you tried and what you learned]({{ site.data.guia.conversation_url }}).
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity (homework, with follow-up in class) — writing with other people's text
+#### With AI (35 min): one attacks, another defends
+
+Write one page about the semester's project, in three columns: what you can state, what is a hypothesis, and what you don't know. Set one agent to attack the first column and another to defend it. For each number, work out the worst and the best case, like Lia's "between forty-nine and sixty-seven." Redo the page.
+
+#### Stop (10 min): which argument is yours?
+
+Mark the page in two colors: what came from the group and what came from the agents. Cross out what nobody in the group could defend without the screen.
+
+#### Defend (40 min): the board
+
+Five minutes before the board, formed by another group. The board can ask only one question, as many times as it wants: "how do you know?" **The twist:** half the results came from a record that somebody had a reason to improve. What still stands? The board decides whether to expand, keep, compare before expanding, or stop, and the group says whether it agrees.
+
+For those taking calculus: where do the two ends of Lia's interval come from? Which extra phone call would narrow it the most?
+
+#### Homework, with follow-up in class: writing with other people's text
 
 This is the assignment I used to give in 2014, before any assistant existed; the [original instructions](https://docs.google.com/document/d/1MFKLA7-5aMS9MI32p3sNLCqLCmIFeQ_NFAfvylH2nzY/edit?usp=sharing), in Portuguese, are still online. Each group assembles an intelligent, coherent text using passages from other texts. The rules:
 
@@ -250,17 +271,15 @@ This is the assignment I used to give in 2014, before any assistant existed; the
 
 In the following class, ten to fifteen minutes of questions about the work, answered individually by each member. One possible adaptation for today: whatever came from AI is also a source, and also gets its own color.
 
-#### Closing activity (30 min) — commitment letter
+#### Closing (30 min): commitment letter
 
 Each person writes three personal commitments for using AI, one sentence each: one about **verifying**, one about **data**, and one about **responsibility**. Read them out loud. The group picks the five strongest and puts together the "class AI use policy" on one page.
 
 #### Discussion questions
 
+- How many of the ninety-six would have come back without the team? What project design would let you answer, and who would pay for it?
 - "The cost of being a specialist is trending toward zero." In what field is this clearly false today? For how long?
-- What sets someone who uses AI apart from someone who just passes along what the AI said?
 - If a decision made with AI support harms someone, who should answer for it: whoever used it, whoever configured it, whoever trained it, or whoever sold it?
-- What should your organization stop doing with AI tomorrow? And what should it start?
-- In the plane analogy, who's in the cockpit, who bought a ticket, and who boarded without a choice?
 - When a task at your work gets faster, who decides what to do with the time left over?
 - Think of two tasks of yours that look equally hard. In which one would AI be wrong with a more convincing text? How would you find out?
 - If the schools' service depended on a single company, what would need to exist for the team to leave it?

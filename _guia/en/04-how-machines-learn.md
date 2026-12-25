@@ -214,21 +214,39 @@ If training goes well and actual use goes badly, what would you investigate firs
 
 ## What about your project?
 
-Pick a behavior your project already records and that you would like to predict: how many requests arrive each week, how long a request takes to be handled, which quotes go unanswered. Before thinking about an algorithm, think about the model: which numbers do you think explain that behavior, and how? Write down your bet, like the line in the experiment: "the more of this, the more of that." Then give the AI a few real examples, ask it to help you build the calculation, and to explain in plain language what it did. Keep a few cases aside and compare the prediction with what happened. Where does it get it right? Where does it get it wrong, and what did you know that the calculation didn't?
+Choose a behavior your project already records and that you'd like to predict: how many requests arrive per week, how long one takes to be answered, which quotes never get a reply. Before thinking about algorithms, think about the model: which numbers do you believe explain this behavior, and in what way? Write down your bet, like the line in the experiment: "the more of this, the more of that."
+
+Then give AI some real examples, ask it to help set up the calculation, and have it explain in plain language what it did. Keep a few cases out and compare the prediction with what happened.
+
+**This week's twist:** somebody compares your prediction with the dumbest possible bet: "it will be the same as last week." How much more does yours get right? If it isn't much, what still has to enter the calculation, and what will never become a column?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity (20 min) — the human model
+#### Warm-up (10 min): the human model
 
-Hand out 10 cards with drawings of fruit (or project photos). Ask the class to choose **only two numeric features** (e.g., size from 1 to 5, how red from 1 to 5) and place each fruit on a coordinate plane on the board. Then introduce a new fruit and ask them to classify it using only its neighbors. Discuss which fruits came out "wrong" and which feature was missing.
+Ten pieces of fruit in photos. The class chooses *only two* numeric features, such as size from 1 to 5 and how red from 1 to 5, and places each fruit on a plane on the board. A new fruit comes in: classify it using only its neighbors. Which feature was missing?
+
+#### With AI (35 min): a model against a dumb bet
+
+Train a model for one of the project's numbers with the agent, leaving a fifth of the cases out. Also calculate the dumb bet: "it will be the same as last week." How much more does the model get right on the cases it has never seen? Find the five worst errors and explain each one with something that isn't in any column.
+
+#### Stop (10 min): tell it again, without the agent's words
+
+What did you accept without understanding? Choose a sentence from the explanation that came back and say the same thing in your own words. Where you get stuck is where there's something to study.
+
+#### Defend (25 min): the models' panel
+
+Two minutes per group. Whoever asks can only start with "what happens to this line if…?" **The twist:** double the largest value in the dataset. The line moves. Is that point a mistake, or the most important piece of information?
+
+For those taking calculus: which error is the line reducing? What does the slope say, in words, about your problem?
 
 #### Discussion questions
 
 - In the exam analogy, what would "memorizing the answer key" be? (It's *overfitting*: doing well in training and badly in the real world.)
-- Who chose the features for your fruit model? What did that choice leave out?
+- Which high number in your work hides a dumb bet, like Caio's ninety-five percent?
 - If the model only reduces error relative to the examples, what happens when the examples are wrong?
 - What number in your daily work behaves like the coin in the reinforcement experiment: easy to collect and far from the goal?
 

@@ -15,13 +15,15 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **Lia's journey** · scene 10
 
-Recess. Two weeks with no attendance to count. Iara wants a screen for the demonstration, set for the week classes resume. Caio wants to tidy up the house. "What house?" asks Lia. "It's working."
+October recess. One week with no attendance to count. Iara wants a screen for the demonstration, set for two weeks from now. Caio wants to tidy up the house. "What house?" asks Lia. "It's working."
 
 Caio runs a test in front of everyone. He asks the agent: "suppose the department changes the evening limit from five to three; make the change." Within a minute, the agent says it's done, and the ten test cases pass. Bia goes looking for the number with her own eyes. It's still five in the pairs' spreadsheet, on the instruction page, and in the text of the message to schools. Four places, one changed.
 
-And there was a fifth, which wasn't in any file. Eight exceptions had been waiting for Lia's decision since week seven. One of them lost its turn: the school closed for the recess before the answer came. "That's also a way for the system to be a mess," says Bia. "The system, in this case, is me," Lia answers.
+And there was a fifth, which wasn't in any file. Eight exceptions had been waiting for Lia's decision since week seven. One of them lost its turn: the school closed for the recess before the answer came. "That's also a way for the system to be a mess," says Bia. "The system, in this case, is me," Lia answers. Tidy the house or dress the window?
 
-They have two weeks, and the date is set. Tidy the house or dress the window?
+By Wednesday, the limit already lives in a single file, and everything reads from it. Including the automatic message, which now explains the rule by itself: "after five absences in a row, a pair visits the family." Caio likes it: transparency, with nobody copying anything. That afternoon, it reaches the twelve schools. Bia reads it twice and finds no mistake.
+
+What changes in a rule when everyone knows what it is?
 </div>
 
 The agent said "done," and it was true: the task was done. Nobody had asked for the next change to stay easy. That's the part this chapter is about. It doesn't show up on the screen, and it doesn't come on its own.
@@ -74,6 +76,8 @@ What Pocock describes makes sense: messy code, worse agent. Two studies set out 
 What the first one found, with a weak signal, was something else: small changes in behavior. The part started refusing an input it used to accept, or swallowing an error it used to report. The tests didn't see it.
 
 It would be comfortable to stop here, because this fits my order: first the right thing, then the form. But it doesn't settle the conversation. These are sequences of two or three changes, not years. The one making the next change was always an agent, never a person trying to understand. And look again at the third symptom in the table: an error swallowed in silence is a piece of information you need, with nothing to tell you it exists. The complexity Ousterhout talks about is closer to that than to counting lines.
+
+Notice, too, that the two disagree. In the first, the disadvantage remains even with the tests passing; in the second, it goes away. I don't see a problem with that. I think there are two types of error: contextual and non-contextual. A sum that doesn't add up is wrong anywhere, and a test catches it. Refusing an empty row may be careful in one system and do damage in the one next door, which was counting on it. That second type only shows up to someone who knows the context.
 
 It leaves a good request for after each change:
 
@@ -201,6 +205,14 @@ In a deep module, the test checks through the entry point without looking at the
 
 One question helps you tell whether the cut is good, and he calls it **locality**: when I change one thing, do the changes stay in the same place? If changing the five-absence threshold forces you to touch the screen, the report, and the message, the rule is scattered, and every request to the agent will cost more and break more. In a spreadsheet, it's the difference between typing the five into four formulas and pointing all four at the same cell.
 
+## Who else reads what you tidied up?
+
+There's a second reason to hide a decision. Whatever stays in sight, someone starts to use. An observation by a person who maintained enormous systems even got a name, [Hyrum's law](https://www.hyrumslaw.com/): with enough people using a system, it doesn't matter what you promised; everything it lets people see becomes the basis for somebody's work.
+
+It's about programs that depend on programs. With people, it goes further. A script that reads the five does the math. A person who reads the five may change what they do so as to stay at four. The message in the scene is clear, honest, and comes from the right place. It's also the first time the twelve schools learn the number.
+
+That's no argument for hiding the rule. It's one more question before publishing: who is going to read this, and what does that person gain if the number comes out one lower?
+
 ## Do I tailor it, or leave it a bit more general?
 
 Asking for one function per situation has become too easy. One for Friday absences, another for after the holiday, another for whoever comes back from the recess. In the chapter he left open, Ousterhout says teaching the course changed his mind. He used to lean toward tailoring; today he thinks over-specialization may be the single greatest cause of complexity in software.
@@ -245,13 +257,13 @@ Modularizing, each step doing one thing only, keys that don't stay exposed, and 
 <div class="g-peca-title">Drawing of the round <span>Where does the five live?</span></div>
 <div class="gp-cols">
 <div class="gp-box bad"><span class="gp-k">Before: four places, one changed</span><ul class="gp-list"><li class="ok">counting script: <strong>3</strong></li><li class="bad">the pairs' spreadsheet: <strong>5</strong></li><li class="bad">instruction page: <strong>5</strong></li><li class="bad">message to schools: <strong>5</strong></li></ul></div>
-<div class="gp-box ok"><span class="gp-k">After: one place, four readers</span><p class="gp-big">limit = 3</p><p>one rules file, read by:</p><ul class="gp-list"><li class="ok">counting script</li><li class="ok">the pairs' spreadsheet</li><li class="ok">instruction page</li><li class="ok">message to schools</li></ul></div>
+<div class="gp-box ok"><span class="gp-k">After: one place, four readers</span><p class="gp-big">limit = 3</p><p>one rules file, read by:</p><ul class="gp-list"><li class="ok">counting script</li><li class="ok">the pairs' spreadsheet</li><li class="ok">instruction page</li><li class="ok">message to schools, read by <strong>twelve schools</strong></li></ul></div>
 </div>
 <div class="gp-cols">
 <div class="gp-box bad"><span class="gp-k">Exceptions, before</span><p>8 cases waiting for Lia to get out of a meeting</p></div>
 <div class="gp-box ok"><span class="gp-k">Exceptions, after</span><p>3 situations in writing that any pair can decide; the rest on a rota</p></div>
 </div>
-<figcaption>Caio's test: what if the evening limit became three? The agent changed one place, said it was done, and the ten test cases passed.</figcaption>
+<figcaption>Caio's test: what if the evening limit became three? The agent changed one place, said it was done, and the ten test cases passed. Look at the last reader on the list: it isn't a file.</figcaption>
 </figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
@@ -260,10 +272,10 @@ Modularizing, each step doing one thing only, keys that don't stay exposed, and 
 - **Where we were:** script, test cases, instructions, and decisions went into a repository, after a pair visited a student who had already transferred. About the five-absence limit, the record says: "we don't know; we inherited it."
 - **In dispute:** with the demonstration on the calendar, is it worth spending time on what nobody will see? And who, besides the code, keeps the work waiting?
 - **Paths on the table:**
-  - *Caio:* use the two weeks to tidy the whole house. The next change comes cheap, but Iara gets to the demonstration with no screen.
+  - *Caio:* use the recess and the following week to tidy the whole house. The next change comes cheap, but Iara gets to the demonstration with no screen.
   - *Lia:* build the screen now and fix the rest when it gets in the way. First the right thing, then the right form; but nobody has set a date for "then."
   - *Bia:* tidy only what's about to change, which is the limit and the exceptions. It costs less, but it's a guess about what will change.
-- **What the team did, for now:** Bia's proposal, in one week. The limit now lives in a single file, and the spreadsheet, the instructions, and the message read it from there. Lia wrote down three situations any pair can decide without her; the others went into a rota. That left one week for the screen.
+- **What the team did, for now:** Bia's proposal, in three days. The limit now lives in a single file, and the spreadsheet, the instructions, and the message to schools read it from there. Lia wrote down three situations any pair can decide without her; the others went into a rota. That left two days of recess and the first week back for the screen.
 - **Balance of the round:** one place for the rules is ready. It cost no visits, because there were no classes, and half the time set aside for the screen.
 </div>
 
@@ -275,6 +287,7 @@ Modularizing, each step doing one thing only, keys that don't stay exposed, and 
 - **Complexity:** it shows when a change spreads, when you have to know too much, or when you don't know what you don't know.
 - **Layers and API:** screen (front), rules (back), and data are different parts that talk through agreed entry points.
 - **Boundary and deep module:** each part has what goes in, what comes out, and what stays hidden; a simple entry point can solve a lot.
+- **Who reads:** whatever stays in sight becomes the basis for somebody's work, and for somebody's choice.
 - **Locality:** a good cut keeps each change in one place.
 - **Behavior:** before counting lines, it's worth asking what the part accepts, refuses, and does when something goes wrong.
 
@@ -286,27 +299,37 @@ If the next change in your project touches six places, what do you ask the agent
 
 ## What about your project?
 
-Pick a rule in your project that may change next month. Use this chapter's request to find out in how many places it lives, and ask for two designs for the change. Which one did you choose, and what did it make worse? Then make the change for real and check: is there any place left with the old rule?
+**This week's twist:** a rule in the project changes on Monday, and the people affected are going to know what it is.
+
+Use the request in this chapter to find out in how many places it lives, and ask for two designs for the change. Which one did you choose, and what did it make worse? Make the change for real and check: is there any place left with the old rule?
+
+Then write the list the agent doesn't write: who is going to *read* this rule? For each person, note what they might start doing differently once they know the number. Does any of those changes improve the indicator and worsen the problem?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity 1 (25 min) — where does the rule live?
+#### With AI (40 min): two designs and a second change
 
-Each group gets four papers from the same organization: a poster, a form, a message template, and an instruction page. All of them mention the same application deadline, written in different ways. The task is to change the deadline. Then another group looks for what was left behind. Who noticed what was missing, and how? Redo it so the next change happens on a single paper.
+Choose a change in the project, ask the agent for two designs, and implement *both*, each on a copy. Then a second change arrives, chosen by another group. Make it on both copies and count: how many places did each design force you to touch? Did the design that won the first time keep winning?
 
-#### Activity 2 (40 min, with an agent) — two designs
+#### Stop (10 min): is its reason a reason for you?
 
-In pairs, choose a small change in a project that already exists. Ask the agent for two designs and what each one makes harder later. Pick one, implement it, and count how many places were touched. Swap with another pair: was the reason for the choice written down anywhere?
+The agent recommended one of the two. What reason did it give? Does that reason depend on something it didn't know about the project?
+
+#### Defend (30 min): the rule went public
+
+Each group writes the project's most important rule on a sheet of paper, with the number. Another group has five minutes to benefit from it without breaking anything. **The twist:** whoever wrote it may change the rule, hide the number, or accept what they saw, and defends the choice before those who will be affected.
+
+For those taking calculus: a rule with a cutoff is a step. With four absences, nothing; with five, a visit. What curve would you put in place of the step? What does it fix, and what gets harder to explain?
 
 #### Discussion questions
 
-- Ousterhout invests a little all the time; the author of this guide fixes things when they show up. In what kind of project does each position do worse?
-- Give an example of "not knowing what you don't know" at your work. Who found out, and what did it cost?
-- Give an example of a permission that lives only in the "front" of a system you use. What can go wrong?
-- Pocock says people who code still build better products with agents because they know the name of what they want. In your field, which words play that role? How would an outsider learn them?
+- Ousterhout invests a little all the time; this guide's author fixes things when they show up. In what kind of project does each position do worse?
+- Give an example of "not knowing what you don't know" in your work. Who found out, and how much did it cost?
+- Tell us about an error that is only an error in your organization. How would an agent find out?
+- Pocock says people who code still make better products with agents because they know the name of what they want. In your field, which words play that role?
 
 </details>
 
@@ -324,6 +347,8 @@ David Parnas's paper (1972) was read in full. The passage used: "it is almost al
 
 Both studies on agent code were read in full, in the arXiv version. Patel et al. (2026) compare four models on four sets of tasks. In 12 of the 16 comparisons, starting from the agent's code gave a worse result, with a maximum drop of 13.1 percentage points; in four, it was equal or better. Size and complexity measures of the inherited code didn't predict the difference. A change in input validation or error handling did (odds ratio of 1.83), but the model explains little, and only in 20.6% of the cases where the agent's version failed and the human one passed was the failure linked directly to that change, by a model used as a judge. A larger second change also weighed. Pan et al. (2026) found no property of the code that predicted the next stumble; less complex code was linked to more successes in an analysis they call exploratory. The two disagree on one point: in the first, the disadvantage remains even with the tests passing; in the second, it goes away. The link to Ousterhout's third symptom is mine.
 
+Hyrum's law, as stated: "With a sufficient number of users of an API, it does not matter what you promise in the contract: all observable behaviors of your system will be depended on by somebody". It is about software; extending it to people who read a rule is my doing, and so is the split between contextual and non-contextual errors.
+
 #### References
 
 - Lakhani, K. R. (2026, October 30). *Harvard AI professor: The people most at risk from AI aren't who you think* [Video interview]. Silicon Valley Girl. <https://www.youtube.com/watch?v=vFOnDsy58NU>
@@ -337,5 +362,6 @@ Both studies on agent code were read in full, in the arXiv version. Patel et al.
 - Parnas, D. L. (1972). On the criteria to be used in decomposing systems into modules. *Communications of the ACM, 15*(12), 1053–1058. <https://doi.org/10.1145/361598.361623>
 - Patel, S., Hou, B. L., Purohit, A., Xu, K., Pan, J., He, H., & Chen, V. (2026). *Is agent code less maintainable than human code?* arXiv. <https://arxiv.org/abs/2606.21804>
 - Pocock, M. (2026, November 20). *How to actually code with AI* [Video interview]. NetworkChuck. <https://www.youtube.com/watch?v=mU8WKII1gpk>
+- Wright, H. (n.d.). *Hyrum's law*. <https://www.hyrumslaw.com/>
 
 </div>

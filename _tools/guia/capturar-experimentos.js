@@ -50,6 +50,11 @@ const PREPARO = {
 		for (let k = 0; k < 2; k++) await el.$eval('.gw-row button:nth-of-type(1)', (bt) => bt.click());
 		await p.waitForTimeout(300);
 	},
+	// as três regras ligadas por OU: a lista do time
+	logica: async (el, p) => {
+		await el.evaluate((e) => e.querySelectorAll('.gw-checks')[0].querySelectorAll('input:not(:checked)').forEach((i) => i.click()));
+		await p.waitForTimeout(200);
+	},
 	// uma branch juntada e outra com o pull request aberto
 	git: async (el, p) => {
 		const clicar = (n) => el.$eval('.gw-row button:nth-of-type(' + n + ')', (bt) => bt.click());

@@ -89,6 +89,53 @@ Two things in this exercise are worth their weight in gold. The first: the numbe
 
 Drawing a flow doesn't depend on a drag-and-drop tool. It's thinking algorithmically, and it's still what I hand to the agents to implement. Two rules of thumb I carry from those days: every flow starts with a **trigger** (someone clicked, a file arrived, the clock struck seven in the morning), and **a flow has to fit on one page**. Didn't fit? That's two flows. When one piece keeps breaking, I swap out just that piece.
 
+## Which sentence fits in the diamond?
+
+The diamond in the flow accepts only one kind of sentence: one that is true or false. "Ian misses a lot of classes" doesn't fit, because nobody knows how many is a lot. "Ian missed the last four Fridays" fits. That's the first job of **logic**, and it belongs to people: turning an impression into a sentence you can check.
+
+Then come three words you already use all day long:
+
+- **AND** is only true if both parts are true. It narrows the list.
+- **OR** is true if at least one of them is. It widens the list.
+- **NOT** turns the sentence inside out.
+
+The team's three rules are an OR:
+
+<figure class="g-sheet">
+<div class="g-sheet-bar"><span>E2</span><code>=OR(B2&gt;=5,C2&gt;=7,D2&gt;=4)</code></div>
+<div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th class="out">E</th><th class="out"></th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Code</td><td>Absences in a row</td><td>Absences in 30 days</td><td>Weeks in a row, same day</td><td class="out">with OR</td><td class="out">what if it were AND?</td></tr>
+<tr><th>2</th><td>E-014</td><td>6</td><td>6</td><td>2</td><td class="out">TRUE</td><td class="out">FALSE</td></tr>
+<tr><th>3</th><td>E-037</td><td>2</td><td>8</td><td>2</td><td class="out">TRUE</td><td class="out">FALSE</td></tr>
+<tr class="hit"><th>4</th><td>E-061 (Ian)</td><td>1</td><td>4</td><td>4</td><td class="out">TRUE</td><td class="out">FALSE</td></tr>
+<tr class="no"><th>5</th><td>E-083</td><td>1</td><td>1</td><td>1</td><td class="out">FALSE</td><td class="out">FALSE</td></tr>
+<tr><th>6</th><td>E-102</td><td>5</td><td>9</td><td>4</td><td class="out">TRUE</td><td class="out">TRUE</td></tr>
+</tbody></table></div>
+<figcaption>One word changes the whole list. With OR, four people get in. With AND, one is left, and Ian disappears again.</figcaption>
+</figure>
+
+In a spreadsheet and in code, this is everything that fits inside an `IF`. The hard part is that everyday language doesn't warn you when it changes its mind:
+
+- **"Or" has two meanings.** In "coffee or tea?", you're expected to pick one. For the computer, OR accepts both at once.
+- **"And" is sometimes OR.** "Bring me the day students and the evening students" means both groups. Written as `shift is day AND shift is evening`, it brings nobody: no one studies in both.
+- **The IF doesn't run in reverse.** "If they missed five in a row, they go on the list" doesn't say that everyone on the list missed five in a row. It doesn't say that whoever didn't miss five is fine, either. Ian is in both exceptions.
+- **The opposite of "all" isn't "none."** "Not all the schools sent their attendance" means that at least one didn't. It could be one, it could be eleven.
+
+<div data-widget="logica"></div>
+
+If you tripped on any of them, you're in good company. [A group interviewed seven students](https://doi.org/10.1145/1404520.1404527) of computing and engineering who had already passed a course on digital circuits. It asked them to translate English sentences into logic. On "if… then…", nobody got it right. They are seven people, not a measurement of the world, but they were people who had passed.
+
+AI slips too, and in a similar place. [Researchers at Google DeepMind](https://doi.org/10.1093/pnasnexus/pgae233), an interested party, gave the same logic problems to people and to language models. Both did better when the conclusion matched what is already believed about the world, and worse when it didn't. So, before accepting a condition written by an agent, ask for cases, not for an explanation:
+
+```
+Write the rule in one line, using only AND, OR, and NOT.
+Show me one case that gets in by each part and one that gets in by none.
+Show me the strangest case, where the rule gives a result I wouldn't expect.
+And when information is missing, what happens?
+```
+
+And the loop? It lives on that same sentence. One condition says who gets in on each pass; another says when to stop. "Repeat until the table ends" ends. "Repeat until nobody misses class anymore" may never end. In [chapter 16](/ai/real-cases/), the team finds out it wrote the first and forgot the second.
+
 ## If you map processes, are you already doing software engineering?
 
 For the most part, yes. Anyone who has covered a wall in colored paper to understand how a request moves through an organization has made the same decisions a software team makes. They just gave them other names:
@@ -97,7 +144,7 @@ For the most part, yes. Anyone who has covered a wall in colored paper to unders
 |---|---|---|
 | A box with a verb | **Function**: does one thing and has a name | count the absences |
 | The arrow between two boxes | **Data** passed from one to the other, in an agreed format | code, shift, and the rule that put the person on the list |
-| The diamond | **Conditional** | five in a row? seven non-consecutive? same weekday? |
+| The diamond | **Conditional**, with AND, OR, and NOT | five in a row OR seven in thirty days OR same weekday? |
 | The arrow that goes back | **Loop** | every week, with the new attendance records |
 | Each area's swimlane | **Module**: who looks after what | the school, the team, the pairs |
 | The handoff from one lane to another | **Interface**; if it's another computer, an API | the file the school sends |
@@ -278,6 +325,7 @@ Anyone who wants to change something by building with technology needs two legs:
 - **Decompose and abstract:** separate the problem into parts and choose what matters for the task.
 - **Variable and function:** name a value and a piece of work that can be called again.
 - **Conditional and loop:** decide according to a rule and repeat an action. The flow helps reveal both, and so does `VLOOKUP`.
+- **Logic:** a rule is a sentence that is true or false. AND narrows, OR widens, NOT turns it inside out, and the IF doesn't run in reverse.
 - **One box, one verb:** separate functions so you can request, test, and replace them one at a time. A good process map already does this.
 - **API:** a function that lives on another computer; you ask through an agreed entry point.
 - **Limits and checking:** saying what the system does not do, and how someone will check it, is also design.
@@ -290,29 +338,38 @@ If the screen shows a wrong total, how do these distinctions help formulate a be
 
 ## What about your project?
 
-Draw the path from one input to a delivery in your project. Where is there a condition, a repetition, or an exchange with another service? Ask the agent to explain how that appears in the version you already built. Choose one part to change and check the effect: did the drawing help you predict what would happen?
+**This week's twist:** two people in the project use the same word for different things. "Urgent," "served," "up to date": almost every project has one.
+
+Ask each of them to write the rule as a condition, with AND, OR, and NOT, without talking to the other. Give both to the agent and ask for ten cases: who gets in by both, who gets in by only one, who gets in by neither. The ones who get in by only one are the conversation that was missing.
+
+After that conversation, draw the whole path, from entry to delivery, on one page, and put the agreed rule in the diamond. Which question did the drawing bring up that the conversation hadn't?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity 1 (20 min) — coffee as an algorithm
+#### Warm-up (10 min): coffee as an algorithm
 
-Each pair writes the step-by-step for making pour-over coffee, for someone who has never seen a kitchen. Swap papers with another pair, who must carry out **literally** what's written (in mime). Wherever the execution gets stuck, a step, a decision, or a definition is missing.
+Each pair writes the step-by-step for a pour-over coffee, for someone who has never seen a kitchen. Another pair carries it out *literally*, in mime. Where it gets stuck, a step, a decision, or a definition is missing.
 
-#### Activity 2 (60 min, in the lab) — from the map to the spreadsheet
+#### With AI (45 min): services are missing where?
 
-Scenario: you're advising a city government that wants to know where public services are missing (or a pharmacy chain that wants to know where to open a store). The mission is to map the establishments in a region from an open dataset or a maps service and return a spreadsheet. Before opening any tool, hand in on paper: (1) the decomposed problem; (2) the flow in up to eight steps; (3) the seven-line mini-PRD. Only then ask an assistant for the code, in an online code notebook. Grading criterion: **every person in the group can explain what each block of the script does**.
+You're advising a city government that wants to know where public services are missing, or a pharmacy chain that wants to know where to open a store. With an open dataset or a maps service, put together the spreadsheet of establishments in a region. On paper, before the code: the flow on one page and the seven-line mini-PRD. Write "services are missing here" as a condition, with AND, OR, and NOT, and run it. Then swap one OR for an AND. Which neighborhoods come onto the map, and which leave it?
 
-#### Activity 3 (15 min) — predict before you run
+#### Stop (10 min): predict before you run
 
-Show a short script, generated by an assistant. Before running it, each person writes down what they think will come out. Run it. Then change a value, rename a variable in just one place, and remove an accent from a text compared in an `if`: what broke, and what does the error message say?
+One group projects a piece of the script the agent wrote. Before running it, each person writes down what they think will come out. Run it, change a value, rename a variable in just one place. What broke, and what does the error message say?
+
+#### Defend (25 min): the same word, three rules
+
+Put the maps side by side. The data is the same; the rules aren't. In which neighborhood do the groups disagree, and who gains from each rule? **The twist:** there's only money for one neighborhood. Someone changes one word in the condition, and that person's neighborhood moves to the top. Would you notice?
 
 #### Discussion questions
 
 - In Lia's flow, who should decide the number of absences that triggers the contact? Based on what?
-- The team's three rules find sixty-one names, and there are twenty-four visits. What changes if the rule is wider? And if it's narrower?
+- Say a sentence from your day in which "or" means "one of the two," and another in which it means "at least one." Which one would the computer understand?
+- "Not all the schools replied." What can you conclude? And what can't you?
 - What's hardest to write in the mini-PRD for your own work: what goes in, the rules, or what the system does **not** do? Why?
 
 </details>
@@ -329,14 +386,18 @@ Matt Pocock sells AI programming courses and tools and promotes a course in the 
 
 The behavior of `VLOOKUP` was checked in Google's help pages (Google, n.d.): without the last argument, it uses an approximate match, which assumes a sorted column; with `FALSE`, an exact match; with more than one identical record, it returns the first. The table linking process maps and software engineering is a teaching construction of this guide.
 
+On logic: Herman et al. (2008) interviewed seven undergraduates who had completed a digital logic course the previous year. On the conditional, in their words: "no subject was able to correctly translate or interpret the statement"; all but one recognized the form "if A then B". The same paper notes that, in everyday English, "or" often excludes having both. For Lampinen et al. (2024), the abstract and results were read, in the open-access version. The table with five cases is made up; the three rules are the story's.
+
 #### References
 
 - Brazil, Ministry of Education, National Council of Education. (2021). *Resolução CNE/CES nº 5, de 14 de outubro de 2021* [National Curriculum Guidelines for undergraduate programs in Administration]. <https://portal.ufrrj.br/wp-content/uploads/2016/10/rces005_21.pdf>
 - Brennan, K., & Resnick, M. (2012). *New frameworks for studying and assessing the development of computational thinking* [Paper presentation]. Annual Meeting of the American Educational Research Association, Vancouver, Canada. <http://scratched.gse.harvard.edu/ct/files/AERA2012.pdf>
 - Denny, P., Prather, J., Becker, B. A., et al. (2023). *Computing education in the era of generative AI*. arXiv. <https://doi.org/10.48550/arXiv.2306.02608>
 - Google. (n.d.). *VLOOKUP*. Google Docs Editors Help. Retrieved December 25, 2026, from <https://support.google.com/docs/answer/3093318?hl=en>
+- Herman, G. L., Kaczmarczyk, L., Loui, M. C., & Zilles, C. (2008). Proof by incomplete enumeration and other logical misconceptions. In *Proceedings of the Fourth International Workshop on Computing Education Research* (pp. 59–70). ACM. <https://doi.org/10.1145/1404520.1404527>
 - Joinville, Secretaria de Educação. (2024). *Protocolo de busca pró-ativa da educação básica de Joinville* [Proactive school outreach protocol]. <https://www.joinville.sc.gov.br/wp-content/uploads/2024/11/Protocolo-de-Busca-Pro-ativa-da-Educacao-Basica-de-Joinville.pdf>
 - Lakhani, K. R. (2026, October 30). *Harvard AI professor: The people most at risk from AI aren't who you think* [Video interview]. Silicon Valley Girl. <https://www.youtube.com/watch?v=vFOnDsy58NU>
+- Lampinen, A. K., Dasgupta, I., Chan, S. C. Y., Sheahan, H. R., Creswell, A., Kumaran, D., McClelland, J. L., & Hill, F. (2024). Language models, like humans, show content effects on reasoning tasks. *PNAS Nexus*, *3*(7), Article pgae233. <https://doi.org/10.1093/pnasnexus/pgae233>
 - Maranhão Filho, É. (2020). *mvp.without.dev: How-to for MVPs without a need of developers* [GitHub repository]. <https://github.com/efremfilho/mvp.without.dev>
 - Maranhão Filho, É. (2025, April 1). *Chapter 3: autonomy is the differentiator, not speed*. efrem.io. <https://efrem.io/blog/en/chapter-3-autonomy-not-speed/>
 - Maranhão Filho, É. (2025, May 2). *Chapter 7: learning code as a side effect*. efrem.io. <https://efrem.io/blog/en/chapter-7-learning-code-as-a-side-effect/>

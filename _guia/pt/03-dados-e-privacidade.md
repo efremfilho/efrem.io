@@ -176,22 +176,35 @@ Se você troca nomes por códigos, o que ainda precisa investigar antes de consi
 
 ## E no seu projeto?
 
-Siga um dado pelo seu projeto: de onde vem, por onde passa, quem consegue vê-lo e onde fica guardado? Experimente a mesma tarefa com um exemplo fictício ou com menos informação. O que deixou de funcionar? Que dado você estava pedindo sem precisar dele para essa entrega?
+**A virada desta semana:** alguém que aparece nos seus dados pede para ver tudo o que você guarda sobre a pessoa. E quer saber por quê.
+
+Siga um dado pelo projeto: de onde vem, por onde passa, quem consegue ver, onde fica guardado. Depois escreva a resposta, em meia página, sem nenhum termo técnico. Em que coluna a explicação ficou difícil?
+
+Refaça a mesma tarefa sem essa coluna, ou com um exemplo inventado. O que parou de funcionar de verdade, e o que você só achava que precisava?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade (20 min) — caça ao dado
+#### Com IA (35 min): sem nome, ainda dá para saber quem é?
 
-Peça que cada pessoa abra a galeria do celular, escolha uma foto tirada na rua ou no trabalho (sem mostrar a ninguém) e conte quantos dados pessoais **de terceiros** aparecem nela. Compartilhem só os números e os tipos. Depois, a mesma coisa com a última conversa que tiveram com um assistente de IA.
+Peçam ao agente uma base *inventada* com trezentas pessoas, sem nome: escola, turno, bairro, data de nascimento, faltas. Passem a outro grupo três informações sobre uma delas, do tipo que um vizinho saberia. Quantas linhas sobram? Depois descubram que combinação de colunas deixa mais gente sozinha na planilha e mudem a base até ninguém ficar sozinho. A tarefa original ainda funciona?
+
+#### Parar (10 min): útil para quem?
+
+Que coluna vocês mantiveram porque o agente disse que era útil? Alguém perguntou útil para quê? E, no caminho, alguém pensou em colar um dado de verdade?
+
+#### Defender (25 min): a ligação
+
+Quatro cadeiras: quem colou a planilha no assistente, a mãe que recebe a ligação, a área de tecnologia e quem coordena a parceria. A ligação acontece em voz alta, e o resto da turma só escuta. **A virada:** no meio da conversa, a mãe pergunta "e quem mais viu?", e ninguém sabe. Refaçam com o caso do projeto de um dos grupos. O que foi dito na segunda ligação que faltou na primeira?
 
 #### Perguntas de discussão
 
 - A foto de perfil de uma rede social é pública. Isso autoriza usar para treinar reconhecimento facial?
-- Seu colega colou a planilha de salários da equipe em um chatbot para "formatar mais rápido". O que deu errado, e em que momento?
 - Por que a autoridade mandou apagar os modelos, e não só as fotos?
+- Escolha uma foto que você tirou na rua. Quantos dados de *outras pessoas* há nela?
+- O time da Lia parou de guardar o nome. A quem isso protege, e quem passa a ter mais trabalho?
 
 </details>
 

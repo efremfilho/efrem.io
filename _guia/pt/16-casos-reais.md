@@ -14,13 +14,17 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **A jornada da Lia** · cena 16
 
-Novembro. Ian voltou: faz cinco sextas que aparece. Quem resolveu foi Naiara, a diretora. Ela telefonou para o dono do mercado e trocou a sexta dele pela manhã de sábado. O aplicativo não teve nada a ver com isso.
+Semana dezesseis. Ian voltou: faz cinco sextas que aparece. Quem resolveu foi Naiara, a diretora. Ela telefonou para o dono do mercado e trocou a sexta dele pela manhã de sábado. O aplicativo não teve nada a ver com isso.
 
-No aplicativo, aliás, ele continua na lista. Quando a dupla bate de novo, é ele quem atende. "Se eu já voltei e continuo na lista, com quem eu falo?"
+No aplicativo, aliás, ele continua na lista. Na segunda, a dupla bate de novo, e é ele quem atende. "Se eu já voltei e continuo na lista, com quem eu falo?"
 
-Caio pede ao agente que explique, em português, quando alguém sai da lista. A resposta volta curta: não há essa regra. Estava escrito como se entra. A conta das sextas olha o ano inteiro, e abril continua valendo. Bia pede a contagem: vinte e três pessoas na mesma situação, quase uma semana de visitas.
+Caio pede ao agente que explique, em português, quando alguém sai da lista. A resposta volta curta: não há essa regra. Estava escrito como se entra. A conta das sextas olha o ano inteiro, e agosto continua valendo. Bia pede a contagem: vinte e três pessoas na mesma situação, quase uma semana de visitas.
 
-Na mesma tarde, Iara traz três papéis: a proposta de suporte da Otávia, o convite para acompanhar os casos na plataforma nacional gratuita e a conta de seguir com o que Caio construiu. Em qual das três haveria alguém para atender quando o Ian perguntasse?
+Na terça, o time escreve a saída: quatro semanas sem faltar naquele dia. Na quarta, os vinte e três somem da lista. Na quinta, nove estão de volta, Ian entre eles. Entraram pela regra da Laila: nas escolas dela, perder a primeira aula conta como falta, e quem trabalha até as seis chega atrasado. O painel é um só, as regras são três, e cada uma está certa na escola onde nasceu.
+
+Iara quer uma regra única, publicada no mural de cada escola até sexta. "Da última vez que a gente publicou a regra", lembra Bia, "a escola aprendeu a contar até quatro."
+
+Ian tem o direito de saber por que está numa lista. O que acontece com a lista quando todo mundo souber?
 </div>
 
 Uma lista emitida, uma visita feita e uma estudante de volta à escola são acontecimentos diferentes. O sistema pode registrar perfeitamente o primeiro sem produzir os outros. E pode ajudar no segundo sem conseguir resolver o motivo da ausência. A pergunta do Ian mostra outro limite: o time tinha escrito como alguém entra na lista e nunca escreveu como sai. E quem o trouxe de volta foi um telefonema que o sistema nem registrou.
@@ -63,11 +67,25 @@ Uma pergunta para o agente poderia ser: "proponha explicações alternativas par
 
 ## Quem escreveu como se sai da lista?
 
-Ninguém. O time tinha três regras para entrar e nenhuma para sair. Um caso passa por **estados**: entrou na lista, recebeu visita, está em acompanhamento, voltou. Desenhe cada estado numa caixa e, para cada uma, faça a mesma pergunta: o que tira alguém daqui? Caixa sem seta de saída é uma porta que só abre para dentro.
+Ninguém, até a semana dezesseis. O time tinha três regras para entrar e nenhuma para sair. Um caso passa por **estados**: entrou na lista, recebeu visita, está em acompanhamento, voltou. Desenhe cada estado numa caixa e, para cada uma, faça a mesma pergunta: o que tira alguém daqui? Caixa sem seta de saída é uma porta que só abre para dentro.
+
+Escrever a saída parece fácil: é a entrada virada do avesso. E o avesso tem uma pegadinha. O contrário de "faltou na segunda **ou** na sexta" não é "veio na segunda ou na sexta". É "veio na segunda **e** na sexta". Quando o NÃO entra nos parênteses, o OU vira E:
+
+```
+sai SE NÃO (regra 1 OU regra 2 OU regra 3)
+```
+
+é o mesmo que
+
+```
+sai SE NÃO regra 1 E NÃO regra 2 E NÃO regra 3
+```
+
+Na lógica, isso tem nome: **lei de De Morgan**. Na rua, é a diferença entre sair quando some *um* dos motivos e sair quando não sobra *nenhum*. O time escreveu a saída olhando para uma regra só, a das sextas. As outras continuavam valendo, e a da Laila trouxe nove pessoas de volta no dia seguinte.
 
 Vale para todo serviço que acumula gente: fila de espera, cadastro, acesso de quem já saiu da organização. No computador, um loop sem condição de parada trava a tela, e alguém percebe. Num serviço, ele segue rodando, e quem percebe é o Ian, abrindo a porta.
 
-Um agente acha isso depressa, se alguém perguntar: "liste como se entra e como se sai de cada estado, e mostre onde falta saída".
+Um agente acha isso depressa, se alguém perguntar: "liste como se entra e como se sai de cada estado, mostre onde falta saída e se alguém pode sair por uma regra e voltar por outra".
 
 ## Quem avisa quando ninguém está olhando?
 
@@ -78,7 +96,7 @@ O Ian avisou. Não deveria ser trabalho dele. E a informação estava no arquivo
 <div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th class="out"></th></tr></thead><tbody>
 <tr class="h"><th>1</th><td>Sinal</td><td>Hoje</td><td>Combinado</td><td class="out">quem recebe</td></tr>
 <tr class="miss"><th>2</th><td>voltou e segue na lista</td><td>23</td><td>0</td><td class="out">a dupla, antes de sair</td></tr>
-<tr class=""><th>3</th><td>hora em que a lista saiu</td><td>7h10</td><td>até 8h</td><td class="out">quem cuida da rotina</td></tr>
+<tr class=""><th>3</th><td>hora em que a lista saiu</td><td>6h10</td><td>até 7h</td><td class="out">quem cuida da rotina</td></tr>
 <tr class=""><th>4</th><td>mudou desde a semana passada</td><td>4%</td><td>até 30%</td><td class="out">quem está no rodízio</td></tr>
 </tbody></table></div>
 <figcaption>Como poderia ter sido, na segunda-feira antes da visita ao Ian. Três sinais, cada um com um combinado e um dono.</figcaption>
@@ -110,24 +128,29 @@ A próxima volta pode mudar a hipótese, a interface, a divisão do trabalho ou 
 
 <figure class="g-peca">
 <div class="g-peca-title">Desenho da volta <span>Uma lista com entrada e sem saída</span></div>
-<div class="gp-flow n4"><div><strong>Entra</strong> 5 seguidas, 7 alternadas ou mesmo dia da semana</div><div><strong>Está na lista</strong> a dupla visita</div><div><strong>Volta às aulas</strong> cinco sextas seguidas</div><div class="bad"><strong>Sai</strong> <em>ninguém escreveu quando</em></div></div>
+<div class="gp-flow n4"><div><strong>Entra</strong> 4 em 5 dias, 7 alternadas ou mesmo dia da semana</div><div><strong>Está na lista</strong> a dupla visita</div><div><strong>Volta às aulas</strong> cinco sextas seguidas</div><div class="bad"><strong>Sai</strong> <em>ninguém escreveu quando</em></div></div>
 <div class="gp-cols">
 <div class="gp-box bad"><span class="gp-k">Nessa situação</span><p class="gp-big">23 pessoas</p><p>quase uma semana de visitas a quem já tinha voltado</p></div>
-<div class="gp-box ok"><span class="gp-k">O que o time escreveu</span><p>quatro semanas sem faltar naquele dia: <strong>sai</strong><br>a pessoa pediu revisão: <strong>o telefone do rodízio toca</strong></p></div>
+<div class="gp-box ok"><span class="gp-k">O que o time escreveu</span><p>quatro semanas sem se encaixar em <strong>nenhuma</strong> regra da própria escola: <strong>sai</strong><br>a pessoa pediu revisão: <strong>o telefone do rodízio toca</strong></p></div>
 </div>
-<figcaption>O script fazia o que estava escrito. A falta era de uma pergunta que ninguém tinha feito até o Ian abrir a porta.</figcaption>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th>A sexta-feira do Ian, contada por</th><th>O que conta como falta</th><th>Ele faltou?</th></tr></thead><tbody>
+<tr><td class="gp-th">o time da Lia</td><td>não apareceu no dia</td><td class="g">não</td></tr>
+<tr><td class="gp-th">Elias</td><td>não apareceu, e o ônibus passou</td><td class="g">não</td></tr>
+<tr><td class="gp-th">Laila</td><td>perdeu qualquer aula do dia</td><td class="x">sim, a primeira</td></tr>
+</tbody></table></div>
+<figcaption>A mesma sexta, três respostas. O script fazia o que estava escrito. Faltava a saída, e faltava combinar o que é uma falta.</figcaption>
 </figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** uma mensagem automática cobrou a mãe de um estudante internado. O agente perdeu o acesso de envio, a aprovação entrou em rodízio e o time criou um botão de suspender. Lia registrou que a autorização tinha sido dela.
-- **Em disputa:** o que o time precisa ter como seu: o código, a regra ou alguém que atenda? E quem corrige a lista quando a pessoa que está nela diz que está errada?
+- **Onde estávamos:** uma mensagem cobrou a mãe de um estudante internado. A linha estava suspensa na lista, e o agente que envia trabalhava numa cópia. Agora ele pergunta à lista antes de cada envio, e sem resposta nada sai.
+- **Em disputa:** quem decide quando alguém deixou de ser um caso? E uma regra que dá para driblar deve ser pública?
 - **Caminhos na mesa:**
-  - *Iara:* assinar o suporte da fornecedora. Alguém atende o telefone, mas as regras passam a depender de um contrato.
-  - *Caio:* levar os casos para a plataforma nacional e manter só a lista. Menos coisa para sustentar, mas as duplas mudam de ferramenta em novembro.
-  - *Bia:* ficar com o que as duplas já sabem usar até dezembro. Ninguém para, mas a dependência do Caio continua.
-- **O que o time fez, por enquanto:** antes de escolher, escreveu a regra que faltava: quatro semanas sem faltar naquele dia, e a pessoa sai. Quem está na lista pode pedir revisão, e o pedido cai no telefone do rodízio. Bia conferiu os vinte e três. Ligou para o Ian e contou que ele tinha saído. A escolha entre os três papéis ficou para dezembro.
+  - *Iara:* uma regra só para a rede, no mural. Qualquer família confere, mas ela cabe mal em alguma escola, e a rede inteira aprende o número.
+  - *Laila:* cada pessoa entra e sai pela regra da própria escola. Respeita a realidade de cada lugar, mas duas famílias iguais recebem respostas diferentes.
+  - *Caio:* publicar o motivo, sem o número: "você está na lista por causa das sextas". Explica a cada pessoa o caso dela, mas pede que confiem na conta.
+- **O que o time fez, por enquanto:** a proposta da Laila para a conta e a do Caio para a conversa. A saída virou o avesso da entrada, dentro da mesma escola. Quem está na lista pode perguntar o motivo e pedir revisão, e o pedido cai no telefone do rodízio. No mural foi só o telefone; a regra completa fica na secretaria, para quem pedir. Iara não gostou. Bia ligou para o Ian e contou que ele tinha saído, de novo. A proposta de suporte da Otávia chegou, e a escolha entre ela, a plataforma nacional gratuita e o que Caio construiu ficou para dezembro.
 - **Saldo da volta:** ficou pronta a regra de saída. Custou 3 visitas.
 </div>
 
@@ -137,6 +160,7 @@ A próxima volta pode mudar a hipótese, a interface, a divisão do trabalho ou 
 
 - **Entrega e resultado:** emitir uma lista, realizar contato e resolver uma dificuldade são acontecimentos diferentes; um não comprova o outro.
 - **Serviço como software:** pensar no trabalho entregue exige combinar software, pessoas e tratamento de exceções. Assistência e automação podem coexistir.
+- **Entrada e saída:** quem escreve como se entra precisa escrever como se sai. O avesso de um OU é um E.
 - **Aviso:** um sinal, um combinado e um dono. Sem isso, quem descobre o erro é quem sofre com ele.
 - **Construir ou contratar:** autonomia entra na conta junto com manutenção, suporte e capacidade de conferir o que você não domina.
 
@@ -148,22 +172,35 @@ Se a contagem está certa e Ian continua na lista depois de voltar, que parte da
 
 ## E no seu projeto?
 
-Volte à hipótese ou vontade que anotou no começo. Que uso observado a reforçou ou contrariou? Escolha uma pergunta que só apareceu depois de operar e compare caminhos: ajustar a entrega, mudar a aposta ou investigar mais antes de mexer. Quem ganha e quem espera em cada caminho?
+**A virada desta semana:** alguém que já resolveu o problema continua na sua lista, no seu cadastro ou na sua fila, e pergunta como sai.
+
+Peça ao agente: "liste como se entra e como se sai de cada estado, e mostre onde falta saída". Escreva a saída como o avesso da entrada e teste com dez casos. Alguém sai por uma regra e volta por outra?
+
+Agora decida se a regra completa vai ser pública. Escreva duas versões: a que explica tudo e a que explica só o caso da pessoa. Quem ganha com cada uma? Qual você teria coragem de pôr no mural?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade (30 min) — qual é a promessa?
+#### Com IA (40 min): mil pessoas, trinta semanas
 
-Escolha um problema do seu projeto. Descreva uma entrega que ajude alguém a executar o trabalho e outra que assuma parte desse trabalho. Para cada proposta, indique o que a pessoa recebe, o que ainda faz, como percebe que deu errado e a quem recorre. Em trios, defendam propostas diferentes, incluindo o custo de cada escolha. Depois troquem de posição.
+Desenhem os estados do projeto, com as entradas e as saídas. Peçam ao agente que faça mil pessoas inventadas passarem por eles durante trinta semanas. Procurem dois grupos: quem entrou e nunca saiu, e quem saiu por uma regra e voltou por outra. Consertem a regra até os dois grupos sumirem. O conserto criou um terceiro?
+
+#### Parar (10 min): o que convenceu vocês?
+
+O agente disse que estava corrigido. Que evidência fez vocês acreditarem? Que tipo de pessoa não estava entre as mil?
+
+#### Defender (30 min): a regra no mural
+
+Quatro cadeiras. Iara quer a regra inteira no mural. Laila quer uma regra por regional. Caio quer contar a cada pessoa só o motivo dela. Ian quer saber por que ficou na lista. Na metade do tempo, troquem. **A virada:** um jornal local publica a regra completa. O que o time muda na segunda-feira: a regra, a conversa ou nada?
 
 #### Perguntas de discussão
 
 - Que melhora justificaria manter a lista, mesmo sem um aplicativo novo?
 - Se a meta fosse quantidade de contatos, o que o time poderia deixar de enxergar?
-- Que mudança na sua realidade faria contratar ser mais interessante do que construir — ou o contrário?
+- Compare uma entrega que ajuda alguém a fazer o trabalho com outra que assume parte dele. O que muda quando dá errado?
+- Que mudança na sua realidade faria contratar ser mais interessante do que construir? Ou o contrário?
 
 </details>
 

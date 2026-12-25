@@ -15,28 +15,32 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **Lia's journey** · scene 15
 
-October. The exceptions left Lia's desk during the recess. The messages to families didn't: they only go out after she approves them, one by one. On Thursday, at seven in the evening, eleven are waiting, and the visits are in the morning. Bia, who in May didn't even want a new spreadsheet, is the one who asks: "let the agent send them. I've already read all eleven." Caio points out that the list has no field for holding a message back. Lia is walking into another meeting. She approves from her phone.
+Week fifteen. The exceptions left Lia's desk during the recess. The messages to families didn't: they only go out after she approves them, one by one. On Thursday, at seven in the evening, eleven are waiting, and the visits are in the morning. Bia, who in August didn't even want a new spreadsheet, is the one who asks: "let the agent send them. I've already read all eleven." Lia is walking into another meeting. She approves from her phone.
 
-At nine that night, the other pair records a voice note: the son of one of those mothers has just been admitted to the hospital.
+At nine, the other pair records a voice note: the son of one of those mothers has just been admitted to the hospital. This time somebody listens. Caio opens the list, marks the row as on hold, checks twice, and goes to bed.
 
-At seven in the morning, the eleven messages go out. Ten are fine. The eleventh presses the mother about her son's attendance. She replies with a photo of the hospital wristband.
+At seven in the morning, the eleven messages go out. The eleventh presses the mother about her son's attendance. She replies with a photo of the hospital wristband.
 
-The information existed. It was in the voice note, not on the send list. Aída asks who authorized it, and this time somebody knows the answer: Lia. Waiting for her approval had already cost visits; doing without it cost that. What change would face both problems without pretending one of them doesn't exist?
+Caio looks at the list: the row is still on hold. The one doing the sending, though, is Laila's agent, through the service she hired for the three regional offices. Every night, at eight, it takes a copy of the list and works on that, so as not to wake the other agents. It was the agreement after the night of the credits. Caio put it on hold in the right place, an hour and a half too late.
+
+Aída asks who authorized it, and Lia can answer. Then she asks who could have stopped it. Nobody can answer that one. Who holds the off switch of something that belongs to three?
 </div>
 
 <figure class="g-peca">
 <div class="g-peca-title">Drawing of the round <span>What changed between the review and the send</span></div>
 <ol class="gp-line">
 <li><strong>Thursday, 7 p.m.</strong> Bia reads the eleven messages. Lia approves from her phone.</li>
+<li><strong>Thursday, 8 p.m.</strong> Laila's agent copies the list, as it does every night.</li>
 <li class="hot"><strong>Thursday, 9 p.m.</strong> The other pair records a note: one of the sons was admitted to the hospital.</li>
-<li><strong>Friday, 7 a.m.</strong> The agent sends all eleven.</li>
+<li><strong>Thursday, 9:30 p.m.</strong> Caio puts the row on hold, in the list.</li>
+<li class="hot"><strong>Friday, 7 a.m.</strong> The agent sends all eleven, from the eight o'clock copy.</li>
 </ol>
 <div class="gp-queue big" role="img" aria-label="Eleven messages: ten with no problem and one that pressed the mother of a student in the hospital"><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="b"></i></div>
-<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Where the hospital news was</th><th>Who read it</th></tr></thead><tbody>
-<tr><td class="g">the pair's voice note</td><td>whoever recorded it</td></tr>
-<tr><td class="x">send list</td><td>the agent</td></tr>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Where the words "on hold" were</th><th>Who read them</th></tr></thead><tbody>
+<tr><td class="g">the team's list</td><td>Caio, Bia, and Lia</td></tr>
+<tr><td class="x">the eight o'clock copy</td><td>the agent that sends</td></tr>
 </tbody></table></div>
-<figcaption>The review held at seven in the evening. Twelve hours later, the text was the same and the case wasn't.</figcaption>
+<figcaption>Everyone did their part. The copy existed for a good reason: it was the fix for another problem, two weeks earlier.</figcaption>
 </figure>
 
 In a demonstration, I asked an agent with access to my calendar and my email to schedule a lunch with a colleague, on Monday. It understood which Monday I meant, found a free slot, created the event, and sent the invitation. It sent it twice. It wrote a text I never asked for, out of its own head. And the conversation ended with an error message, while the log marked everything as completed.
@@ -61,10 +65,13 @@ The seven a.m. sending didn't need any choosing. Written as a recipe, it shows w
 
 ```
 FOR EACH approved message:
-    IF a new note arrived after the approval:   ← this was missing
+    ask the list, now, how the case stands   ← this was missing
+    IF it was put on hold OR a new note arrived OR the list didn't answer:
         stop and warn
     send
 ```
+
+Look at the last part of the condition. "I don't know whether it was put on hold" isn't "it wasn't put on hold." When an answer is missing, someone needs to have decided beforehand which way the system falls. Here, it doesn't send. In a fire alarm, it would be the other way around.
 
 The leash is what goes around it: which functions it can call, what makes it stop, and who gets warned. Separating functions helps here too. As long as "prepare and send" is one thing, authorizing the first is authorizing the second. As two, the agent keeps preparing, and sending requires a key it doesn't have.
 
@@ -93,7 +100,8 @@ The recipe gains two lines:
 ```
 FOR EACH approved message:
     IF it is already marked as sent: skip   ← new
-    IF a new note arrived after the approval:
+    ask the list, now, how the case stands
+    IF it was put on hold OR a new note arrived OR the list didn't answer:
         stop and warn
     send, along with the message's code
     mark as sent   ← new
@@ -202,13 +210,13 @@ I thought it was excellent, for two reasons. First, the company on the other sid
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** a "maybe" turned into certainty in a summary, and a family left the queue too soon. The team created the "to confirm" field, started tying each summary to the stretch of audio, and stopped recording families.
-- **In dispute:** is reviewing the text enough when the case changes after the review? Which wait can be reduced, and which decision can't be delegated with the information the agent has?
+- **Where we were:** a teacher said she marks students present on the fifth day, so that the family doesn't get a visit. The team started counting four absences in five days, announced the change to the schools, and created the "to confirm" field, so that doubt doesn't turn into certainty in the summary.
+- **In dispute:** is reviewing the text enough when the case changes after the review? And who can stop, without asking permission, something that three teams use?
 - **Paths on the table:**
-  - *Bia:* keep automatic sending, with a last-minute check at six thirty. It removes the wait, but someone gets up early every day.
-  - *Caio:* take sending access away from the agent until there's a tested way to hold a message. It avoids repeating the mistake, but brings the delay back.
-  - *Lia:* an approval rota, so it doesn't depend on her. It spreads the load, but more people need to know each case.
-- **What the team did, for now:** the agent lost its sending access that same day, and approval went into a rota. Caio built the hold button and a test: new note about the family, no message goes out. Lia called the mother, with no script, and recorded in the repository that the authorization had been hers.
+  - *Laila:* a single switch, in the hands of whoever sends. It's quick and it has an owner, but the other two teams depend on someone picking up the phone at nine at night.
+  - *Bia:* anyone on the three teams can stop everything. The wrong message doesn't go out, but one person's scare leaves the families of all three without a warning.
+  - *Caio:* a message only goes out if, at the moment of sending, the list confirms it is still approved. No answer, no message. It does away with the phone call, but brings back the dependence the copy had solved.
+- **What the team did, for now:** Caio's proposal, with half of Bia's. Anyone can put one family on hold; stopping everything takes two people. Laila's agent stopped working on the copy and started asking the list, row by row, before sending. Caio tested the bad side: he took the list offline and checked that nothing went out. Approval went into a rota. Lia called the mother, with no script, and recorded in the repository that the authorization had been hers.
 - **Balance of the round:** the hold button is ready, with a test. It cost 4 visits.
 </div>
 
@@ -220,6 +228,7 @@ I thought it was excellent, for two reasons. First, the company on the other sid
 - **Capability and authorization:** being able to perform an action does not mean having permission in that context.
 - **Access and instruction:** a request to be careful does not replace limits on available tools and data.
 - **Idempotence:** repeating with the same effect as doing it once. It matters for everything that goes out into the world: a message, an invitation, a payment.
+- **Sending condition:** approved AND NOT on hold, checked at that moment. With no answer, someone has already decided which way the system falls.
 - **Delegation and records:** agreeing when to act, when to stop, and how to check what happened allows a discussion of autonomy without approving everything blindly.
 
 What is the difference between reviewing a message and authorizing it to be sent in any situation?
@@ -230,21 +239,34 @@ What is the difference between reviewing a message and authorizing it to be sent
 
 ## What about your project?
 
-Choose an action you would like to delegate. Simulate a change in circumstances between preparing and executing it, without making the external change or sending anything. What information would stop the action? Who notices if it continues anyway? Return to the delegation rule: what can proceed on its own, and what still needs another decision?
+**This week's twist:** the situation changes between your approval and the execution, and there is a copy that didn't hear about it.
+
+Choose an action you'd like to delegate and simulate it, without sending or changing anything for real. Approve it, change the case, and see what the agent does. Then ask the most annoying question: where else has this information been copied, and who tells the copy?
+
+Write the condition for execution with AND, OR, and NOT, and say what happens when information is missing. Finally, ask someone who built none of it to switch everything off. How long did it take?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity (25 min) — the worst day
+#### With AI (40 min): make the headline happen
 
-In groups, pick a hypothetical agent for your organization (customer service, finance, HR). List: what does it need to see? What does it need to do? Then write the headline for the worst possible day ("HR agent sends salary spreadsheet to…"). Finally, redesign the access so that headline is impossible, not just unlikely.
+Each group builds an agent that prepares and "sends" one of the project's actions, *in simulation*, with the sending condition written in one line. Another group writes the headline of the worst possible day ("HR agent sends salary spreadsheet to…") and tries to make it happen: changes the case after approval, works on an old copy, takes the list offline halfway through. Fix it until the headline is impossible, and not just unlikely.
+
+#### Stop (10 min): when did you stop reading?
+
+At which message did you stop reading one by one? What made the trust go up? Had something actually changed, or was it just tiredness?
+
+#### Defend (30 min): who switches it off?
+
+Three teams use the same service, and at nine at night someone notices an error. One group argues that *anyone* can stop everything; another, that only *whoever operates it*; the third, that the *machine* checks by itself, at the moment of sending. **The twist:** the nine o'clock warning was a mistake, and stopping everything left three hundred families without a message. Does anyone change position?
 
 #### Discussion questions
 
 - Who, in your organization, should be one of the "two people who approve"? Why?
-- If an agent of yours sends a wrong email to a client, whose responsibility is it?
+- If an agent of yours sends a wrong email to a client, whose responsibility is it? What if it was another team's copy that sent it?
+- Laila's copy was the solution to an earlier problem. How do you remember that when fixing the next one?
 - In what situations would getting around a technical block be acceptable? Who decides?
 
 </details>

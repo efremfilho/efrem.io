@@ -15,13 +15,15 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **A jornada da Lia** · cena 10
 
-Recesso. Duas semanas sem frequência para contar. Iara quer uma tela para a demonstração, marcada para a semana da volta. Caio quer arrumar a casa. "Que casa?", pergunta Lia. "Está funcionando."
+Recesso de outubro. Uma semana sem frequência para contar. Iara quer uma tela para a demonstração, marcada para daqui a duas semanas. Caio quer arrumar a casa. "Que casa?", pergunta Lia. "Está funcionando."
 
 Caio faz um teste na frente de todo mundo. Pede ao agente: "suponha que a secretaria mude o limite do noturno de cinco para três; faça a mudança". Em um minuto, o agente avisa que terminou, e os dez casos de teste passam. Bia vai atrás do número com os olhos. Ainda está cinco na planilha das duplas, na página de instruções e no texto da mensagem para as escolas. Quatro lugares, um trocado.
 
-E havia um quinto, que não estava em arquivo nenhum. Oito exceções esperavam a decisão da Lia desde a semana sete. Uma delas perdeu a vez: a escola fechou para o recesso antes da resposta. "Isso também é jeito de o sistema estar bagunçado", diz Bia. "O sistema, nesse caso, sou eu", responde Lia.
+E havia um quinto, que não estava em arquivo nenhum. Oito exceções esperavam a decisão da Lia desde a semana sete. Uma delas perdeu a vez: a escola fechou para o recesso antes da resposta. "Isso também é jeito de o sistema estar bagunçado", diz Bia. "O sistema, nesse caso, sou eu", responde Lia. Arrumar a casa ou montar a vitrine?
 
-São duas semanas, e a data está marcada. Arrumar a casa ou montar a vitrine?
+Na quarta, o limite já mora num arquivo só, e tudo lê de lá. Inclusive a mensagem automática, que agora explica a regra sozinha: "a partir de cinco faltas seguidas, uma dupla visita a família". Caio gosta: transparência, sem ninguém copiar nada. À tarde, ela chega às doze escolas. Bia lê duas vezes e não acha erro.
+
+O que muda numa regra quando todo mundo passa a saber qual é?
 </div>
 
 O agente disse "pronto", e era verdade: a tarefa estava pronta. Ninguém tinha pedido que a próxima mudança continuasse fácil. É dessa parte que este capítulo trata. Ela não aparece na tela e não vem sozinha.
@@ -74,6 +76,8 @@ O que Pocock descreve faz sentido: código bagunçado, agente pior. Dois estudos
 O que o primeiro encontrou, com um sinal fraco, foi outra coisa: pequenas mudanças de comportamento. A parte passou a recusar uma entrada que antes aceitava, ou a engolir um erro que antes avisava. Os testes não viram.
 
 Seria cômodo parar aqui, porque isso combina com a minha ordem: primeiro a coisa certa, depois a forma. Mas não encerra a conversa. São sequências de duas ou três mudanças, não anos. Quem mexeu depois foi sempre um agente, nunca uma pessoa tentando entender. E olhe de novo o terceiro sintoma da tabela: um erro engolido em silêncio é uma informação necessária que nada avisa que existe. A complexidade de que Ousterhout fala está mais perto disso do que de contar linhas.
+
+Repare também que os dois discordam. No primeiro, a desvantagem continua mesmo com os testes passando; no segundo, some. Eu não vejo problema nisso. Acho que são erros de dois tipos: os contextuais e os não contextuais. A conta que não fecha está errada em qualquer lugar, e um teste acusa. Recusar uma linha vazia pode ser um cuidado num sistema e um estrago no vizinho, que contava com ela. Esse segundo tipo só aparece para quem conhece o contexto.
 
 Fica um pedido bom para depois de cada mudança:
 
@@ -201,6 +205,14 @@ Num módulo profundo, o teste confere pela entrada, sem olhar o miolo, e dá par
 
 Uma pergunta ajuda a saber se o corte está bom, e ele usa para ela o nome **localidade**: quando eu mudo uma coisa, as mudanças ficam no mesmo lugar? Se trocar o limite de cinco faltas obriga a mexer na tela, no relatório e na mensagem, a regra está espalhada, e cada pedido ao agente vai custar mais e quebrar mais. Na planilha, é a diferença entre digitar o cinco em quatro fórmulas e apontar as quatro para a mesma célula.
 
+## Quem mais lê o que você arrumou?
+
+Esconder uma decisão tem um segundo motivo. O que fica à vista, alguém passa a usar. Uma observação de quem mantinha sistemas enormes ganhou até nome, [lei de Hyrum](https://www.hyrumslaw.com/): com gente suficiente usando um sistema, não importa o que você prometeu; tudo o que ele deixa ver vira base para o trabalho de alguém.
+
+Ela fala de programas que dependem de programas. Com pessoas, vai mais longe. Um script que lê o cinco faz a conta. Uma pessoa que lê o cinco pode mudar o que faz para ficar no quatro. A mensagem da cena é clara, honesta e sai do lugar certo. Também é a primeira vez que as doze escolas ficam sabendo o número.
+
+Não é argumento para esconder a regra. É uma pergunta a mais antes de publicar: quem vai ler isto, e o que essa pessoa ganha se o número ficar um a menos?
+
 ## Faço sob medida ou deixo um pouco mais geral?
 
 Pedir uma função para cada situação ficou fácil demais. Uma para as faltas de sexta, outra para depois do feriado, outra para quem volta do recesso. No capítulo que deixou aberto, Ousterhout conta que mudou de opinião dando aula. Antes recomendava fazer sob medida; hoje acha que o excesso de especialização talvez seja a maior causa isolada de complexidade em software.
@@ -245,13 +257,13 @@ Modularizar, cada passo fazendo uma coisa só, chave que não fica exposta e ver
 <div class="g-peca-title">Desenho da volta <span>Onde mora o cinco?</span></div>
 <div class="gp-cols">
 <div class="gp-box bad"><span class="gp-k">Antes: quatro lugares, um trocado</span><ul class="gp-list"><li class="ok">script da contagem: <strong>3</strong></li><li class="bad">planilha das duplas: <strong>5</strong></li><li class="bad">página de instruções: <strong>5</strong></li><li class="bad">mensagem para as escolas: <strong>5</strong></li></ul></div>
-<div class="gp-box ok"><span class="gp-k">Depois: um lugar, quatro leitores</span><p class="gp-big">limite = 3</p><p>um arquivo de regras, lido por:</p><ul class="gp-list"><li class="ok">script da contagem</li><li class="ok">planilha das duplas</li><li class="ok">página de instruções</li><li class="ok">mensagem para as escolas</li></ul></div>
+<div class="gp-box ok"><span class="gp-k">Depois: um lugar, quatro leitores</span><p class="gp-big">limite = 3</p><p>um arquivo de regras, lido por:</p><ul class="gp-list"><li class="ok">script da contagem</li><li class="ok">planilha das duplas</li><li class="ok">página de instruções</li><li class="ok">mensagem para as escolas, lida por <strong>doze escolas</strong></li></ul></div>
 </div>
 <div class="gp-cols">
 <div class="gp-box bad"><span class="gp-k">Exceções, antes</span><p>8 casos esperando a Lia sair da reunião</p></div>
 <div class="gp-box ok"><span class="gp-k">Exceções, depois</span><p>3 situações escritas, que qualquer dupla decide; o resto em rodízio</p></div>
 </div>
-<figcaption>O teste do Caio: e se o limite do noturno virasse três? O agente mudou um lugar, disse que terminou, e os dez casos de teste passaram.</figcaption>
+<figcaption>O teste do Caio: e se o limite do noturno virasse três? O agente mudou um lugar, disse que terminou, e os dez casos de teste passaram. Repare no último leitor da lista: ele não é um arquivo.</figcaption>
 </figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
@@ -260,10 +272,10 @@ Modularizar, cada passo fazendo uma coisa só, chave que não fica exposta e ver
 - **Onde estávamos:** script, casos de teste, instruções e decisões foram para um repositório, depois que uma dupla visitou uma estudante já transferida. Sobre o limite de cinco faltas, ficou registrado: "não sabemos; herdamos".
 - **Em disputa:** com a demonstração marcada, vale gastar tempo no que ninguém vai ver? E quem mais, além do código, faz o trabalho esperar?
 - **Caminhos na mesa:**
-  - *Caio:* usar as duas semanas para arrumar a casa inteira. A próxima mudança sai barata, mas Iara chega à demonstração sem tela.
+  - *Caio:* usar o recesso e a semana seguinte para arrumar a casa inteira. A próxima mudança sai barata, mas Iara chega à demonstração sem tela.
   - *Lia:* fazer a tela agora e consertar o resto quando incomodar. Primeiro a coisa certa, depois a forma; mas ninguém marcou quando é "depois".
   - *Bia:* arrumar só o que vai mudar logo, que são o limite e as exceções. Custa menos, mas é um palpite sobre o que vai mudar.
-- **O que o time fez, por enquanto:** a proposta da Bia, em uma semana. O limite passou a morar num arquivo só, e a planilha, as instruções e a mensagem leem de lá. Lia escreveu três situações que qualquer dupla decide sem ela; as outras entraram num rodízio. Sobrou uma semana para a tela.
+- **O que o time fez, por enquanto:** a proposta da Bia, em três dias. O limite passou a morar num arquivo só, e a planilha, as instruções e a mensagem às escolas leem de lá. Lia escreveu três situações que qualquer dupla decide sem ela; as outras entraram num rodízio. Sobraram dois dias de recesso e a semana da volta para a tela.
 - **Saldo da volta:** ficou pronto um lugar só para as regras. Custou nenhuma visita, porque não havia aula, e metade do tempo da tela.
 </div>
 
@@ -275,6 +287,7 @@ Modularizar, cada passo fazendo uma coisa só, chave que não fica exposta e ver
 - **Complexidade:** aparece quando a mudança se espalha, quando é preciso saber demais ou quando falta saber o que falta saber.
 - **Camadas e API:** tela (frente), regras (back) e dados são partes diferentes, que conversam por entradas combinadas.
 - **Fronteira e módulo profundo:** cada parte tem o que entra, o que sai e o que fica escondido; uma entrada simples pode resolver muita coisa.
+- **Quem lê:** o que fica à vista vira base para o trabalho, e para a escolha, de alguém.
 - **Localidade:** um bom corte faz cada mudança ficar num lugar só.
 - **Comportamento:** antes de contar linhas, vale perguntar o que a parte aceita, recusa e faz quando dá errado.
 
@@ -286,27 +299,37 @@ Se a próxima mudança do seu projeto tocar em seis lugares, o que você pergunt
 
 ## E no seu projeto?
 
-Escolha uma regra do seu projeto que pode mudar no mês que vem. Use o pedido deste capítulo para descobrir em quantos lugares ela mora e peça dois desenhos para a mudança. Qual você escolheu, e o que ele deixou pior? Depois mude de verdade e confira: sobrou algum lugar com a regra antiga?
+**A virada desta semana:** uma regra do projeto muda na segunda-feira, e as pessoas afetadas vão ficar sabendo qual é.
+
+Use o pedido deste capítulo para descobrir em quantos lugares ela mora e peça dois desenhos para a mudança. Qual você escolheu, e o que ele deixou pior? Mude de verdade e confira: sobrou algum lugar com a regra antiga?
+
+Depois faça a lista que o agente não faz: quem vai *ler* essa regra? Para cada pessoa, escreva o que ela pode passar a fazer de diferente quando souber o número. Alguma dessas mudanças melhora o indicador e piora o problema?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade 1 (25 min) — onde mora a regra?
+#### Com IA (40 min): dois desenhos e uma segunda mudança
 
-Cada grupo recebe quatro papéis de uma mesma organização: um cartaz, um formulário, um modelo de mensagem e uma página de instruções. Todos citam o mesmo prazo de inscrição, escrito de jeitos diferentes. A tarefa é mudar o prazo. Depois, outro grupo procura o que ficou para trás. Quem percebeu o que faltava, e como? Refaçam para que a próxima mudança seja num papel só.
+Escolham uma mudança no projeto, peçam ao agente dois desenhos e implementem *os dois*, cada um numa cópia. Aí chega uma segunda mudança, escolhida por outro grupo. Façam nas duas cópias e contem: quantos lugares cada desenho obrigou a tocar? O desenho que ganhou na primeira continuou ganhando?
 
-#### Atividade 2 (40 min, com agente) — dois desenhos
+#### Parar (10 min): o motivo dele serve para vocês?
 
-Em duplas, escolham uma mudança pequena num projeto que já existe. Peçam ao agente dois desenhos e o que cada um deixa mais difícil depois. Escolham um, implementem e contem quantos lugares foram tocados. Troquem com outra dupla: o motivo da escolha ficou escrito em algum lugar?
+O agente recomendou um dos dois. Que motivo deu? Esse motivo depende de alguma coisa que ele não sabia sobre o projeto?
+
+#### Defender (30 min): a regra ficou pública
+
+Cada grupo escreve numa folha a regra mais importante do projeto, com o número. Outro grupo tem cinco minutos para se beneficiar dela sem descumprir nada. **A virada:** quem escreveu pode mudar a regra, esconder o número ou aceitar o que viu, e defende a escolha diante de quem vai ser afetado.
+
+Para quem está em cálculo: uma regra com corte é um degrau. Com quatro faltas, nada; com cinco, visita. Que curva vocês poriam no lugar do degrau? O que ela conserta, e o que fica mais difícil de explicar?
 
 #### Perguntas de discussão
 
 - Ousterhout investe um pouco o tempo todo; o autor deste guia corrige quando aparece. Em que tipo de projeto cada posição se sai pior?
 - Dê um exemplo de "falta saber o que falta saber" no seu trabalho. Quem descobriu, e quanto custou?
-- Dê um exemplo de permissão que mora só na "frente" de um sistema que você usa. O que pode dar errado?
-- Pocock diz que quem programa ainda faz produtos melhores com agentes porque sabe o nome do que quer. Na sua área, que palavras fazem esse papel? Como alguém de fora as aprenderia?
+- Conte um erro que só é erro na sua organização. Como um agente ficaria sabendo?
+- Pocock diz que quem programa ainda faz produtos melhores com agentes porque sabe o nome do que quer. Na sua área, que palavras fazem esse papel?
 
 </details>
 
@@ -324,6 +347,8 @@ De David Parnas (1972), foi lido o artigo inteiro. O trecho usado, no original: 
 
 Os dois estudos sobre código de agentes foram lidos inteiros, na versão do arXiv. Patel *et al.* (2026) comparam quatro modelos em quatro conjuntos de tarefas. Em 12 das 16 comparações, partir do código de agente deu resultado pior, com queda máxima de 13,1 pontos percentuais; em quatro, deu igual ou melhor. As medidas de tamanho e complexidade do código herdado não previram a diferença. Mudança em validação de entrada ou tratamento de erro previu (razão de chances de 1,83), mas o modelo explica pouco, e só em 20,6% dos casos em que a versão do agente falhou e a de gente passou a falha foi ligada diretamente a essa mudança, por um modelo usado como juiz. Também pesou a segunda mudança ser maior. Pan *et al.* (2026) não encontraram propriedade do código que previsse o tropeço seguinte; código menos complexo apareceu ligado a mais acertos numa análise que eles chamam de exploratória. Os dois discordam num ponto: no primeiro, a desvantagem continua mesmo com os testes passando; no segundo, some. A ligação com o terceiro sintoma de Ousterhout é minha.
 
+A lei de Hyrum, no original: "With a sufficient number of users of an API, it does not matter what you promise in the contract: all observable behaviors of your system will be depended on by somebody". Ela fala de software; a extensão para pessoas que leem uma regra é minha, assim como a separação entre erros contextuais e não contextuais.
+
 #### Referências
 
 - LAKHANI, Karim R. **Harvard AI professor**: the people most at risk from AI aren't who you think. Entrevista ao canal Silicon Valley Girl. [*S. l.*], 30 out. 2026. 1 vídeo (52 min). Disponível em: <https://www.youtube.com/watch?v=vFOnDsy58NU>. Acesso em: 13 nov. 2026.
@@ -337,5 +362,6 @@ Os dois estudos sobre código de agentes foram lidos inteiros, na versão do arX
 - PARNAS, David L. On the criteria to be used in decomposing systems into modules. **Communications of the ACM**, New York, v. 15, n. 12, p. 1053-1058, dez. 1972. DOI: <https://doi.org/10.1145/361598.361623>. Acesso em: 25 dez. 2026.
 - PATEL, Shaswat *et al.* **Is agent code less maintainable than human code?** [*S. l.*]: arXiv, 2026. Disponível em: <https://arxiv.org/abs/2606.21804>. Acesso em: 25 dez. 2026.
 - POCOCK, Matt. **How to actually code with AI**. Entrevista ao canal NetworkChuck. [*S. l.*], 20 nov. 2026. 1 vídeo (122 min). Disponível em: <https://www.youtube.com/watch?v=mU8WKII1gpk>. Acesso em: 9 dez. 2026.
+- WRIGHT, Hyrum. **Hyrum's law**. [*S. l.*], [s. d.]. Disponível em: <https://www.hyrumslaw.com/>. Acesso em: 25 dez. 2026.
 
 </div>

@@ -15,28 +15,32 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **A jornada da Lia** · cena 15
 
-Outubro. As exceções saíram da mesa da Lia no recesso. As mensagens às famílias, não: só saem depois que ela aprova, uma por uma. Na quinta, às sete da noite, onze esperam, e as visitas são de manhã. Bia, que em maio não queria nem planilha nova, é quem pede: "deixa o agente mandar. Eu já li as onze." Caio lembra que a lista não tem um campo para suspender um envio. Lia está entrando em outra reunião. Aprova pelo celular.
+Semana quinze. As exceções saíram da mesa da Lia no recesso. As mensagens às famílias, não: só saem depois que ela aprova, uma por uma. Na quinta, às sete da noite, onze esperam, e as visitas são de manhã. Bia, que em agosto não queria nem planilha nova, é quem pede: "deixa o agente mandar. Eu já li as onze." Lia está entrando em outra reunião. Aprova pelo celular.
 
-Às nove da noite, a outra dupla grava uma nota de voz: o filho de uma dessas mães acabou de ser internado.
+Às nove, a outra dupla grava uma nota de voz: o filho de uma dessas mães acabou de ser internado. Dessa vez alguém escuta. Caio abre a lista, marca a linha como suspensa, confere duas vezes e vai dormir.
 
-Às sete da manhã, as onze mensagens saem. Dez são boas. A décima primeira cobra da mãe a presença do filho na escola. Ela responde com uma foto da pulseira do hospital.
+Às sete da manhã, as onze mensagens saem. A décima primeira cobra da mãe a presença do filho na escola. Ela responde com uma foto da pulseira do hospital.
 
-A informação existia. Estava na nota de voz, não na lista de envio. Aída pergunta quem autorizou, e dessa vez alguém sabe responder: Lia. Esperar a aprovação dela já tinha custado visitas; dispensar a aprovação custou aquilo. Que mudança enfrentaria os dois problemas sem fingir que um deles não existe?
+Caio olha a lista: a linha continua suspensa. Quem envia, porém, é o agente da Laila, pelo serviço que ela contratou para as três regionais. Toda noite, às oito, ele tira uma cópia da lista e trabalha nela, para não acordar os outros agentes. Era o combinado depois da noite dos créditos. Caio suspendeu no lugar certo, uma hora e meia tarde demais.
+
+Aída pergunta quem autorizou, e Lia sabe responder. Depois pergunta quem podia ter parado. Essa ninguém sabe. De quem é o botão de desligar de uma coisa que é de três?
 </div>
 
 <figure class="g-peca">
 <div class="g-peca-title">Desenho da volta <span>O que mudou entre a revisão e o envio</span></div>
 <ol class="gp-line">
 <li><strong>quinta, 19h</strong> Bia lê as onze mensagens. Lia aprova pelo celular.</li>
+<li><strong>quinta, 20h</strong> O agente da Laila copia a lista, como faz toda noite.</li>
 <li class="hot"><strong>quinta, 21h</strong> A outra dupla grava uma nota: um dos filhos foi internado.</li>
-<li><strong>sexta, 7h</strong> O agente envia as onze.</li>
+<li><strong>quinta, 21h30</strong> Caio suspende a linha, na lista.</li>
+<li class="hot"><strong>sexta, 7h</strong> O agente envia as onze, a partir da cópia das oito.</li>
 </ol>
-<div class="gp-queue big" role="img" aria-label="Onze mensagens: dez sem problema e uma que cobrou a mãe de um estudante internado"><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="b"></i></div>
-<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Onde estava a notícia da internação</th><th>Quem lia</th></tr></thead><tbody>
-<tr><td class="g">nota de voz da dupla</td><td>quem a gravou</td></tr>
-<tr><td class="x">lista de envio</td><td>o agente</td></tr>
+<div class="gp-queue big"><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="v"></i><i class="b"></i></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Onde estava a palavra "suspensa"</th><th>Quem lia</th></tr></thead><tbody>
+<tr><td class="g">lista do time</td><td>Caio, Bia e Lia</td></tr>
+<tr><td class="x">cópia das oito da noite</td><td>o agente que envia</td></tr>
 </tbody></table></div>
-<figcaption>A revisão valeu às sete da noite. Doze horas depois, o texto era o mesmo, e o caso não.</figcaption>
+<figcaption>Todo mundo fez a sua parte. A cópia existia por um bom motivo: era o conserto de outro problema, de duas semanas antes.</figcaption>
 </figure>
 
 Numa demonstração, pedi a um agente com acesso à minha agenda e ao meu e-mail que marcasse um almoço com uma colega, na segunda-feira. Ele entendeu de qual segunda eu falava, achou um horário livre, criou o evento e mandou o convite. Mandou duas vezes. Escreveu um texto que eu não pedi, da cabeça dele. E a conversa terminou com uma mensagem de erro, enquanto o registro marcava tudo como concluído.
@@ -61,10 +65,13 @@ O envio das sete da manhã não precisava de escolha nenhuma. Escrito como recei
 
 ```
 PARA CADA mensagem aprovada:
-    SE chegou nota nova depois da aprovação:   ← faltava isto
+    perguntar à lista, agora, como está o caso   ← faltava isto
+    SE foi suspensa OU chegou nota nova OU a lista não respondeu:
         parar e avisar
     enviar
 ```
+
+Repare na última parte da condição. "Não sei se foi suspensa" não é "não foi suspensa". Quando falta resposta, alguém precisa ter decidido antes para que lado o sistema cai. Aqui, ele não envia. Num alarme de incêndio, seria o contrário.
 
 A rédea é o que fica em volta: que funções ele pode chamar, o que o faz parar e quem é avisado. Separar funções ajuda aqui também. Enquanto "preparar e enviar" for uma coisa só, autorizar a primeira é autorizar a segunda. Em duas, o agente fica com preparar, e enviar pede uma chave que ele não tem.
 
@@ -93,7 +100,8 @@ A receita ganha duas linhas:
 ```
 PARA CADA mensagem aprovada:
     SE já está marcada como enviada: pular   ← nova
-    SE chegou nota nova depois da aprovação:
+    perguntar à lista, agora, como está o caso
+    SE foi suspensa OU chegou nota nova OU a lista não respondeu:
         parar e avisar
     enviar, junto com o código da mensagem
     marcar como enviada   ← nova
@@ -204,13 +212,13 @@ Achei excelente, por dois motivos. Primeiro, a empresa do outro lado foi esperta
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** um "talvez" virou certeza num resumo, e uma família saiu da fila antes da hora. O time criou o campo "a confirmar", passou a ligar cada resumo ao trecho do áudio e parou de gravar famílias.
-- **Em disputa:** revisar o texto basta quando o caso muda depois da revisão? Que espera dá para reduzir, e que decisão não cabe delegar com a informação que o agente tem?
+- **Onde estávamos:** uma professora contou que marca presença no quinto dia, para a família não receber visita. O time passou a contar quatro faltas em cinco dias, anunciou a mudança às escolas e criou o campo "a confirmar", para a dúvida não virar certeza no resumo.
+- **Em disputa:** revisar o texto basta quando o caso muda depois da revisão? E quem pode parar, sem pedir licença, uma coisa que três equipes usam?
 - **Caminhos na mesa:**
-  - *Bia:* manter o envio automático, com uma conferência de última hora às seis e meia. Tira a espera, mas alguém acorda cedo todo dia.
-  - *Caio:* tirar do agente o acesso de envio até existir um jeito testado de suspender. Evita repetir o erro, mas devolve o atraso.
-  - *Lia:* um rodízio de aprovação, para não depender dela. Divide o peso, mas mais gente precisa conhecer cada caso.
-- **O que o time fez, por enquanto:** o agente perdeu o acesso de envio no mesmo dia, e a aprovação entrou em rodízio. Caio construiu o botão de suspender e um teste: nota nova sobre a família, nenhuma mensagem sai. Lia ligou para a mãe, sem roteiro, e registrou no repositório que a autorização tinha sido dela.
+  - *Laila:* um botão só, na mão de quem envia. É rápido e tem dona, mas as outras duas equipes dependem de alguém atender o telefone às nove da noite.
+  - *Bia:* qualquer pessoa das três equipes pode parar tudo. A mensagem errada não sai, mas o susto de uma pessoa deixa sem aviso as famílias das três.
+  - *Caio:* a mensagem só sai se, na hora do envio, a lista confirmar que ela continua aprovada. Sem resposta, não sai. Dispensa o telefonema, mas traz de volta a dependência que a cópia tinha resolvido.
+- **O que o time fez, por enquanto:** a proposta do Caio, com metade da proposta da Bia. Qualquer pessoa suspende uma família; parar tudo pede duas. O agente da Laila deixou de trabalhar na cópia e passou a perguntar à lista, linha por linha, antes de enviar. Caio testou pelo lado ruim: tirou a lista do ar e conferiu que nada saía. A aprovação entrou em rodízio. Lia ligou para a mãe, sem roteiro, e registrou no repositório que a autorização tinha sido dela.
 - **Saldo da volta:** ficou pronto o botão de suspender, com teste. Custou 4 visitas.
 </div>
 
@@ -222,6 +230,7 @@ Achei excelente, por dois motivos. Primeiro, a empresa do outro lado foi esperta
 - **Capacidade e autorização:** conseguir executar uma ação não significa ter permissão para fazê-la naquele contexto.
 - **Acesso e instrução:** um pedido para tomar cuidado não substitui limites nas ferramentas e nos dados disponíveis.
 - **Idempotência:** repetir com o mesmo efeito de fazer uma vez só. Pesa em tudo o que sai para o mundo: mensagem, convite, pagamento.
+- **Condição de envio:** aprovada E NÃO suspensa, conferida na hora. Sem resposta, alguém já decidiu para que lado o sistema cai.
 - **Delegação e registro:** combinar quando agir, quando parar e como conferir o que aconteceu permite discutir autonomia sem aprovar tudo no escuro.
 
 Que diferença existe entre revisar uma mensagem e autorizar que ela seja enviada em qualquer situação?
@@ -232,21 +241,34 @@ Que diferença existe entre revisar uma mensagem e autorizar que ela seja enviad
 
 ## E no seu projeto?
 
-Escolha uma ação que gostaria de delegar. Simule uma mudança de situação entre preparar e executar, sem realizar o envio ou a alteração externa. Que informação faria a ação parar? Quem percebe se ela continua mesmo assim? Volte à regra de delegação: o que pode seguir sozinho e o que ainda precisa de outra decisão?
+**A virada desta semana:** a situação muda entre a sua aprovação e a execução, e existe uma cópia que não ficou sabendo.
+
+Escolha uma ação que gostaria de delegar e simule, sem enviar nem alterar nada de verdade. Aprove, mude o caso e veja o que o agente faz. Depois faça a pergunta mais chata: onde mais essa informação está copiada, e quem avisa a cópia?
+
+Escreva a condição de execução com E, OU e NÃO, e diga o que acontece quando falta informação. Por fim, peça a alguém que não construiu nada que desligue tudo. Quanto tempo levou?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade (25 min) — o pior dia
+#### Com IA (40 min): façam a manchete acontecer
 
-Em grupos, escolham um agente hipotético para a organização de vocês (atendimento, financeiro, RH). Listem: o que ele precisa enxergar? O que precisa fazer? Depois escrevam a manchete do pior dia possível ("Agente de RH envia planilha de salários para…"). Por fim, redesenhem o acesso para que essa manchete seja impossível, e não apenas improvável.
+Cada grupo monta um agente que prepara e "envia" uma ação do projeto, *em simulação*, com a condição de envio escrita em uma linha. Outro grupo escreve a manchete do pior dia possível ("Agente de RH envia planilha de salários para…") e tenta fazê-la acontecer: muda o caso depois da aprovação, trabalha numa cópia antiga, tira a lista do ar no meio. Consertem até a manchete ficar impossível, e não apenas improvável.
+
+#### Parar (10 min): quando vocês pararam de ler?
+
+Em que mensagem vocês deixaram de ler uma por uma? O que fez a confiança subir? Alguma coisa tinha mudado, de fato, ou só o cansaço?
+
+#### Defender (30 min): quem desliga?
+
+Três equipes usam o mesmo serviço, e às nove da noite alguém percebe um erro. Um grupo defende que *qualquer pessoa* pode parar tudo; outro, que só *quem opera*; o terceiro, que a *máquina* confere sozinha, na hora. **A virada:** o aviso das nove era engano, e parar tudo deixou trezentas famílias sem mensagem. Alguém muda de posição?
 
 #### Perguntas de discussão
 
 - Quem, na sua organização, deveria ser uma das "duas pessoas que aprovam"? Por quê?
-- Se um agente seu enviar um e-mail errado para um cliente, de quem é a responsabilidade?
+- Se um agente seu enviar um e-mail errado para um cliente, de quem é a responsabilidade? E se quem enviou foi a cópia de outra equipe?
+- A cópia da Laila era a solução de um problema anterior. Como se lembra disso na hora de consertar o próximo?
 - Em que situações contornar um bloqueio técnico seria aceitável? Quem decide?
 
 </details>

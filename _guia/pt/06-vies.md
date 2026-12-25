@@ -15,7 +15,7 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **A jornada da Lia** · cena 6
 
-Junho. Trinta e sete nomes, vinte e quatro visitas. Caio tira o modelo da gaveta só para comparar. Ordenada pela pontuação, a fila põe o noturno inteiro no alto, em vermelho, inclusive quem não tinha faltado naquele mês. "Isso pode mostrar onde falta apoio", diz ele. "Ou repetir quem a rede já espera que fracasse", responde Bia. A pontuação sai.
+Meio de setembro. Trinta e sete nomes, vinte e quatro visitas. Caio tira o modelo da gaveta só para comparar. Ordenada pela pontuação, a fila põe o noturno inteiro no alto, em vermelho, inclusive quem não tinha faltado naquele mês. "Isso pode mostrar onde falta apoio", diz ele. "Ou repetir quem a rede já espera que fracasse", responde Bia. A pontuação sai.
 
 Fica a ordem das faltas seguidas, que ninguém acha injusta. Bia confere quem sobrou no fim das últimas três semanas: quase sempre as mesmas treze famílias, onze delas do noturno. As duplas trabalham até as seis. Às seis, quem estuda à noite está saindo do trabalho. A dupla bate, ninguém atende, e a família volta para o fim. Nenhuma linha da planilha mandava fazer isso.
 
@@ -53,6 +53,8 @@ Vale brincar com o experimento até perceber três coisas: dado enviesado gera m
 Não. O samoieda aparece em qualquer coleta. Um grupo de estudantes de uma turma minha queria validar um aplicativo de nutrição. Gente disciplinada, de academia. Mandaram o formulário para as amizades — do mesmo perfil — e para a família. Umas cem pessoas disseram que tinham interesse. Usaram três ou quatro, e só quando alguém lembrava.
 
 A fila da Lia é outro caso sem modelo nenhum. A planilha não dizia "noturno por último". Quem dizia era o horário das duplas.
+
+E o time tinha uma frase que soava bem: "toda semana, vinte e quatro famílias recebem visita". Verdade. Só que ela não diz que *toda família* recebe visita em *alguma semana*. As palavras são quase as mesmas, em outra ordem, e a diferença são treze famílias. Nenhuma planilha acusa isso.
 
 Tem problema fazer pesquisa enviesada? Não, desde que você saiba que está enviesada. O problema é esquecer disso na hora de concluir — ou de treinar alguma coisa em cima.
 
@@ -137,21 +139,36 @@ O que você precisaria saber para distinguir uma diferença relevante de um trat
 
 ## E no seu projeto?
 
-Quem aparece nos seus exemplos e quem ficou de fora? Experimente um caso fictício que contrarie o perfil mais comum. A ordem, o texto ou a recomendação mudaram? Uma comparação dessas pode levantar uma suspeita; não certifica ausência de viés. Com quem você precisaria conversar antes de decidir o que mudar?
+**A virada desta semana:** a última pessoa da fila do seu projeto escreve para você. Ela espera há mais tempo do que todo mundo e quer saber qual é a regra.
+
+Primeiro, descubra quem é. Toda lista tem uma ordem, mesmo quando ninguém escolheu. Peça ao agente três ordens diferentes para o mesmo trabalho e, em cada uma, quem fica entre os últimos. São as mesmas pessoas?
+
+Escolha uma ordem e responda a quem escreveu. Que parte da resposta você preferia não ter de escrever?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade (25 min) — auditoria relâmpago
+#### Com IA (35 min): oito semanas de fila
 
-Em grupos, escolham um sistema automatizado que afeta a vida da turma (seleção de currículos, análise de crédito, moderação de rede social, catraca com reconhecimento facial). Respondam em um cartaz: (1) com que dados isso provavelmente foi treinado? (2) quem aparece pouco nesses dados? (3) o que acontece com essa pessoa quando o sistema erra? (4) existe uma pessoa que pode reverter?
+Peçam ao agente uma simulação: sessenta pessoas na lista, vinte e quatro vagas por semana, gente nova chegando, oito semanas. Cada pessoa tem um turno, e a regra da fila *não olha* o turno. Comparem três ordens diferentes: quem mais espera em cada uma, e de que turno é? Depois procurem uma ordem que corte pela metade a maior espera e digam quem paga por isso.
+
+#### Parar (10 min): justa por qual medida?
+
+O agente chamou alguma ordem de "justa", "ótima" ou "equilibrada"? Por qual conta? Quem escolheu essa conta, vocês ou ele?
+
+#### Defender (30 min): a fila em julgamento
+
+Cada grupo defende a sua ordem em dois minutos. Outro grupo fala por quem ficou por último nela, com turno, trabalho e motivo inventados. **A virada:** as vagas caem pela metade. A ordem continua justa? A turma vota. Quem perdeu a votação escreve a frase do mural que explica a regra a quem espera.
+
+Para quem está em cálculo: se entra mais gente por semana do que sai, que forma tem a fila? O que precisa mudar para a curva virar?
 
 #### Perguntas de discussão
 
-- No caso da prisão por reconhecimento facial, onde estava o erro: no algoritmo, nos dados ou na decisão de prender? Dá para separar?
 - Um sistema com 99% de acerto é bom? Depende de quem está no 1%?
+- No caso da prisão por reconhecimento facial, onde estava o erro: no algoritmo, nos dados ou na decisão de prender? Dá para separar?
+- Pense num sistema que afeta a turma: currículo, crédito, moderação, catraca. Existe alguém que possa reverter uma decisão? Como se chega a essa pessoa?
 - Você já foi o "labrador preto" de algum sistema?
 
 </details>

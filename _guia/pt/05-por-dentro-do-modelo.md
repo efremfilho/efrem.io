@@ -118,6 +118,8 @@ O controle que você mexeu chama-se **temperatura**. No experimento, baixá-la c
 
 Volte à cena da Lia. O assistente recebeu três informações: a idade, o turno e o dia da falta. Não recebeu nem buscou registros que sustentassem as causas que acrescentou. Podia produzir uma explicação que combinasse com o assunto; não tinha evidência para atribuí-la àquela pessoa.
 
+Há um escorregão de lógica aí, e ele é nosso antes de ser da máquina. Quem perde o interesse pela escola costuma faltar. O estudante falta. Logo, perdeu o interesse? O `SE` não anda de ré. Muita coisa faz alguém faltar às sextas: um ônibus, um emprego, uma criança para cuidar. O [capítulo 7](/ia/pensamento-computacional/) volta a isso com calma.
+
 E a explicação combinava até demais. Uma [avaliação da Busca Ativa Escolar](https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf), estratégia de verdade usada em todo o Brasil, achou "desinteresse pela escola ou estudo" em 45,2% dos registros de motivo. Ali quem escreveu foi gente, e a própria avaliação desconfia: o número foge das tendências nacionais e pode indicar limites na coleta. "Desinteresse" é a palavra que sai fácil, para o modelo e para nós.
 
 Escrever a linha que falta pode ser mais simples do que parece. Ponha cada frase do relatório numa coluna e a origem dela na coluna ao lado: `=SE(B2="";"perguntar na visita";"pode usar")`. Em software, isso se chama **validação**: conferir uma coisa antes de deixá-la seguir. A fórmula não sabe se a origem é boa. Sabe se existe, e isso já teria segurado o parágrafo da Lia.
@@ -204,23 +206,39 @@ Por que uma explicação coerente pode continuar sem fundamento?
 
 ## E no seu projeto?
 
-Escolha uma afirmação que entrou no seu projeto porque parecia convincente. Como você a conferiria fora da conversa com o modelo? Se não conseguir, o que pode continuar como hipótese e o que precisa sair da entrega? Faça essa mudança e observe o que ela obriga a repensar.
+**A virada desta semana:** uma frase do seu projeto, bem escrita e convincente, vai ser lida por quem decide. Ninguém lembra de onde ela veio.
+
+Grife o que você já escreveu: o que tem fonte, o que alguém contou, o que o modelo acrescentou. Escolha a frase mais convincente entre as que ficaram sem origem e tente conferir fora da conversa.
+
+Não deu? Escreva como ela ficaria em forma de pergunta. A entrega aguenta sem ela? Se a decisão dependia dessa frase, o que você faz amanhã cedo?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade (20 min) — a turma como modelo
+#### Para aquecer (10 min): a turma como modelo
 
-Escreva no quadro o começo de uma frase ("O maior problema da nossa cidade é…"). Cada pessoa anota, sem mostrar, a palavra seguinte. Contem as respostas no quadro: essa é a distribuição. Agora sorteiem uma (com um dado ou um aplicativo), acrescentem à frase e repitam por cinco rodadas. Depois, façam de novo escolhendo sempre a mais votada. Comparem os dois textos.
+Escrevam no quadro o começo de uma frase ("O maior problema da nossa cidade é…"). Cada pessoa anota a palavra seguinte, sem mostrar. Contem, sorteiem uma, acrescentem, repitam. Depois refaçam escolhendo sempre a mais votada e comparem os dois textos.
+
+#### Com IA (35 min): a fonte existe e diz isso?
+
+Peçam a dois assistentes a mesma página sobre o problema do projeto, com fontes. Abram *todas*. Classifiquem cada afirmação: a fonte existe e sustenta; existe e diz outra coisa; não existe; não há fonte. Façam a conta para cada assistente. Onde os dois erraram igual?
+
+#### Parar (10 min): em que momento vocês quase aceitaram?
+
+Escolham a afirmação errada mais convincente. O que nela parecia conferido: um número, um nome, o tom? Quanto tempo levaria para achar esse erro com o prazo apertado?
+
+#### Defender (25 min): vai ou não vai?
+
+Quem decide chega e tem três minutos. Cada grupo diz o que manda, o que corta e o que vira pergunta, sem abrir a tela. **A virada:** a frase que vocês cortaram era justamente a que garantia a verba.
 
 #### Perguntas de discussão
 
 - A frase produzida pela turma é "verdadeira"? De quem é a opinião que ela expressa?
-- Se a turma fosse composta só por pessoas de um bairro, o que mudaria na distribuição?
 - Em que tarefas do seu trabalho você quer o sorteio? Em quais ele seria inaceitável?
-- Como você conferiria uma resposta sobre um assunto que você não domina?
+- Como você conferiria uma resposta sobre um assunto que não domina?
+- Um relatório com uma frase errada ajuda a conseguir verba para uma coisa boa. Quem deveria reclamar?
 
 </details>
 

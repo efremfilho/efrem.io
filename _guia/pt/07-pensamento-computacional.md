@@ -89,6 +89,53 @@ Duas coisas valem ouro nesse exercício. A primeira: o número cinco. Ele não �
 
 Desenhar fluxo não depende de ferramenta de arrastar caixinha. É pensar algoritmicamente, e continua sendo o que eu entrego aos agentes para implementarem. Duas regras de bolso que trago daquele tempo: todo fluxo começa com um **gatilho** (alguém clicou, chegou um arquivo, deram sete da manhã), e **um fluxo tem que caber numa página**. Não coube? São dois fluxos. Quando um pedaço vive quebrando, eu troco só aquele pedaço.
 
+## Que frase cabe no losango?
+
+O losango do fluxo só aceita um tipo de frase: a que é verdadeira ou falsa. "Ian falta muito" não cabe, porque ninguém sabe a partir de quanto. "Ian faltou nas quatro últimas sextas" cabe. O primeiro trabalho da **lógica** é esse, e é de gente: transformar uma impressão numa frase que dê para conferir.
+
+Depois vêm três palavras que você já usa o dia inteiro:
+
+- **E** só dá verdadeiro se as duas partes forem verdadeiras. Estreita a lista.
+- **OU** dá verdadeiro se pelo menos uma for. Alarga a lista.
+- **NÃO** vira a frase do avesso.
+
+As três regras do time são um OU:
+
+<figure class="g-sheet">
+<div class="g-sheet-bar"><span>E2</span><code>=OU(B2&gt;=5;C2&gt;=7;D2&gt;=4)</code></div>
+<div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th class="out">E</th><th class="out"></th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Código</td><td>Faltas seguidas</td><td>Faltas em 30 dias</td><td>Semanas seguidas, mesmo dia</td><td class="out">com OU</td><td class="out">e se fosse E?</td></tr>
+<tr><th>2</th><td>E-014</td><td>6</td><td>6</td><td>2</td><td class="out">VERDADEIRO</td><td class="out">FALSO</td></tr>
+<tr><th>3</th><td>E-037</td><td>2</td><td>8</td><td>2</td><td class="out">VERDADEIRO</td><td class="out">FALSO</td></tr>
+<tr class="hit"><th>4</th><td>E-061 (Ian)</td><td>1</td><td>4</td><td>4</td><td class="out">VERDADEIRO</td><td class="out">FALSO</td></tr>
+<tr class="no"><th>5</th><td>E-083</td><td>1</td><td>1</td><td>1</td><td class="out">FALSO</td><td class="out">FALSO</td></tr>
+<tr><th>6</th><td>E-102</td><td>5</td><td>9</td><td>4</td><td class="out">VERDADEIRO</td><td class="out">VERDADEIRO</td></tr>
+</tbody></table></div>
+<figcaption>Uma palavra muda a lista inteira. Com OU, entram quatro pessoas. Com E, sobra uma, e Ian volta a sumir.</figcaption>
+</figure>
+
+Em planilha e em código, isso é tudo o que cabe dentro de um `SE`. O difícil é que o português não avisa quando muda de ideia:
+
+- **"Ou" tem dois sentidos.** Em "café ou chá?", espera-se um dos dois. Para o computador, OU aceita os dois juntos.
+- **"E" às vezes é OU.** "Me traga quem é do diurno e do noturno" quer dizer os dois grupos. Escrito como `turno é diurno E turno é noturno`, não traz ninguém: nenhuma pessoa estuda nos dois.
+- **O SE não anda de ré.** "Se faltou cinco seguidas, entra na lista" não diz que todo mundo da lista faltou cinco seguidas. Também não diz que quem não faltou cinco está bem. Ian está nas duas exceções.
+- **O contrário de "todas" não é "nenhuma".** "Nem todas as escolas mandaram a frequência" quer dizer que pelo menos uma não mandou. Pode ser uma, podem ser onze.
+
+<div data-widget="logica"></div>
+
+Se você tropeçou em alguma, a companhia é boa. [Um grupo entrevistou sete estudantes](https://doi.org/10.1145/1404520.1404527) de computação e engenharia que tinham acabado de passar numa disciplina de circuitos digitais. Pediu que traduzissem frases do inglês para lógica. No "se… então…", ninguém acertou. São sete pessoas, não uma medida do mundo, mas eram pessoas aprovadas.
+
+A IA também escorrega, e num lugar parecido. [Pesquisadores do Google DeepMind](https://doi.org/10.1093/pnasnexus/pgae233), parte interessada, deram os mesmos problemas de lógica a gente e a modelos de linguagem. Os dois acertaram mais quando a conclusão combinava com o que já se acredita sobre o mundo, e menos quando não combinava. Por isso, antes de aceitar uma condição escrita por um agente, vale pedir casos, e não explicação:
+
+```
+Escreva a regra em uma linha, só com E, OU e NÃO.
+Mostre um caso que entra por cada parte e um que não entra por nenhuma.
+Mostre o caso mais esquisito em que a regra dá um resultado que eu não esperaria.
+E quando faltar informação, o que acontece?
+```
+
+E o loop? Ele vive dessa mesma frase. Uma condição diz quem entra a cada volta; outra diz quando parar. "Repita até a tabela acabar" termina. "Repita até ninguém mais faltar" pode não terminar nunca. No [capítulo 16](/ia/casos-reais/), o time descobre que escreveu a primeira e esqueceu a segunda.
+
 ## Quem mapeia processo já faz engenharia de software?
 
 Em boa parte, sim. Quem já encheu uma parede de papel colorido para entender como um pedido anda dentro de uma organização tomou as mesmas decisões que um time de software toma. Só deu outros nomes a elas:
@@ -97,7 +144,7 @@ Em boa parte, sim. Quem já encheu uma parede de papel colorido para entender co
 |---|---|---|
 | Uma caixa com um verbo | **Função**: faz uma coisa e tem nome | contar as faltas |
 | A seta entre duas caixas | **Dado** que passa de uma para a outra, num formato combinado | código, turno e a regra pela qual a pessoa entrou |
-| O losango | **Condicional** | cinco seguidas? sete alternadas? mesmo dia? |
+| O losango | **Condicional**, com E, OU e NÃO | cinco seguidas OU sete em trinta dias OU mesmo dia? |
 | A seta que volta | **Loop** | toda semana, com a frequência nova |
 | A raia de cada área | **Módulo**: quem cuida do quê | a escola, o time, as duplas |
 | A passagem de uma raia para a outra | **Interface**; se for outro computador, API | o arquivo que a escola manda |
@@ -278,6 +325,7 @@ Quem quer mudar alguma coisa construindo com tecnologia precisa de duas pernas: 
 - **Decompor e abstrair:** separar o problema em partes e escolher o que importa para aquela tarefa.
 - **Variável e função:** dar nome a um valor e a um trabalho que pode ser chamado de novo.
 - **Condicional e loop:** decidir conforme uma regra e repetir uma ação. O fluxo ajuda a enxergar os dois, e o `PROCV` também.
+- **Lógica:** uma regra é uma frase verdadeira ou falsa. E estreita, OU alarga, NÃO vira do avesso, e o SE não anda de ré.
 - **Uma caixa, um verbo:** separar funções para pedir, testar e trocar uma de cada vez. Um bom mapa de processo já faz isso.
 - **API:** uma função que mora em outro computador; pede-se por uma entrada combinada.
 - **Limite e conferência:** dizer o que o sistema não faz, e como alguém vai conferir, também é desenhar.
@@ -290,29 +338,38 @@ Se a tela mostra um total errado, como essas distinções ajudam a formular um p
 
 ## E no seu projeto?
 
-Desenhe o caminho de uma entrada até uma entrega do seu projeto. Onde existe uma condição, uma repetição ou uma troca com outro serviço? Peça ao agente que explique como isso aparece na versão que você já fez. Escolha uma parte para mudar e confira o efeito: o desenho ajudou a prever o que aconteceria?
+**A virada desta semana:** duas pessoas do projeto usam a mesma palavra para coisas diferentes. "Urgente", "atendido", "em dia": quase todo projeto tem uma.
+
+Peça a cada uma que escreva a regra como uma condição, com E, OU e NÃO, sem falar com a outra. Dê as duas ao agente e peça dez casos: quem entra pelas duas, quem entra só por uma, quem não entra por nenhuma. Os que entram só por uma são a conversa que faltava.
+
+Depois dela, desenhe o caminho inteiro, da entrada à entrega, em uma página, e ponha a regra combinada no losango. Que pergunta o desenho fez aparecer que a conversa não tinha feito?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade 1 (20 min) — o café em algoritmo
+#### Para aquecer (10 min): o café em algoritmo
 
-Cada dupla escreve o passo a passo para preparar um café coado, para alguém que nunca viu uma cozinha. Troquem as folhas com outra dupla, que deve executar **literalmente** o que está escrito (em mímica). Onde a execução trava, falta um passo, uma decisão ou uma definição.
+Cada dupla escreve o passo a passo de um café coado para quem nunca viu uma cozinha. Outra dupla executa *literalmente*, em mímica. Onde trava, falta um passo, uma decisão ou uma definição.
 
-#### Atividade 2 (60 min, em laboratório) — do mapa à planilha
+#### Com IA (45 min): falta serviço onde?
 
-Cenário: vocês assessoram uma prefeitura que quer saber onde faltam serviços públicos (ou uma rede de farmácias que quer saber onde abrir uma loja). A missão é mapear os estabelecimentos de uma região a partir de uma base aberta ou de um serviço de mapas e devolver uma planilha. Antes de abrir qualquer ferramenta, entreguem no papel: (1) o problema decomposto; (2) o fluxo em até oito passos; (3) o mini-PRD de sete linhas. Só então peçam o código a um assistente, em um caderno de código on-line. Critério de avaliação: **cada pessoa do grupo consegue explicar o que cada bloco do script faz**.
+Vocês assessoram uma prefeitura que quer saber onde faltam serviços públicos, ou uma rede de farmácias que quer saber onde abrir uma loja. Com uma base aberta ou um serviço de mapas, montem a planilha dos estabelecimentos de uma região. No papel, antes do código: o fluxo em uma página e o mini-PRD de sete linhas. Escrevam "aqui falta serviço" como uma condição, com E, OU e NÃO, e rodem. Depois troquem um OU por um E. Que bairros entram e saem do mapa?
 
-#### Atividade 3 (15 min) — prever antes de rodar
+#### Parar (10 min): prever antes de rodar
 
-Mostre um script curto, gerado por um assistente. Antes de executar, cada pessoa escreve o que acha que vai sair. Rodem. Depois mudem um valor, troquem o nome de uma variável em um lugar só e tirem um acento de um texto comparado em um `if`: o que quebrou, e o que a mensagem de erro diz?
+Um grupo projeta um trecho do script que o agente fez. Antes de executar, cada pessoa escreve o que acha que vai sair. Rodem, mudem um valor, troquem o nome de uma variável em um lugar só. O que quebrou, e o que a mensagem de erro diz?
+
+#### Defender (25 min): a mesma palavra, três regras
+
+Ponham os mapas lado a lado. Os dados são os mesmos; as regras, não. Em que bairro os grupos discordam, e quem ganha com cada regra? **A virada:** só há dinheiro para um bairro. Alguém troca uma palavra da condição, e o bairro dessa pessoa passa a ser o primeiro. Vocês perceberiam?
 
 #### Perguntas de discussão
 
 - No fluxo da Lia, quem deveria decidir o número de faltas que dispara o contato? Com base em quê?
-- As três regras do time acham sessenta e um nomes, e as visitas são vinte e quatro. O que muda se a regra for mais larga? E se for mais estreita?
+- Diga uma frase do seu dia em que "ou" significa "um dos dois" e outra em que significa "pelo menos um". O computador entenderia qual?
+- "Nem todas as escolas responderam." O que dá para concluir? E o que não dá?
 - O que é mais difícil de escrever no mini-PRD do seu trabalho: o que entra, as regras ou o que o sistema **não** faz? Por quê?
 
 </details>
@@ -329,14 +386,18 @@ Matt Pocock vende cursos e ferramentas de programação com IA e divulga um curs
 
 O comportamento do `PROCV` foi conferido na ajuda do Google (Google, [s. d.]): sem o último argumento, vale a correspondência aproximada, que pressupõe a coluna em ordem; com `FALSO`, a exata; com mais de um registro igual, volta o primeiro. O erro de "não achei" aparece como `#N/D` ou `#N/A`, conforme a planilha. A tabela que liga mapa de processo e engenharia de software é uma construção didática deste guia.
 
+Sobre lógica: Herman *et al.* (2008) entrevistaram sete estudantes de graduação que tinham concluído, no ano anterior, uma disciplina de circuitos digitais. No resultado sobre a condicional, no original: "no subject was able to correctly translate or interpret the statement"; todos menos um reconheceram a forma "se A, então B". O mesmo artigo observa que, no inglês do dia a dia, "or" costuma excluir os dois juntos. De Lampinen *et al.* (2024) foram lidos o resumo e os resultados, na versão de acesso aberto. A tabela com os cinco casos é inventada; as três regras são as da história.
+
 #### Referências
 
 - BRASIL. Ministério da Educação. Conselho Nacional de Educação. Câmara de Educação Superior. **Resolução nº 5, de 14 de outubro de 2021**. Institui as Diretrizes Curriculares Nacionais do Curso de Graduação em Administração. Brasília, DF: MEC, 2021. Disponível em: <https://portal.ufrrj.br/wp-content/uploads/2016/10/rces005_21.pdf>. Acesso em: 13 nov. 2026.
 - BRENNAN, Karen; RESNICK, Mitchel. **New frameworks for studying and assessing the development of computational thinking**. Trabalho apresentado na reunião anual da American Educational Research Association, Vancouver, 2012. Disponível em: <http://scratched.gse.harvard.edu/ct/files/AERA2012.pdf>. Acesso em: 24 dez. 2026.
 - DENNY, Paul *et al.* **Computing education in the era of generative AI**. [*S. l.*]: arXiv, 2023. DOI: <https://doi.org/10.48550/arXiv.2306.02608>. Acesso em: 15 nov. 2026.
 - GOOGLE. **PROCV**. Ajuda do Editores de Arquivos Google, [s. d.]. Disponível em: <https://support.google.com/docs/answer/3093318?hl=pt-BR>. Acesso em: 25 dez. 2026.
+- HERMAN, Geoffrey L.; KACZMARCZYK, Lisa; LOUI, Michael C.; ZILLES, Craig. Proof by incomplete enumeration and other logical misconceptions. *In*: INTERNATIONAL COMPUTING EDUCATION RESEARCH WORKSHOP, 4., 2008, Sydney. **Proceedings** […]. New York: ACM, 2008. p. 59-70. DOI: <https://doi.org/10.1145/1404520.1404527>. Acesso em: 25 dez. 2026.
 - JOINVILLE. Secretaria de Educação. **Protocolo de busca pró-ativa da educação básica de Joinville**. Joinville, 2024. Disponível em: <https://www.joinville.sc.gov.br/wp-content/uploads/2024/11/Protocolo-de-Busca-Pro-ativa-da-Educacao-Basica-de-Joinville.pdf>. Acesso em: 24 dez. 2026.
 - LAKHANI, Karim R. **Harvard AI professor**: the people most at risk from AI aren't who you think. Entrevista ao canal Silicon Valley Girl. [*S. l.*], 30 out. 2026. 1 vídeo (52 min). Disponível em: <https://www.youtube.com/watch?v=vFOnDsy58NU>. Acesso em: 13 nov. 2026.
+- LAMPINEN, Andrew K. *et al.* Language models, like humans, show content effects on reasoning tasks. **PNAS Nexus**, [*s. l.*], v. 3, n. 7, pgae233, 2024. DOI: <https://doi.org/10.1093/pnasnexus/pgae233>. Acesso em: 25 dez. 2026.
 - MARANHÃO FILHO, Éfrem. **Capítulo 3: a autonomia é o diferencial, não a velocidade**. [*S. l.*]: efrem.io, 1 abr. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/chapter-3-autonomy-not-speed/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Capítulo 7: aprendendo código como efeito secundário**. [*S. l.*]: efrem.io, 2 maio 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/chapter-7-learning-code-as-a-side-effect/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Como ensinar a usar IA criticamente? Um pedido de ajuda**. [*S. l.*]: efrem.io, 13 jul. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/how-to-teach-critical-use-of-ai/>. Acesso em: 17 nov. 2026.

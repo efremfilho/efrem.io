@@ -15,11 +15,13 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **Lia's journey** · scene 11
 
-Week twelve, classes are back. On Tuesday, a pair goes to Ian's home to find out what happened with Fridays. On Thursday, the other pair knocks on the same door, with the same questions. His grandmother answers: "don't you people talk to each other?"
+Week eleven, classes are back. On Tuesday, a pair goes to Ian's home to find out what happened with Fridays. On Thursday, the other pair knocks on the same door, with the same questions. His grandmother answers: "don't you people talk to each other?"
 
-Both were following "the protocol." One had the field form, in which the same pair stays with a family to the end. The other had the newest version, in which whoever is closest goes. The instruction page didn't say which one applied: that was one of the lines Lia cut in May to fit it on one sheet.
+Both were following "the protocol." One had the field form, in which the same pair stays with a family to the end. The other had the newest version, in which whoever is closest goes. The instruction page didn't say which one applied: that was one of the lines Lia cut in August to fit it on one sheet.
 
 Caio asks the agent: "compare the two sets of guidance and show where they diverge, with the page." Three differences come back. Bia checks and finds a fourth, in a paper annex that was never digitized.
+
+In the middle of this, the new list comes out. The five-absence rule, which used to find thirty-seven names, finds thirty-one. Caio sends the number to the group with an exclamation mark. "It's working!" Bia asks by which of the two protocols.
 
 The search showed the fight. It didn't say who could end it: that's up to the department, and the answer only comes next week. Tomorrow, at eight, a school is expecting guidance. What do they tell it?
 </div>
@@ -131,19 +133,19 @@ If you can answer all five, the technical part is the smallest part. If you can'
 <div class="gp-box"><span class="gp-k">Tuesday, Ian's home</span><p>pair 1, with the form</p></div>
 <div class="gp-box bad"><span class="gp-k">Thursday, same home</span><p>pair 2, with the new version</p><p class="gp-hand">"don't you people talk to each other?"</p></div>
 </div>
-<figcaption>Neither pair got the protocol in its hands wrong. The line that said which one applied had been cut in May.</figcaption>
+<figcaption>Neither pair got the protocol in its hands wrong. The line that said which one applied had been cut in August.</figcaption>
 </figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Lia's logbook**
 
-- **Where we were:** during the recess, the team put the absence limit in a single place and took some of the exceptions off Lia: any pair can decide three situations, and the rest went into a rota. That left one week to put together the demonstration screen.
+- **Where we were:** during the recess, the team put the absence limit in a single place, and the message to schools started explaining the rule. Any pair can decide three of the exceptions, and the rest went into a rota. The demonstration is a week away.
 - **In dispute:** does finding the document settle the question, or only show that there are two versions? Who has the authority to say which one applies?
 - **Paths on the table:**
   - *Caio:* put every version into the search, each one labeled. It shows the divergences, but an answer can still mix two rules.
   - *Bia:* the field form applies until the department decides. Nobody stops, but it may prolong outdated guidance.
   - *Lia:* where there's a conflict, the search doesn't answer and says to ask Iara. It doesn't fake authority, but it leaves schools waiting.
-- **What the team did, for now:** a search that shows document, version, and page, with the stop Lia proposed. The deleted line went back onto the instruction page. The eight o'clock school waited two days. Someone from the pair called Ian's grandmother and apologized.
+- **What the team did, for now:** a search that shows document, version, and page, with the stop Lia proposed. The deleted line went back onto the instruction page. The eight o'clock school waited two days. Someone from the pair called Ian's grandmother and apologized. The drop from thirty-seven to thirty-one went into the repository as good news, with no explanation.
 - **Balance of the round:** the protocol search is ready, with page and version. It cost 3 visits: the repeated one and two that waited for an answer.
 </div>
 
@@ -163,23 +165,41 @@ If an answer cites a real document and is still wrong, where would you look for 
 
 ## What about your project?
 
-Choose a recurring question in your project and identify the material that should help answer it. Request the answer with the passages used, and open those passages. Do they support the conclusion? If two sources disagree, who can resolve the difference — and what can you deliver in the meantime?
+**This week's twist:** two good sources say different things, and somebody expects your answer tomorrow at eight.
+
+Choose a question that keeps coming back in the project. Gather the materials that should answer it and ask for the answer with the passages used. Open the passages. Do they support the conclusion?
+
+If two sources disagree, find out who has the authority to break the tie. While that person doesn't reply, write what you say at eight: what can already be done, what can't, and when you'll come back with the answer.
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity (30 min) — the human library
+#### Warm-up (15 min): the human library
 
-Hand out a four- or five-page set of regulations (your own institution's will do), cut up into paragraphs, one per person. One pair asks questions out loud. Anyone who thinks their paragraph answers the question raises a hand; the class picks two at most; a third person answers using only what was read. Include, on purpose, a question the regulations don't answer.
+A four- or five-page set of regulations, cut into paragraphs, one per person. One pair asks questions out loud. Anyone who thinks their paragraph answers raises a hand; the class picks two at most; a third person answers using only what was read.
+
+#### With AI (40 min): ten questions, three with no answer
+
+With the agent, build a search over two or three public documents about the project's problem that answers with the passage and the page. Write ten questions: four with an answer, three on which the documents disagree, and three that none of them answers. Run it and fill in the table: got it right, got it wrong, should have stayed quiet. Change one thing only and run it again.
+
+#### Stop (10 min): was the wrong one better written?
+
+On which of the ten did you almost accept the wrong answer? Who opened the page cited, and who only saw that a page was cited?
+
+#### Defend (25 min): the eight o'clock desk
+
+Someone arrives with a question that falls exactly where the documents disagree. Two minutes to answer, no screen, and "it depends" is not enough. **The twist:** whoever breaks the tie only replies next week, and the same person comes back to the desk. What changed in the answer?
+
+To close, open the guess from chapter 2. Was the line you cut missed?
 
 #### Discussion questions
 
-- On which question did too many people raise their hands? What does that say about how the text was cut?
-- When the answer didn't exist, did anyone try to answer anyway? Why?
+- On which library question did too many people raise their hands? What does that say about how the text was cut?
 - In your organization, which document does everyone cite while nobody knows which version is in force?
 - Who should be able to ask, but shouldn't be able to read everything?
+- After the recess, the rule that used to find thirty-seven names started finding thirty-one. Write four explanations. Which one did the team celebrate?
 
 </details>
 

@@ -176,22 +176,35 @@ If you replace names with codes, what still needs investigating before treating 
 
 ## What about your project?
 
-Follow one piece of data through your project: where does it come from, where does it pass, who can see it, and where is it stored? Try the same task with a fictional example or less information. What stopped working? What data were you requesting without needing it for this delivery?
+**This week's twist:** someone who appears in your data asks to see everything you keep about them. And wants to know why.
+
+Follow one piece of data through the project: where it comes from, where it passes, who can see it, where it is stored. Then write the answer, in half a page, without a single technical term. At which column did the explanation get difficult?
+
+Redo the same task without that column, or with a made-up example. What really stopped working, and what did you only think you needed?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity (20 min) — data hunt
+#### With AI (35 min): with no name, can you still tell who it is?
 
-Ask each person to open their phone's photo gallery, pick a photo taken on the street or at work (without showing it to anyone), and count how many pieces of **other people's** personal data appear in it. Share only the counts and the types. Then do the same with the last conversation they had with an AI assistant.
+Ask the agent for a *made-up* dataset with three hundred people and no names: school, shift, neighborhood, date of birth, absences. Give another group three facts about one of them, the kind a neighbor would know. How many rows are left? Then find out which combination of columns leaves the most people alone in the spreadsheet, and change the dataset until nobody is alone. Does the original task still work?
+
+#### Stop (10 min): useful to whom?
+
+Which column did you keep because the agent said it was useful? Did anyone ask useful for what? And, along the way, did anyone think of pasting real data?
+
+#### Defend (25 min): the phone call
+
+Four chairs: whoever pasted the spreadsheet into the assistant, the mother who gets the call, the technology department, and whoever coordinates the partnership. The call happens out loud, and the rest of the class only listens. **The twist:** in the middle of the conversation, the mother asks "and who else saw it?", and nobody knows. Do it again with the case of one group's project. What was said in the second call that was missing in the first?
 
 #### Discussion questions
 
-- A social media profile photo is public. Does that authorize using it to train facial recognition?
-- Your coworker pasted the team's salary spreadsheet into a chatbot to "format it faster." What went wrong, and at what moment?
+- A social network profile photo is public. Does that authorize using it to train facial recognition?
 - Why did the authority order the models deleted, and not just the photos?
+- Choose a photo you took in the street. How much data about *other people* is in it?
+- Lia's team stopped storing names. Who does that protect, and who now has more work?
 
 </details>
 

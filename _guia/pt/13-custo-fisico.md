@@ -8,7 +8,7 @@ order: 13
 part: 3
 permalink: /ia/custo-fisico/
 interactive: "calculadora de energia + anatomia de um ambiente"
-piece: "pastas, chaves e contas separadas por projeto"
+piece: "pastas, chaves e tetos separados por equipe"
 redirect_from:
   - /ia/como-organizo/
 last_modified: 2026-12-25
@@ -17,13 +17,17 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **A jornada da Lia** · cena 13
 
-Agosto. Com o aplicativo na rua, os pedidos mudam de tamanho. Bia quer um vídeo para cada uma das seiscentas famílias que já receberam alguma carta da escola: "elas não leem o que a gente manda". Caio pede a estimativa ao agente. Feito com o modelo que o time usa para tudo, o lote sai pelo preço de quarenta visitas. A própria Bia risca: "quase duas semanas de rua".
+Semana treze, começo de novembro. A demonstração agradou tanto que Iara prometeu a mesma lista a duas regionais vizinhas. Lia cria uma pasta para as três equipes, "depois a gente separa", e a chave de acesso ao serviço vai parar no grupo.
 
-Duas regionais vizinhas pedem a mesma lista. Lia põe tudo na mesma pasta, "depois a gente separa", e a chave de acesso ao serviço vai parar no grupo, para todo mundo usar.
+Elias cuida de escolas rurais. Quando chove, o ônibus não passa e a escola inteira falta: a lista dele precisa ser refeita toda manhã. Laila tem escolas de tempo integral, que registram falta por aula: sete linhas por estudante, por dia. Cada regional trouxe a sua regra e o seu agente.
 
-No dia 19, os créditos do mês acabam. Caio pergunta quem gastou. Ninguém sabe: são três equipes e uma chave. Ele abre o registro e acha o próprio nome no meio. Durante três semanas, tinha usado o modelo mais capaz para trocar o formato de datas.
+Na terça, às seis da tarde, os três agentes começam a trabalhar na mesma pasta. A instrução de cada um é sensata: *se algo mudar aqui, refaça a sua lista*. O de Elias grava a dele. A pasta mudou. O de Laila refaz a dela. A pasta mudou. O de Caio refaz a do time.
 
-O vídeo que não foi feito, o modelo grande na tarefa pequena, a chave que era de todo mundo: qual dessas contas o orçamento mostrava?
+Na quarta, às oito, a lista do dia não sai. Os créditos de novembro acabaram no dia 4. O registro mostra oitocentas e quarenta listas numa noite, todas com a mesma chave.
+
+Laila oferece pagar a conta inteira, se as escolas dela vierem primeiro. Elias responde que a chuva não espera a vez. Bia está no portão com uma dupla e a folha da semana passada: "e a de hoje, quem faz?"
+
+Cada agente fez exatamente o que pediram. Quem deveria ter feito a conta dos três juntos?
 </div>
 
 "Nuvem" é uma das melhores jogadas de marketing da história da tecnologia. Parece leve, limpa e sem endereço. Na prática, é um galpão do tamanho de vários campos de futebol, cheio de máquinas que esquentam, ligado na rede elétrica e, muitas vezes, em um rio.
@@ -52,7 +56,7 @@ Aqui é fácil cair em manchete exagerada para qualquer um dos lados, então val
 - **O impacto é local.** Um data center não pesa "no planeta" de forma abstrata: pesa na rede elétrica e na água de uma cidade específica. Por isso a pergunta sobre onde instalar, com que energia e com que água é sempre uma pergunta local.
 
 <div class="g-lia g-lia-missao" markdown="1">
-**Provocação:** use a calculadora para comparar seiscentos vídeos com seiscentas mensagens de texto. Depois responda: o que a família precisa receber — e qual é o menor recurso que entrega isso?
+**Provocação:** Bia quer trocar a carta da escola por um vídeo para cada uma de seiscentas famílias: "elas não leem o que a gente manda". Use a calculadora para comparar seiscentos vídeos com seiscentas mensagens de texto. Depois responda: o que a família precisa receber — e qual é o menor recurso que entrega isso?
 </div>
 
 <div data-widget="energia"></div>
@@ -86,9 +90,32 @@ Não é a única resposta defensável. Quem roda a mesma tarefa milhares de veze
 - **Isso vai se repetir?** Se a mesma tarefa vai rodar mil vezes, vale pedir um script e rodar o script ([capítulo 8](/ia/pedir-o-script/)). O script consome quase nada.
 - **Precisa ser imagem ou vídeo?** É onde o consumo por pedido é mais alto.
 
-A terceira pergunta esconde um loop. `=IA("escreva esta data no formato dia/mês/ano";B2)` parece uma fórmula como as outras. Puxe até a linha seiscentos, e são seiscentas chamadas a um modelo. `=TEXTO(B2;"dd/mm/aaaa")` faz a mesma coisa sem chamar ninguém. Foi numa troca assim que Caio gastou crédito por três semanas sem perceber: cada chamada é barata, e o que pesa é a repetição.
+A terceira pergunta esconde um loop. `=IA("escreva esta data no formato dia/mês/ano";B2)` parece uma fórmula como as outras. Puxe até a linha seiscentos, e são seiscentas chamadas a um modelo. `=TEXTO(B2;"dd/mm/aaaa")` faz a mesma coisa sem chamar ninguém. Caio passou três semanas trocando datas do primeiro jeito e só percebeu quando abriu o registro daquela noite. Cada chamada é barata; o que pesa é a repetição.
 
 Antes de pôr um modelo dentro de uma repetição, vale uma conta com três números: quantas linhas, quantas vezes por mês, quanto custa uma. Muitas vezes a saída é tirar a IA do loop. Ela escreve a fórmula uma vez, e quem repete é a planilha.
+
+## E quando um agente acorda o outro?
+
+O loop da planilha dá para ver: é a fórmula puxada até a linha seiscentos. O daquela terça não estava escrito em lugar nenhum. Cada agente tinha uma regra com começo e fim. Juntas, as três viraram uma repetição sem saída, porque refazer a lista também muda a pasta.
+
+<figure class="g-sheet">
+<div class="g-sheet-bar"><span>D2</span><code>=B2*C2/SOMARPRODUTO(B$2:B$4;C$2:C$4)</code></div>
+<div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th class="out">D</th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Agente de</td><td>Listas na noite</td><td>Linhas por lista</td><td class="out">Parte da conta</td></tr>
+<tr class=""><th>2</th><td>Caio</td><td>280</td><td>5.000</td><td class="out">11%</td></tr>
+<tr class=""><th>3</th><td>Elias</td><td>280</td><td>5.000</td><td class="out">11%</td></tr>
+<tr class="hit"><th>4</th><td>Laila</td><td>280</td><td>35.000</td><td class="out">78%</td></tr>
+</tbody></table></div>
+<figcaption>A noite de terça, refeita na quarta. Os três agentes trabalharam o mesmo número de vezes. Um deles lia sete vezes mais linhas.</figcaption>
+</figure>
+
+O total cabe numa fórmula curta: `=3*20*14`. Três agentes, vinte listas por hora cada um, catorze horas até as oito da manhã. Oitocentas e quarenta. Nenhum dos três números assusta sozinho.
+
+E a conta não cresce em linha reta. Com dois agentes, há dois jeitos de um acordar o outro. Com três, seis. Com um agente para cada uma das doze escolas, cento e trinta e dois. Testar cada agente separado, nessa hora, diz pouco: os três passariam no teste.
+
+Um teto de sessenta listas por equipe teria parado tudo às nove da noite. O teto não conserta o loop; ele obriga alguém a olhar antes do café da manhã. Consertar é escrever o que faltava na regra: refaça se a pasta mudou **E** a mudança **NÃO** veio de outro agente. Ou, mais simples, *uma vez por dia*.
+
+Sobra a parte que nenhuma fórmula resolve. Dividida por três, a conta trata igual quem gastou diferente. Dividida pelo gasto, cobra mais de quem marca falta com mais cuidado. E, se não der para as três, alguém fica sem.
 
 Até aqui, a conta que não chega para mim. Daqui em diante, a que chega.
 
@@ -222,28 +249,29 @@ Confesso a ironia: tempos atrás eu [reclamei que estávamos voltando para o ter
 Você **não precisa** do terminal para aplicar nada deste guia. Os mesmos produtos têm aplicativo e versão web, e a lógica é igual. Eu mesmo tenho migrado: uso mais a versão web, o celular e [a voz](/blog/pt/coding-agents-are-becoming-a-commodity/), assunto do [próximo capítulo](/ia/alem-do-texto/).
 
 <figure class="g-peca">
-<div class="g-peca-title">Desenho da volta <span>A conta de agosto, em visitas</span></div>
+<div class="g-peca-title">Desenho da volta <span>A mesma noite, dividida de dois jeitos, em visitas</span></div>
 <div class="gp-bars">
-<div class="gp-bar"><span>vídeo para 600 famílias (não foi feito)</span><b><i class="bad" style="width:100.0%"></i></b><em>40</em></div>
-<div class="gp-bar"><span>modelo mais capaz trocando datas, 3 semanas</span><b><i class="warn" style="width:15.0%"></i></b><em>6</em></div>
-<div class="gp-bar"><span>vídeo e áudio para 10 famílias</span><b><i class="ok" style="width:2.5%"></i></b><em>1</em></div>
-<div class="gp-bar"><span>a mesma troca de datas, com script</span><b><i class="ok" style="width:0.0%"></i></b><em>0</em></div>
-<div class="gp-bar"><span>quem gastou o resto? três equipes, uma chave</span><b><i class="q"></i></b><em>?</em></div>
+<div class="gp-bar"><span>por três · o time de Caio</span><b><i class="ok" style="width:42.9%"></i></b><em>6</em></div>
+<div class="gp-bar"><span>por três · Elias</span><b><i class="ok" style="width:42.9%"></i></b><em>6</em></div>
+<div class="gp-bar"><span>por três · Laila</span><b><i class="ok" style="width:42.9%"></i></b><em>6</em></div>
+<div class="gp-bar"><span>pelo gasto · o time de Caio</span><b><i class="warn" style="width:14.3%"></i></b><em>2</em></div>
+<div class="gp-bar"><span>pelo gasto · Elias</span><b><i class="warn" style="width:14.3%"></i></b><em>2</em></div>
+<div class="gp-bar"><span>pelo gasto · Laila</span><b><i class="warn" style="width:100.0%"></i></b><em>14</em></div>
 </div>
-<figcaption>Valores inventados para a história. A barra que preocupa o orçamento é a primeira; a que ninguém consegue explicar é a última.</figcaption>
+<figcaption>Valores inventados para a história. Nos dois casos, a noite custou o preço de dezoito visitas. Quem você convidaria para a reunião que escolhe entre as duas?</figcaption>
 </figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** a demonstração começou com um selo "RISCO ALTO" na tela e terminou com o teste estendido até dezembro. O aplicativo mostra a lista do dia para quem visita e um painel mínimo para Iara, que pediu à fornecedora uma proposta só de suporte.
-- **Em disputa:** o custo aparece nos créditos, no trabalho de conferir, no tempo de rua e no consumo físico. Quem consegue ver a conta inteira?
+- **Onde estávamos:** a demonstração começou com um selo "RISCO ALTO" na tela e terminou com o teste estendido até dezembro. O aplicativo mostra a lista do dia para quem visita e um painel mínimo para Iara, que pediu à fornecedora uma proposta só de suporte. Para defender o teste, ela prometeu a mesma lista a duas regionais.
+- **Em disputa:** há crédito para uma parte do que as três equipes querem. Quem decide quem fica sem: quem paga mais, quem gasta menos ou quem precisa refazer a lista quando chove?
 - **Caminhos na mesa:**
-  - *Caio:* modelo capaz só no que ainda é incerto; no que já está provado, script ou modelo menor. Corta gasto, mas alguém precisa testar antes de trocar.
-  - *Bia:* vídeo para dez famílias antes de desistir do formato. Pode mostrar que ela tem razão, mas come parte do que sobrou.
-  - *Lia:* congelar o pedido das regionais até separar pastas, chaves e contas. Resolve a confusão, mas faz esperar quem pediu ajuda.
-- **O que o time fez, por enquanto:** um pouco de cada. A chave compartilhada foi cancelada, cada projeto ganhou pasta e conta próprias, e a troca de datas virou script. Dez famílias receberam vídeo e áudio, para comparar. As regionais ganharam uma demonstração, sem promessa de data.
-- **Saldo da volta:** ficaram prontas as pastas e contas separadas por projeto. Custou 2 visitas.
+  - *Laila:* ela paga tudo, e as escolas dela vêm primeiro. Resolve o dinheiro hoje, mas quem tem mais orçamento passa a mandar na fila.
+  - *Caio:* tirar os agentes do loop. Um script, uma vez por dia, às seis. Custa quase nada, mas a chuva das sete só entra na lista de amanhã.
+  - *Lia:* uma pasta, uma chave e um teto para cada equipe. Cada uma responde pelo que gasta; com tetos iguais, a de Elias, que refaz a lista toda manhã, para primeiro.
+- **O que o time fez, por enquanto:** a chave do grupo foi cancelada. Cada equipe ganhou pasta, chave e teto. As listas saem às seis, por script, e a de Elias roda mais uma vez quando o transporte avisa. Laila pagou a parte dela, sem prioridade, e perguntou por escrito quem decide a ordem. Iara ainda não respondeu. Dos vídeos que Bia queria, saíram dez, com uma versão em áudio, para comparar.
+- **Saldo da volta:** ficaram prontas as pastas, as chaves e os tetos, um de cada por equipe. Custou 2 visitas, as da manhã em que a lista não saiu.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -252,8 +280,9 @@ Você **não precisa** do terminal para aplicar nada deste guia. Os mesmos produ
 
 - **Treino e execução:** preparar um modelo e usá-lo têm custos diferentes; as chamadas continuam consumindo recursos.
 - **Custo da tarefa:** a conta inclui tentativas, revisão, infraestrutura e trabalho transferido para outras pessoas.
+- **Loop entre agentes:** regras sensatas, cada uma sozinha, podem virar juntas uma repetição que ninguém escreveu. O teste de uma parte não mostra isso.
 - **Escolha de modelo:** eu começo com capacidade para descobrir e comparo alternativas quando a tarefa está provada. Menor, sozinho, não significa mais barato.
-- **Pasta, chave e permissão:** a pasta organiza o trabalho, a chave diz quem gastou e a permissão delimita o acesso.
+- **Pasta, chave, teto e permissão:** a pasta organiza o trabalho, a chave diz quem gastou, o teto diz quando parar e a permissão delimita o acesso.
 - **Portabilidade:** o conhecimento guardado em arquivos ajuda a trocar de ferramenta; a troca ainda pode exigir adaptação e suporte.
 
 O que precisa permanecer bom para uma redução de custo valer a pena?
@@ -264,30 +293,41 @@ O que precisa permanecer bom para uma redução de custo valer a pena?
 
 ## E no seu projeto?
 
-Pegue uma tarefa que já funcionou e compare outro jeito de fazê-la: outro modelo, uma rotina pronta ou um passo manual. Conte também tentativas e tempo de revisão. O que parece barato numa execução continua assim quando você usa de verdade? O que merece outra tentativa e o que já pode ficar estável por enquanto?
+**A virada desta semana:** outra equipe quer usar o que você construiu, com uma regra diferente da sua. O orçamento é o mesmo.
 
-Depois imagine retomar o projeto em outra ferramenta, ou com outra pessoa. O que precisaria ir junto: arquivos, decisões, acessos, conhecimento que ninguém escreveu?
+Peça a um agente a simulação: quanto custa um mês com uma equipe, com duas, com cinco. Os números de entrada são seus: quantas linhas, quantas vezes por dia, quem acorda quem. Onde a conta cresce em linha reta, e onde ela faz curva? Que número você pôs ali sem ter como provar?
+
+Agora o orçamento não dá para todo mundo. Escolha o que para primeiro. Depois procure alguém que ficaria sem, explique a escolha em voz alta e anote o que essa pessoa respondeu.
+
+A escolha sobreviveu à conversa, ou só à planilha?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade 1 (20 min) — a conta da turma
+#### Com IA (40 min): refaçam a noite de terça
 
-Com a calculadora do capítulo, cada pessoa estima o próprio uso diário. Somem a turma, multipliquem pelo número de estudantes da instituição. Depois procurem: de onde vem a energia da sua cidade? Tem data center anunciado ou em construção no seu estado? Quem vai fornecer a água?
+Peçam ao agente uma simulação com três equipes que dividem uma pasta: cada uma refaz a sua lista sempre que a pasta muda. Desenhem o gráfico de listas por hora. Depois mudem três números: quantas equipes, quantas listas por hora, quantas linhas em cada uma. Achem a *menor* mudança na regra que faz a noite terminar, e a menor que divide a conta de um jeito que vocês defenderiam.
 
-#### Atividade 2 (20 min) — o mapa da sua vida
+#### Parar (10 min): que número vocês não aceitaram de primeira?
 
-No papel, cada pessoa desenha sua árvore de pastas ideal: quais são as frentes de trabalho? Quais projetos existem em cada uma? Para cada projeto: quem mais precisa de acesso? Tem dado sensível? Depois comparem com a organização real dos arquivos de cada pessoa.
+Cada pessoa conta um número que o agente deu e que ela estranhou. O que fez para conferir? Quem não estranhou nenhum olhou para quê?
+
+#### Defender (30 min): quem fica sem?
+
+Cinco cadeiras: o time da Lia, Elias, Laila, a secretaria e uma família que está na fila. Há crédito para dois terços do que foi pedido, e cada cadeira defende uma divisão, em voz alta, sem ler. **A virada:** o orçamento caiu mais um terço, e vai chover a semana inteira nas escolas de Elias. O que muda na conta? O que muda no argumento? Depois, cada grupo defende a posição que atacou.
+
+Para quem está em cálculo: a partir de quantas equipes mais uma custa mais do que ajuda? Que curva vocês precisaram inventar para responder?
 
 #### Perguntas de discussão
 
-- Os números por prompt vêm das próprias empresas. O que você gostaria de ver auditado por alguém de fora?
+- Nenhum agente errou, e ninguém mandou gastar aquilo. De quem é a conta?
+- Quem paga mais pode vir primeiro? E quem custa mais deve ir para o fim?
+- Um teto igual para todo mundo é justo quando uma das equipes precisa refazer tudo porque choveu?
+- Quem deveria decidir se um data center pode se instalar em uma região com pouca água? O que essa pergunta tem em comum com a fila da Lia?
 - Se cada resposta fica mais eficiente, mas o uso total cresce mais rápido, o consumo cai ou sobe? (Procure por "paradoxo de Jevons".)
-- Quem deveria decidir se um data center pode se instalar em uma região com pouca água?
-- Se um agente abrisse hoje a sua pasta "Documentos", o que ele entenderia? O que ele não deveria ver?
-- Sua organização paga por IA para a equipe? Se não, o que as pessoas estão usando — e com que dados?
+- Os números por pergunta vêm das próprias empresas. O que você gostaria de ver auditado por alguém de fora, e quem pagaria essa auditoria?
 
 </details>
 

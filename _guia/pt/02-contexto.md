@@ -243,23 +243,37 @@ Como dois agentes com o mesmo modelo podem produzir respostas diferentes para o 
 
 ## E no seu projeto?
 
-Que decisão você já precisou explicar duas vezes ao agente? Escreva-a nas instruções do projeto, com o motivo e um exemplo. Abra uma conversa nova e peça uma mudança que dependa dela. O que voltou respeitou a decisão? Se não, faltou encontrar a instrução, entender a regra ou resolver uma contradição?
+**A virada desta semana:** outra pessoa vai trabalhar no seu problema amanhã, com o agente dela, e você não vai estar por perto.
+
+Escreva uma página com o que você sabe e o agente não sabe: quem sente o problema, quem discorda, o que já foi decidido e por quê, o que não pode acontecer. Entregue a página a essa pessoa e peça que o agente dela faça a próxima parte, sem falar com você.
+
+Compare com o que você teria feito. Onde saiu diferente porque faltou informação? E onde saiu diferente porque vocês querem coisas diferentes? A página só conserta o primeiro caso.
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade (30 min) — quem chegou hoje
+#### Com IA (35 min): que linha faz diferença?
 
-Cada dupla escolhe uma tarefa real do seu trabalho. Primeiro escrevem o pedido como mandariam hoje para uma IA. Depois reescrevem imaginando que vão entregar o bilhete a uma pessoa muito inteligente que **começou hoje** e não conhece a empresa, o projeto nem o público. Comparem as duas versões e rodem as duas na mesma ferramenta.
+Escrevam a página do projeto. Peçam a mesma tarefa três vezes: só com o pedido, com a página e com todo o material que tiverem. Depois tirem uma linha da página de cada vez, repitam e anotem o que mudou no resultado. No fim, vocês têm uma tabela: cada linha e o que ela segura.
+
+#### Parar (10 min): o que vocês jurariam que era essencial?
+
+Que linha não fez diferença nenhuma? Qual fez, e ninguém teria adivinhado? Alguma mudança pode ter sido só sorteio, já que o mesmo pedido nem sempre volta igual?
+
+#### Defender (25 min): metade da página
+
+A página precisa cair pela metade. Cada linha que sai tem uma pessoa que acusa e outra que defende, com a tabela na mão. **A virada:** outro grupo recebe a versão curta e diz, sem perguntar nada, o que faria primeiro. Era isso?
+
+Para fechar, anotem no projeto um palpite: que linha cortada vai fazer falta daqui a um mês? A turma abre no capítulo 11.
 
 #### Perguntas de discussão
 
-- O que estava "óbvio" na sua cabeça e não estava no papel?
-- No widget, por que o manual inteiro piora a resposta se a informação certa está lá dentro?
+- No experimento, por que o manual inteiro piora a resposta, se a informação certa está lá dentro?
 - Qual é a diferença entre dar uma regra e dar um critério?
 - Num pedido recente, o que você escreveu era a pergunta que queria fazer? Como você descobriu?
+- Se duas pessoas do time discordam sobre o objetivo, o que a página deveria dizer?
 
 </details>
 

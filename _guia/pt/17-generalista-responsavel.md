@@ -15,27 +15,30 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **A jornada da Lia** · cena 17
 
-Dezembro, véspera do conselho que decide a verba. Maia manda os slides: "solução validada para toda a rede". O número dela ainda é sessenta e seis.
+Semana dezessete, dezembro, véspera do conselho que decide a verba. Maia manda os slides: "solução validada para toda a rede". O número dela ainda é sessenta e seis.
 
-Lia pede ao agente o resumo do ano, com a origem de cada conta. Duzentas e catorze famílias procuradas. Noventa e seis estudantes voltaram. Setenta e um ainda frequentavam em novembro. "Setenta e um!", diz Maia. Iara pergunta quantos teriam voltado sem o time. O agente oferece uma estimativa; Caio pede a fonte, e não há. Ninguém sabe.
+Lia pede ao agente o resumo do semestre, com a origem de cada conta. Duzentas e catorze famílias procuradas. Noventa e seis estudantes voltaram. Setenta e um ainda frequentavam no fim de novembro. "Setenta e um!", diz Maia. Iara pergunta quantos teriam voltado sem o time. O agente oferece uma estimativa; Caio pede a fonte, e não há.
 
-Bia tinha feito outra soma, a dos saldos do diário. Desde maio, o time deixou de fazer quarenta e três visitas para construir. Valeu? Ela também não sabe.
+Bia faz outra pergunta: "frequentavam segundo quem?" Segundo o registro das escolas. O mesmo que, em novembro, parava no quatro.
 
-Iara quer levar à rede inteira em fevereiro, enquanto há orçamento. A proposta da Otávia espera assinatura. A plataforma nacional está a um cadastro de distância. Naiara manda um recado da escola: Ian perguntou se eles vão estar lá em fevereiro.
+São quatro da tarde, e o conselho se reúne às nove da manhã. Setenta e um telefonemas, três minutos cada: dá para fazer, se todo mundo largar o resto. Laila oferece um atalho, os números das escolas dela, que são melhores. Lá a conta começou há três semanas e é outra.
+
+Bia tinha feito uma soma que ninguém pediu, a dos saldos do diário. Desde agosto, o time deixou de fazer quarenta e três visitas para construir. Valeu? Ela também não sabe. Naiara manda um recado da escola: Ian perguntou se eles vão estar lá em fevereiro.
 
 O que o time pode dizer ao conselho, e a ele, sem prometer o que não sabe?
 </div>
 
 <figure class="g-peca">
-<div class="g-peca-title">Desenho da volta <span>O ano em quatro barras e uma soma</span></div>
+<div class="g-peca-title">Desenho da volta <span>O semestre em cinco barras e uma soma</span></div>
 <div class="gp-bars">
-<div class="gp-bar"><span>famílias procuradas</span><b><i class="acc" style="width:100.0%"></i></b><em>214</em></div>
+<div class="gp-bar"><span>famílias procuradas</span><b><i class="acc" style="width:100%"></i></b><em>214</em></div>
 <div class="gp-bar"><span>estudantes que voltaram</span><b><i class="acc" style="width:44.9%"></i></b><em>96</em></div>
-<div class="gp-bar"><span>ainda frequentando em novembro</span><b><i class="ok" style="width:33.2%"></i></b><em>71</em></div>
-<div class="gp-bar"><span>teriam voltado sem o time</span><b><i class="q"></i></b><em>?</em></div>
+<div class="gp-bar"><span>ainda frequentando, segundo o registro</span><b><i class="ok" style="width:33.2%"></i></b><em>71</em></div>
+<div class="gp-bar"><span>confirmados por telefone, na véspera</span><b><i class="ok" style="width:22.9%"></i></b><em>49</em></div>
+<div class="gp-bar"><span>teriam voltado sem o time</span><b><i class="q" style="width:100%"></i></b><em>?</em></div>
 </div>
 <div class="gp-box"><span class="gp-k">Visitas trocadas por construção, volta a volta</span><p class="gp-sum">1 + 2 + 6 + 3 + 1 + 2 + 4 + 3 + 2 + 0 + 3 + 5 + 2 + 2 + 4 + 3 = <strong>43</strong></p></div>
-<figcaption>A última barra não tem tamanho. Os números são da história, inventados; a pergunta vale para qualquer programa que mostra só quem voltou.</figcaption>
+<figcaption>Dos setenta e um, quarenta e nove confirmaram por telefone, quatro já não vão e dezoito não atenderam: entre 49 e 67. A última barra não tem tamanho. Os números são da história, inventados; a pergunta vale para qualquer programa que mostra só quem voltou.</figcaption>
 </figure>
 
 Passei boa parte da carreira me sentindo um pato: nada, anda e voa, mas não faz nenhuma das três coisas muito bem. Um pouco de código, um pouco de dados, um pouco de design, bastante de produto. Em um mercado que premiava especialista, isso parecia um defeito.
@@ -195,7 +198,7 @@ Se você chegou até aqui — seguindo em ordem ou pulando pelo problema que apa
 | **3. Operar com rédea** *(Ato 3)* | Garantir que o fluxo essencial não pare se a IA falhar; registrar logs passo a passo; escrever também quando se para e como se sai; deixar repetir sem repetir o efeito; avisar quem cuida quando der errado | Em voz, imagem e vídeo, separar o que foi capturado do que o modelo deduziu; cercar o acesso dos agentes e isolar chaves e contas | Pôr na mão de quem usa e observar sem explicar; muitos pedem, poucos aprovam ações sem volta; criar caminho para contestar erros |
 | **4. Revisar e decidir a próxima volta** | Rodar todos os casos, inclusive os antigos, depois de cada mudança; revalidar scripts e testes (o mais determinísticos possível) quando os dados mudarem; pagar a dívida técnica do que se provou útil | Comparar modelos mais baratos para o que já está provado; revisar planos e saídas ("construir lendo") | Medir se resolveu o problema real (não métrica de vaidade) e escolher entre melhorar, mudar a aposta, contratar suporte ou parar |
 
-Olhe a primeira planilha e a última lista da Lia lado a lado. As duas têm o mesmo `SE`. No meio do caminho, o time deu nome às coisas, separou a regra do dado, escondeu o que ninguém precisava ver, escreveu casos de teste, pôs cada decisão num lugar só e, em novembro, descobriu que faltava uma condição de saída. Isso é engenharia de software, feita por gente que discutia visitas. O código, os agentes escreveram. As perguntas foram do time.
+Olhe a primeira planilha e a última lista da Lia lado a lado. As duas têm o mesmo `SE`. No meio do caminho, o time deu nome às coisas, separou a regra do dado, escondeu o que ninguém precisava ver, escreveu casos de teste, pôs cada decisão num lugar só, aprendeu a desconfiar de um OU e, em novembro, descobriu que faltava uma condição de saída. Isso é engenharia de software, feita por gente que discutia visitas. O código, os agentes escreveram. As perguntas foram do time.
 
 No [capítulo 2](/ia/contexto/) eu disse que, se tivesse de escolher uma única ideia deste guia, seria dar contexto. Chegando ao fim, acrescento uma coisa: o que eu quero também é contexto. Chego dizendo o objetivo, dali desce o resto, e a conversa me ajuda a ver se aquela é mesmo a pergunta. Este guia foi escrito assim, comigo falando e um agente ajudando a definir o que escrever. Vale para cada volta da tabela: leve a situação problemática inteira, não a solução pronta. Depois, leia o que voltou. Problemas humanos não acabam, evoluem; por isso a tabela tem voltas, e não ponto final.
 
@@ -203,14 +206,14 @@ No [capítulo 2](/ia/contexto/) eu disse que, se tivesse de escolher uma única 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** Ian voltou às sextas, por causa de um telefonema da diretora, e continuava na lista. O time escreveu a regra de saída, tirou vinte e três nomes e deixou para dezembro a escolha entre a fornecedora, a plataforma nacional e o que Caio construiu.
-- **Em disputa:** o time sabe dizer o que funcionou, ouvir quem ficou de fora e manter o serviço se perder uma peça? Crescer agora, ou descobrir isso primeiro?
+- **Onde estávamos:** Ian voltou às sextas por causa de um telefonema da diretora, e saiu da lista duas vezes. Cada escola ficou com a própria regra de entrada e de saída, e quem está na lista pode perguntar por quê. Ficou para dezembro a escolha entre a fornecedora, a plataforma nacional e o que Caio construiu.
+- **Em disputa:** o que dá para afirmar com um número que depende de quem é medido? Crescer agora, ou descobrir isso primeiro?
 - **Caminhos na mesa:**
-  - *Iara:* a rede inteira em fevereiro. Aproveita o orçamento, mas os erros também ganham escala.
-  - *Bia:* mais um semestre nas doze escolas, ouvindo as famílias. Conserta o que se conhece, mas as outras escolas esperam.
-  - *Caio:* duas regionais em datas diferentes, com os casos na plataforma nacional e só a lista com o time. Dá para comparar quem entrou antes com quem entrou depois, mas alguém entra depois de propósito.
-- **O que o time fez, por enquanto:** trocou o slide por "o que vimos em doze escolas", com o sessenta e um no lugar do sessenta e seis e uma linha em branco: "quantos teriam voltado sozinhos". Levou a proposta do Caio, com o suporte da fornecedora em aberto. Iara vai defendê-la, sem concordar que esperar seja melhor. O conselho responde em janeiro, e foi isso que Bia disse ao Ian. Antes de encerrar, uma escola avisou que o arquivo de fevereiro virá em outro formato. Bia perguntou o que sai da semana para isso entrar. A reunião acabou sem resposta.
-- **Saldo da volta:** ficou pronta uma página com o que se sabe e o que não se sabe. No ano, 43 visitas trocadas por construção; 214 famílias procuradas, 96 voltas, 71 permanências.
+  - *Iara:* levar os setenta e um e pedir a rede inteira em fevereiro. Aproveita o orçamento, mas, se o número cair em janeiro, cai em cima de todo mundo.
+  - *Bia:* telefonar até onde der e levar o que ouvir. É o dado mais honesto que cabe em cinco horas, mas quem atende o telefone não é qualquer família.
+  - *Caio:* levar o número com a dúvida escrita ao lado e propor que as próximas regionais entrem em datas sorteadas. Dá para comparar quem entrou antes com quem entrou depois, mas alguém entra depois de propósito, e um conselho cansado pode ler dúvida como fracasso.
+- **O que o time fez, por enquanto:** seis pessoas telefonaram até as nove da noite. Cinquenta e três famílias atenderam: quarenta e nove confirmaram, quatro disseram que não. O slide virou "o que vimos em doze escolas", com o sessenta e um de setembro no lugar do sessenta e seis, "entre 49 e 67" no lugar do setenta e um e uma linha em branco: "quantos teriam voltado sozinhos". Levou a proposta do Caio, com o suporte da fornecedora em aberto. Iara vai defendê-la, sem concordar que esperar seja melhor. O conselho responde em janeiro, e foi isso que Bia disse ao Ian. Antes de encerrar, uma escola avisou que o arquivo de fevereiro virá em outro formato. Bia perguntou o que sai da semana para isso entrar. A reunião acabou sem resposta.
+- **Saldo da volta:** ficou pronta uma página com o que se sabe e o que não se sabe. No semestre, 43 visitas trocadas por construção; 214 famílias procuradas, 96 voltas e, dos 71 que o registro dá como presentes, 49 confirmados.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -230,7 +233,11 @@ O que você consegue delegar agora — e o que ainda precisa entender para respo
 
 ## E no seu projeto?
 
-Olhe para a primeira tentativa e para a entrega de agora. O que você consegue explicar, reproduzir e mudar que antes não conseguia? Escolha a próxima pergunta e o que precisa continuar funcionando enquanto a investiga. Melhorar, mudar de direção, manter e parar têm custos diferentes. Qual você aceita por enquanto?
+**A virada desta semana:** amanhã, às nove, alguém que decide vai perguntar se o seu projeto funcionou. Você tem até a noite.
+
+Separe em três colunas: o que dá para afirmar, o que é hipótese e o que você não sabe. Ao lado de cada afirmação, escreva quem mediu e o que essa pessoa ganha se o número for bom. Peça ao agente que ataque a primeira coluna. O que mudou de lugar?
+
+Depois olhe para a primeira tentativa e para a entrega de agora. O que você consegue explicar, reproduzir e mudar que antes não conseguia? Melhorar, mudar de direção, manter e parar têm custos diferentes. Qual você aceita por enquanto?
 
 Se quiser discutir essa volta, [me conte o que tentou e o que aprendeu]({{ site.data.guia.conversation_url }}).
 
@@ -239,7 +246,21 @@ Se quiser discutir essa volta, [me conte o que tentou e o que aprendeu]({{ site.
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade (para casa, com volta em aula) — escrever com o texto dos outros
+#### Com IA (35 min): um ataca, outro defende
+
+Escrevam uma página sobre o projeto do semestre, em três colunas: o que dá para afirmar, o que é hipótese e o que não sabem. Ponham um agente para atacar a primeira coluna e outro para defendê-la. Para cada número, calculem o pior e o melhor caso, como os "entre quarenta e nove e sessenta e sete" da Lia. Refaçam a página.
+
+#### Parar (10 min): que argumento é de vocês?
+
+Marquem a página com duas cores: o que veio do grupo e o que veio dos agentes. Risquem o que ninguém do grupo conseguiria defender sem a tela.
+
+#### Defender (40 min): o conselho
+
+Cinco minutos diante do conselho, formado por outro grupo. O conselho só pode fazer uma pergunta, quantas vezes quiser: "como vocês sabem?" **A virada:** metade dos resultados veio de um registro que alguém tinha motivo para melhorar. O que ainda fica de pé? O conselho decide se amplia, mantém, compara antes de ampliar ou para, e o grupo diz se concorda.
+
+Para quem está em cálculo: de onde vêm os dois extremos do intervalo da Lia? Que telefonema a mais o estreitaria mais?
+
+#### Para casa, com volta em aula: escrever com o texto dos outros
 
 É o trabalho que eu passava em 2014, antes de qualquer assistente; [a instrução original](https://docs.google.com/document/d/1MFKLA7-5aMS9MI32p3sNLCqLCmIFeQ_NFAfvylH2nzY/edit?usp=sharing) continua no ar. Cada grupo monta um texto inteligente e coerente usando trechos de outros textos. As regras:
 
@@ -250,17 +271,15 @@ Se quiser discutir essa volta, [me conte o que tentou e o que aprendeu]({{ site.
 
 Na aula seguinte, de dez a quinze minutos de perguntas sobre o trabalho, respondidas individualmente por cada integrante. Uma adaptação possível para hoje: o que veio de IA também é fonte, e também ganha a sua cor.
 
-#### Atividade de encerramento (30 min) — carta de compromisso
+#### Para encerrar (30 min): carta de compromisso
 
 Cada pessoa escreve três compromissos pessoais de uso de IA, em uma frase cada: um sobre **verificar**, um sobre **dados** e um sobre **responsabilidade**. Leiam em voz alta. O grupo escolhe os cinco mais fortes e monta a "política de uso de IA da turma" em uma página.
 
 #### Perguntas de discussão
 
+- Quantos dos noventa e seis teriam voltado sem o time? Que desenho de projeto permitiria responder, e quem pagaria por ele?
 - "O custo de ser especialista tende a zero." Em que área isso é claramente falso hoje? Por quanto tempo?
-- O que diferencia quem usa IA de quem só repassa o que a IA disse?
 - Se uma decisão tomada com apoio de IA prejudicar alguém, quem deve responder: quem usou, quem configurou, quem treinou ou quem vendeu?
-- O que a sua organização deveria parar de fazer com IA amanhã? E o que deveria começar?
-- Na analogia do avião, quem está na cabine, quem comprou a passagem e quem embarcou sem escolher?
 - Quando uma tarefa do seu trabalho fica mais rápida, quem decide o que fazer com o tempo que sobra?
 - Pense em duas tarefas suas que parecem igualmente difíceis. Em qual delas a IA erraria com um texto mais convincente? Como você descobriria?
 - Se o serviço das escolas dependesse de uma única empresa, o que precisaria existir para o time poder sair dela?

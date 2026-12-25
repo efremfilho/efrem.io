@@ -15,13 +15,15 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **A jornada da Lia** · cena 14
 
-Setembro. Das dez famílias do teste, quatro viram o vídeo e oito ouviram o áudio. Bia gosta da ideia e aplica nela mesma: em vez de preencher formulário, grava as próprias notas no carro, entre uma porta e outra. Lia pede a um agente a transcrição e um resumo por família.
+Semana catorze. Das dez famílias do teste, quatro viram o vídeo e oito ouviram o áudio. Bia gosta da ideia e aplica nela mesma: em vez de preencher formulário, grava as próprias notas no carro, entre uma porta e outra. Lia pede a um agente a transcrição e um resumo por família.
 
 Na nota, Bia diz: "a mãe acha que talvez ela volte na segunda, se a creche abrir". O resumo diz: "retorno confirmado para segunda". No aplicativo, o caso aparece resolvido, e a família sai da fila. Na quinta seguinte, a escola liga: a estudante não apareceu, e ninguém tinha ido saber por quê.
 
-Caio volta ao áudio e acha o "talvez". Pergunta quantos outros sumiram do mesmo jeito. Para saber, alguém teria de ouvir tudo de novo.
+Caio volta aos áudios atrás de outros "talvez" e para num que não é de família. É uma professora, no celular da Bia: "eu marco presença no quinto dia. Senão vira visita, vira Conselho, e essa mãe já tem problema demais". O resumo daquele áudio diz: "escola relata melhora na frequência".
 
-No mesmo dia, outra mãe vê o celular na mão da Bia. "Anotar, pode. Gravar, não. Da última vez, a informação do meu filho foi parar na internet." O que precisa chegar à próxima pessoa: o que foi dito, o que foi entendido ou o que ficou por conferir?
+Ele abre a contagem. A regra das cinco faltas, que achava trinta e sete nomes em setembro, acha dezenove. As outras duas regras pegam parte do resto, uma ou duas semanas mais tarde. O total de faltas da rede quase não mudou. O que mudou foi a mensagem do recesso, a que ensinou às doze escolas qual número evitar.
+
+A professora falou em confiança. O que se faz com o que se ouviu: corrige a conta, muda a regra ou protege quem contou?
 </div>
 
 Por muito tempo eu só consegui usar IA generativa profissionalmente com texto — cheguei a [perguntar em público se estava perdendo alguma coisa](/blog/pt/am-i-missing-out-on-multimodal-ai/). Hoje [gravo conversas para pensar depois](/blog/pt/recording-calls-to-think-with-claude/). Falar com a máquina, para mim, depende do momento do trabalho. [Passei a falar bem mais com agentes](/blog/pt/coding-agents-are-becoming-a-commodity/) e fui encontrando meu processo multimodal: falo para fazer *brainstorm*, e paro para escrever quando preciso pensar antes de enviar — principalmente em revisões. A máquina passou a aceitar o mundo no formato em que ele acontece. O uso que mais me serve é dos mais simples: compartilho a tela com um assistente de voz e peço que me guie numa configuração que eu não domino. "Clique no menu da esquerda. Está vendo o botão à direita?" É um suporte técnico que enxerga o que eu estou enxergando.
@@ -114,6 +116,8 @@ Uma pergunta que eu deixo sem resposta de propósito: transcrever tudo é regist
 
 Toda coluna de planilha tem um tipo, mesmo quando ninguém escolheu: data, número, texto, sim ou não. Quem cria a coluna decide o que vai poder ser dito nela. No aplicativo da Lia, o caso estava resolvido ou não estava. A fala da Bia tinha uma dúvida e uma condição. Uma das duas coisas teve de ceder, e foi a fala.
 
+A lógica do [capítulo 7](/ia/pensamento-computacional/) só conhece verdadeiro e falso. "Talvez" não é nenhum dos dois: é *ainda não sei*. Se o formulário não tiver lugar para ele, alguém escolhe um dos outros dois sem avisar.
+
 Transcrever, resumir e preencher o campo são três funções, uma depois da outra, e cada uma deixa alguma coisa para trás. Num pedido só, "ouça e atualize o caso", a perda acontece onde ninguém vê. Separadas, dá para conferir cada passagem e guardar de que trecho do áudio veio cada linha.
 
 Vale escrever o formato da saída antes de pedir:
@@ -127,6 +131,18 @@ de onde veio:    minuto do áudio
 
 O terceiro campo não é detalhe de tela. É o que permite ao modelo dizer que não sabe.
 
+## O número melhorou ou aprenderam a melhorar o número?
+
+A lista caiu de trinta e sete para dezenove, e as faltas não saíram do lugar. Ninguém invadiu sistema nenhum. A conta estava certa, os dez casos de teste passavam, e uma pessoa razoável, querendo proteger uma família, fez uma marca de presença.
+
+Em 1976, o psicólogo Donald Campbell escreveu a frase que virou lei com o nome dele. Em tradução minha: [quanto mais um indicador é usado para tomar decisões](https://journals.sfu.ca/jmde/index.php/jmde_1/article/view/297), mais ele fica sujeito a pressões que o corrompem, e mais ele distorce aquilo que deveria acompanhar. Um dos exemplos que ele discute são as provas escolares.
+
+Décadas depois, dois economistas foram procurar isso nos dados das escolas de Chicago, onde a nota dos testes tinha passado a valer muito. Estimaram que adultos mexiam nas respostas em [pelo menos quatro a cinco por cento das turmas](https://doi.org/10.1162/00335530360698441) por ano. E a frequência mudava com alterações pequenas no que estava em jogo.
+
+Eu não sou da área de avaliação de políticas públicas, então leia isto como o que é, uma provocação de quem constrói sistemas: a regra que você automatiza também é lida por quem é medido por ela. A IA acelera a conta. Não muda isso.
+
+O que ajuda é barato. Escolha um segundo número, que deveria andar junto com o primeiro, e olhe os dois. Se a lista cai e as faltas ficam, uma das duas coisas não é o que você pensa. O time tinha os dois números na mesma planilha desde setembro.
+
 ## O que decidir antes de gravar ou fotografar?
 
 1. **De quem é** a voz, o rosto, a letra? Essa pessoa sabe?
@@ -136,23 +152,27 @@ O terceiro campo não é detalhe de tela. É o que permite ao modelo dizer que n
 5. **Precisa mesmo?** Às vezes três linhas escritas por quem esteve lá valem mais que quarenta minutos transcritos.
 
 <figure class="g-peca">
-<div class="g-peca-title">Desenho da volta <span>Para onde foi o "talvez"?</span></div>
+<div class="g-peca-title">Desenho da volta <span>Dois áudios, dois resumos seguros demais</span></div>
 <div class="gp-flow n3"><div><strong>Bia grava</strong> "a mãe acha que <mark>talvez</mark> ela volte na segunda, <mark>se a creche abrir</mark>"</div><div><strong>O resumo diz</strong> "retorno confirmado para segunda"</div><div class="bad"><strong>O aplicativo faz</strong> caso resolvido; a família sai da fila</div></div>
-<div class="gp-box ok"><span class="gp-k">Depois da correção</span><p>situação: não voltou ainda<br>próximo passo: ligar na segunda à tarde<br><strong>a confirmar:</strong> a creche abriu? ela foi à aula?</p><p class="gp-hand">campo aberto, ninguém sai da fila</p></div>
-<figcaption>A dúvida sumiu na passagem da fala para o resumo. O campo novo existe para ela ter onde morar.</figcaption>
+<div class="gp-flow n3"><div><strong>A professora diz</strong> "eu marco presença <mark>no quinto dia</mark>, senão vira visita"</div><div><strong>O resumo diz</strong> "escola relata melhora na frequência"</div><div class="bad"><strong>O time entende</strong> está funcionando</div></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th></th><th>Setembro</th><th>Semana 11</th><th>Semana 14</th></tr></thead><tbody>
+<tr><td class="gp-th">nomes achados pela regra das cinco faltas</td><td>37</td><td>31</td><td class="x">19</td></tr>
+<tr><td class="gp-th">faltas registradas na semana, nas doze escolas</td><td>1.240</td><td>1.231</td><td>1.226</td></tr>
+</tbody></table></div>
+<figcaption>Valores inventados para a história. A primeira linha caiu pela metade; a segunda mal se mexeu. O time só olhava a primeira.</figcaption>
 </figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** os créditos acabaram no meio do mês, e ninguém sabia dizer quem tinha gastado. O time separou pastas, chaves e contas por projeto, trocou por script o que não precisava de modelo e testou vídeo e áudio com dez famílias.
-- **Em disputa:** falar poupa tempo de registro, e conferir devolve esse tempo. Quando uma interpretação passa a parecer uma declaração da família?
+- **Onde estávamos:** três agentes passaram uma noite acordando um ao outro, e de manhã não havia lista. Cada regional ganhou pasta, chave e teto, e a contagem passou a sair às seis, por script. O time mandou vídeo e áudio a dez famílias, para comparar.
+- **Em disputa:** a lista melhorou, e as faltas não. O time só sabe disso porque uma professora confiou na Bia. Quanto dá para usar do que ela contou sem expor quem contou?
 - **Caminhos na mesa:**
-  - *Bia:* guardar os áudios e ouvir de novo quando houver dúvida. Preserva o que foi dito, mas acumula a vida das famílias numa pasta.
-  - *Caio:* registrar só três coisas: situação, próximo passo e dúvida. É rápido de ler, mas apaga o contexto que faria falta depois.
-  - *Lia:* manter o resumo ligado ao trecho do áudio de onde saiu. Ajuda a conferir, mas só se alguém tiver tempo de clicar.
-- **O que o time fez, por enquanto:** a proposta da Lia, com um acréscimo do Caio: "talvez" virou um campo próprio, "a confirmar", e caso com esse campo aberto não sai da fila. Grava-se só a nota de quem visitou, nunca a família; o áudio some em trinta dias. Quem foi à casa revisa o resumo.
-- **Saldo da volta:** ficou pronto o campo "a confirmar". Custou 2 visitas.
+  - *Caio:* trocar a regra sem avisar: quatro faltas em cinco dias também entram. Volta a achar cedo quem sumiu da lista, mas as escolas vão descobrir, e da próxima vez ninguém conta nada.
+  - *Bia:* conversar com as escolas sobre o medo do Conselho antes de mexer na conta. Cuida da causa, mas leva semanas, e até lá a lista segue errada.
+  - *Lia:* contar tudo a Iara, com o áudio. Ninguém é pego de surpresa, mas quem tentou proteger uma família pode responder por isso.
+- **O que o time fez, por enquanto:** a regra do Caio, do jeito da Bia. Naiara reuniu as doze diretorias, sem citar ninguém, explicou o que o Conselho faz e o que não faz e anunciou a mudança: quatro faltas em cinco dias. Iara soube que o registro parava no quatro, e não por quem. O áudio da professora foi apagado; ficou a frase, sem nome. Nos resumos, "talvez" ganhou um campo próprio, "a confirmar", e caso com esse campo aberto não sai da fila. Grava-se só a nota de quem visitou, nunca a família, e o áudio some em trinta dias.
+- **Saldo da volta:** ficaram prontos o campo "a confirmar" e a regra nova. Custou 2 visitas.
 </div>
 
 <div class="g-box g-key g-concepts" markdown="1">
@@ -161,6 +181,7 @@ O terceiro campo não é detalhe de tela. É o que permite ao modelo dizer que n
 
 - **Representação e transformação:** áudio, imagem e texto podem passar por modelos e processos diferentes.
 - **Fidelidade:** transcrever, resumir e gerar conteúdo são tarefas distintas. Uma saída bem apresentada pode omitir, acrescentar ou mudar informação.
+- **Indicador:** um número que decide alguma coisa também muda o comportamento de quem é medido. Um segundo número, olhado junto, ajuda a perceber.
 - **Conferência:** a escolha da mídia também depende de conseguir comparar com o original e de quem sofrerá com um erro.
 
 O que muda entre conferir uma transcrição e conferir o resumo feito a partir dela?
@@ -171,23 +192,41 @@ O que muda entre conferir uma transcrição e conferir o resumo feito a partir d
 
 ## E no seu projeto?
 
-Escolha um material seu que possa usar no experimento: uma nota falada, um desenho ou uma imagem. Transforme-o em outra mídia e compare com o original. O que ficou mais fácil de entender? Que dúvida virou certeza, que detalhe sumiu ou foi acrescentado? Como a próxima pessoa saberia o que ainda precisa conferir?
+**A virada desta semana:** o seu indicador melhorou. Alguém conta, em confiança, o que fez para ele melhorar.
+
+Pegue o número que você acompanha e procure um segundo, que deveria ter andado junto. Peça ao agente o gráfico dos dois. Andaram? Se só um andou, escreva três explicações, e que pelo menos uma não seja boa para você.
+
+Depois grave uma conversa curta, com autorização, com alguém que vive o problema. Transcreva, resuma e compare com o áudio. O que era dúvida e virou certeza? O que a pessoa disse que você não pode usar com o nome dela?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade (30 min) — caça ao erro bem formatado
+#### Com IA (40 min): em quais escolas o registro para no quatro?
 
-Em grupos: (1) gravem um minuto de conversa com pelo menos três nomes próprios, dois números e uma pausa longa, e transcrevam com uma ferramenta; (2) fotografem uma tabela escrita à mão com dez linhas e peçam a conversão para planilha. Marquem todos os erros. Depois troquem os resultados **sem os originais** com outro grupo: quantos erros o outro grupo consegue achar só olhando a saída?
+Um grupo pede ao agente a frequência inventada de doze escolas por dezesseis semanas e escolhe, em segredo, em quais delas alguém passou a marcar presença no quinto dia a partir da semana dez. Outro grupo recebe só os dados e tem vinte e cinco minutos para descobrir quais são. Entreguem uma lista de escolas, com o grau de certeza de cada uma.
+
+#### Parar (10 min): prova ou suspeita?
+
+Comparem com a resposta. Que escola vocês acusaram e era inocente? O que os dados provavam, e o que só sugeriam? O agente fez essa diferença, ou foram vocês?
+
+#### Defender (30 min): a professora contou
+
+Cinco cadeiras: a professora, a mãe, Bia, Iara e alguém do Conselho Tutelar. O time sabe que a presença do quinto dia é inventada. Cada cadeira diz o que quer que aconteça, e com quem. **A virada:** pela regra do time, o áudio deve ser apagado hoje. Iara pede que ele seja entregue. Quem decide?
+
+#### Para comparar depois (10 min)
+
+Gravem dois minutos da defesa, com autorização de todo mundo. Peçam a transcrição e comparem com o que o grupo tinha pesquisado. O que foi dito em voz alta sem estar na pesquisa? O que estava na pesquisa e ninguém usou?
+
+Para quem está em cálculo: desenhem os dois gráficos, o de nomes na lista e o de faltas na rede. Que forma tem cada um, e o que mede a distância entre eles?
 
 #### Perguntas de discussão
 
-- Quais erros só apareceram comparando com o original? O que isso diz sobre guardar ou apagar o original?
+- A professora escreveu uma coisa falsa para proteger uma família. O time ensinou a ela qual número evitar. Quem errou primeiro, e faz diferença?
 - Em que situação do seu trabalho um áudio transcrito viraria documento oficial? Quem deveria assinar embaixo?
-- Você gostaria de receber um aviso quando a voz de um atendimento é sintética? Por quê?
 - Que conteúdo você decidiria nunca gravar, mesmo que a tecnologia permitisse?
+- Você gostaria de receber um aviso quando a voz de um atendimento é sintética? Por quê?
 
 </details>
 
@@ -197,9 +236,13 @@ Em grupos: (1) gravem um minuto de conversa com pelo menos três nomes próprios
 
 Radford et al. (2022) e Ho, Jain e Abbeel (2020) exemplificam mecanismos diferentes para transcrição e geração de imagens. O chuvisco é uma analogia didática para a remoção de ruído. O relato de excesso de complexidade está documentado no post do autor, citado nas referências.
 
+A frase de Campbell, no original: "The more any quantitative social indicator is used for social decision-making, the more subject it will be to corruption pressures and the more apt it will be to distort and corrupt the social processes it is intended to monitor" (p. 34 da reedição de 2011; o texto é de 1976). De Jacob e Levitt (2003) foram lidos o resumo e a introdução; no original: "serious cases of teacher or administrator cheating on standardized tests occur in a minimum of 4–5 percent of elementary school classrooms annually". Os dados são de Chicago, e o estudo trata de provas, não de frequência. O caso da professora é inventado.
+
 #### Referências
 
+- CAMPBELL, Donald T. Assessing the impact of planned social change. **Journal of MultiDisciplinary Evaluation**, [*s. l.*], v. 7, n. 15, p. 3-43, fev. 2011. Publicado originalmente em 1976. Disponível em: <https://journals.sfu.ca/jmde/index.php/jmde_1/article/view/297>. Acesso em: 25 dez. 2026.
 - HO, Jonathan; JAIN, Ajay; ABBEEL, Pieter. **Denoising diffusion probabilistic models**. arXiv, 2020. Disponível em: <https://arxiv.org/abs/2006.11239>. Acesso em: 15 nov. 2026.
+- JACOB, Brian A.; LEVITT, Steven D. Rotten apples: an investigation of the prevalence and predictors of teacher cheating. **The Quarterly Journal of Economics**, [*s. l.*], v. 118, n. 3, p. 843-877, 2003. DOI: <https://doi.org/10.1162/00335530360698441>. Acesso em: 25 dez. 2026.
 - KOENECKE, Allison *et al.* **Careless Whisper**: speech-to-text hallucination harms. [*S. l.*]: arXiv, 2024. DOI: <https://doi.org/10.48550/arXiv.2402.08021>. Acesso em: 13 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Agentes para codar estão virando commodity**. [*S. l.*]: efrem.io, 17 nov. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/coding-agents-are-becoming-a-commodity/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Estou perdendo algo com IA multimodal?**. [*S. l.*]: efrem.io, 27 jan. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/am-i-missing-out-on-multimodal-ai/>. Acesso em: 17 nov. 2026.

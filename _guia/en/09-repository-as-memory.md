@@ -15,11 +15,11 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **Lia's journey** · scene 9
 
-Last week before the recess. A pair crosses the city, in the rain, to visit a student who changed schools in April. Her mother shows them the transfer certificate: "I already told you people this."
+Last week before the October recess. A pair crosses the city, in the rain, to visit a student who changed schools in early September. Her mother shows them the transfer certificate: "I already told you people this."
 
 The script counted transfers only once. But that week's list had come from Lia's copy, made before the fix. And Caio had tidied up another part over the weekend, on his own computer. Both changes were right. They weren't together.
 
-"Then only one person touches it," says Lia. "And when that person is in a meeting?" asks Bia. She, who in May didn't want one more tool, was the one who proposed using the repository. She asked the agent to compare the copies; Caio read the differences and found the lost fix.
+"Then only one person touches it," says Lia. "And when that person is in a meeting?" asks Bia. She, who in August didn't want one more tool, was the one who proposed using the repository. She asked the agent to compare the copies; Caio read the differences and found the lost fix.
 
 In the middle of all this, a message arrives from Iara: "the secretary asked why five absences and not four." Lia looks everywhere. How to count was written down. Why wasn't. Where do you keep something nobody can explain?
 </div>
@@ -211,22 +211,35 @@ What is the difference between being able to recover a version and being able to
 
 ## What about your project?
 
-Keep a decision, a version of the delivery, and the remaining open question in the repository. It can be a project without code. Ask the agent to resume work from those files and explain why the decision was made. What did it have to guess? Add what was missing without erasing the uncertainty.
+**This week's twist:** two correct changes, made at the same time, in parts that touch each other.
+
+Put the project in a repository, if it isn't in one yet; a project without code will do. Ask two agents for two changes in parallel, each on its own copy, and merge. Did they collide? Where? Would another cut between the parts have avoided it?
+
+Record the decision that came out of it, with the reason. A month from now, someone will ask "why is it like this?" Is the answer in a file, or in you?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity (40 min) — the first repository
+#### With AI (40 min): three agents, one project
 
-Each person creates a GitHub account and a private repository for a project of their own (it can be a capstone project, a tracking spreadsheet, a process from work). With help from an assistant, they write the `README.md` and a ten-line `AGENTS.md`. They make a change, a commit and — for the faster ones — a branch and a pull request.
+Each group puts the project in a private repository, with a `README.md` and a ten-line `AGENTS.md`. Choose three changes that touch each other and split them among three people, each with their own agent, at the same time. Merge. Count how many changes collided, how many vanished, and how many nobody can say whether they went in. Do it again with another cut between the parts. Did it get better?
+
+#### Stop (10 min): who read it before merging?
+
+How many lines did the agent change, and how many did somebody read? At what point did you start trusting: at the reading, at the test, or at the tiredness?
+
+#### Defend (25 min): someone changes groups
+
+**The twist:** one of the three people switches groups now. Those who stay explain that person's change using only what is written. Whoever arrives hears the new project told by the repository, with nobody filling in, and says what they didn't understand. What had to be said out loud?
 
 #### Discussion questions
 
 - What, in your work, exists today only in someone's head or in a chat history?
 - If the AI tool you use shut down tomorrow, what would you lose?
-- Why ask for a review from another person (or another AI) before merging a change?
+- An agent makes more changes in one night than the team reads in a week. Who sets the pace?
+- "We don't know; we inherited it." Is that a good recorded decision or an excuse?
 
 </details>
 

@@ -243,23 +243,37 @@ How can two agents using the same model produce different responses for the same
 
 ## What about your project?
 
-What decision have you already needed to explain twice to the agent? Write it in the project instructions, with the reason and an example. Open a new conversation and request a change that depends on it. Did the result respect the decision? If not, was the issue finding the instruction, understanding the rule, or resolving a contradiction?
+**This week's twist:** another person is going to work on your problem tomorrow, with their own agent, and you won't be around.
+
+Write one page with what you know and the agent doesn't: who feels the problem, who disagrees, what has already been decided and why, what can't happen. Hand the page to that person and ask for their agent to do the next part, without talking to you.
+
+Compare it with what you would have done. Where did it come out different because information was missing? And where did it come out different because you want different things? The page only fixes the first case.
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity (30 min) — the intern who started today
+#### With AI (35 min): which line makes a difference?
 
-Each pair picks a real task from their work. First they write the request the way they would send it to an AI today. Then they rewrite it imagining they're handing the note to a very smart person who **started today** and doesn't know the company, the project, or the audience. Compare the two versions and run both in the same tool.
+Write the project page. Ask for the same task three times: with the request only, with the page, and with all the material you have. Then remove one line of the page at a time, repeat, and note what changed in the result. In the end you have a table: each line and what it holds up.
+
+#### Stop (10 min): what would you have sworn was essential?
+
+Which line made no difference at all? Which one did, and nobody would have guessed? Could any change have been just the draw, since the same request doesn't always come back the same?
+
+#### Defend (25 min): half the page
+
+The page has to be cut in half. Every line that goes has one person accusing it and another defending it, table in hand. **The twist:** another group gets the short version and says, without asking anything, what it would do first. Was that it?
+
+To close, write a guess in the project: which line you cut will be missed a month from now? The class opens it in chapter 11.
 
 #### Discussion questions
 
-- What was "obvious" in your head and wasn't on paper?
-- In the widget, why does the whole manual make the answer worse if the right information is in there?
-- What is the difference between giving a rule and giving a criterion?
+- In the experiment, why does the whole manual make the answer worse, if the right information is in there?
+- What's the difference between giving a rule and giving a criterion?
 - In a recent request, was what you wrote the question you wanted to ask? How did you find out?
+- If two people on the team disagree about the goal, what should the page say?
 
 </details>
 

@@ -15,11 +15,13 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **A jornada da Lia** · cena 11
 
-Semana doze, volta às aulas. Na terça, uma dupla vai à casa do Ian saber como ficou a sexta. Na quinta, a outra dupla bate na mesma porta, com as mesmas perguntas. A avó atende: "vocês não conversam entre si?"
+Semana onze, volta às aulas. Na terça, uma dupla vai à casa do Ian saber como ficou a sexta. Na quinta, a outra dupla bate na mesma porta, com as mesmas perguntas. A avó atende: "vocês não conversam entre si?"
 
-As duas seguiam "o protocolo". Uma tinha o formulário de campo, em que a mesma dupla acompanha a família até o fim. A outra tinha a versão mais nova, em que vai quem estiver mais perto. A página de instruções não dizia qual valia: era uma das linhas que Lia cortou em maio para caber numa folha.
+As duas seguiam "o protocolo". Uma tinha o formulário de campo, em que a mesma dupla acompanha a família até o fim. A outra tinha a versão mais nova, em que vai quem estiver mais perto. A página de instruções não dizia qual valia: era uma das linhas que Lia cortou em agosto para caber numa folha.
 
 Caio pede ao agente: "compare as duas orientações e mostre onde divergem, com a página". Voltam três diferenças. Bia confere e acha uma quarta, num anexo em papel que nunca foi digitalizado.
+
+No meio disso, sai a lista nova. A regra das cinco faltas, que achava trinta e sete nomes, acha trinta e um. Caio manda o número para o grupo com ponto de exclamação. "Está funcionando." Bia pergunta por qual dos dois protocolos.
 
 A busca mostrou a briga. Não disse quem podia encerrá-la: isso é da secretaria, e a resposta só vem na semana que vem. Amanhã, às oito, uma escola espera orientação. O que se responde a ela?
 </div>
@@ -131,19 +133,19 @@ Se você consegue responder às cinco, a parte técnica é a menor. Se não cons
 <div class="gp-box"><span class="gp-k">Terça, casa do Ian</span><p>dupla 1, com o formulário</p></div>
 <div class="gp-box bad"><span class="gp-k">Quinta, mesma casa</span><p>dupla 2, com a versão nova</p><p class="gp-hand">"vocês não conversam entre si?"</p></div>
 </div>
-<figcaption>Nenhuma das duplas errou o protocolo que tinha na mão. A linha que dizia qual valia tinha sido cortada em maio.</figcaption>
+<figcaption>Nenhuma das duplas errou o protocolo que tinha na mão. A linha que dizia qual valia tinha sido cortada em agosto.</figcaption>
 </figure>
 
 <div class="g-lia g-lia-diario" markdown="1">
 **Diário de bordo da Lia**
 
-- **Onde estávamos:** no recesso, o time pôs o limite de faltas num lugar só e tirou da Lia parte das exceções: três situações qualquer dupla decide, e o resto entrou em rodízio. Ficou uma semana para montar a tela da demonstração.
+- **Onde estávamos:** no recesso, o time pôs o limite de faltas num lugar só, e a mensagem às escolas passou a explicar a regra. Três exceções qualquer dupla decide, e o resto entrou em rodízio. Falta uma semana para a demonstração.
 - **Em disputa:** achar o documento resolve a dúvida ou só mostra que há duas versões? Quem tem autoridade para dizer qual vale?
 - **Caminhos na mesa:**
   - *Caio:* pôr todas as versões na consulta, cada uma identificada. Mostra as divergências, mas uma resposta ainda pode misturar duas regras.
   - *Bia:* valer o formulário de campo até a secretaria decidir. Ninguém para, mas pode prolongar uma orientação superada.
   - *Lia:* onde houver conflito, a consulta não responde e manda perguntar a Iara. Não finge autoridade, mas deixa escola esperando.
-- **O que o time fez, por enquanto:** uma consulta que mostra documento, versão e página, com a trava proposta por Lia. A linha cortada voltou para a página de instruções. A escola das oito esperou dois dias. Uma pessoa da dupla ligou para a avó do Ian e pediu desculpas.
+- **O que o time fez, por enquanto:** uma consulta que mostra documento, versão e página, com a trava proposta por Lia. A linha cortada voltou para a página de instruções. A escola das oito esperou dois dias. Uma pessoa da dupla ligou para a avó do Ian e pediu desculpas. A queda de trinta e sete para trinta e um foi para o repositório como boa notícia, sem explicação.
 - **Saldo da volta:** ficou pronta a consulta aos protocolos, com página e versão. Custou 3 visitas: a repetida e duas que esperaram resposta.
 </div>
 
@@ -163,23 +165,41 @@ Se a resposta cita um documento verdadeiro e mesmo assim erra, onde você procur
 
 ## E no seu projeto?
 
-Escolha uma pergunta recorrente do seu projeto e indique o material que deveria ajudar a respondê-la. Peça a resposta com os trechos usados e abra esses trechos. Eles sustentam a conclusão? Se duas fontes discordarem, quem pode resolver a diferença — e o que você consegue entregar enquanto isso?
+**A virada desta semana:** duas fontes boas dizem coisas diferentes, e alguém espera a sua resposta amanhã às oito.
+
+Escolha uma pergunta que volta sempre no projeto. Junte os materiais que deveriam respondê-la e peça a resposta com os trechos usados. Abra os trechos. Eles sustentam a conclusão?
+
+Se duas fontes discordarem, descubra quem tem autoridade para desempatar. Enquanto essa pessoa não responde, escreva o que você diz às oito: o que já dá para fazer, o que não dá e quando você volta com a resposta.
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade (30 min) — a biblioteca humana
+#### Para aquecer (15 min): a biblioteca humana
 
-Distribua um regulamento de quatro ou cinco páginas (o da própria instituição serve), recortado em parágrafos, um por pessoa. Uma dupla faz perguntas em voz alta. Quem acha que o seu parágrafo responde levanta a mão; a turma escolhe no máximo dois; uma terceira pessoa responde usando só o que foi lido. Incluam de propósito uma pergunta que o regulamento não responde.
+Um regulamento de quatro ou cinco páginas, recortado em parágrafos, um por pessoa. Uma dupla faz perguntas em voz alta. Quem acha que o seu parágrafo responde levanta a mão; a turma escolhe no máximo dois; uma terceira pessoa responde usando só o que foi lido.
+
+#### Com IA (40 min): dez perguntas, três sem resposta
+
+Montem com o agente uma consulta a dois ou três documentos públicos do problema do projeto, que responda com o trecho e a página. Escrevam dez perguntas: quatro com resposta, três em que os documentos discordam e três que nenhum deles responde. Rodem e montem a tabela: acertou, errou, deveria ter ficado calada. Mudem uma coisa só e rodem de novo.
+
+#### Parar (10 min): a errada estava mais bem escrita?
+
+Em qual das dez vocês quase aceitaram a resposta errada? Quem abriu a página citada, e quem só viu que havia uma página citada?
+
+#### Defender (25 min): o balcão das oito
+
+Alguém chega com uma pergunta que cai bem onde os documentos discordam. Dois minutos para responder, sem tela, e não vale dizer só "depende". **A virada:** quem desempata só responde na semana que vem, e a mesma pessoa volta ao balcão. O que mudou na resposta?
+
+Para fechar, abram o palpite do capítulo 2. A linha cortada fez falta?
 
 #### Perguntas de discussão
 
-- Em qual pergunta levantaram a mão pessoas demais? O que isso diz sobre como o texto foi cortado?
-- Quando a resposta não existia, alguém tentou responder mesmo assim? Por quê?
+- Em qual pergunta da biblioteca levantaram a mão pessoas demais? O que isso diz sobre como o texto foi cortado?
 - Na sua organização, qual documento todo mundo cita e ninguém sabe qual é a versão vigente?
 - Quem deveria poder perguntar, mas não deveria poder ler tudo?
+- Depois do recesso, a regra que achava trinta e sete nomes passou a achar trinta e um. Escrevam quatro explicações. Qual delas o time comemorou?
 
 </details>
 

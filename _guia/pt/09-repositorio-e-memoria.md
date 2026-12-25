@@ -15,11 +15,11 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **A jornada da Lia** · cena 9
 
-Última semana antes do recesso. Uma dupla atravessa a cidade, na chuva, para visitar uma estudante que mudou de escola em abril. A mãe mostra a declaração de transferência: "eu já falei isso com vocês".
+Última semana antes do recesso de outubro. Uma dupla atravessa a cidade, na chuva, para visitar uma estudante que mudou de escola no começo de setembro. A mãe mostra a declaração de transferência: "eu já falei isso com vocês".
 
 O script contava transferência uma vez só. Mas a lista daquela semana tinha saído da cópia da Lia, anterior à correção. E Caio tinha arrumado outra parte no fim de semana, no computador dele. As duas mudanças estavam certas. Não estavam juntas.
 
-"Então só uma pessoa mexe", diz Lia. "E quando essa pessoa estiver em reunião?", pergunta Bia. Foi ela, que em maio não queria mais uma ferramenta, quem propôs usar o repositório. Pediu ao agente que comparasse as cópias; Caio leu as diferenças e achou a correção perdida.
+"Então só uma pessoa mexe", diz Lia. "E quando essa pessoa estiver em reunião?", pergunta Bia. Foi ela, que em agosto não queria mais uma ferramenta, quem propôs usar o repositório. Pediu ao agente que comparasse as cópias; Caio leu as diferenças e achou a correção perdida.
 
 No meio disso, chega uma mensagem de Iara: "o secretário perguntou por que cinco faltas, e não quatro". Lia procura em tudo. Estava escrito como contar. Não estava escrito por quê. Onde se guarda uma coisa que ninguém sabe explicar?
 </div>
@@ -211,22 +211,35 @@ Qual é a diferença entre conseguir recuperar uma versão e conseguir explicar 
 
 ## E no seu projeto?
 
-Guarde no repositório uma decisão, uma versão da entrega e a pergunta que ainda ficou aberta. Pode ser um projeto sem código. Peça ao agente que retome o trabalho a partir desses arquivos e explique por que a decisão foi tomada. O que ele precisou adivinhar? Acrescente o que faltou, sem apagar a dúvida.
+**A virada desta semana:** duas mudanças certas, feitas ao mesmo tempo, em partes que se encostam.
+
+Ponha o projeto num repositório, se ainda não estiver; pode ser um projeto sem código. Peça a dois agentes duas mudanças em paralelo, cada um na sua cópia, e junte. Bateram? Onde? Outro corte entre as partes teria evitado?
+
+Registre a decisão que saiu dali, com o motivo. Daqui a um mês, alguém vai perguntar "por que é assim?". A resposta está num arquivo, ou em você?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade (40 min) — o primeiro repositório
+#### Com IA (40 min): três agentes, um projeto
 
-Cada pessoa cria uma conta no GitHub e um repositório privado para um projeto próprio (pode ser o TCC, uma planilha de controle, um processo do trabalho). Com ajuda de um assistente, escrevem o `README.md` e um `AGENTS.md` de dez linhas. Fazem uma alteração, um commit e — para quem for mais rápido — uma branch e um pull request.
+Cada grupo põe o projeto num repositório privado, com um `README.md` e um `AGENTS.md` de dez linhas. Escolham três mudanças que se encostem e dividam entre três pessoas, cada uma com o seu agente, ao mesmo tempo. Juntem. Contem quantas mudanças bateram, quantas sumiram e quantas ninguém sabe dizer se entraram. Refaçam com outro corte entre as partes. Melhorou?
+
+#### Parar (10 min): quem leu antes de juntar?
+
+Quantas linhas o agente mudou, e quantas alguém leu? Em que ponto vocês passaram a confiar: na leitura, no teste ou no cansaço?
+
+#### Defender (25 min): alguém muda de grupo
+
+**A virada:** uma das três pessoas troca de grupo agora. Quem ficou explica a mudança dela só com o que está escrito. Quem chegou ouve o projeto novo contado pelo repositório, sem ninguém completar, e diz o que não entendeu. O que precisou ser dito em voz alta?
 
 #### Perguntas de discussão
 
 - O que, no seu trabalho, hoje só existe na cabeça de alguém ou no histórico de um chat?
 - Se a ferramenta de IA que você usa fechasse amanhã, o que você perderia?
-- Por que pedir revisão de outra pessoa (ou de outra IA) antes de juntar uma mudança?
+- Um agente faz numa noite mais mudanças do que o time lê numa semana. Quem decide o ritmo?
+- "Não sabemos; herdamos." Isso é uma boa decisão registrada ou uma desculpa?
 
 </details>
 

@@ -17,11 +17,11 @@ last_modified: 2026-12-25
 
 Sexta-feira, nove da manhã, dia da demonstração. Na sala estão Iara, Aída, Maia e Otávia, a representante da fornecedora, que pediu para assistir. Na véspera, Bia tinha pedido a um gerador um aplicativo com a lista do dia. Caio projeta. A tela é bonita, o botão é grande, e ao lado de cada nome completo há um selo vermelho: "RISCO ALTO".
 
-Logo ela, que apagou aquela palavra em maio. A regra nº 1 estava no repositório; o gerador não a tinha lido, e ninguém abriu a tela antes da reunião.
+Logo ela, que apagou aquela palavra em agosto. A regra nº 1 estava no repositório; o gerador não a tinha lido, e ninguém abriu a tela antes da reunião.
 
 Otávia podia ter aproveitado. Mostrou a dela, rodada numa base sem nomes. Bia perguntou por um estudante com o padrão do Ian: posição 212. Com vinte e quatro visitas por semana, a vez dele chegaria em nove semanas. "Sexta-feira não é coluna", disse Caio, que tinha cometido o mesmo erro. Otávia anotou. Depois perguntou quem atendia quando ele tirasse férias. Também era uma boa pergunta.
 
-Lia pôs na mesa a folha da semana, com as sessenta e uma linhas e o que aconteceu em cada porta. Iara precisava levar alguma coisa ao secretário: a tela, o número ou a folha?
+Lia pôs na mesa a folha da semana, com o que aconteceu em cada porta. Iara precisava levar alguma coisa ao secretário: a tela, o número ou a folha?
 </div>
 
 Existe uma família de ferramentas que recebe uma descrição em linguagem natural e devolve um aplicativo funcionando: tela, regras, banco de dados e um endereço para abrir no celular. Eu chamo de geradores de aplicativos; os nomes comerciais mudam todo semestre e não importam aqui.
@@ -118,7 +118,7 @@ Depende, e a resposta começa pelo contexto. Eu gosto de testar em produção: p
 
 Então, em vez de regra, perguntas. Se der errado, quem sente? Dá para desfazer? De quem são os dados? Quanta gente depende disso hoje?
 
-Para o time da Lia, as respostas mudam o plano. Os dados são de adolescentes, e um endereço que vazou não volta: isso o time aprendeu em maio. Dá para pôr uma tela nova na mão de quem visita na mesma semana — é assim que se aprende —, com exemplos fictícios, enquanto a lista de verdade continua onde está protegida. Tirar nomes de registros reais, sozinho, não os torna anônimos. Não precisa ser um processo de manual. Precisa caber no contexto.
+Para o time da Lia, as respostas mudam o plano. Os dados são de adolescentes, e um endereço que vazou não volta: isso o time aprendeu em agosto. Dá para pôr uma tela nova na mão de quem visita na mesma semana — é assim que se aprende —, com exemplos fictícios, enquanto a lista de verdade continua onde está protegida. Tirar nomes de registros reais, sozinho, não os torna anônimos. Não precisa ser um processo de manual. Precisa caber no contexto.
 
 ## Quão confiante eu estou de que isso funciona?
 
@@ -182,7 +182,7 @@ E chamo cedo. Numa empresa em que trabalhei, levamos anos para enxergar um padr�
   - *Iara:* um painel com os totais, para defender a parceria na secretaria. Sustenta o trabalho, mas não muda o dia de quem visita.
   - *Bia:* a lista da manhã e um botão para registrar o que aconteceu. Ajuda na rua, mas a prestação de contas continua à mão.
   - *Caio:* as duas saídas a partir da mesma base. Ninguém digita duas vezes, mas o time tem mais uma coisa para conferir e manter.
-- **O que o time fez, por enquanto:** refez o pedido com as regras dentro e, na mesma tarde, a tela voltou com código, dia da falta e próximo contato. Ficou a proposta do Caio: lista do dia e um painel mínimo. Iara estendeu o teste até dezembro e pediu à Otávia uma proposta só de suporte. Usar sem sinal de celular, a maior queixa das duplas, ficou de fora.
+- **O que o time fez, por enquanto:** refez o pedido com as regras dentro e, na mesma tarde, a tela voltou com código, dia da falta e próximo contato. Ficou a proposta do Caio: lista do dia e um painel mínimo. Iara estendeu o teste até dezembro, pediu à Otávia uma proposta só de suporte e, para defender a ideia, prometeu a mesma lista a duas regionais vizinhas. Ninguém perguntou se as regras delas eram as mesmas. Usar sem sinal de celular, a maior queixa das duplas, ficou de fora.
 - **Saldo da volta:** ficou pronto o aplicativo com a lista do dia. Custou 5 visitas.
 </div>
 
@@ -202,24 +202,31 @@ Como você distinguiria um problema na implementação de um aplicativo que faz 
 
 ## E no seu projeto?
 
-Ponha uma entrega nas mãos de alguém que faria aquela tarefa, nas condições de teste que o contexto permite. Pode ser uma tela, um arquivo ou um serviço com parte manual. Onde a pessoa parou, improvisou ou nem usou o que você achava essencial? O próximo pedido ao agente ainda é o mesmo que você faria antes de observar?
+**A virada desta semana:** a pessoa para quem você construiu usa a sua entrega de um jeito que você não previu. Ou não usa.
+
+Ponha uma versão na mão de alguém que faria aquela tarefa: uma tela, um arquivo ou um serviço com parte manual, nas condições de teste que o contexto permite. Fique em silêncio e anote onde a pessoa parou, improvisou ou passou direto pelo que você achava essencial.
+
+Depois peça a um agente que explique por que ela fez aquilo e compare com o que a própria pessoa diz. Qual das duas explicações virou o próximo pedido?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Para levar para a aula</summary>
 
-#### Atividade (50 min, em laboratório) — o pedido de outra pessoa
+#### Com IA (45 min): o pedido de outra pessoa
 
-Cada dupla escreve o pedido de uma solução pequena para um problema real. As duplas **trocam** os pedidos e geram o aplicativo a partir do texto recebido, sem conversar com quem escreveu. Ao fim, quem escreveu avalia o resultado e lista tudo o que o gerador teve de adivinhar.
+Cada grupo escreve o pedido de uma solução para o problema do projeto. Troquem só os textos: cada um gera o aplicativo do outro, sem conversar com quem escreveu, e pede ao gerador a lista de tudo o que ele presumiu. Ponham lado a lado o aplicativo que saiu, o que quem escreveu imaginava e a lista. O que faltou nos três?
 
-#### Atividade (15 min) — olhar sem explicar
+#### Parar (10 min): por que parecia pronto?
 
-Uma pessoa de outra dupla recebe o aplicativo e uma tarefa ("cadastre uma visita"). Quem construiu só observa: não explica, não aponta, não corrige. Anota onde a pessoa travou.
+O que o gerador adivinhou certo, e por que vocês acham que acertou? O que vocês deixaram passar porque a tela era bonita?
+
+#### Defender (30 min): a demonstração
+
+Primeiro, alguém de outro grupo recebe o aplicativo e uma tarefa ("cadastre uma visita"). Quem construiu só observa: não explica, não aponta, não corrige. Depois, quatro cadeiras: quem usa na rua, quem presta contas, quem vende um produto concorrente e quem cuida dos dados. **A virada:** com a tela projetada, alguém acha uma coisa que a regra do próprio projeto proíbe. A demonstração continua?
 
 #### Perguntas de discussão
 
-- O que o gerador adivinhou certo? Por que você acha que acertou?
 - O que estava escrito no pedido era um problema, ou já era uma solução?
 - Onde a pessoa que testou travou? Você teria previsto?
 - O aplicativo poderia ser usado amanhã por uma organização de verdade? Com que dados? O que mudaria a sua resposta?

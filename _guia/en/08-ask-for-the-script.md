@@ -80,6 +80,8 @@ With a question whose answer you know. In a spreadsheet that takes three columns
 
 The less obvious part is being able to know *where* to look. If the script is a single block, "look" tells you something is wrong, and nothing else. If there's one function that merges the enrollments of the same person, another that counts the absences, and another that applies the rules, each gets its own little table, and the error points to a door. **One function, one job** is the "one box, one verb" from [chapter 7](/ai/computational-thinking/), now from the side of whoever checks.
 
+A rule with an OR asks for one more precaution. If a person gets in by one of three rules, that's at least four cases: one that gets in only by the first, one only by the second, one only by the third, and one that doesn't get in by any. If every test case gets in for two reasons at once, one of the rules may be broken and nobody notices.
+
 ## Does what worked yesterday still work?
 
 The table of cases stays with the script. Imagine the department asks not to count absences with a doctor's note. The agent changes the count, checks the new case, and says it's done. Then someone runs the whole table:
@@ -221,22 +223,35 @@ If a script perfectly repeats the sum of the wrong column, what have you gained 
 
 ## What about your project?
 
-Choose a transformation your project repeats whose rule you can explain. Ask for the script, keep an input, and check an expected output. Run it again under the same conditions; then change the input. What should remain the same: the result, the rule, or both? Where does a new model interpretation still enter?
+**This week's twist:** two people ask for the same number, at different times, and get two values. Both have already passed theirs on.
+
+Choose the most important number in the project and write its definition in one line: what counts, what doesn't, and as of when. Ask for the script and put together ten cases by hand, starting with the odd ones: the duplicate, the blank, the one that changed halfway through.
+
+Run it today and tomorrow. Then tell someone the previous number was wrong. What had that person already done with it?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity (20 min) — the same question
+#### With AI (40 min): break the other group's script
 
-Everyone in the class pastes the same small table (20 rows) into an assistant and asks for the average of one column, without mentioning code. Write the answers on the board. Then do it again, asking "write and run code that calculates it." Compare the spread.
+First, the whole class pastes the same table into an assistant and asks for the average of a column, without mentioning code. Write on the board what came back. Then each group makes a script for one of the project's numbers, with the definition in one line and ten test cases. Swap. Ask the agent for thirty hard cases to break the script you received, and choose the three in which it does exactly what is written and the number is still wrong.
+
+#### Stop (10 min): how many of the thirty were any good?
+
+How did you know which cases were good, if you didn't read the code? Did the agent that wrote the script also write its tests? Does that change anything?
+
+#### Defend (20 min): ten minutes in the corridor
+
+The secretary is in the corridor, the meeting resumes in ten minutes, and there are two numbers going around. Each group says *one* sentence, and the class asks. **The twist:** the wrong number is already in the newspaper, and it's better for you than the right one.
 
 #### Discussion questions
 
-- List five tasks from your job. Which ones have a single right answer?
+- List five tasks from your work. Which have a single right answer?
 - Is a legal opinion deterministic or probabilistic? What about the deadline calculation inside it?
-- If you can't read the script, how do you check that it's right? (Hint: test cases with a known answer.)
+- If you can't read the script, how do you check that it's right?
+- The agent changed the test case so that it would pass. Is that a mistake, cheating, or obedience?
 
 </details>
 

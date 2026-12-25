@@ -15,7 +15,7 @@ last_modified: 2026-12-25
 <div class="g-lia" markdown="1">
 **Lia's journey** · scene 6
 
-June. Thirty-seven names, twenty-four visits. Caio takes the model out of the drawer just to compare. Sorted by score, the queue puts all the evening students at the top, in red, including those who hadn't missed a day that month. "That may show where support is missing," he says. "Or repeat who the system already expects to fail," Bia answers. The score goes.
+Mid-September. Thirty-seven names, twenty-four visits. Caio takes the model out of the drawer just to compare. Sorted by score, the queue puts all the evening students at the top, in red, including those who hadn't missed a day that month. "That may show where support is missing," he says. "Or repeat who the system already expects to fail," Bia answers. The score goes.
 
 What's left is the order by consecutive absences, which nobody finds unfair. Bia checks who was left at the bottom over the last three weeks: almost always the same thirteen families, eleven of them from evening classes. The pairs work until six. At six, anyone who studies in the evening is just leaving work. The pair knocks, nobody answers, and the family goes back to the bottom. No line in the spreadsheet said to do that.
 
@@ -53,6 +53,8 @@ It's worth playing with the experiment until you notice three things: biased dat
 No. The Samoyed shows up in any data collection. A group of students in one of my classes wanted to validate a nutrition app. Disciplined people, gym people. They sent the survey to their friends — same profile — and to family. About a hundred people said they were interested. Three or four used it, and only when someone reminded them.
 
 Lia's queue is another case with no model at all. The spreadsheet didn't say "evening students last." The pairs' working hours did.
+
+And the team had a sentence that sounded good: "every week, twenty-four families get a visit." True. Except it doesn't say that *every family* gets a visit in *some week*. The words are almost the same, in another order, and the difference is thirteen families. No spreadsheet flags that.
 
 Is there anything wrong with running a biased survey? No, as long as you know it's biased. The problem is forgetting that when it's time to draw conclusions — or to train something on top of it.
 
@@ -137,22 +139,37 @@ What would you need to know to distinguish a relevant difference from unfair tre
 
 ## What about your project?
 
-Who appears in your examples, and who is missing? Try a fictional case that differs from the most common profile. Did the order, wording, or recommendation change? Such a comparison may raise a concern; it does not certify the absence of bias. Who would you need to talk to before deciding what to change?
+**This week's twist:** the last person in your project's queue writes to you. They've been waiting longer than everyone else and want to know what the rule is.
+
+First, find out who it is. Every list has an order, even when nobody chose it. Ask the agent for three different orders for the same work and, in each one, who ends up among the last. Are they the same people?
+
+Choose an order and answer whoever wrote. Which part of the answer would you rather not have to write?
 
 </div>
 
 <details class="g-aula" markdown="1">
 <summary>Take it to class</summary>
 
-#### Activity (25 min) — lightning audit
+#### With AI (35 min): eight weeks of queue
 
-In groups, pick an automated system that affects the lives of people in the class (résumé screening, credit scoring, social media moderation, a turnstile with facial recognition). Answer on a poster: (1) what data was this probably trained on? (2) who barely shows up in that data? (3) what happens to that person when the system gets it wrong? (4) is there a human who can reverse it?
+Ask the agent for a simulation: sixty people on the list, twenty-four slots a week, new people arriving, eight weeks. Each person has a shift, and the queue's rule *doesn't look* at the shift. Compare three different orders: who waits longest in each, and which shift are they from? Then look for an order that halves the longest wait, and say who pays for it.
+
+#### Stop (10 min): fair by what measure?
+
+Did the agent call any order "fair," "optimal," or "balanced"? By which calculation? Who chose that calculation, you or it?
+
+#### Defend (30 min): the queue on trial
+
+Each group defends its order in two minutes. Another group speaks for whoever came last in it, with a made-up shift, job, and reason. **The twist:** the slots are cut in half. Is the order still fair? The class votes. Whoever lost the vote writes the line for the wall that explains the rule to those who wait.
+
+For those taking calculus: if more people come in per week than go out, what shape does the queue have? What has to change for the curve to turn?
 
 #### Discussion questions
 
-- In the face-recognition arrest case, where was the error: in the algorithm, in the data, or in the decision to arrest him? Can you separate them?
-- Is a system that's right 99% of the time good? Does it depend on who is in the 1%?
-- Have you ever been some system's "black Labrador"?
+- Is a system with 99% accuracy good? Does it depend on who is in the 1%?
+- In the facial recognition arrest, where was the error: in the algorithm, in the data, or in the decision to arrest? Can you separate them?
+- Think of a system that affects the class: résumés, credit, moderation, turnstiles. Is there someone who can reverse a decision? How do you reach that person?
+- Have you ever been the "black Labrador" of some system?
 
 </details>
 
