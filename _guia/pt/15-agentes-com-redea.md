@@ -68,6 +68,41 @@ PARA CADA mensagem aprovada:
 
 A rédea é o que fica em volta: que funções ele pode chamar, o que o faz parar e quem é avisado. Separar funções ajuda aqui também. Enquanto "preparar e enviar" for uma coisa só, autorizar a primeira é autorizar a segunda. Em duas, o agente fica com preparar, e enviar pede uma chave que ele não tem.
 
+## E se ele cair no meio e recomeçar?
+
+O meu convite de almoço saiu em dobro. Era um almoço. Agora imagine as onze mensagens: a conexão cai depois da sexta mensagem, e o agente, prestativo, recomeça do começo. Seis famílias recebem a mesma mensagem duas vezes.
+
+Alguns pedidos aguentam repetição. Escrever "enviada" numa célula dez vezes dá no mesmo que escrever uma. Somar um a um contador, não. O nome disso é **idempotência**: repetir tem o mesmo efeito que fazer uma vez só. Um bom balcão de protocolo funciona assim. Você entrega o mesmo ofício de novo, e ele devolve o número que já existia, em vez de abrir outro processo.
+
+Enviar mensagem não é assim por natureza. Uma coluna já ajuda:
+
+<figure class="g-sheet">
+<div class="g-sheet-bar"><span>C2</span><code>=SE(B2="enviada";"pular";"enviar")</code></div>
+<div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Mensagem</td><td>Situação</td><td>Ao recomeçar</td></tr>
+<tr class="skip"><th>2</th><td>M-05</td><td>enviada</td><td>pular</td></tr>
+<tr class="skip"><th>3</th><td>M-06</td><td>enviada</td><td>pular</td></tr>
+<tr class="hit"><th>4</th><td>M-07</td><td></td><td>enviar</td></tr>
+<tr class="hit"><th>5</th><td>M-08</td><td></td><td>enviar</td></tr>
+</tbody></table></div>
+<figcaption>A queda foi depois da sexta mensagem. Quem recomeça olha a coluna B antes de agir.</figcaption>
+</figure>
+
+A receita ganha duas linhas:
+
+```
+PARA CADA mensagem aprovada:
+    SE já está marcada como enviada: pular   ← nova
+    SE chegou nota nova depois da aprovação:
+        parar e avisar
+    enviar, junto com o código da mensagem
+    marcar como enviada   ← nova
+```
+
+Sobra uma fresta: cair depois de enviar e antes de marcar. Para isso serve o código. Se o serviço de envio reconhece código repetido, descarta a segunda. Se não reconhece, é melhor parar e perguntar do que tentar de novo. [A norma que rege os pedidos na web](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2) tem a mesma prudência: não repita sozinho um pedido se não dá para saber que repetir é seguro.
+
+Duas perguntas para o agente antes de soltar a rédea: "o que acontece se isto rodar duas vezes?" e "e se parar na metade?".
+
 ## Quanto acesso é acesso demais?
 
 <div class="g-lia g-lia-missao" markdown="1">
@@ -186,6 +221,7 @@ Achei excelente, por dois motivos. Primeiro, a empresa do outro lado foi esperta
 - **Assistência e automação:** ajudar a construir e executar parte da operação são usos distintos. Um agente pode participar de ambos; a rotina entregue pode combinar IA, código e pessoas.
 - **Capacidade e autorização:** conseguir executar uma ação não significa ter permissão para fazê-la naquele contexto.
 - **Acesso e instrução:** um pedido para tomar cuidado não substitui limites nas ferramentas e nos dados disponíveis.
+- **Idempotência:** repetir com o mesmo efeito de fazer uma vez só. Pesa em tudo o que sai para o mundo: mensagem, convite, pagamento.
 - **Delegação e registro:** combinar quando agir, quando parar e como conferir o que aconteceu permite discutir autonomia sem aprovar tudo no escuro.
 
 Que diferença existe entre revisar uma mensagem e autorizar que ela seja enviada em qualquer situação?
@@ -223,9 +259,12 @@ A lista de riscos é a da OWASP; a "trifeta letal" é de Simon Willison (2025). 
 
 Os casos de notas fiscais e da trilha de curso são relatos do autor. A mudança de legislação mencionada no primeiro é a reforma tributária brasileira (Brasil, 2025); a conferência pelo contador integra o relato, não é uma instrução de preenchimento tributário.
 
+Sobre repetir pedidos, foi lida a seção 9.2.2 da RFC 9110, a norma do HTTP. No original: "A client SHOULD NOT automatically retry a request with a non-idempotent method unless it has some means to know that the request semantics are actually idempotent". A queda depois da sexta mensagem é uma hipótese, não faz parte da história da Lia.
+
 #### Referências
 
 - BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS). Brasília, DF: Presidência da República, 2025. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 15 nov. 2026.
+- FIELDING, Roy T.; NOTTINGHAM, Mark; RESCHKE, Julian (ed.). **HTTP semantics**. [*S. l.*]: Internet Engineering Task Force, jun. 2022. (RFC 9110). Disponível em: <https://www.rfc-editor.org/rfc/rfc9110.html>. Acesso em: 25 dez. 2026.
 - MARANHÃO FILHO, Éfrem. **Agentes versus assistentes**. [*S. l.*]: efrem.io, 21 out. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/agents-vs-assistants/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Processos e guardrails para product builders e devs trabalharem juntos**. [*S. l.*]: efrem.io, 28 jul. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/processes-and-guardrails-for-product-builders-and-devs/>. Acesso em: 17 nov. 2026.
 - OWASP GEN AI SECURITY PROJECT. **LLM01:2025 prompt injection**. [*S. l.*]: OWASP Foundation, 2025. Disponível em: <https://genai.owasp.org/llmrisk/llm01-prompt-injection/>. Acesso em: 13 nov. 2026.

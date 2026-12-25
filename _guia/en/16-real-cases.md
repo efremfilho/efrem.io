@@ -69,6 +69,27 @@ This holds for every service that accumulates people: waiting lists, registries,
 
 An agent finds this quickly, if someone asks: "list how you get into and out of each state, and show where there's no way out."
 
+## Who warns you when nobody is looking?
+
+Ian did. It shouldn't be his job. And the information was in the file: who is on the list and hasn't missed a day in the last four weeks. One cell would count it.
+
+<figure class="g-sheet is-text">
+<div class="g-sheet-bar"><span>B2</span><code>=COUNTIFS(List!D:D,"on the list",List!E:E,0)</code></div>
+<div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th class="out"></th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Signal</td><td>Today</td><td>Agreed</td><td class="out">who gets it</td></tr>
+<tr class="miss"><th>2</th><td>came back, still listed</td><td>23</td><td>0</td><td class="out">the pair, before leaving</td></tr>
+<tr class=""><th>3</th><td>time the list came out</td><td>7:10</td><td>by 8:00</td><td class="out">whoever runs the routine</td></tr>
+<tr class=""><th>4</th><td>change since last week</td><td>4%</td><td>up to 30%</td><td class="out">whoever is on the rota</td></tr>
+</tbody></table></div>
+<figcaption>How it could have been, on the Monday before the visit to Ian. Three signals, each with an agreement and an owner.</figcaption>
+</figure>
+
+A system goes wrong in three ways. The first makes noise: an error shows up, and someone complains. The second is quiet: everything runs, and the number is wrong. The third is what doesn't happen: the list didn't come out on Monday, and no error message arrives, because whoever would send it stopped too. For that one, the warning comes from the absence. It's what [a monitoring manual](https://prometheus.io/docs/practices/alerting/) recommends for scheduled routines: call someone when it has gone too long without succeeding.
+
+And few warnings. [People who keep services used all over the world running](https://sre.google/sre-book/monitoring-distributed-systems/) report that when the alarm goes off too often, people skim, ignore it, and miss the one that was real. Their suggestion is to warn about the symptom, what's felt on the other side, and look for the cause afterwards. "Someone who had come back got a visit" is a symptom. "The script took four seconds" is a curiosity.
+
+One question helps, before you deliver: **if this has been wrong for a month, how do I find out?** If the answer is "someone will complain," your monitoring is Ian.
+
 ## Subscribe or build?
 
 I said in a conversation that I no longer subscribed to software services. A friend [showed me that wasn't true](/blog/en/i-only-pay-for-saas-i-see-value-in/). I was still paying for several services. The statement that survived the conversation was less spectacular: I pay for what I value; what doesn't provide that value and I can replace, I build with agents.
@@ -116,6 +137,7 @@ The next round may change the hypothesis, interface, division of work, or what i
 
 - **Delivery and outcome:** issuing a list, making contact, and resolving a difficulty are different events; one does not prove the other.
 - **Service-as-software:** thinking about work delivered requires combining software, people, and exception handling. Assistance and automation can coexist.
+- **Warning:** a signal, an agreement, and an owner. Without that, the one who finds the error is the one who suffers from it.
 - **Build or buy:** autonomy belongs in the calculation alongside maintenance, support, and the ability to check what you do not know.
 
 If the count is correct and Ian is still on the list after coming back, which part of its promise has the service not fulfilled?
@@ -151,12 +173,16 @@ Choose a problem from your project. Describe one delivery that helps someone do 
 
 Both references present commercial theses; their application to school outreach is a teaching scenario developed for this guide. Thoughtworks is a technology consultancy and Sequoia is an investor. The text does not adopt market forecasts, rigid divisions between intelligence and judgment, or the idea that every agent learns or is continuously trained in operation as facts. The accounts of the public-safety app, the bulk directory invite, and the build-or-buy decision are the author's.
 
+On warnings: the recommendation for scheduled routines is in the *Batch jobs* section of the documentation of Prometheus, an open-source monitoring program. Rob Ewaschuk's chapter is from the book in which Google describes how it runs its own services; in the original: "When pages occur too frequently, employees second-guess, skim, or even ignore incoming alerts". The spreadsheet of signals and its limits are examples from this guide.
+
 #### References
 
 - Bek, J. (2026, March 5). *Services: The new software*. Sequoia Capital. <https://sequoiacap.com/article/services-the-new-software/>
+- Ewaschuk, R. (2016). Monitoring distributed systems. In B. Beyer, C. Jones, J. Petoff, & N. R. Murphy (Eds.), *Site reliability engineering: How Google runs production systems*. O'Reilly. <https://sre.google/sre-book/monitoring-distributed-systems/>
 - Kamelman, M. (2025, December 3). *Service-as-software: A new economic model for the age of AI agents*. Thoughtworks. <https://www.thoughtworks.com/en-br/insights/blog/generative-ai/service-as-software-a-new-economic-model-for-age-of-ai-agents>
 - Maranhão Filho, É. (2025, July 21). *Instead of looking for a SaaS, I open ChatGPT, Gemini or Colab*. efrem.io. <https://efrem.io/blog/en/instead-of-a-saas-i-open-chatgpt-gemini-or-colab/>
 - Maranhão Filho, É. (2026, March 26). *Code is not the hard part*. efrem.io. <https://efrem.io/blog/en/code-is-not-the-hard-part/>
 - Maranhão Filho, É. (2026, November 11). *I only pay for the SaaS I see value in, the rest I build*. efrem.io. <https://efrem.io/blog/en/i-only-pay-for-saas-i-see-value-in/>
+- Prometheus Authors. (n.d.). *Alerting*. Prometheus. <https://prometheus.io/docs/practices/alerting/>
 
 </div>

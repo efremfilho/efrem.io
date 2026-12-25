@@ -65,6 +65,23 @@ Ousterhout recomenda investir um pouco o tempo todo. As notas de aula falam em 1
 
 As duas posições dependem da mesma coisa: perceber. Quem arruma sempre precisa saber o que procurar; quem arruma quando aparece precisa reconhecer que apareceu. A tabela lá de cima serve para isso. Um pedido que tocou em seis lugares, uma explicação que só uma pessoa sabe dar, uma surpresa que ninguém tinha como prever: apareceu.
 
+## E se a bagunça atrapalhar menos do que parece?
+
+O que Pocock descreve faz sentido: código bagunçado, agente pior. Dois estudos foram medir, e o resultado é menos arrumado.
+
+[Um deles](https://arxiv.org/abs/2606.21804) deu a agentes a mesma tarefa em cima de duas versões da mesma parte, uma escrita por gente e outra por agente, as duas aprovadas nos mesmos testes. Na maioria das comparações, eles acertaram menos partindo do código de agente: até treze pontos percentuais a menos. Só que as medidas clássicas de código limpo, como o tamanho e a complexidade do que foi herdado, não explicaram a diferença. [O outro](https://arxiv.org/abs/2610.14768), que apareceu no [capítulo 8](/ia/pedir-o-script/), também não achou medida desse tipo que previsse o tropeço seguinte. E ali, com os testes anteriores passando, a desvantagem sumia.
+
+O que o primeiro encontrou, com um sinal fraco, foi outra coisa: pequenas mudanças de comportamento. A parte passou a recusar uma entrada que antes aceitava, ou a engolir um erro que antes avisava. Os testes não viram.
+
+Seria cômodo parar aqui, porque isso combina com a minha ordem: primeiro a coisa certa, depois a forma. Mas não encerra a conversa. São sequências de duas ou três mudanças, não anos. Quem mexeu depois foi sempre um agente, nunca uma pessoa tentando entender. E olhe de novo o terceiro sintoma da tabela: um erro engolido em silêncio é uma informação necessária que nada avisa que existe. A complexidade de que Ousterhout fala está mais perto disso do que de contar linhas.
+
+Fica um pedido bom para depois de cada mudança:
+
+```
+O que esta parte aceita, recusa e faz quando dá errado?
+Mostre como era antes e como ficou agora.
+```
+
 ## E se eu não sei avaliar a parte técnica?
 
 Pocock é um bom técnico: escolhe o padrão do código, as regras que o agente segue, as ferramentas que conferem o trabalho. Eu não sou. Como diz Karim Lakhani, o [custo da expertise está caindo](/ia/generalista-responsavel/), e por isso prefiro deixar com a IA as decisões técnicas em que não sou especialista; só decido quando o projeto tem um pré-requisito. Para quem está começando, vale o mesmo: não adianta tentar decidir o que você ainda não sabe avaliar.
@@ -259,6 +276,7 @@ Modularizar, cada passo fazendo uma coisa só, chave que não fica exposta e ver
 - **Camadas e API:** tela (frente), regras (back) e dados são partes diferentes, que conversam por entradas combinadas.
 - **Fronteira e módulo profundo:** cada parte tem o que entra, o que sai e o que fica escondido; uma entrada simples pode resolver muita coisa.
 - **Localidade:** um bom corte faz cada mudança ficar num lugar só.
+- **Comportamento:** antes de contar linhas, vale perguntar o que a parte aceita, recusa e faz quando dá errado.
 
 Se a próxima mudança do seu projeto tocar em seis lugares, o que você pergunta ao agente antes de pedir a mudança?
 
@@ -304,6 +322,8 @@ O exemplo do workshop foi conferido nas páginas 27–31 e 38 de *Mão na massa 
 
 De David Parnas (1972), foi lido o artigo inteiro. O trecho usado, no original: "it is almost always incorrect to begin the decomposition of a system into modules on the basis of a flowchart. We propose instead that one begins with a list of difficult design decisions or design decisions which are likely to change. Each module is then designed to hide such a decision from the others." (p. 1058). O exemplo dele é um programa que monta um índice; a aplicação à lista da Lia é minha.
 
+Os dois estudos sobre código de agentes foram lidos inteiros, na versão do arXiv. Patel *et al.* (2026) comparam quatro modelos em quatro conjuntos de tarefas. Em 12 das 16 comparações, partir do código de agente deu resultado pior, com queda máxima de 13,1 pontos percentuais; em quatro, deu igual ou melhor. As medidas de tamanho e complexidade do código herdado não previram a diferença. Mudança em validação de entrada ou tratamento de erro previu (razão de chances de 1,83), mas o modelo explica pouco, e só em 20,6% dos casos em que a versão do agente falhou e a de gente passou a falha foi ligada diretamente a essa mudança, por um modelo usado como juiz. Também pesou a segunda mudança ser maior. Pan *et al.* (2026) não encontraram propriedade do código que previsse o tropeço seguinte; código menos complexo apareceu ligado a mais acertos numa análise que eles chamam de exploratória. Os dois discordam num ponto: no primeiro, a desvantagem continua mesmo com os testes passando; no segundo, some. A ligação com o terceiro sintoma de Ousterhout é minha.
+
 #### Referências
 
 - LAKHANI, Karim R. **Harvard AI professor**: the people most at risk from AI aren't who you think. Entrevista ao canal Silicon Valley Girl. [*S. l.*], 30 out. 2026. 1 vídeo (52 min). Disponível em: <https://www.youtube.com/watch?v=vFOnDsy58NU>. Acesso em: 13 nov. 2026.
@@ -313,7 +333,9 @@ De David Parnas (1972), foi lido o artigo inteiro. O trecho usado, no original: 
 - OUSTERHOUT, John. **A philosophy of software design**. 2. ed. Palo Alto: Yaknyam Press, 2021. ISBN 978-1-7321022-2-4. Trecho aberto pelo autor. Disponível em: <https://web.stanford.edu/~ouster/cgi-bin/aposd2ndEdExtract.pdf>. Acesso em: 24 dez. 2026.
 - OUSTERHOUT, John. **CS 190**: software design studio. Notas de aula: complexity; working code isn't enough; modular design. Stanford: Stanford University, 2018. Disponível em: <https://web.stanford.edu/~ouster/cgi-bin/cs190-winter18/lecture.php?topic=complexity>. Acesso em: 24 dez. 2026.
 - OUSTERHOUT, John; MARTIN, Robert C. **A philosophy of software design vs clean code**. [*S. l.*]: GitHub, 2025. Debate por escrito, set. 2024 a fev. 2025. Disponível em: <https://github.com/johnousterhout/aposd-vs-clean-code>. Acesso em: 24 dez. 2026.
+- PAN, Ruwei *et al.* **Do modifications made by coding agents make subsequent software maintenance harder?** [*S. l.*]: arXiv, 2026. Disponível em: <https://arxiv.org/abs/2610.14768>. Acesso em: 25 dez. 2026.
 - PARNAS, David L. On the criteria to be used in decomposing systems into modules. **Communications of the ACM**, New York, v. 15, n. 12, p. 1053-1058, dez. 1972. DOI: <https://doi.org/10.1145/361598.361623>. Acesso em: 25 dez. 2026.
+- PATEL, Shaswat *et al.* **Is agent code less maintainable than human code?** [*S. l.*]: arXiv, 2026. Disponível em: <https://arxiv.org/abs/2606.21804>. Acesso em: 25 dez. 2026.
 - POCOCK, Matt. **How to actually code with AI**. Entrevista ao canal NetworkChuck. [*S. l.*], 20 nov. 2026. 1 vídeo (122 min). Disponível em: <https://www.youtube.com/watch?v=mU8WKII1gpk>. Acesso em: 9 dez. 2026.
 
 </div>

@@ -1142,6 +1142,8 @@ main { animation-fill-mode: backwards; }
 .g-sheet tr.h td { font-weight: 700; }
 .g-sheet tr:not(.h) td:not(.out) { white-space: nowrap; }
 .g-sheet tr.hit td { background: var(--g-tint-2); }
+.g-sheet tr.miss td { background: color-mix(in srgb, var(--g-bad) 10%, transparent); }
+.g-sheet tr.miss td:last-child:not(.out) { color: var(--g-bad); font-weight: 700; }
 .g-sheet tr.skip td { color: var(--muted); }
 .g-sheet .g-sheet-scroll .out { border-style: dashed; background: none; color: var(--accent); font-style: italic; font-weight: 400; }
 .g-sheet tr.hit .out { color: var(--g-ok); font-weight: 700; }
@@ -1155,6 +1157,9 @@ main { animation-fill-mode: backwards; }
 	.g-sheet-pair > div + div { border-left: 0; border-top: 1px solid var(--border-focus); }
 	.g-sheet .g-sheet-scroll th, .g-sheet .g-sheet-scroll td { padding: .32rem .45rem; }
 	.g-sheet .g-sheet-scroll table { font-size: .8rem; }
+	/* .is-text: a primeira coluna é frase, não código, e pode quebrar linha */
+	.g-sheet.is-text .g-sheet-scroll th, .g-sheet.is-text .g-sheet-scroll td { padding: .32rem .36rem; }
+	.g-sheet.is-text tr:not(.h) td:nth-child(2) { white-space: normal; }
 }
 @media print {
 	.g-sheet { break-inside: avoid-page; page-break-inside: avoid; margin: .8rem 0; background: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; }

@@ -80,7 +80,36 @@ Com uma pergunta de resposta conhecida. Na planilha são três colunas: o caso, 
 
 A parte menos óbvia é conseguir saber *onde* olhar. Se o script for um bloco só, o "olhar" diz que alguma coisa está errada, e mais nada. Se houver uma função que junta as matrículas da mesma pessoa, outra que conta as faltas e outra que aplica as regras, cada uma ganha a sua tabelinha, e o erro aponta para uma porta. **Uma função, um trabalho** é o "uma caixa, um verbo" do [capítulo 7](/ia/pensamento-computacional/), agora do lado de quem confere.
 
-A tabela de casos fica guardada com o script. Na próxima mudança ela roda de novo, e mostra se o conserto de hoje quebrou o de ontem.
+## E o que funcionava ontem, continua funcionando?
+
+A tabela de casos fica guardada com o script. Imagine que a secretaria peça para não contar falta com atestado. O agente muda a conta, confere o caso novo e avisa que terminou. Aí alguém roda a tabela inteira:
+
+<figure class="g-sheet is-text">
+<div class="g-sheet-bar"><span>E5</span><code>=SE(B5=D5;"ok";"olhar")</code></div>
+<div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Caso</td><td>Tem de sair</td><td>Ontem</td><td>Hoje</td><td>Confere</td></tr>
+<tr class=""><th>2</th><td>4 seguidas</td><td>não</td><td>não</td><td>não</td><td>ok</td></tr>
+<tr class=""><th>3</th><td>5 seguidas</td><td>entra</td><td>entra</td><td>entra</td><td>ok</td></tr>
+<tr class=""><th>4</th><td>mudou de escola</td><td>1 vez</td><td>1 vez</td><td>1 vez</td><td>ok</td></tr>
+<tr class="miss"><th>5</th><td>4 sextas (Ian)</td><td>entra</td><td>entra</td><td>não</td><td>olhar</td></tr>
+<tr class="hit"><th>6</th><td>5, uma com atestado</td><td>não</td><td>entra</td><td>não</td><td>ok</td></tr>
+</tbody></table></div>
+<figcaption>O caso novo, na última linha, passou. O do Ian, que passava ontem, parou. Quem só confere o pedido de hoje comemora.</figcaption>
+</figure>
+
+Rodar tudo de novo depois de cada mudança, e não só o que foi pedido, tem nome: **teste de regressão**. Com agentes pesa mais, porque eles mudam muito, depressa, e cada mudança parte da anterior. [Um estudo](https://arxiv.org/abs/2610.14768) pôs agentes para fazer três mudanças seguidas no mesmo código. Quando o ponto de partida já falhava em algum teste anterior, só 1,9% das tarefas terminava com tudo passando: quem vinha depois quase nunca consertava o que tinha herdado. Quando o ponto de partida passava em todos, não se mediu desvantagem em relação a partir de código escrito por gente.
+
+E nem toda falha herdada é coisa que quebrou. Muitas vezes é uma tarefa anterior que nunca ficou certa, e ninguém percebeu. Por isso o pedido tem um antes e um depois:
+
+```
+Antes de mudar: rode todos os casos e me mostre. Se algum já falha, pare e me avise.
+Faça a mudança.
+Depois: rode todos de novo, mais o caso novo.
+Se algum que passava parou de passar, conserte antes de seguir.
+Não mude um caso antigo para ele passar. Se achar que o caso está errado, me pergunte.
+```
+
+Erro novo vira linha nova na tabela. É assim que cresce o script de auditoria do [capítulo 9](/ia/repositorio-e-memoria/). E a tabela só enxerga o que alguém escreveu nela: no [capítulo 10](/ia/quem-cuida-do-longo-prazo/), os dez casos passam, e a mudança ficou pela metade.
 
 ## O gráfico é a entrega ou a primeira pergunta?
 
@@ -182,6 +211,7 @@ Nos projetos que construo, esse desenho costuma seguir quatro etapas:
 - **Geração e procedimento:** pedir uma resposta e pedir uma rotina executável dão formas diferentes de conferir o trabalho.
 - **Determinismo:** a mesma entrada, regra e condições produzem o mesmo resultado numa rotina determinística.
 - **Replicabilidade e correção:** guardar entrada e versão permite reproduzir e investigar. Repetir uma conta não prova que o critério escolhido era adequado.
+- **Regressão:** depois de cada mudança, rodar todos os casos, inclusive os antigos, mostra se o conserto de hoje quebrou o de ontem.
 
 Se o script repete perfeitamente a soma da coluna errada, o que você ganhou — e o que ainda falta fazer?
 
@@ -216,6 +246,8 @@ Toda a turma cola a mesma tabela pequena (20 linhas) em um assistente e pedem a 
 
 O exercício da planilha de contratos está na página 21 de *Panorama da IA*. A apresentação propõe gerar código para analisar um arquivo e construir um painel a partir da base. As perguntas sobre repetição, critério e uso são o desdobramento didático neste guia, não um relato de resultados obtidos pela turma.
 
+Pan *et al.* (2026), lido inteiro na versão do arXiv, usa 100 sequências de três mudanças em 50 repositórios de Python, com cinco sistemas de agentes e dois modelos. Das 1.996 tarefas seguintes, 1.349 partiam de código que já falhava em algum teste anterior; só 1,9% delas terminou com todos os testes passando, contra 23,7% quando as mesmas tarefas partiam do código escrito por gente. Nas que partiam de código sem falhas, a diferença foi de +2,7 pontos a favor do código do agente, com intervalo de −0,5 a +6,1. Os testes ficavam escondidos dos agentes. Dizer que muitas das falhas herdadas vêm de tarefas que nunca ficaram certas é leitura minha dos números: em 28% delas, o agente nem tinha produzido uma mudança válida. O caso do atestado é inventado.
+
 #### Referências
 
 - MARANHÃO FILHO, Éfrem. **Multiagentes e a conta dos erros que se acumulam**. [*S. l.*]: efrem.io, 2 jan. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/multi-agent-systems-and-compounding-errors/>. Acesso em: 17 nov. 2026.
@@ -223,5 +255,6 @@ O exercício da planilha de contratos está na página 21 de *Panorama da IA*. A
 - MARANHÃO FILHO, Éfrem. **Pessoas de produto: não tenham medo de um script**. [*S. l.*]: efrem.io, 15 jan. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/product-people-dont-be-afraid-of-a-script/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Quando usei uma bazuca para matar uma mosca**. [*S. l.*]: efrem.io, 4 dez. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/a-bazooka-to-kill-a-fly/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Testando um formato novo: processos agênticos determinísticos e probabilísticos**. [*S. l.*]: efrem.io, 28 out. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/deterministic-vs-probabilistic-agentic-processes/>. Acesso em: 17 nov. 2026.
+- PAN, Ruwei *et al.* **Do modifications made by coding agents make subsequent software maintenance harder?** [*S. l.*]: arXiv, 2026. Disponível em: <https://arxiv.org/abs/2610.14768>. Acesso em: 25 dez. 2026.
 
 </div>

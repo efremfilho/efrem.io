@@ -65,6 +65,23 @@ It's a defensible approach. I follow another order: **first the right thing, the
 
 Both positions depend on the same thing: noticing. Those who tidy all the time need to know what to look for; those who tidy when it shows up need to recognize that it did. The table above is there for that. A request that touched six places, an explanation only one person can give, a surprise nobody could have seen coming: it showed up.
 
+## What if the mess gets in the way less than it seems?
+
+What Pocock describes makes sense: messy code, worse agent. Two studies set out to measure it, and the result is less tidy.
+
+[One of them](https://arxiv.org/abs/2606.21804) gave agents the same task on top of two versions of the same part, one written by people and the other by an agent, both approved by the same tests. In most comparisons, they got fewer right when starting from the agent's code: up to thirteen percentage points fewer. But the classic measures of clean code, such as the size and complexity of what was inherited, didn't explain the difference. [The other](https://arxiv.org/abs/2610.14768), which appeared in [chapter 8](/ai/ask-for-the-script/), didn't find a measure of that kind that predicted the next stumble either. And there, with the earlier tests passing, the disadvantage went away.
+
+What the first one found, with a weak signal, was something else: small changes in behavior. The part started refusing an input it used to accept, or swallowing an error it used to report. The tests didn't see it.
+
+It would be comfortable to stop here, because this fits my order: first the right thing, then the form. But it doesn't settle the conversation. These are sequences of two or three changes, not years. The one making the next change was always an agent, never a person trying to understand. And look again at the third symptom in the table: an error swallowed in silence is a piece of information you need, with nothing to tell you it exists. The complexity Ousterhout talks about is closer to that than to counting lines.
+
+It leaves a good request for after each change:
+
+```
+What does this part accept, refuse, and do when something goes wrong?
+Show how it was before and how it is now.
+```
+
 ## What if I can't evaluate the technical part?
 
 Pocock is a good technologist: he picks the code standards, the rules the agent follows, the tools that check the work. I'm not. As Karim Lakhani puts it, the [cost of expertise is falling](/ai/responsible-generalist/), so I'd rather leave to AI the technical decisions I'm not an expert in; I only decide when the project has a prerequisite. If you're starting out, the same holds: there's no point trying to decide what you can't yet evaluate.
@@ -259,6 +276,7 @@ Modularizing, each step doing one thing only, keys that don't stay exposed, and 
 - **Layers and API:** screen (front), rules (back), and data are different parts that talk through agreed entry points.
 - **Boundary and deep module:** each part has what goes in, what comes out, and what stays hidden; a simple entry point can solve a lot.
 - **Locality:** a good cut keeps each change in one place.
+- **Behavior:** before counting lines, it's worth asking what the part accepts, refuses, and does when something goes wrong.
 
 If the next change in your project touches six places, what do you ask the agent before asking for the change?
 
@@ -304,6 +322,8 @@ The workshop example was checked against pages 27–31 and 38 of *Mão na massa 
 
 David Parnas's paper (1972) was read in full. The passage used: "it is almost always incorrect to begin the decomposition of a system into modules on the basis of a flowchart. We propose instead that one begins with a list of difficult design decisions or design decisions which are likely to change. Each module is then designed to hide such a decision from the others." (p. 1058). His example is a program that produces an index; the application to Lia's list is mine.
 
+Both studies on agent code were read in full, in the arXiv version. Patel et al. (2026) compare four models on four sets of tasks. In 12 of the 16 comparisons, starting from the agent's code gave a worse result, with a maximum drop of 13.1 percentage points; in four, it was equal or better. Size and complexity measures of the inherited code didn't predict the difference. A change in input validation or error handling did (odds ratio of 1.83), but the model explains little, and only in 20.6% of the cases where the agent's version failed and the human one passed was the failure linked directly to that change, by a model used as a judge. A larger second change also weighed. Pan et al. (2026) found no property of the code that predicted the next stumble; less complex code was linked to more successes in an analysis they call exploratory. The two disagree on one point: in the first, the disadvantage remains even with the tests passing; in the second, it goes away. The link to Ousterhout's third symptom is mine.
+
 #### References
 
 - Lakhani, K. R. (2026, October 30). *Harvard AI professor: The people most at risk from AI aren't who you think* [Video interview]. Silicon Valley Girl. <https://www.youtube.com/watch?v=vFOnDsy58NU>
@@ -313,7 +333,9 @@ David Parnas's paper (1972) was read in full. The passage used: "it is almost al
 - Ousterhout, J. (2018). *CS 190: Software design studio* [Lecture notes: Complexity; Working code isn't enough; Modular design]. Stanford University. <https://web.stanford.edu/~ouster/cgi-bin/cs190-winter18/lecture.php?topic=complexity>
 - Ousterhout, J. (2021). *A philosophy of software design* (2nd ed.) [Excerpt made available by the author]. Yaknyam Press. <https://web.stanford.edu/~ouster/cgi-bin/aposd2ndEdExtract.pdf>
 - Ousterhout, J., & Martin, R. C. (2025). *A philosophy of software design vs clean code* [Written debate]. GitHub. <https://github.com/johnousterhout/aposd-vs-clean-code>
+- Pan, R., Zhang, J., Wu, L., Zhang, Y., Zhang, H., & Zhang, L. (2026). *Do modifications made by coding agents make subsequent software maintenance harder?* arXiv. <https://arxiv.org/abs/2610.14768>
 - Parnas, D. L. (1972). On the criteria to be used in decomposing systems into modules. *Communications of the ACM, 15*(12), 1053–1058. <https://doi.org/10.1145/361598.361623>
+- Patel, S., Hou, B. L., Purohit, A., Xu, K., Pan, J., He, H., & Chen, V. (2026). *Is agent code less maintainable than human code?* arXiv. <https://arxiv.org/abs/2606.21804>
 - Pocock, M. (2026, November 20). *How to actually code with AI* [Video interview]. NetworkChuck. <https://www.youtube.com/watch?v=mU8WKII1gpk>
 
 </div>

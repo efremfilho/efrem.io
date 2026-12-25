@@ -69,6 +69,27 @@ Vale para todo serviço que acumula gente: fila de espera, cadastro, acesso de q
 
 Um agente acha isso depressa, se alguém perguntar: "liste como se entra e como se sai de cada estado, e mostre onde falta saída".
 
+## Quem avisa quando ninguém está olhando?
+
+O Ian avisou. Não deveria ser trabalho dele. E a informação estava no arquivo: quem está na lista e não faltou nas últimas quatro semanas. Uma célula contaria.
+
+<figure class="g-sheet is-text">
+<div class="g-sheet-bar"><span>B2</span><code>=CONT.SES(Lista!D:D;"na lista";Lista!E:E;0)</code></div>
+<div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th class="out"></th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Sinal</td><td>Hoje</td><td>Combinado</td><td class="out">quem recebe</td></tr>
+<tr class="miss"><th>2</th><td>voltou e segue na lista</td><td>23</td><td>0</td><td class="out">a dupla, antes de sair</td></tr>
+<tr class=""><th>3</th><td>hora em que a lista saiu</td><td>7h10</td><td>até 8h</td><td class="out">quem cuida da rotina</td></tr>
+<tr class=""><th>4</th><td>mudou desde a semana passada</td><td>4%</td><td>até 30%</td><td class="out">quem está no rodízio</td></tr>
+</tbody></table></div>
+<figcaption>Como poderia ter sido, na segunda-feira antes da visita ao Ian. Três sinais, cada um com um combinado e um dono.</figcaption>
+</figure>
+
+Um sistema dá errado de três jeitos. O primeiro faz barulho: aparece um erro, e alguém reclama. O segundo é calado: tudo roda, e o número está errado. O terceiro é o que não acontece: a lista não saiu na segunda, e nenhuma mensagem de erro chega, porque quem mandaria também parou. Para esse, o aviso é pela falta. É o que [um manual de monitoramento](https://prometheus.io/docs/practices/alerting/) recomenda para rotinas com hora marcada: chamar alguém quando faz tempo demais que ela não dá certo.
+
+E poucos avisos. [Quem mantém no ar serviços usados no mundo inteiro](https://sre.google/sre-book/monitoring-distributed-systems/) conta que, quando o alarme toca demais, as pessoas passam os olhos, ignoram e deixam passar o que era de verdade. A sugestão é avisar pelo sintoma, o que se sente do outro lado, e procurar a causa depois. "Quem já voltou recebeu visita" é sintoma. "O script demorou quatro segundos" é curiosidade.
+
+Uma pergunta ajuda, antes de entregar: **se isto estiver errado há um mês, como eu fico sabendo?** Se a resposta for "alguém vai reclamar", o seu monitoramento é o Ian.
+
 ## Assinar ou construir?
 
 Eu disse numa conversa que não assinava mais software como serviço. Um amigo [me mostrou que era mentira](/blog/pt/i-only-pay-for-saas-i-see-value-in/). Eu continuava pagando por vários serviços. A frase que resistiu à conversa foi menos espetacular: pago pelo que vejo valor; o que não entrega esse valor e consigo substituir, construo com agentes.
@@ -116,6 +137,7 @@ A próxima volta pode mudar a hipótese, a interface, a divisão do trabalho ou 
 
 - **Entrega e resultado:** emitir uma lista, realizar contato e resolver uma dificuldade são acontecimentos diferentes; um não comprova o outro.
 - **Serviço como software:** pensar no trabalho entregue exige combinar software, pessoas e tratamento de exceções. Assistência e automação podem coexistir.
+- **Aviso:** um sinal, um combinado e um dono. Sem isso, quem descobre o erro é quem sofre com ele.
 - **Construir ou contratar:** autonomia entra na conta junto com manutenção, suporte e capacidade de conferir o que você não domina.
 
 Se a contagem está certa e Ian continua na lista depois de voltar, que parte da promessa o serviço ainda não cumpriu?
@@ -151,12 +173,16 @@ Escolha um problema do seu projeto. Descreva uma entrega que ajude alguém a exe
 
 As duas referências apresentam teses comerciais; a aplicação à busca ativa é uma elaboração didática deste guia. Thoughtworks é uma consultoria de tecnologia e Sequoia é uma investidora. O texto não adota como fatos as previsões de mercado, as divisões rígidas entre inteligência e julgamento nem a ideia de que todo agente aprende ou é treinado continuamente em operação. Os relatos sobre o aplicativo de segurança pública, o convite em massa no diretório e a decisão entre assinar ou construir são do autor.
 
+Sobre avisos: a recomendação para rotinas com hora marcada está na seção *Batch jobs* da documentação do Prometheus, um programa de monitoramento de código aberto. O capítulo de Rob Ewaschuk é do livro em que o Google descreve como opera os próprios serviços; no original: "When pages occur too frequently, employees second-guess, skim, or even ignore incoming alerts". A planilha de sinais e os seus limites são exemplos deste guia.
+
 #### Referências
 
 - BEK, Julien. **Services**: the new software. [*S. l.*]: Sequoia Capital, 5 mar. 2026. Disponível em: <https://sequoiacap.com/article/services-the-new-software/>. Acesso em: 16 nov. 2026.
+- EWASCHUK, Rob. Monitoring distributed systems. *In*: BEYER, Betsy *et al.* (ed.). **Site reliability engineering**: how Google runs production systems. Sebastopol: O'Reilly, 2016. cap. 6. Disponível em: <https://sre.google/sre-book/monitoring-distributed-systems/>. Acesso em: 25 dez. 2026.
 - KAMELMAN, Matt. **Service-as-software**: a new economic model for the age of AI agents. [*S. l.*]: Thoughtworks, 3 dez. 2025. Disponível em: <https://www.thoughtworks.com/en-br/insights/blog/generative-ai/service-as-software-a-new-economic-model-for-age-of-ai-agents>. Acesso em: 16 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **No lugar de procurar um SaaS, abro o ChatGPT, o Gemini ou o Colab**. [*S. l.*]: efrem.io, 21 jul. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/instead-of-a-saas-i-open-chatgpt-gemini-or-colab/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **O código não é a parte difícil**. [*S. l.*]: efrem.io, 26 mar. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/code-is-not-the-hard-part/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Só pago os SaaS em que vejo valor, o resto eu construo**. [*S. l.*]: efrem.io, 11 nov. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/i-only-pay-for-saas-i-see-value-in/>. Acesso em: 17 nov. 2026.
+- PROMETHEUS AUTHORS. **Alerting**. [*S. l.*]: Prometheus, [*s. d.*]. Disponível em: <https://prometheus.io/docs/practices/alerting/>. Acesso em: 25 dez. 2026.
 
 </div>

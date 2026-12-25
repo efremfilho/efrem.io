@@ -68,6 +68,41 @@ FOR EACH approved message:
 
 The leash is what goes around it: which functions it can call, what makes it stop, and who gets warned. Separating functions helps here too. As long as "prepare and send" is one thing, authorizing the first is authorizing the second. As two, the agent keeps preparing, and sending requires a key it doesn't have.
 
+## What if it crashes halfway and starts over?
+
+My lunch invitation went out twice. It was a lunch. Now picture the eleven messages: the connection drops after the sixth, and the agent, eager to help, starts over from the top. Six families get the same message twice.
+
+Some requests can take repetition. Writing "sent" in a cell ten times comes to the same as writing it once. Adding one to a counter doesn't. The name for this is **idempotence**: repeating has the same effect as doing it once. A good filing desk works this way. You hand in the same letter again, and it gives you back the number that already existed instead of opening another case.
+
+Sending a message isn't like that by nature. One column already helps:
+
+<figure class="g-sheet">
+<div class="g-sheet-bar"><span>C2</span><code>=IF(B2="sent","skip","send")</code></div>
+<div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Message</td><td>Status</td><td>On restart</td></tr>
+<tr class="skip"><th>2</th><td>M-05</td><td>sent</td><td>skip</td></tr>
+<tr class="skip"><th>3</th><td>M-06</td><td>sent</td><td>skip</td></tr>
+<tr class="hit"><th>4</th><td>M-07</td><td></td><td>send</td></tr>
+<tr class="hit"><th>5</th><td>M-08</td><td></td><td>send</td></tr>
+</tbody></table></div>
+<figcaption>The connection dropped after the sixth message. Whoever starts over looks at column B before acting.</figcaption>
+</figure>
+
+The recipe gains two lines:
+
+```
+FOR EACH approved message:
+    IF it is already marked as sent: skip   ← new
+    IF a new note arrived after the approval:
+        stop and warn
+    send, along with the message's code
+    mark as sent   ← new
+```
+
+One gap remains: crashing after sending and before marking. That's what the code is for. If the sending service recognizes a repeated code, it discards the second one. If it doesn't, it's better to stop and ask than to try again. [The standard that governs requests on the web](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2) is just as careful: don't repeat a request on your own if there's no way to know that repeating is safe.
+
+Two questions for the agent before loosening the leash: "what happens if this runs twice?" and "what if it stops halfway?"
+
 ## How much access is too much access?
 
 <div class="g-lia g-lia-missao" markdown="1">
@@ -184,6 +219,7 @@ I thought it was excellent, for two reasons. First, the company on the other sid
 - **Assistance and automation:** helping build and executing part of operations are distinct uses. An agent can participate in both; the delivered routine can combine AI, code, and people.
 - **Capability and authorization:** being able to perform an action does not mean having permission in that context.
 - **Access and instruction:** a request to be careful does not replace limits on available tools and data.
+- **Idempotence:** repeating with the same effect as doing it once. It matters for everything that goes out into the world: a message, an invitation, a payment.
 - **Delegation and records:** agreeing when to act, when to stop, and how to check what happened allows a discussion of autonomy without approving everything blindly.
 
 What is the difference between reviewing a message and authorizing it to be sent in any situation?
@@ -221,9 +257,12 @@ The risk list is OWASP's; the "lethal trifecta" is Simon Willison's (2025). The 
 
 The invoice and course-track cases are the author’s accounts. The legislative change mentioned in the former is Brazil’s tax reform (Brazil, 2025); the accountant’s check is part of the account, not tax-filing guidance.
 
+On repeating requests, section 9.2.2 of RFC 9110, the HTTP standard, was read. In the original: "A client SHOULD NOT automatically retry a request with a non-idempotent method unless it has some means to know that the request semantics are actually idempotent". The connection dropping after the sixth message is hypothetical, not part of Lia's story.
+
 #### References
 
 - Brazil. (2025). *Lei Complementar nº 214, de 16 de janeiro de 2025* [Complementary law creating the IBS, the CBS and the Selective Tax]. <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>
+- Fielding, R., Nottingham, M., & Reschke, J. (Eds.). (2022). *HTTP semantics* (RFC 9110). Internet Engineering Task Force. <https://www.rfc-editor.org/rfc/rfc9110.html>
 - Maranhão Filho, É. (2025, October 21). *Agents vs. assistants*. efrem.io. <https://efrem.io/blog/en/agents-vs-assistants/>
 - Maranhão Filho, É. (2026, July 28). *Processes and guardrails for product builders and devs working together*. efrem.io. <https://efrem.io/blog/en/processes-and-guardrails-for-product-builders-and-devs/>
 - OWASP Gen AI Security Project. (2025). *LLM01:2025 prompt injection*. OWASP Foundation. <https://genai.owasp.org/llmrisk/llm01-prompt-injection/>

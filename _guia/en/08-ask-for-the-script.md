@@ -80,7 +80,36 @@ With a question whose answer you know. In a spreadsheet that takes three columns
 
 The less obvious part is being able to know *where* to look. If the script is a single block, "look" tells you something is wrong, and nothing else. If there's one function that merges the enrollments of the same person, another that counts the absences, and another that applies the rules, each gets its own little table, and the error points to a door. **One function, one job** is the "one box, one verb" from [chapter 7](/ai/computational-thinking/), now from the side of whoever checks.
 
-The table of cases stays with the script. On the next change it runs again, and shows whether today's fix broke yesterday's.
+## Does what worked yesterday still work?
+
+The table of cases stays with the script. Imagine the department asks not to count absences with a doctor's note. The agent changes the count, checks the new case, and says it's done. Then someone runs the whole table:
+
+<figure class="g-sheet is-text">
+<div class="g-sheet-bar"><span>E5</span><code>=IF(B5=D5,"ok","look")</code></div>
+<div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Case</td><td>Should be</td><td>Yesterday</td><td>Today</td><td>Check</td></tr>
+<tr class=""><th>2</th><td>4 in a row</td><td>no</td><td>no</td><td>no</td><td>ok</td></tr>
+<tr class=""><th>3</th><td>5 in a row</td><td>in</td><td>in</td><td>in</td><td>ok</td></tr>
+<tr class=""><th>4</th><td>changed schools</td><td>once</td><td>once</td><td>once</td><td>ok</td></tr>
+<tr class="miss"><th>5</th><td>4 Fridays (Ian)</td><td>in</td><td>in</td><td>no</td><td>look</td></tr>
+<tr class="hit"><th>6</th><td>5, one with a note</td><td>no</td><td>in</td><td>no</td><td>ok</td></tr>
+</tbody></table></div>
+<figcaption>The new case, on the last row, passed. Ian's, which passed yesterday, stopped. Whoever checks only today's request celebrates.</figcaption>
+</figure>
+
+Running everything again after each change, and not only what was requested, has a name: **regression testing**. With agents it matters more, because they change a lot, fast, and each change starts from the previous one. [One study](https://arxiv.org/abs/2610.14768) had agents make three changes in a row to the same code. When the starting point already failed some earlier test, only 1.9% of the tasks ended with everything passing: whoever came next almost never repaired what it had inherited. When the starting point passed them all, no disadvantage was measured compared with starting from code written by people.
+
+And not every inherited failure is something that broke. Often it's an earlier task that was never right, and nobody noticed. That's why the request has a before and an after:
+
+```
+Before changing: run every case and show me. If any already fails, stop and tell me.
+Make the change.
+After: run them all again, plus the new case.
+If one that used to pass stopped passing, fix it before moving on.
+Don't change an old case to make it pass. If you think the case is wrong, ask me.
+```
+
+A new error becomes a new row in the table. That's how the audit script in [chapter 9](/ai/repository-as-memory/) grows. And the table only sees what someone wrote in it: in [chapter 10](/ai/who-looks-after-the-long-term/), the ten cases pass, and the change was only half done.
 
 ## Is the chart the delivery or the first question?
 
@@ -182,6 +211,7 @@ In the projects I build, that design usually follows four stages:
 - **Generation and procedure:** asking for an answer and asking for an executable routine provide different ways to check the work.
 - **Determinism:** the same input, rule, and conditions produce the same result in a deterministic routine.
 - **Reproducibility and correctness:** keeping the input and version lets you reproduce and investigate. Repeating a calculation does not prove the chosen criterion was appropriate.
+- **Regression:** after each change, running every case, old ones included, shows whether today's fix broke yesterday's.
 
 If a script perfectly repeats the sum of the wrong column, what have you gained — and what remains to be done?
 
@@ -216,6 +246,8 @@ Everyone in the class pastes the same small table (20 rows) into an assistant an
 
 The contracts spreadsheet exercise appears on page 21 of *Panorama da IA*. The presentation proposes generating code to analyze a file and building a dashboard from the data. Questions about repetition, criteria, and use are the educational extension in this guide, not an account of participant outcomes.
 
+Pan et al. (2026), read in full in the arXiv version, uses 100 sequences of three changes in 50 Python repositories, with five agent systems and two models. Of the 1,996 follow-up tasks, 1,349 started from code that already failed some earlier test; only 1.9% of those ended with every test passing, against 23.7% when the same tasks started from the code written by people. For those starting from code with no failures, the difference was +2.7 points in favor of the agent's code, with an interval from −0.5 to +6.1. The tests were hidden from the agents. Saying that many of the inherited failures come from tasks that were never right is my reading of the numbers: in 28% of them, the agent hadn't even produced a valid change. The doctor's note case is invented.
+
 #### References
 
 - Maranhão Filho, É. (2025, December 4). *When I brought a bazooka to kill a fly*. efrem.io. <https://efrem.io/blog/en/a-bazooka-to-kill-a-fly/>
@@ -223,5 +255,6 @@ The contracts spreadsheet exercise appears on page 21 of *Panorama da IA*. The p
 - Maranhão Filho, É. (2025, January 2). *Multi-agent systems and the math of compounding errors*. efrem.io. <https://efrem.io/blog/en/multi-agent-systems-and-compounding-errors/>
 - Maranhão Filho, É. (2025, October 28). *Testing a new format: deterministic vs. probabilistic agentic processes*. efrem.io. <https://efrem.io/blog/en/deterministic-vs-probabilistic-agentic-processes/>
 - Maranhão Filho, É. (n.d.). *Panorama da IA* [Presentation slides]. <https://efrem.io/panorama/>
+- Pan, R., Zhang, J., Wu, L., Zhang, Y., Zhang, H., & Zhang, L. (2026). *Do modifications made by coding agents make subsequent software maintenance harder?* arXiv. <https://arxiv.org/abs/2610.14768>
 
 </div>
