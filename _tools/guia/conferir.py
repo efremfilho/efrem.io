@@ -7,7 +7,8 @@
 O que é conferido:
   - paridade entre português e inglês: mesmas seções, mesmos experimentos, mesmos blocos da
     jornada da Lia, mesmo `ref`, `order`, `part` e `last_modified`;
-  - formato do diário de bordo (três rótulos, três caminhos na mesa);
+  - um desenho da volta por capítulo e formato do diário de bordo (quatro rótulos, dois ou três
+    caminhos na mesa e, a partir do capítulo 2, "Onde estávamos" abrindo o diário);
   - sobras: rótulos antigos, link para página em português dentro do inglês, frase em português
     no texto em inglês;
   - fontes do referencias.json que nenhum capítulo usa;
@@ -24,9 +25,12 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(os.path.dirname(AQUI))
 
 ROTULOS = {
-    'pt': ['**Em disputa:**', '**Caminhos na mesa:**', '**O que o time fez, por enquanto:**'],
-    'en': ['**In dispute:**', '**Paths on the table:**', '**What the team did, for now:**'],
+    'pt': ['**Em disputa:**', '**Caminhos na mesa:**', '**O que o time fez, por enquanto:**', '**Saldo da volta:**'],
+    'en': ['**In dispute:**', '**Paths on the table:**', '**What the team did, for now:**', '**Balance of the round:**'],
 }
+# A partir do capítulo 2, o diário abre lembrando o que o time tinha decidido no capítulo anterior.
+RECAP = {'pt': '**Onde estávamos:**', 'en': '**Where we were:**'}
+PRIMEIRO = {'pt': '**Em disputa:**', 'en': '**In dispute:**'}
 ROTULOS_ANTIGOS = {
     'pt': ['Perguntas que ela levou', 'Um caminho para responder', 'Peça nova no projeto'],
     'en': ['Questions she took with her', 'A path to an answer', 'New piece in the project', 'A way to find the answer', 'New project piece'],
@@ -54,6 +58,7 @@ def medidas(texto):
         'subtítulos (####)': len(re.findall(r'^#### ', c, re.M)),
         'experimentos': re.findall(r'data-widget="([a-z-]+)"', c),
         'blocos da Lia': len(re.findall(r'<div class="g-lia', c)),
+        'desenhos da volta': len(re.findall(r'<figure class="g-peca', c)),
         'caminhos na mesa': len(re.findall(r'^  - \*[^*]+:\*', c, re.M)),
         'links internos': len(re.findall(r'\]\(/', c)),
     }
@@ -81,8 +86,15 @@ def conferir_capitulos():
             for rotulo in ROTULOS[lang]:
                 if texto.count(rotulo) != 1:
                     problema('cap. %s (%s): rótulo "%s" aparece %d vez(es)' % (n, lang, rotulo, texto.count(rotulo)))
-            if medidas(texto)['caminhos na mesa'] != 3:
-                problema('cap. %s (%s): %d caminhos na mesa (esperado: 3)' % (n, lang, medidas(texto)['caminhos na mesa']))
+            esperado = 0 if n == '01' else 1
+            if texto.count(RECAP[lang]) != esperado:
+                problema('cap. %s (%s): rótulo "%s" aparece %d vez(es) (esperado: %d)' % (n, lang, RECAP[lang], texto.count(RECAP[lang]), esperado))
+            elif esperado and texto.find(RECAP[lang]) > texto.find(PRIMEIRO[lang]):
+                problema('cap. %s (%s): "%s" deve abrir o diário, antes de "%s"' % (n, lang, RECAP[lang], PRIMEIRO[lang]))
+            if medidas(texto)['caminhos na mesa'] not in (2, 3):
+                problema('cap. %s (%s): %d caminhos na mesa (esperado: 2 ou 3)' % (n, lang, medidas(texto)['caminhos na mesa']))
+            if medidas(texto)['desenhos da volta'] != 1:
+                problema('cap. %s (%s): %d desenhos da volta (esperado: 1)' % (n, lang, medidas(texto)['desenhos da volta']))
         m_pt, m_en = medidas(textos['pt']), medidas(textos['en'])
         for nome in m_pt:
             if m_pt[nome] != m_en[nome]:

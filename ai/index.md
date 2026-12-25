@@ -23,6 +23,8 @@ Ask, build, use, analyze. What happened changes the next question. **You do not 
 
 </div>
 
+<!-- guia-fim-tldr -->
+
 I make a joke that hurts a bit: I used to blame the team for delays, bad implementation, bad user experience. Now that I build with agents, it's harder to dodge my part: [I'm also bad at defining the product](/blog/en/the-cost-of-expertise-and-the-will-to-build/). That hasn't stopped me from building. I've gained the autonomy to make things — and to find my mistakes in what I've made.
 
 I learn by doing. I've never liked learning a lot before trying to apply it; that's what I advocate in my classes too. I've gone from a short request to a long document and spent [much more time editing than asking](/blog/en/15-minutes-of-prompting-5-hours-of-editing/). Making something revealed what I still needed to understand. That's where I want this guide to start.
@@ -37,11 +39,13 @@ AI is not magic: it is applied math, guided by human choices. Understanding a li
 
 It can be a product, a service, a routine, or something you want to see exist. Start with an intention: "I want to try this." The hypothesis can take shape through the attempt. If it helps, write: "I think this will change that." What would make you reconsider that bet?
 
-If you don't have a project yet, take a to-do list. The first delivery can be **a next-steps board you can use and modify**. One possible request to an agent that builds apps:
+If you don't know what to try yet, start with what you want to improve in the world. What would you improve in your government, your city, the organization where you work? What kind of business do you want to work in? What company would you like to start, what project would you like to run? Pick one of these and think of a small first delivery you can use and modify.
 
-> I want to track a project's next steps. Create a simple page with a task, status, and next step. I need to filter pending tasks and change a task's status. Use made-up examples of contacts with schools. I want to open it and try it without creating accounts. Explain how to open it and where changes are stored. For now, only I will use it.
+An example: in a government department, service requests from the public arrive by email, phone, and at the front desk, and some get lost; at a company, it might be the quotes that never get an answer. The first delivery can be **a simple page to track those requests**. One possible request to an agent that builds apps:
 
-When it comes back, use it: mark a task as done, filter what's left, reload the page. Did the change survive? If it disappeared, you've found a difference between showing something on screen and storing what happened. Ask the agent to explain and adjust it. Then change something that would matter to you. Check again.
+> I work in a government department and I don't want any service request from the public to get lost: today they arrive by email, phone, and at the front desk. Create a simple page to log each request, with subject, status, and next step. I need to see what's stalled and change a request's status. Use made-up examples, with no real people's data. I want to open it and try it without creating accounts. Explain how to open it and where changes are stored. For now, only I will use it.
+
+When it comes back, use it: log a request, mark another as resolved, check what's stalled, reload the page. Did the change survive? If it disappeared, you've found a difference between showing something on screen and storing what happened. Ask the agent to explain and adjust it. Then change something that would matter to you. Check again.
 
 If the tool only returns text, ask for the file and instructions to open it. If you get stuck, take the error message back to the agent. If your spreadsheet already does the job, compare: what does the new version improve, worsen, or merely move elsewhere?
 
@@ -51,11 +55,11 @@ Keep the attempt and a short note: **what I expected, what happened, and which q
 
 ## What have you just set in motion?
 
-The essentials for getting started fit inside the attempt itself. **Using AI** meant explaining what you wanted, reading what came back, and checking it in use. A convincing explanation still needs to match what happened; [chapter 3](/ai/inside-a-language-model/) helps investigate why.
+The essentials for getting started fit inside the attempt itself. **Using AI** meant explaining what you wanted, reading what came back, and checking it in use. A convincing explanation still needs to match what happened; [chapter 5](/ai/inside-a-language-model/) helps investigate why.
 
-**Computational thinking** starts when you separate what goes in, what should happen, and what comes out. In the board: tasks and statuses go in; a rule selects pending tasks; the screen shows the result. Where is the change stored? Who needs to receive that output? Functions, conditions, repetitions, layers, and connections to other services get names in [chapter 7](/ai/computational-thinking/), starting from questions like these.
+**Computational thinking** starts when you separate what goes in, what should happen, and what comes out. On the requests page: requests and statuses go in; a rule picks out the stalled ones; the screen shows the result. Where is the change stored? Who needs to receive that output? Functions, conditions, repetitions, and connections to other services appear from the first chapter on, almost always in a spreadsheet, and get names in [chapter 7](/ai/computational-thinking/). Layers come in [chapter 10](/ai/who-looks-after-the-long-term/).
 
-**Reproducing** means being able to run a procedure again and check the result under the same conditions. In [chapter 10](/ai/ask-for-the-script/), the rule becomes a script you can keep and review. **Operating** starts when you use the delivery and observe what happens — even if part of the service is manual. [Chapter 13](/ai/from-request-to-app/) returns to this. You can go there now.
+**Reproducing** means being able to run a procedure again and check the result under the same conditions. In [chapter 8](/ai/ask-for-the-script/), the rule becomes a script you can keep and review. **Operating** starts when you use the delivery and observe what happens — even if part of the service is manual. [Chapter 12](/ai/from-request-to-app/) returns to this. You can go there now.
 
 ## How do you return with a better question?
 
@@ -74,9 +78,9 @@ You can follow Lia's story in order or follow the thread of your own project:
 | Each change loses an earlier decision | [Context](/ai/context/) and [project memory](/ai/repository-as-memory/) |
 | I already want someone else to use it | [Data](/ai/data-and-privacy/) and [agent access](/ai/agents-on-a-leash/) |
 
-**Who Lia is.** An invented character with a real problem. Lia, Bia, and Caio work at a civil society organization that does outreach: going after teenagers who have stopped going to school. In Brazil, millions of young people have not finished high school, and the reason most often given by those who left is needing to work (IBGE, 2026). On the other side, there are people going after them, and it works: outreach has already helped hundreds of thousands of children and adolescents get back to the classroom (UNICEF, 2025). Nobody there is a tech person. They heard that "AI will solve it" and decided to build: they debate the strategy, split up the work, each person implements with their own agents, and one reviews what the other did. Around them are Iara, who coordinates the partnership on the side of the city's education department, and Aída, from its technology team. Maia, the communications coordinator at a partner organization, joins some meetings. Her requests enter the queue too — not always accompanied by a contribution.
+**Who Lia is.** An invented character with a real problem. Lia, Bia, and Caio work at a civil society organization that does outreach: going after teenagers who have stopped going to school. That means twelve schools, two pairs in the field, and enough people for twenty-four visits a week. In Brazil, millions of young people have not finished high school, and the reason most often given by those who left is needing to work (IBGE, 2026). On the other side, there are people going after them. UNICEF, which created the national strategy and is an interested party, counts hundreds of thousands of children and adolescents back in the classroom (UNICEF, 2025). [An evaluation of the strategy](https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf) found less dropout in elementary and middle school where the municipality stayed in it longer, and no clear effect in high school. In other words: it helps, and it doesn't solve the problem on its own. Nobody on Lia's team is a tech person. They heard that "AI will solve it" and decided to build: they debate the strategy, split up the work, each person implements with their own agents, and one reviews what the other did. Around them are Iara, who coordinates the partnership on the side of the education department, and Aída, from its technology team. Maia, the communications coordinator at a partner organization, joins some meetings. Her requests enter the queue too — not always accompanied by a contribution.
 
-**The guide doesn't answer for her.** The journey is told as a case study, the kind where things go wrong: there's a deadline, there's a fight, and there's more than one defensible path. In each chapter there is a **scene**, which ends in a question; a **provocation**, tied to the chapter's experiment; and a **logbook**, with what was left in dispute, the paths that were on the table — each one defended by someone — and what the team did, for now. There is no answer key. I like [workplace stories with deadlines and conflicts across departments](https://reader.itrevolution.com/library/phoenix-project): one decision changes the conditions of the next. Here, the routine continues beyond the last page; no presentation brings the project to an end. Sometimes the team chooses badly, and pays for it a few chapters later. The answers depend on the school system these people work in — and yours, on your reality. What the guide offers is the way to ask and the way to check.
+**The guide doesn't answer for her.** The journey is told as a case study, the kind where things go wrong: there's a deadline, there's a fight, and there's more than one defensible path. In each chapter there is a **scene**, which ends in a question; a **drawing of the round**, with what was on the table: the spreadsheet, the message, the bill; a **provocation**, tied to the chapter's experiment; and a **logbook**, with what was left in dispute, the possible paths — each one defended by someone —, what the team did, for now, and the balance: what got done and how much it cost, in visits. The team builds from day one, even if it's only a spreadsheet. There is no answer key. I like [workplace stories with deadlines and conflicts across departments](https://reader.itrevolution.com/library/phoenix-project): one decision changes the conditions of the next. Here, the routine continues beyond the last page; no presentation brings the project to an end. Sometimes the team chooses badly, and pays for it a few chapters later. The answers depend on the school system these people work in — and yours, on your reality. What the guide offers is the way to ask and the way to check.
 
 **How to use it.** Almost every chapter has an experiment for you to play with (look for the 🧪), ends with a **Take it to class** box — an activity and discussion questions, to use freely — and closes with the references. If you prefer paper, there's the [book version](/ai/book/), ready to print.
 
@@ -92,6 +96,12 @@ This material grew out of recordings of my classes at FGV EPPG, a school of publ
 
 <div class="g-fontes" markdown="1">
 
+#### Notes
+
+Lia is an invented character. The data about the problem she faces are real: in 2025, 7.7 million people aged 14 to 29 in Brazil had not finished high school, and 43% pointed to the need to work (IBGE, 2026); more than 300 thousand children and adolescents returned to school with Busca Ativa Escolar between 2017 and 2025, by UNICEF's own count (UNICEF, 2025). The evaluation prepared for UNICEF and Undime found, in municipalities that joined in both administrative cycles (2017–2020 and 2021–2024), dropout 0.19 percentage points lower in the early years of elementary school and a drop of 0.5 points in the later years; in high school, it found no significant effect (UNICEF Brasil & Undime, 2025).
+
+The author’s chosen narrative reference is The Phoenix Project (Kim et al., 2024): deadline pressure, work across departments, and the consequences of decisions. Lia, the team, the schools, and the numbers in the story are this guide’s own; they do not represent a real case or reproduce the novel’s plot. Their journey remains open after the last chapter.
+
 #### References
 
 - Instituto Brasileiro de Geografia e Estatística. (2026). *Pesquisa Nacional por Amostra de Domicílios Contínua: Educação 2025* [Continuous National Household Sample Survey: Education 2025]. IBGE. <https://biblioteca.ibge.gov.br/visualizacao/livros/liv102286_informativo.pdf>
@@ -99,10 +109,7 @@ This material grew out of recordings of my classes at FGV EPPG, a school of publ
 - Maranhão Filho, É. (2025, September 23). *15 minutes of prompting, 5 hours of editing*. efrem.io. <https://efrem.io/blog/en/15-minutes-of-prompting-5-hours-of-editing/>
 - Maranhão Filho, É. (2026, June 19). *Being AI savvy is no longer optional, it's mandatory*. efrem.io. <https://efrem.io/blog/en/being-ai-savvy-is-no-longer-optional/>
 - Maranhão Filho, É. (2026, November 13). *As the cost of expertise drops, what counts is the will to build*. efrem.io. <https://efrem.io/blog/en/the-cost-of-expertise-and-the-will-to-build/>
+- UNICEF Brasil, & Undime. (2025). *Avaliação consolidada Busca Ativa Escolar: Relatório final* [Consolidated evaluation of the school outreach strategy: Final report]. <https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf>
 - UNICEF Brasil. (2025, July 28). *Com ajuda da Busca Ativa Escolar, 300 mil crianças e adolescentes voltaram à escola no Brasil* [With the help of Busca Ativa Escolar, 300 thousand children and adolescents returned to school in Brazil]. <https://www.unicef.org/brazil/comunicados-de-imprensa/com-ajuda-da-busca-ativa-escolar-300-mil-criancas-e-adolescentes-voltaram-a-escola-no-brasil>
-
-*Notes:* Lia is an invented character. The data about the problem she faces are real: in 2025, 7.7 million people aged 14 to 29 in Brazil had not finished high school, and 43% pointed to the need to work (IBGE, 2026); Busca Ativa Escolar helped more than 300 thousand children and adolescents return to school between 2017 and 2025 (UNICEF, 2025).
-
-The author’s chosen narrative reference is The Phoenix Project (Kim et al., 2024): deadline pressure, work across departments, and the consequences of decisions. Lia and the team are this guide’s own characters; they do not represent a real case or reproduce the novel’s plot. Their journey remains open after the last chapter.
 
 </div>

@@ -39,7 +39,7 @@ A abertura oferece uma primeira volta curta: vontade ou hipótese, pedido, uso e
 
 ### Como o guia conecta história e conceitos
 
-A abertura traz um TL;DR dos dois letramentos e dos usos de IA como assistência e como parte da operação. Os títulos dos capítulos são perguntas da jornada; o campo `subtitle` explicita os conceitos no índice, no capítulo e no sumário do livro. Os atos agrupam os capítulos 1–6, 7–12 e 13–17. O primeiro já entrega uma lista utilizável; o segundo acompanha a construção coletiva; o terceiro retoma o serviço em uso e a próxima decisão, sem encerrar o projeto da Lia.
+A abertura traz um TL;DR dos dois letramentos e dos usos de IA como assistência e como parte da operação. Na versão livro, o quadro do TL;DR (até o marcador `<!-- guia-fim-tldr -->` em `ia/index.md` e `ai/index.md`) sai da Apresentação e vem antes dela, em seção própria. Os títulos dos capítulos são perguntas da jornada; o campo `subtitle` explicita os conceitos no índice, no capítulo e no sumário do livro. Os atos agrupam os capítulos 1–6, 7–12 e 13–17. O primeiro começa com uma planilha em uso no primeiro dia; o segundo acompanha a construção coletiva; o terceiro retoma o serviço em uso e a próxima decisão, sem encerrar o projeto da Lia.
 
 Os casos pessoais aparecem junto dos conceitos que ajudam a discutir. O capítulo 16 trata da promessa do serviço, do uso observado e de serviço como software; suas referências de mercado são apresentadas como teses de partes interessadas. Assistência, automação e presença de IA durante a execução são escolhas relacionadas, mas diferentes.
 
@@ -70,14 +70,16 @@ slides: "https://..."
 | O que | Como escrever |
 |---|---|
 | Widget interativo | `<div data-widget="nome"></div>` — nomes: `quiz-ia`, `pixels`, `treino`, `tokens`, `proxima`, `vies`, `privacidade`, `energia`, `fluxo`, `camadas`, `loop`, `contexto`, `busca`, `dado`, `git`, `pedido`, `acesso` |
-| Jornada da Lia | `<div class="g-lia" markdown="1">` (cena, no topo, termina em pergunta), `<div class="g-lia g-lia-missao" markdown="1">` (provocação, antes do experimento) e `<div class="g-lia g-lia-diario" markdown="1">` (diário de bordo: o que ficou em disputa, os caminhos na mesa — um por personagem, com o custo de cada — e o que o time fez, por enquanto) |
+| Jornada da Lia | `<div class="g-lia" markdown="1">` (cena, no topo, termina em pergunta), `<div class="g-lia g-lia-missao" markdown="1">` (provocação, antes do experimento) e `<div class="g-lia g-lia-diario" markdown="1">` (diário de bordo: a partir do capítulo 2, abre com "Onde estávamos", o que o time tinha decidido no capítulo anterior; depois, o que ficou em disputa, os caminhos na mesa — dois ou três, cada um defendido por alguém, com o custo de cada —, o que o time fez, por enquanto, e o saldo da volta) |
+| Desenho da volta | `<figure class="g-peca">`, um por capítulo, com `.g-peca-title`, caixas `.gp-box` e `figcaption`: mostra o que estava na mesa (a planilha, a mensagem, a conta). Texto em HTML, sem imagem, para valer na web, no celular e no papel |
+| Planilha desenhada | `<figure class="g-sheet">`, com a fórmula em `.g-sheet-bar`, as células em `.g-sheet-scroll` e `figcaption`. `tr.h` é a linha de cabeçalho, `tr.hit` a linha em destaque, `tr.skip` a que ficou de fora e `td.out` uma anotação fora da planilha. `.g-sheet-pair` põe duas lado a lado |
 | Abas a partir do texto | `<div data-widget="tabs" data-title="..." markdown="1">` com um `#### Título` por aba (`data-layout="tree"` para o formato de árvore de arquivos) |
 | Checklist com memória | `<div data-widget="checklist" data-key="chave-unica" data-title="..." markdown="1">` com itens `- [ ] ...` |
 | Caixa de destaque | `<div class="g-box g-key" markdown="1">` (`g-key` = para guardar, `g-warn` = atenção, `g-mine` = como eu faço) |
 | Notas para aula | `<details class="g-aula" markdown="1"><summary>Para levar para a aula</summary> ... </details>` |
 | Referências do capítulo | `<div class="g-fontes" markdown="1">` com `#### Referências` e uma lista em ABNT (em inglês, `#### References` em APA); fica no fim do arquivo |
 
-**Impressão:** qualquer capítulo (e a versão livro) pode ser impresso direto do navegador. Os widgets feitos em JavaScript viram uma nota com o endereço do capítulo; abas e checklists imprimem o conteúdo inteiro; as notas de aula abrem sozinhas. Quadros, tabelas, consolidações e atividades ficam inteiros na página; nas abas, cada painel imprime como um quadro separado.
+**Impressão:** qualquer capítulo (e a versão livro) pode ser impresso direto do navegador. Os widgets feitos em JavaScript viram uma nota com um link clicável direto para o experimento e uma captura de tela dele (em `assets/img/guia/experimentos/`, geradas por `capturar-experimentos.js`); abas e checklists imprimem o conteúdo inteiro; as notas de aula abrem sozinhas. Quadros, tabelas, consolidações e atividades ficam inteiros na página; nas abas, cada painel imprime como um quadro separado.
 
 **Citações:** todo número ou fato externo tem link no texto e entrada formal em "Referências" (ABNT em português, APA em inglês), incluindo os posts do próprio blog citados no capítulo. Antes de publicar um dado novo, abra a fonte e confira o valor.
 
@@ -93,6 +95,8 @@ slides: "https://..."
 
 Os textos dos widgets ficam em `assets/js/guia.js`, em PT e EN lado a lado; o idioma é escolhido pelo `lang` da página. Para criar um widget novo, adicione uma função em `W` nesse arquivo.
 
+**Link direto para um experimento:** cada widget ganha a âncora `#experimento-<nome>` (em inglês, `#experiment-<nome>`), com `-2`, `-3`… quando o mesmo widget aparece mais de uma vez no capítulo. Exemplo: `/ia/como-a-maquina-aprende/#experimento-pixels`.
+
 ### Ferramentas do guia
 
 Ficam em `_tools/guia/`. O Jekyll ignora pastas que começam com sublinhado, então nada disso vai para o site.
@@ -104,6 +108,7 @@ Ficam em `_tools/guia/`. O Jekyll ignora pastas que começam com sublinhado, ent
 | `build.sh` | Gera o site com a mesma imagem que o GitHub Pages usa. Precisa de Docker | `_tools/guia/build.sh` — ao terminar, informa a pasta do site |
 | `conferir.py` | Paridade PT/EN, formato do diário de bordo, sobras e links internos | `python3 _tools/guia/conferir.py <pasta do site>` |
 | `testar-widgets.js` | Abre cada página gerada e exercita os experimentos | `npm install` em `_tools/guia`, depois `node _tools/guia/testar-widgets.js <pasta do site> ia ai` |
+| `capturar-experimentos.js` | Tira uma captura de cada experimento para a versão impressa e o PDF, e chama `otimizar-capturas.py` (reduz as imagens a 128 cores; precisa de Pillow). Rode de novo quando um experimento mudar de aparência | Sirva o site (`python3 -m http.server 4173 -d <pasta do site>`) e rode `node _tools/guia/capturar-experimentos.js http://localhost:4173` (com `CHROMIUM_PATH=<navegador>` se o Chromium instalado não for o da versão do Playwright) |
 | `pdf.js` | Gera o PDF da versão livro pelo CSS de impressão | Sirva o site (`python3 -m http.server 4173 -d <pasta do site>`), rode `npx playwright install chromium` uma vez e depois `node _tools/guia/pdf.js http://localhost:4173/ia/livro/ ia-sem-magica.pdf` |
 
 Roteiro antes de publicar uma mudança no guia: `refs.py`, `build.sh`, `conferir.py` e `testar-widgets.js`. Os quatro precisam passar.

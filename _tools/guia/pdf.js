@@ -2,7 +2,9 @@
 const { chromium } = require('playwright');
 (async () => {
 	const [url, out] = process.argv.slice(2);
-	const b = await chromium.launch(); const p = await (await b.newContext()).newPage();
+	// CHROMIUM_PATH: use quando o navegador instalado não for o da versão do Playwright desta pasta.
+	const b = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
+	const p = await (await b.newContext()).newPage();
 	await p.goto(url, { waitUntil: 'networkidle' });
 	await p.emulateMedia({ media: 'print' });
 	await p.evaluate(() => window.dispatchEvent(new Event('beforeprint')));

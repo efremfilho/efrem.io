@@ -23,6 +23,8 @@ Peça, construa, use, analise. O que aconteceu muda a pergunta seguinte. **Não 
 
 </div>
 
+<!-- guia-fim-tldr -->
+
 Eu faço uma piada que dói um pouco: antes eu culpava o time por atraso, implementação ruim, experiência ruim. Agora, construindo com agentes, ficou mais difícil escapar da minha parte: [eu também sou ruim de definir o produto](/blog/pt/the-cost-of-expertise-and-the-will-to-build/). Não parei de construir por causa disso. Ganhei autonomia para fazer — e para encontrar os meus erros no que fiz.
 
 Eu aprendo fazendo. Nunca gostei de aprender um monte de coisa antes de tentar aplicar; é o que defendo também nas minhas disciplinas. Já saí de um pedido curto para um texto grande e passei [muito mais tempo editando do que pedindo](/blog/pt/15-minutes-of-prompting-5-hours-of-editing/). Fazer revelou o que eu ainda precisava entender. É por aí que quero começar este guia.
@@ -37,11 +39,13 @@ IA não é mágica: é matemática aplicada, guiada por escolhas humanas. Entend
 
 Pode ser um produto, um serviço, uma rotina ou uma coisa que você quer ver existir. Comece com uma vontade: "quero tentar isto". A hipótese pode ganhar forma na tentativa. Se ajudar, escreva: "acho que isto vai mudar aquilo". O que faria você rever essa aposta?
 
-Se ainda não tem um projeto, pegue uma lista de pendências. A primeira entrega pode ser **um quadro de próximos passos que você consiga usar e modificar**. Um pedido possível a um agente que constrói aplicativos:
+Se ainda não sabe o que tentar, comece pelo que você quer melhorar no mundo. O que você melhoraria no seu governo, na sua cidade, na organização em que trabalha? Em que tipo de negócio quer trabalhar? Que empresa gostaria de criar, que projeto gostaria de tocar? Escolha uma dessas vontades e pense numa primeira entrega pequena, que você consiga usar e modificar.
 
-> Quero acompanhar os próximos passos de um projeto. Crie uma página simples com tarefa, situação e próximo passo. Preciso filtrar as pendências e mudar a situação de uma tarefa. Use exemplos inventados de contatos com escolas. Quero abrir e experimentar, sem criar contas. Me explique como abrir e onde as mudanças ficam guardadas. Por enquanto, só eu vou usar.
+Um exemplo: numa secretaria, as solicitações da população chegam por e-mail, telefone e balcão, e algumas se perdem; numa empresa, podem ser os orçamentos que ficam sem resposta. A primeira entrega pode ser **uma página simples para acompanhar essas solicitações**. Um pedido possível a um agente que constrói aplicativos:
 
-Quando voltar, use: marque uma tarefa como concluída, filtre o que falta, recarregue a página. A mudança ficou? Se desapareceu, você encontrou uma diferença entre mostrar algo na tela e guardar o que aconteceu. Peça ao agente que explique e ajuste. Depois mude uma coisa que faria diferença para você. Confira de novo.
+> Trabalho numa secretaria e quero que nenhuma solicitação da população se perca: hoje elas chegam por e-mail, telefone e balcão. Crie uma página simples para registrar cada solicitação, com assunto, situação e próximo passo. Preciso ver o que está parado e mudar a situação de uma solicitação. Use exemplos inventados, sem dados de pessoas reais. Quero abrir e experimentar, sem criar contas. Me explique como abrir e onde as mudanças ficam guardadas. Por enquanto, só eu vou usar.
+
+Quando voltar, use: registre uma solicitação, marque outra como resolvida, veja o que está parado, recarregue a página. A mudança ficou? Se desapareceu, você encontrou uma diferença entre mostrar algo na tela e guardar o que aconteceu. Peça ao agente que explique e ajuste. Depois mude uma coisa que faria diferença para você. Confira de novo.
 
 Se a ferramenta só devolver texto, peça o arquivo e as instruções para abrir. Se emperrar, leve a mensagem de erro de volta ao agente. Se a sua planilha já resolve, compare: o que a nova versão melhora, piora ou só muda de lugar?
 
@@ -51,11 +55,11 @@ Guarde a tentativa e uma nota curta: **o que eu esperava, o que aconteceu e qual
 
 ## O que você acabou de pôr em movimento?
 
-O mínimo para começar cabe na própria tentativa. **Usar IA** foi explicar o que queria, ler o que voltou e conferir no uso. Uma explicação convincente ainda precisa bater com o que aconteceu; o [capítulo 3](/ia/por-dentro-do-modelo/) ajuda a investigar por quê.
+O mínimo para começar cabe na própria tentativa. **Usar IA** foi explicar o que queria, ler o que voltou e conferir no uso. Uma explicação convincente ainda precisa bater com o que aconteceu; o [capítulo 5](/ia/por-dentro-do-modelo/) ajuda a investigar por quê.
 
-**Pensar computacionalmente** começa quando você separa o que entra, o que deve acontecer e o que sai. No quadro: entram tarefas e situações; uma regra escolhe as pendentes; a tela mostra o resultado. Onde a mudança fica guardada? Quem precisa receber essa saída? Funções, condições, repetições, camadas e conexões com outros serviços ganham nome no [capítulo 7](/ia/pensamento-computacional/), a partir de perguntas assim.
+**Pensar computacionalmente** começa quando você separa o que entra, o que deve acontecer e o que sai. Na página de solicitações: entram solicitações e situações; uma regra separa as que estão paradas; a tela mostra o resultado. Onde a mudança fica guardada? Quem precisa receber essa saída? Funções, condições, repetições e conexões com outros serviços aparecem desde o primeiro capítulo, quase sempre numa planilha, e ganham nome no [capítulo 7](/ia/pensamento-computacional/). As camadas vêm no [capítulo 10](/ia/quem-cuida-do-longo-prazo/).
 
-**Replicar** é conseguir executar de novo um procedimento e conferir o resultado nas mesmas condições. No [capítulo 10](/ia/pedir-o-script/), a regra vira script que se pode guardar e revisar. **Operar** começa quando você usa a entrega e observa o que acontece — mesmo que parte do serviço seja manual. O [capítulo 13](/ia/do-pedido-ao-aplicativo/) volta a isso. Você pode ir lá agora.
+**Replicar** é conseguir executar de novo um procedimento e conferir o resultado nas mesmas condições. No [capítulo 8](/ia/pedir-o-script/), a regra vira script que se pode guardar e revisar. **Operar** começa quando você usa a entrega e observa o que acontece — mesmo que parte do serviço seja manual. O [capítulo 12](/ia/do-pedido-ao-aplicativo/) volta a isso. Você pode ir lá agora.
 
 ## Como voltar com uma pergunta melhor?
 
@@ -74,9 +78,9 @@ Você pode acompanhar a história da Lia em sequência ou puxar o fio do seu pr�
 | Cada mudança perde uma decisão anterior | [Contexto](/ia/contexto/) e [memória do projeto](/ia/repositorio-e-memoria/) |
 | Já quero pôr na mão de outra pessoa | [Dados](/ia/dados-e-privacidade/) e [acesso dos agentes](/ia/agentes-com-redea/) |
 
-**Quem é a Lia.** Uma personagem inventada com um problema real. Lia, Bia e Caio trabalham em uma organização da sociedade civil que faz busca ativa: ir atrás de adolescentes que pararam de ir à escola. No Brasil, milhões de jovens não concluíram o ensino médio, e o motivo mais citado por quem saiu é precisar trabalhar (IBGE, 2026). Do outro lado existe gente indo atrás, e funciona: a busca ativa já ajudou centenas de milhares de crianças e adolescentes a voltar para a sala de aula (UNICEF, 2025). Ninguém ali é de tecnologia. Ouviram que "a IA resolve" e decidiram construir: discutem a estratégia, dividem o trabalho, cada pessoa implementa com os seus agentes, e uma revisa o que a outra fez. Em volta estão Iara, que coordena a parceria pela secretaria de educação, e Aída, da área de tecnologia. Maia, coordenadora de comunicação de uma organização parceira, participa de algumas reuniões. Os pedidos dela também entram na fila — nem sempre acompanhados de uma entrega.
+**Quem é a Lia.** Uma personagem inventada com um problema real. Lia, Bia e Caio trabalham em uma organização da sociedade civil que faz busca ativa: ir atrás de adolescentes que pararam de ir à escola. São doze escolas, duas duplas em campo e gente para vinte e quatro visitas por semana. No Brasil, milhões de jovens não concluíram o ensino médio, e o motivo mais citado por quem saiu é precisar trabalhar (IBGE, 2026). Do outro lado existe gente indo atrás. O UNICEF, que criou a estratégia nacional e é parte interessada, conta centenas de milhares de crianças e adolescentes de volta à sala de aula (UNICEF, 2025). [Uma avaliação da estratégia](https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf) encontrou menos abandono no ensino fundamental onde o município ficou nela por mais tempo, e nenhum efeito claro no ensino médio. Ou seja: ajuda, e não resolve sozinho. Ninguém no time da Lia é de tecnologia. Ouviram que "a IA resolve" e decidiram construir: discutem a estratégia, dividem o trabalho, cada pessoa implementa com os seus agentes, e uma revisa o que a outra fez. Em volta estão Iara, que coordena a parceria pela secretaria de educação, e Aída, da área de tecnologia. Maia, coordenadora de comunicação de uma organização parceira, participa de algumas reuniões. Os pedidos dela também entram na fila — nem sempre acompanhados de uma entrega.
 
-**O guia não responde por ela.** A jornada é contada como um caso, daqueles em que as coisas dão errado: há prazo, há briga e há mais de um caminho defensável. Em cada capítulo há uma **cena**, que termina em uma pergunta; uma **provocação**, ligada ao experimento do capítulo; e um **diário de bordo**, com o que ficou em disputa, os caminhos que estavam na mesa — cada um defendido por alguém — e o que o time fez, por enquanto. Não há gabarito. Gosto da construção de [histórias de trabalho com prazo e conflitos entre áreas](https://reader.itrevolution.com/library/phoenix-project): uma decisão muda as condições da próxima. Aqui, a rotina continua depois da última página; nenhuma apresentação encerra o projeto. Às vezes o time escolhe mal, e paga por isso alguns capítulos depois. As respostas dependem da rede em que essas pessoas trabalham — e as suas, da sua realidade. O que o guia oferece é o jeito de perguntar e o caminho para conferir.
+**O guia não responde por ela.** A jornada é contada como um caso, daqueles em que as coisas dão errado: há prazo, há briga e há mais de um caminho defensável. Em cada capítulo há uma **cena**, que termina em uma pergunta; um **desenho da volta**, com o que estava na mesa: a planilha, a mensagem, a conta; uma **provocação**, ligada ao experimento do capítulo; e um **diário de bordo**, com o que ficou em disputa, os caminhos possíveis — cada um defendido por alguém —, o que o time fez, por enquanto, e o saldo: o que ficou pronto e quanto custou, em visitas. O time constrói desde o primeiro dia, nem que seja uma planilha. Não há gabarito. Gosto da construção de [histórias de trabalho com prazo e conflitos entre áreas](https://reader.itrevolution.com/library/phoenix-project): uma decisão muda as condições da próxima. Aqui, a rotina continua depois da última página; nenhuma apresentação encerra o projeto. Às vezes o time escolhe mal, e paga por isso alguns capítulos depois. As respostas dependem da rede em que essas pessoas trabalham — e as suas, da sua realidade. O que o guia oferece é o jeito de perguntar e o caminho para conferir.
 
 **Como usar.** Quase todo capítulo tem um experimento para mexer (procure o 🧪), termina com uma caixa **Para levar para a aula** — atividade e perguntas de discussão, para usar à vontade — e fecha com as referências. Quem prefere papel tem a [versão livro](/ia/livro/), pronta para imprimir.
 
@@ -92,6 +96,12 @@ Este material nasceu das gravações das minhas aulas na FGV EPPG, em Brasília,
 
 <div class="g-fontes" markdown="1">
 
+#### Notas
+
+Lia é uma personagem inventada. Os dados do problema que ela enfrenta são reais: em 2025, 7,7 milhões de jovens de 14 a 29 anos não tinham concluído o ensino médio, e 43% apontaram a necessidade de trabalhar (IBGE, 2026); mais de 300 mil crianças e adolescentes voltaram à escola com a Busca Ativa Escolar entre 2017 e 2025, na contagem do próprio UNICEF (UNICEF, 2025). A avaliação feita para o UNICEF e a Undime encontrou, nos municípios que aderiram nos dois ciclos de gestão (2017–2020 e 2021–2024), abandono 0,19 ponto percentual menor nos anos iniciais do ensino fundamental e queda de 0,5 ponto nos anos finais; no ensino médio, não encontrou efeito significativo (UNICEF; Undime, 2025).
+
+A referência narrativa escolhida pelo autor é The Phoenix Project (Kim; Behr; Spafford, 2024): pressão de prazo, trabalho entre áreas e consequências de decisões. Lia, o time, as escolas e os números da história são próprios deste guia; não representam um caso real nem reproduzem o enredo do romance. A jornada permanece aberta depois do último capítulo.
+
 #### Referências
 
 - IBGE. **Pesquisa Nacional por Amostra de Domicílios Contínua**: educação 2025. Rio de Janeiro: IBGE, 2026. ISBN 978-85-240-4713-8. Disponível em: <https://biblioteca.ibge.gov.br/visualizacao/livros/liv102286_informativo.pdf>. Acesso em: 13 nov. 2026.
@@ -100,9 +110,6 @@ Este material nasceu das gravações das minhas aulas na FGV EPPG, em Brasília,
 - MARANHÃO FILHO, Éfrem. **Com o custo da expertise caindo, o que conta é a vontade de fazer**. [*S. l.*]: efrem.io, 13 nov. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/the-cost-of-expertise-and-the-will-to-build/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Ser AI savvy não é mais opção, é obrigatório**. [*S. l.*]: efrem.io, 19 jun. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/being-ai-savvy-is-no-longer-optional/>. Acesso em: 17 nov. 2026.
 - UNICEF. **Com ajuda da Busca Ativa Escolar, 300 mil crianças e adolescentes voltaram à escola no Brasil**. Brasília, DF, 28 jul. 2025. Disponível em: <https://www.unicef.org/brazil/comunicados-de-imprensa/com-ajuda-da-busca-ativa-escolar-300-mil-criancas-e-adolescentes-voltaram-a-escola-no-brasil>. Acesso em: 13 nov. 2026.
-
-*Notas:* Lia é uma personagem inventada. Os dados do problema que ela enfrenta são reais: em 2025, 7,7 milhões de jovens de 14 a 29 anos não tinham concluído o ensino médio, e 43% apontaram a necessidade de trabalhar (IBGE, 2026); a Busca Ativa Escolar ajudou mais de 300 mil crianças e adolescentes a voltar à escola entre 2017 e 2025 (UNICEF, 2025).
-
-A referência narrativa escolhida pelo autor é The Phoenix Project (Kim; Behr; Spafford, 2024): pressão de prazo, trabalho entre áreas e consequências de decisões. Lia e o time são personagens próprios deste guia; não representam um caso real nem reproduzem o enredo do romance. A jornada permanece aberta depois do último capítulo.
+- UNICEF; UNDIME. **Avaliação consolidada Busca Ativa Escolar**: relatório final. [Brasília, DF], out. 2025. Disponível em: <https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf>. Acesso em: 24 dez. 2026.
 
 </div>

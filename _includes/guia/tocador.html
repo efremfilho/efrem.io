@@ -1,0 +1,15 @@
+{% comment %}
+	Tocador do capítulo. Os dados vêm de _data/guia_audio.yml, gerado por _tools/guia/audio/.
+	Sem JavaScript, vale o tocador do próprio navegador; com ele, guia.js monta velocidade, partes e atalhos.
+{% endcomment %}
+<section class="g-audio" data-audio data-title="{{ include.title | escape }}" data-seconds="{{ include.audio.seconds }}" aria-label="{{ include.texts.listen }}: {{ include.title | escape }}">
+	<div class="g-audio-head">
+		<strong>🎧 {{ include.texts.listen }}</strong>
+		<span class="g-audio-note">{{ include.texts.audio_note }}</span>
+	</div>
+	<audio controls preload="none" src="{{ include.base }}{{ include.audio.file }}"></audio>
+	<div class="g-audio-foot">
+		<a class="chip" href="{{ include.base }}{{ include.audio.file }}" download>⬇ {{ include.texts.download_audio }} <small>{{ include.audio.mb }} MB</small></a>
+	</div>
+	<script type="application/json">{{ include.audio.parts | jsonify }}</script>
+</section>
