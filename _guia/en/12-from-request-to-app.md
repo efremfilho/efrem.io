@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/from-request-to-app/
 interactive: "what happens when you don't say it?"
 piece: "daily list and aggregate dashboard, reviewed by the people using them"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -72,6 +72,10 @@ What I learned the hard way:
 - **Read what it says it did.** When something breaks, the explanation is usually there.
 - **Not there after a few rounds? Is it worth starting over?** Use what you learned to compare the options: fix the current version, return to one that worked, or make a new request. What do you lose with each?
 
+Which slice comes first? The thinnest one that cuts through the whole system and is already useful to someone. For Lia's team: one school, one rule, one pair, from the file that arrives to the visit that gets logged. It's ugly, and it's whole. Ten finished screens with nothing behind them look good and help nobody early tomorrow.
+
+It also helps to look at the screen the way you look at a spreadsheet. The list is a loop with a conditional: for each person, if any rule applied, show them. The button is a function, `log_visit(code, what happened, next step)`. If nobody can say what goes inside the parentheses, the button isn't ready to be requested yet.
+
 This takes practice; there's no other way. If the system at your job can't fail, practice on a side project: an internal tool, something that's only yours.
 
 A fellow teacher was tracking almost eighty students, one spreadsheet per student. I showed him one way, and he built his own system, on his own. He spent about five times more credits than I had — and that is the price of learning, not a flaw. The credit is all his. What made the difference there wasn't the perfect request: it was persisting until it worked. The will to build weighs more than getting it right the first time.
@@ -115,6 +119,20 @@ It depends, and the answer starts with the context. I like testing in production
 So, instead of a rule, questions. If it goes wrong, who feels it? Can it be undone? Whose data is it? How many people depend on this today?
 
 For Lia's team, the answers change the plan. The data belongs to teenagers, and an address that has leaked doesn't come back: the team learned that in May. A new screen can go into the hands of the people who do the visits that same week — that's how you learn — with fictional examples, while the real list stays where it's protected. Removing names from real records does not by itself make them anonymous. It doesn't have to be a textbook process. It has to fit the context.
+
+## How confident am I that this works?
+
+When part of the product is AI, that's the question I care about. It isn't how many tests I ran.
+
+Not long ago I had to evaluate audio quality in an AI feature. I tested with synthetic audio and by recording it myself. I was much more confident with what I recorded. A [study on Turkish speech recognition](https://arxiv.org/abs/2611.30694) offers a clue as to why: for estimating the system's errors, an off-the-shelf set of synthetic voices is worth only a few dozen real recordings.
+
+Evaluating this in bulk has a name, *evals*: many cases, sometimes invented by one model and graded by another. I've been uncomfortable with that. It burns a lot of tokens and, most of the time, tells me nothing relevant. And whoever does the grading has habits too: [models used as judges](https://arxiv.org/abs/2306.05685) tend to prefer the longer answer, or the one that comes first, although the best ones agree with people in more than 80% of cases.
+
+So I separate them. What has a rule goes into a test that is as deterministic as possible, like the one in [chapter 8](/ai/ask-for-the-script/): one column with what should come out, another with what came out, and an `IF` comparing the two. What is AI I test with real cases, sometimes by hand.
+
+Matt Pocock says his evals [are the people who use it](https://www.youtube.com/watch?v=mU8WKII1gpk&t=4979s). But he has a lot of people using it, and says he would build batteries of tests if he worked at a model lab. In a [study with nineteen practitioners](https://doi.org/10.1145/3772318.3791069), twelve started by eyeballing it. The researchers defend that look and recommend the next step: turning what you noticed into written criteria.
+
+What evidence would make you confident enough to put this in someone else's hands?
 
 ## If code isn't the hard part, what is?
 
@@ -215,6 +233,8 @@ A person from another pair gets the app and a task ("log a visit"). The people w
 
 The cases are the author's accounts; names of people, clients, and companies were omitted. The building-series posts document learning phases, dated in the references. The diagnostic request suggested in the chapter is a teaching example, not a literal transcript of those episodes.
 
+On evaluation: Tuncer et al. (2026) work at a technology company and studied Turkish speech recognition, not the quality of generated voices. In their words: "an off-the-shelf synthetic test set is worth only a few dozen real recordings". Zheng et al. (2023) describe how models used as judges favor longer answers and the position in which an answer appears, and above 80% agreement with people for the best ones. Van der Maden et al. (2026) interviewed 19 practitioners; twelve began with what they call "vibe checks". All three were read in the arXiv version. Matt Pocock sells AI programming courses and tools; the passage is between 1:22:59 and 1:23:46 of the interview.
+
 #### References
 
 - Maranhão Filho, É. (2025, April 1). *Chapter 3: autonomy is the differentiator, not speed*. efrem.io. <https://efrem.io/blog/en/chapter-3-autonomy-not-speed/>
@@ -225,5 +245,9 @@ The cases are the author's accounts; names of people, clients, and companies wer
 - Maranhão Filho, É. (2025, November 27). *The webmaster era of vibe coding*. efrem.io. <https://efrem.io/blog/en/the-webmaster-era-of-vibe-coding/>
 - Maranhão Filho, É. (2026, March 26). *Code is not the hard part*. efrem.io. <https://efrem.io/blog/en/code-is-not-the-hard-part/>
 - Maranhão Filho, É. (2026, October 27). *Product and UX have never mattered more*. efrem.io. <https://efrem.io/blog/en/product-and-ux-have-never-mattered-more/>
+- Pocock, M. (2026, November 20). *How to actually code with AI* [Video interview]. NetworkChuck. <https://www.youtube.com/watch?v=mU8WKII1gpk>
+- Tuncer, N. Y., Türkel, M. S., Korkmaz, F. N., & Bayrak, A. T. (2026). *Synthetic twins: Closing the gap between TTS test sets and real recordings in Turkish ASR evaluation*. arXiv. <https://arxiv.org/abs/2611.30694>
+- van der Maden, W., Sadek, M., Xiao, Z., Mottelson, A., Liao, Q. V., & Zhu, J. (2026). Results-actionability gap: Understanding how practitioners evaluate LLM products in the wild. In *Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems*. ACM. <https://doi.org/10.1145/3772318.3791069>
+- Zheng, L., Chiang, W.-L., Sheng, Y., Zhuang, S., et al. (2023). *Judging LLM-as-a-judge with MT-Bench and Chatbot Arena*. arXiv. <https://arxiv.org/abs/2306.05685>
 
 </div>

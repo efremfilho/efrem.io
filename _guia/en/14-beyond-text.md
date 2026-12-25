@@ -9,7 +9,7 @@ part: 3
 permalink: /ai/beyond-text/
 interactive: "four conversions and what to ask each one"
 piece: "the rule for what can be recorded and how long it's kept"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -109,6 +109,23 @@ Three things, and all three call for more care, not less:
 3. **It costs more**, in money and in energy.
 
 A question I'm leaving unanswered on purpose: is transcribing everything a better record of the work, or is it starting to keep what used to get lost, for good reasons?
+
+## What kind of field can hold a "maybe"?
+
+Every spreadsheet column has a type, even when nobody chose it: date, number, text, yes or no. Whoever creates the column decides what can be said in it. In Lia's app, a case was resolved or it wasn't. Bia's note had a doubt and a condition. One of the two had to give, and it was the note.
+
+Transcribing, summarizing, and filling in the field are three functions, one after the other, and each leaves something behind. In a single request, "listen and update the case," the loss happens where nobody sees it. Kept apart, you can check each step and keep track of which part of the audio each line came from.
+
+It's worth writing the output format before asking:
+
+```
+situation:       back | not back yet
+next step:       short text
+to confirm:      what was left in doubt (empty, if nothing was)
+where from:      minute of the audio
+```
+
+The third field isn't a screen detail. It's what allows the model to say it doesn't know.
 
 ## What should you decide before recording or photographing?
 

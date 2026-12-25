@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/por-dentro-do-modelo/
 interactive: "tokens + significado em contexto + a próxima palavra"
 piece: "as perguntas que nunca vão sem a fonte junto"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -82,6 +82,17 @@ Pense em ler uma mensagem trazendo tanto as pistas daquela mensagem quanto o que
 
 Ao fim dessas etapas, sai uma distribuição: chances atribuídas às possíveis continuações. Um token é escolhido, entra no texto, e a conta recomeça com ele incluído. A escolha pode usar sorteio ou favorecer sempre a opção mais provável, conforme a configuração. O modelo não sorteia palavras soltas de um saco: as chances dependem do que veio antes.
 
+Escrito como receita, é um loop curto:
+
+```
+ENQUANTO a resposta não acabou:
+    calcular as chances do próximo pedaço, com tudo o que já foi escrito
+    escolher um pedaço
+    juntar ao texto
+```
+
+Procure aí a linha "conferir se é verdade". Não existe. Quem quiser essa linha precisa escrevê-la do lado de fora.
+
 <figure class="g-board">
 	<div class="g-board-title">Quadro de conceito · Do pedido ao próximo token <span>A linha de montagem dentro de um Transformer</span></div>
 	<div class="g-board-flow cols-5">
@@ -108,6 +119,8 @@ O controle que você mexeu chama-se **temperatura**. No experimento, baixá-la c
 Volte à cena da Lia. O assistente recebeu três informações: a idade, o turno e o dia da falta. Não recebeu nem buscou registros que sustentassem as causas que acrescentou. Podia produzir uma explicação que combinasse com o assunto; não tinha evidência para atribuí-la àquela pessoa.
 
 E a explicação combinava até demais. Uma [avaliação da Busca Ativa Escolar](https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf), estratégia de verdade usada em todo o Brasil, achou "desinteresse pela escola ou estudo" em 45,2% dos registros de motivo. Ali quem escreveu foi gente, e a própria avaliação desconfia: o número foge das tendências nacionais e pode indicar limites na coleta. "Desinteresse" é a palavra que sai fácil, para o modelo e para nós.
+
+Escrever a linha que falta pode ser mais simples do que parece. Ponha cada frase do relatório numa coluna e a origem dela na coluna ao lado: `=SE(B2="";"perguntar na visita";"pode usar")`. Em software, isso se chama **validação**: conferir uma coisa antes de deixá-la seguir. A fórmula não sabe se a origem é boa. Sabe se existe, e isso já teria segurado o parágrafo da Lia.
 
 Eu costumo dizer que ele não fala a verdade: fala a próxima palavra que você quer ouvir. É uma provocação. O mecanismo não é ler seu desejo, e uma resposta pode estar correta. O problema é que fluência, sozinha, não mostra de onde veio a afirmação.
 

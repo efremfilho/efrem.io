@@ -9,7 +9,7 @@ part: 3
 permalink: /ai/responsible-generalist/
 interactive: "self-assessment"
 piece: "the service continues; the next bet is in dispute"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -190,10 +190,12 @@ If you've made it this far — reading in order or jumping straight to whatever 
 
 | Stage of the cycle | What to do in Computational Thinking | What to do in Generative AI | What to decide in Product & Operations |
 |---|---|---|---|
-| **1. Ask and discover** *(Act 1)* | Separate input, written rule, and output; see what fits in a column and what was left out | Supply context at the right altitude; test with the most capable model; distrust plausibility without a source; use fictional data | Define what work we are promising to deliver, who waits in the queue, and what the system does **not** do |
-| **2. Slice and build** *(Act 2)* | Draw the flow; slice by **domains** and **layers** (*front, rules, data*, and *APIs*); define **boundaries** and check **locality** | Retrieve from current sources; call AI only where there is ambiguity and use deterministic scripts for math | Write the mini-PRD; keep code, decisions, invariants, and the audit script in the repository; keep each rule in one place |
-| **3. Operate on a leash** *(Act 3)* | Ensure the core flow doesn't halt if AI fails; log every step | In voice, image, and video, separate what was captured from what the model deduced; fence agent access and isolate keys and accounts | Put it in users' hands and watch without explaining; many ask, few approve irreversible actions; create a path to challenge errors |
+| **1. Ask and discover** *(Act 1)* | Start with a spreadsheet; separate input, written rule, and output; see what fits in a column and what was left out | Supply context at the right altitude; test with the most capable model; distrust plausibility without a source; use fictional data | Define what work we are promising to deliver, who waits in the queue, and what the system does **not** do |
+| **2. Slice and build** *(Act 2)* | Draw the flow; give **each function one job**; slice by **domains** and **layers** (*front, rules, data*, and *APIs*); define **boundaries** and check **locality** | Retrieve from current sources; call AI only where there is ambiguity and use deterministic scripts for math | Write the mini-PRD; keep code, decisions, invariants, and the audit script in the repository; keep each rule in one place |
+| **3. Operate on a leash** *(Act 3)* | Ensure the core flow doesn't halt if AI fails; log every step; write down when to stop and how to get out, too | In voice, image, and video, separate what was captured from what the model deduced; fence agent access and isolate keys and accounts | Put it in users' hands and watch without explaining; many ask, few approve irreversible actions; create a path to challenge errors |
 | **4. Review and decide the next round** | Revalidate scripts and tests (as deterministic as possible) when data changes; pay down technical debt on what proved useful | Compare cheaper models once a task is proven; review plans and outputs ("building by reading") | Measure whether it solved the real problem (not vanity metrics) and choose whether to improve, change the bet, buy support, or stop |
+
+Look at Lia's first spreadsheet and her last list side by side. Both have the same `IF`. Along the way, the team gave things names, separated the rule from the data, hid what nobody needed to see, wrote test cases, put each decision in a single place and, in November, discovered that an exit condition was missing. That is software engineering, done by people who were discussing visits. The agents wrote the code. The questions came from the team.
 
 In [chapter 2](/ai/context/) I said that if I had to pick a single idea from this guide, it would be giving context. Reaching the end, I add one thing: what I want is context too. I come in with the goal, the rest flows down from it, and the conversation helps me see whether that's really the question. This guide was written that way, with me talking and an agent helping define what to write. It holds for every round of the table: bring the whole problematic situation, not a ready-made solution. Then read what came back. Human problems don't end, they evolve; that's why the table has rounds, not a finish line.
 

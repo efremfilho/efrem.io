@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/pensamento-computacional/
 interactive: "monte o algoritmo + loop"
 piece: "o fluxo da busca ativa e um mini-PRD"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -89,6 +89,33 @@ Duas coisas valem ouro nesse exercício. A primeira: o número cinco. Ele não �
 
 Desenhar fluxo não depende de ferramenta de arrastar caixinha. É pensar algoritmicamente, e continua sendo o que eu entrego aos agentes para implementarem. Duas regras de bolso que trago daquele tempo: todo fluxo começa com um **gatilho** (alguém clicou, chegou um arquivo, deram sete da manhã), e **um fluxo tem que caber numa página**. Não coube? São dois fluxos. Quando um pedaço vive quebrando, eu troco só aquele pedaço.
 
+## Quem mapeia processo já faz engenharia de software?
+
+Em boa parte, sim. Quem já encheu uma parede de papel colorido para entender como um pedido anda dentro de uma organização tomou as mesmas decisões que um time de software toma. Só deu outros nomes a elas:
+
+| No mapa do processo | Na engenharia de software | Na lista da Lia |
+|---|---|---|
+| Uma caixa com um verbo | **Função**: faz uma coisa e tem nome | contar as faltas |
+| A seta entre duas caixas | **Dado** que passa de uma para a outra, num formato combinado | código, turno e a regra pela qual a pessoa entrou |
+| O losango | **Condicional** | cinco seguidas? sete alternadas? mesmo dia? |
+| A seta que volta | **Loop** | toda semana, com a frequência nova |
+| A raia de cada área | **Módulo**: quem cuida do quê | a escola, o time, as duplas |
+| A passagem de uma raia para a outra | **Interface**; se for outro computador, API | o arquivo que a escola manda |
+| "Não coube numa página" | **Fatiar** | a contagem de um lado, o registro da visita do outro |
+| "Quem confere antes de sair?" | **Teste e revisão** | dez casos contados à mão; uma pessoa revisa a outra |
+
+A regra mais útil está na primeira linha: **uma caixa, um verbo**. "Contar e avisar" são duas caixas. Mudam por motivos diferentes e dão errado de jeitos diferentes: a contagem erra a conta; o aviso erra o tom ou a hora. Separadas, dá para pedir, testar e trocar uma sem mexer na outra. E dá para dizer isso ao agente com todas as letras:
+
+```
+Separe contar de avisar.
+Contar recebe a frequência da semana e devolve os códigos, cada um com a regra.
+Avisar recebe um código e prepara o texto. Não envia.
+```
+
+O time da Lia vem fazendo isso desde a primeira semana, sem chamar pelo nome. Separou a regra dos dados quando escreveu a fórmula. Tirou o acordo de três conversas e pôs numa página. Deixou os nomes com a escola e trabalhou com códigos. Cada vez, alguém perguntou quem precisa saber o quê, e o corte passou ali.
+
+Um porém: o mapa costuma dar boas funções, e nem sempre dá bons módulos. O [capítulo 10](/ia/quem-cuida-do-longo-prazo/) mostra por quê.
+
 ## Então eu não preciso aprender a programar?
 
 É a pergunta que sempre aparece. Escrever código, provavelmente não. Ler, sim — mas ler, para mim, é saber como se lê, não necessariamente ler cada linha. Muitas vezes eu peço que a IA me explique em linguagem natural o que um trecho faz. E ler código, hoje, é em boa parte ler inglês com paciência. O processo que eu peço a qualquer turma é este: **peça em linguagem natural, deixe o agente gerar e depois entenda o que o código está fazendo.** Não entendeu um trecho? Eu também não entendo vários. Copio, colo num assistente e pergunto.
@@ -99,7 +126,7 @@ Matt Pocock, que programa há anos e vende cursos de programação com IA (parte
 
 Karim Lakhani, professor da Harvard Business School que pesquisa o trabalho com IA e participa dos cursos que a escola vende sobre o assunto, conta [uma história que ouviu de Stephen Wolfram](https://www.youtube.com/watch?v=vFOnDsy58NU&t=1031s), que passou décadas criando linguagens para o computador fazer matemática, integrais inclusive. As primeiras integrais, faça à mão, para entender como a coisa funciona. As próximas cem, deixe a máquina fazer: observar mil integrais resolvidas ensina mais do que fazer à mão as próximas quarenta. Concordo, no sentido de aprender: as primeiras vezes precisam ser manuais, ou de um jeito mais clássico. Mas não vai dar para fazer muita coisa à mão. Fora da sala de aula, ninguém vai pedir que você calcule uma integral sem calculadora ou software.
 
-Para começar a ler, cinco ideias ajudam. No quadro da sala eu desenho todas na parte de baixo, voltando àquela mesma equação `f(x, y) = 3x + 2y` do [capítulo 4](/ia/como-a-maquina-aprende/) — e quem usa planilha já esbarrou em várias delas:
+Para começar a ler, cinco ideias ajudam. Todas já apareceram neste guia, quase sempre numa planilha; aqui ganham nome. No quadro da sala eu desenho as cinco na parte de baixo, voltando àquela mesma equação `f(x, y) = 3x + 2y` do [capítulo 4](/ia/como-a-maquina-aprende/):
 
 1. **Função**: um nome, parênteses e, dentro deles, aquilo de que ela precisa para trabalhar. Na matemática é `f(x, y) = 3x + 2y`. Na planilha, `=SOMA(2;3)` é uma função pronta que alguém escreveu; você também pode criar a sua (`=CRIADA_POR_MIM(2;3)`) ou usar uma função que consulta um serviço externo direto da célula — como `=GOOGLEFINANCE("CURRENCY:USDBRL")` para buscar a cotação do dólar na internet.
 2. **Variável**: um nome para um valor que pode mudar. Na função `f(x, y) = 3x + 2y`, uma seta no meu quadro aponta para o `x` e o `y`. Na planilha, são todas as células: `A1` continua sendo `A1` quando o número lá dentro muda. Num contrato, é "o vendedor": definido uma vez no alto, vale para o resto do texto — e, se a pessoa mudar, o contrato inteiro continua de pé. Em código, uma pista visual simples: quase sempre é o nome que vem antes do sinal de `=` (`num_1 = 2`).
@@ -158,6 +185,34 @@ num_2 = 3</code>
 <div data-widget="loop"></div>
 
 Com essas cinco, a maior parte dos scripts que um agente escreve deixa de ser hieróglifo. Duas miudezas ajudam na leitura: linha que começa com `#` é **comentário**, um recado para gente que o computador ignora; e **biblioteca** é um pacote de funções que outras pessoas já escreveram. Os tutoriais que eu uso em aula estão abertos no [meu GitHub](https://github.com/efremfilho/python_scripts/tree/master/tutorials) — e um bom exercício é abrir qualquer um deles em um assistente e pedir: "me explica o que está acontecendo aqui, linha por linha".
+
+## O que o PROCV faz enquanto ninguém olha?
+
+Se uma fórmula sozinha mostra o que é um loop, é o `PROCV`. Você entrega um código e uma tabela, e ele devolve o que está ao lado. Parece um passo só. Por dentro, ele se comporta como alguém descendo a coluna com o dedo:
+
+<figure class="g-sheet">
+<div class="g-sheet-bar"><span>E2</span><code>=PROCV("E-061";A2:C6;3;FALSO)</code></div>
+<div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th class="out"></th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Código</td><td>Escola</td><td>Turno</td><td class="out">é este?</td></tr>
+<tr class="no"><th>2</th><td>E-007</td><td>escola 3</td><td>diurno</td><td class="out">não; desce</td></tr>
+<tr class="no"><th>3</th><td>E-014</td><td>escola 1</td><td>diurno</td><td class="out">não; desce</td></tr>
+<tr class="hit"><th>4</th><td>E-061</td><td>escola 8</td><td>noturno</td><td class="out">sim; devolve "noturno" e para</td></tr>
+<tr class="skip"><th>5</th><td>E-083</td><td>escola 5</td><td>diurno</td><td class="out">nem olhou</td></tr>
+<tr class="skip"><th>6</th><td>E-102</td><td>escola 3</td><td>noturno</td><td class="out">nem olhou</td></tr>
+</tbody></table></div>
+<figcaption>Cinco linhas ou cinco milhões, a receita é a mesma. O programa pode ter atalhos para ir mais rápido; o resultado tem de ser o de quem olhou uma por uma.</figcaption>
+</figure>
+
+```
+PARA CADA linha da tabela, de cima para baixo:
+    SE o código da linha é igual ao que procuro:
+        devolver a coluna pedida e parar
+SE a tabela acabou: devolver "não achei"   ← é o #N/D
+```
+
+As cinco ideias estão aí. A função é o `PROCV`. As variáveis são os valores entre parênteses. O loop desce as linhas, a condicional pergunta "é este?" e, se a tabela morar em outro sistema, a consulta vira uma API. Agora puxe a fórmula pela lista de visitas de amanhã, e são dois loops, um dentro do outro: para cada visita, descer a tabela.
+
+Duas manhas do `PROCV` valem para qualquer código que um agente escreva. Se houver dois registros com o mesmo código, ele [fica com o primeiro](https://support.google.com/docs/answer/3093318?hl=pt-BR) e não conta que havia outro. E, se você esquecer o `FALSO` no fim, ele aceita um valor aproximado e pode trazer a linha errada com cara de certa. Nos dois casos, a planilha não acusa erro nenhum. Por isso vale perguntar a todo script que procura alguma coisa: o que você faz quando acha dois? E quando não acha?
 
 ## Como pedir?
 
@@ -222,7 +277,8 @@ Quem quer mudar alguma coisa construindo com tecnologia precisa de duas pernas: 
 
 - **Decompor e abstrair:** separar o problema em partes e escolher o que importa para aquela tarefa.
 - **Variável e função:** dar nome a um valor e a um trabalho que pode ser chamado de novo.
-- **Condicional e loop:** decidir conforme uma regra e repetir uma ação. O fluxo ajuda a enxergar os dois.
+- **Condicional e loop:** decidir conforme uma regra e repetir uma ação. O fluxo ajuda a enxergar os dois, e o `PROCV` também.
+- **Uma caixa, um verbo:** separar funções para pedir, testar e trocar uma de cada vez. Um bom mapa de processo já faz isso.
 - **API:** uma função que mora em outro computador; pede-se por uma entrada combinada.
 - **Limite e conferência:** dizer o que o sistema não faz, e como alguém vai conferir, também é desenhar.
 
@@ -271,11 +327,14 @@ A regra de sete faltas alternadas em trinta dias vem do protocolo de Joinville (
 
 Matt Pocock vende cursos e ferramentas de programação com IA e divulga um curso na própria entrevista (Pocock, 2026, 1:43–1:44); é parte interessada. Trechos usados neste capítulo: a linguagem de programação como parte tática e a leitura para ver fronteiras (1:36); "são só palavras" (1:39); a formação em teatro (1:39–1:40). A história das integrais está na entrevista de Lakhani (2026, minutos 17:11 a 18:24), que também é parte interessada: preside o instituto de IA da escola e divulga os cursos dela. A história é de Stephen Wolfram; a conversa original de Wolfram não foi consultada. Traduções e paráfrases são minhas.
 
+O comportamento do `PROCV` foi conferido na ajuda do Google (Google, [s. d.]): sem o último argumento, vale a correspondência aproximada, que pressupõe a coluna em ordem; com `FALSO`, a exata; com mais de um registro igual, volta o primeiro. O erro de "não achei" aparece como `#N/D` ou `#N/A`, conforme a planilha. A tabela que liga mapa de processo e engenharia de software é uma construção didática deste guia.
+
 #### Referências
 
 - BRASIL. Ministério da Educação. Conselho Nacional de Educação. Câmara de Educação Superior. **Resolução nº 5, de 14 de outubro de 2021**. Institui as Diretrizes Curriculares Nacionais do Curso de Graduação em Administração. Brasília, DF: MEC, 2021. Disponível em: <https://portal.ufrrj.br/wp-content/uploads/2016/10/rces005_21.pdf>. Acesso em: 13 nov. 2026.
 - BRENNAN, Karen; RESNICK, Mitchel. **New frameworks for studying and assessing the development of computational thinking**. Trabalho apresentado na reunião anual da American Educational Research Association, Vancouver, 2012. Disponível em: <http://scratched.gse.harvard.edu/ct/files/AERA2012.pdf>. Acesso em: 24 dez. 2026.
 - DENNY, Paul *et al.* **Computing education in the era of generative AI**. [*S. l.*]: arXiv, 2023. DOI: <https://doi.org/10.48550/arXiv.2306.02608>. Acesso em: 15 nov. 2026.
+- GOOGLE. **PROCV**. Ajuda do Editores de Arquivos Google, [s. d.]. Disponível em: <https://support.google.com/docs/answer/3093318?hl=pt-BR>. Acesso em: 25 dez. 2026.
 - JOINVILLE. Secretaria de Educação. **Protocolo de busca pró-ativa da educação básica de Joinville**. Joinville, 2024. Disponível em: <https://www.joinville.sc.gov.br/wp-content/uploads/2024/11/Protocolo-de-Busca-Pro-ativa-da-Educacao-Basica-de-Joinville.pdf>. Acesso em: 24 dez. 2026.
 - LAKHANI, Karim R. **Harvard AI professor**: the people most at risk from AI aren't who you think. Entrevista ao canal Silicon Valley Girl. [*S. l.*], 30 out. 2026. 1 vídeo (52 min). Disponível em: <https://www.youtube.com/watch?v=vFOnDsy58NU>. Acesso em: 13 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Capítulo 3: a autonomia é o diferencial, não a velocidade**. [*S. l.*]: efrem.io, 1 abr. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/chapter-3-autonomy-not-speed/>. Acesso em: 17 nov. 2026.

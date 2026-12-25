@@ -11,7 +11,7 @@ interactive: "calculadora de energia + anatomia de um ambiente"
 piece: "pastas, chaves e contas separadas por projeto"
 redirect_from:
   - /ia/como-organizo/
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -85,6 +85,10 @@ Não é a única resposta defensável. Quem roda a mesma tarefa milhares de veze
 - **Eu sei pedir de uma vez?** Dez tentativas vagas gastam mais que um pedido com contexto.
 - **Isso vai se repetir?** Se a mesma tarefa vai rodar mil vezes, vale pedir um script e rodar o script ([capítulo 8](/ia/pedir-o-script/)). O script consome quase nada.
 - **Precisa ser imagem ou vídeo?** É onde o consumo por pedido é mais alto.
+
+A terceira pergunta esconde um loop. `=IA("escreva esta data no formato dia/mês/ano";B2)` parece uma fórmula como as outras. Puxe até a linha seiscentos, e são seiscentas chamadas a um modelo. `=TEXTO(B2;"dd/mm/aaaa")` faz a mesma coisa sem chamar ninguém. Foi numa troca assim que Caio gastou crédito por três semanas sem perceber: cada chamada é barata, e o que pesa é a repetição.
+
+Antes de pôr um modelo dentro de uma repetição, vale uma conta com três números: quantas linhas, quantas vezes por mês, quanto custa uma. Muitas vezes a saída é tirar a IA do loop. Ela escreve a fórmula uma vez, e quem repete é a planilha.
 
 Até aqui, a conta que não chega para mim. Daqui em diante, a que chega.
 

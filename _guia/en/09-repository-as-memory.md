@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/repository-as-memory/
 interactive: "branch timeline + repository anatomy"
 piece: "the repository with the decisions on record"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -44,6 +44,8 @@ I've [made that workaround myself](/blog/en/processes-and-guardrails-for-product
 
 I was also trying automated code review. Sometimes it helped a lot; sometimes it didn't even answer. I hadn't reached a conclusion. Having a review tool hadn't solved the review process. That's why the repository appears here: to agree on how the work comes together, as well as where the files live.
 
+One part of that agreement no tool can settle: how the work was sliced. If the count, the queue order, and the visit text live in the same file, three people will bump into each other there every week. If each thing lives in its own part, Caio fixes the count while Bia changes the text, and merging becomes routine. It's the same with agents: to work in parallel, each one needs a slice where it won't collide with the others.
+
 ## What is a repository, anyway?
 
 **Git** is a system that [records versions of the files you choose to track and save in its history](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository). It came out of the Linux community, led by Linus Torvalds — [the story is short and good](https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git). You know the version history of an online document? It's that, for an entire project and with a lot more control.
@@ -57,6 +59,7 @@ The minimum vocabulary:
 - **Pull request (PR)**: the request to join your branch back into the main line. "Look what I did. Can it go in?"
 - **Review**: someone looks at the PR before approving it. On my team, I review what a teammate does and they review what I do — and an AI reviews us both.
 - **Merge**: the approved branch joins the main line.
+- **Conflict**: two changes to the same passage. Git doesn't choose for you: it stops and asks. With copied spreadsheets, the last one to arrive wins, and nobody finds out.
 - **Rollback**: something went wrong, so you recover an earlier version of the saved files. It doesn't automatically undo what happened outside them.
 
 <div class="g-lia g-lia-missao" markdown="1">

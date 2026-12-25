@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/vies/
 interactive: "monte o treino e veja o viés aparecer"
 piece: "regra nº 1: nenhum rótulo de \"risco\" em estudante"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -79,6 +79,18 @@ Essa analogia me interessa mais do que tratar Harari como autoridade em tudo o q
 (Um alerta: direito e jornalismo não são a minha área. Uso a comparação para discutir responsabilidade ética e desenho de produto. Ela não prova que as regras jurídicas de uma plataforma e de um jornal sejam iguais.)
 
 Volte à fila do time. Mesmo sem escrever "alto risco", uma lista ordenada já põe alguém na primeira página, e a ordem que ninguém achava injusta deixava quase sempre as mesmas treze famílias na última. Se o objetivo for fazer mais visitas com menos deslocamento, quem mora longe pode ficar sempre para depois. Se for atender primeiro a situação mais grave, talvez o número de visitas caia. Qual objetivo o time escolheu? Quem ficou sem aparecer? E quem pode contestar a ordem?
+
+Escrita como receita, a fila daquelas semanas ficaria assim:
+
+```
+ordenar as famílias por faltas seguidas
+PARA CADA família, de cima para baixo:
+    SE já são seis da tarde: parar por hoje
+    visitar
+    SE ninguém atendeu: mandar para o fim da fila
+```
+
+Nenhuma linha diz "noturno". Duas delas, juntas, dizem: a que para às seis e a que manda para o fim. Lendo regra por regra, não aparece nada de errado. Aparece quando alguém escolhe uma família do noturno e segue a receita com o dedo, linha por linha, por três semanas. Quem programa chama isso de **teste de mesa**: executar na mão, com um caso só, antes de confiar no conjunto. Dá para pedir o mesmo a um agente: "siga esta regra com esta pessoa e me diga em que dia ela é visitada".
 
 ## O que dá para fazer?
 

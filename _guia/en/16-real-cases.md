@@ -8,7 +8,7 @@ order: 16
 part: 3
 permalink: /ai/real-cases/
 piece: "the service promise revised through use"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -60,6 +60,14 @@ In Lia's case, Caio can rebuild the list name by name. That answers how the calc
 The team can compare expectations with what happened: who was contacted, who kept waiting, which records needed correcting. It can observe whether the route for challenging the list works. These signals help revise the delivery. On their own, they do not establish that the software caused a change in school retention.
 
 A request to the agent might be: "propose alternative explanations for this pattern and say what we would observe under each." Another team member would review the suggestions and choose what to check with schools. The answer opens an investigation; a good-looking chart does not turn it into a diagnosis.
+
+## Who wrote down how you leave the list?
+
+Nobody. The team had three rules for getting in and none for getting out. A case goes through **states**: it entered the list, had a visit, is being followed up, came back. Draw each state in a box and ask the same question of every one: what gets someone out of here? A box with no arrow out is a door that only opens inward.
+
+This holds for every service that accumulates people: waiting lists, registries, the access of someone who has already left the organization. On a computer, a loop with no stopping condition freezes the screen, and someone notices. In a service, it keeps running, and the one who notices is Ian, opening the door.
+
+An agent finds this quickly, if someone asks: "list how you get into and out of each state, and show where there's no way out."
 
 ## Subscribe or build?
 

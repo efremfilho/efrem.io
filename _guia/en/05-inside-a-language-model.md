@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/inside-a-language-model/
 interactive: "tokens + meaning in context + the next word"
 piece: "the questions that never go out without the source attached"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -82,6 +82,17 @@ Think of reading a message using both the clues in that message and what you've 
 
 At the end of those steps comes a distribution: probabilities assigned to possible continuations. A token is selected, added to the text, and the calculation starts again with it included. Selection can use sampling or always favor the most likely option, depending on the configuration. The model doesn't draw disconnected words from a bag: the probabilities depend on what came before.
 
+Written as a recipe, it's a short loop:
+
+```
+WHILE the answer isn't finished:
+    compute the chances of the next piece, using everything written so far
+    pick a piece
+    add it to the text
+```
+
+Look in there for the line "check whether it's true." It doesn't exist. Whoever wants that line has to write it on the outside.
+
 <figure class="g-board">
 	<div class="g-board-title">Concept board · From prompt to next token <span>The assembly line inside a Transformer</span></div>
 	<div class="g-board-flow cols-5">
@@ -108,6 +119,8 @@ The control you adjusted is called **temperature**. In the experiment, lowering 
 Go back to Lia's scene. The assistant received three pieces of information: age, shift, and the day of the absences. It neither received nor searched for records supporting the causes it added. It could produce an explanation that fit the subject; it had no evidence for attributing it to that person.
 
 And the explanation fit a little too well. An [evaluation of Busca Ativa Escolar](https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf), a real school outreach strategy used across Brazil, found "lack of interest in school or studying" in 45.2% of the recorded reasons. People wrote those, and the evaluation itself is wary: the number departs from national trends and may point to limits in how the data was collected. "Lack of interest" is the phrase that comes out easily, for the model and for us.
+
+Writing the missing line can be simpler than it looks. Put each sentence of the report in one column and its source in the column next to it: `=IF(B2="","ask during the visit","can use")`. In software, this is called **validation**: checking something before letting it through. The formula doesn't know whether the source is good. It knows whether there is one, and that alone would have stopped Lia's paragraph.
 
 I often say it doesn't speak the truth: it speaks the next word you want to hear. That's a provocation. The mechanism isn't reading your wishes, and an answer can be correct. The problem is that fluency alone doesn't show where the claim came from.
 

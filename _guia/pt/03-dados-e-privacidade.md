@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/dados-e-privacidade/
 interactive: "o que borrar na foto + checklist"
 piece: "planilha de trabalho com códigos, e uma cópia fictícia para testar"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -98,6 +98,32 @@ Quem constrói pode acrescentar **filtros** antes do modelo, por exemplo para ba
 **Como eu faço:** a memória do assistente que eu uso fica desligada. Um dia fiz o teste de perguntar "o que você sabe sobre mim?". É meio assustador. Desliguei. E, para testar uma ideia, dado fictício com o mesmo formato do real resolve quase sempre: custa trinta segundos pedir para a IA gerar.
 </div>
 
+## A conta é feita aqui ou em outro lugar?
+
+A planilha esconde uma diferença importante. `=SOMA(C2:C38)` faz a conta ali mesmo. Uma fórmula que traduz um texto, busca uma cotação ou chama um modelo manda o conteúdo da célula para outro computador, espera e traz a resposta. Esse pedido de um sistema a outro passa por uma **API**. Na tela, as duas parecem iguais.
+
+Por isso a pergunta útil, antes de usar IA numa planilha, é *que colunas saem daqui?* Para marcar uma visita bastavam quatro. Saíram nove. O conserto é dividir a tabela em duas:
+
+<figure class="g-sheet">
+<div class="g-sheet-pair">
+<div><p class="g-sheet-t">Fica com o time</p><div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Código</td><td>Turno</td><td>Faltas seguidas</td><td>Próximo contato</td></tr>
+<tr class="hit"><th>2</th><td>E-014</td><td>diurno</td><td>6</td><td>visita, terça</td></tr>
+<tr><th>3</th><td>E-027</td><td>noturno</td><td>8</td><td>ligação, terça</td></tr>
+</tbody></table></div></div>
+<div><p class="g-sheet-t">Fica com a escola</p><div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Código</td><td>Nome</td><td>Endereço</td></tr>
+<tr class="hit"><th>2</th><td>E-014</td><td>▒▒▒▒▒▒</td><td>▒▒▒▒▒▒▒▒</td></tr>
+<tr><th>3</th><td>E-027</td><td>▒▒▒▒▒▒</td><td>▒▒▒▒▒▒▒▒</td></tr>
+</tbody></table></div></div>
+</div>
+<figcaption>O código é a única coisa que as duas têm em comum. Quem só tem a primeira tabela sabe quando ir, e não sabe quem é.</figcaption>
+</figure>
+
+Na hora de sair para a rua, a escola procura o código na tabela dela e informa o endereço. Numa planilha, quem faz isso é o `PROCV`: procura um valor numa tabela e traz o que está ao lado. Ele volta no [capítulo 7](/ia/pensamento-computacional/).
+
+Em engenharia de software, isso se chama **esconder informação**: cada parte sabe só o que precisa para fazer o trabalho dela e pede o resto por uma entrada combinada. O cuidado do começo continua valendo. Enquanto alguém puder desfazer a troca, o código ainda fala de uma pessoa, e a [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) tem até nome para isso: pseudonimização.
+
 ## E quando o dado já saiu?
 
 Os três gestos servem para antes. Lia ficou sabendo depois, às onze da noite, e uma das duas perguntas da Aída foi a que horas. No Brasil, a ANPD, autoridade que cuida da LGPD, dá [três dias úteis](https://www.normasbrasil.com.br/norma/resolucao-15-2024_458235.html) para a organização comunicar o incidente, à autoridade e às pessoas atingidas, quando ele pode trazer risco ou dano relevante. A contagem parte do momento em que a organização soube que o caso atingiu dados pessoais.
@@ -176,6 +202,8 @@ Peça que cada pessoa abra a galeria do celular, escolha uma foto tirada na rua 
 O aplicativo citado é o Ever; a autoridade é a Federal Trade Commission, dos Estados Unidos. A ANPD esclarece que consentimento não tem prioridade sobre outras hipóteses legais. A base aplicável depende da finalidade e das condições do tratamento; dados sensíveis têm hipóteses específicas.
 
 O prazo de três dias úteis está nos artigos 6º (comunicação à ANPD) e 9º (comunicação às pessoas afetadas) da Resolução CD/ANPD nº 15 (2024), e conta a partir do momento em que quem controla os dados fica sabendo que o incidente os afetou. A comunicação é obrigatória quando o incidente pode causar risco ou dano relevante. O texto foi lido na cópia do site Normas Brasil. A cena da Lia é inventada e não substitui orientação jurídica: direito não é a área do autor.
+
+A pseudonimização está definida no art. 13, § 4º, da LGPD, para os estudos em saúde pública: o dado perde a possibilidade de associação a uma pessoa, a não ser com informação adicional mantida separadamente, em ambiente controlado e seguro. Pelo art. 12, só o dado anonimizado sai do alcance da lei, e desde que o processo não possa ser revertido com esforços razoáveis.
 
 #### Referências
 

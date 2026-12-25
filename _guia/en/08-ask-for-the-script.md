@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/ask-for-the-script/
 interactive: "same question, ten times"
 piece: "the counting script, with ten test cases"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -73,6 +73,14 @@ The difference in practice:
 | **Repetitions** | New generation every time | Reuse of the procedure |
 | **Audit** | The answer alone doesn't show how it was reached | The code makes the procedure inspectable |
 | **Cost and energy** | Includes using the model | Execution still has a cost, but may avoid further model calls |
+
+## How do you check a function?
+
+With a question whose answer you know. In a spreadsheet that takes three columns: the case, what should come out, and what came out. A fourth one compares: `=IF(B2=C2,"ok","look")`. That is a **test**. The ones Lia's team wrote are in the drawing at the end of the chapter.
+
+The less obvious part is being able to know *where* to look. If the script is a single block, "look" tells you something is wrong, and nothing else. If there's one function that merges the enrollments of the same person, another that counts the absences, and another that applies the rules, each gets its own little table, and the error points to a door. **One function, one job** is the "one box, one verb" from [chapter 7](/ai/computational-thinking/), now from the side of whoever checks.
+
+The table of cases stays with the script. On the next change it runs again, and shows whether today's fix broke yesterday's.
 
 ## Is the chart the delivery or the first question?
 

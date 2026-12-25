@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/contexto/
 interactive: "monte uma janela de contexto + três prompts"
 piece: "o arquivo de instruções do projeto"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -158,6 +158,16 @@ Essa ordem muda conforme os modelos mudam. Dar um papel ao modelo ("você é esp
 Um caso de contexto faltando. Num semestre avisei à turma que as atividades seriam corrigidas com IA. A turma descobriu rápido que dava para entregar a atividade da semana anterior e tirar dez: a IA só conferia se estava certa. Ninguém tinha contado a ela em que semana estávamos.
 
 E pedir é metade. A outra metade é ler o que voltou para decidir o próximo pedido. Docente também escorrega aí. Numa formação para colegas, pedi um exercício. A turma colou a instrução que a ferramenta gerou, sem ler, e se espantou com o formato da resposta. Alguém resumiu melhor do que eu: fizemos exatamente o que criticamos em estudantes.
+
+## E se o pedido fosse uma função?
+
+Na planilha, `=SOMA(2;3)` tem um nome e, entre parênteses, aquilo de que precisa para trabalhar. Um pedido a um modelo dá para ler do mesmo jeito: `preparar_visita(situação; regras; exemplo)`. O nome é o que eu quero. O contexto é o que vai entre os parênteses.
+
+Volte à cena. Três pessoas pediram a mesma coisa. Bia deixou os parênteses quase vazios. Lia pôs lá dentro trezentas páginas, três atas e a planilha inteira. Caio acertou quase tudo e deixou de fora uma linha, a que o time tinha combinado na segunda e ninguém tinha escrito. A diferença entre os três resultados estava no que cada pessoa passou para o agente.
+
+Pôr a regra nº 1 numa página, e fazer os três pedidos apontarem para ela, também tem nome: é uma **variável**. Guarda-se um valor num lugar, dá-se um nome a ele, e todo mundo usa o nome. Mudou a regra? Muda-se a página, e não três conversas.
+
+A comparação tem um limite, e ele importa. Esqueça um valor obrigatório, e a planilha devolve um erro. O modelo raramente reclama: preenche o que faltou com o que parece provável ([capítulo 5](/ia/por-dentro-do-modelo/)).
 
 ## Eu levo a solução ou a situação?
 

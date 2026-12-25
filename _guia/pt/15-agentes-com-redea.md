@@ -9,7 +9,7 @@ part: 3
 permalink: /ia/agentes-com-redea/
 interactive: "escada de acesso"
 piece: "as regras de acesso e de quem responde pelo quê"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -52,6 +52,21 @@ O nome da ferramenta não resolve a distinção. Um agente pode me assistir enqu
 Também são duas perguntas diferentes: a IA participou **da construção** ou participa **de cada entrega**? O agente de Caio escreve o script; depois, a contagem pode rodar sem modelo. Já o resumo das notas de Bia consulta um modelo a cada novo relato. Ambos exigem pensamento computacional: entrada definida, etapas conectadas, saída utilizável e um jeito de descobrir onde falhou.
 
 Assistência não é uma fase inferior que precisa acabar. Automatizar pode liberar atenção para outro problema; pode também criar uma fila de conferência maior do que a tarefa original. Na décima primeira mensagem, o texto estava revisado. A situação já tinha mudado. O que o time precisaria observar entre preparar e enviar?
+
+## O que um agente faz, passo a passo?
+
+Tire o nome da moda, e um agente é um loop: enquanto a tarefa não acaba, o modelo lê a situação, escolhe uma função, vê o que voltou e decide de novo. As funções são as ferramentas que alguém ligou: ler a nota, consultar a lista, enviar a mensagem. O `PROCV` do [capítulo 7](/ia/pensamento-computacional/) também é um loop, mas ali cada passo está escrito. Aqui, quem escolhe o próximo é um modelo.
+
+O envio das sete da manhã não precisava de escolha nenhuma. Escrito como receita, mostra o que faltou:
+
+```
+PARA CADA mensagem aprovada:
+    SE chegou nota nova depois da aprovação:   ← faltava isto
+        parar e avisar
+    enviar
+```
+
+A rédea é o que fica em volta: que funções ele pode chamar, o que o faz parar e quem é avisado. Separar funções ajuda aqui também. Enquanto "preparar e enviar" for uma coisa só, autorizar a primeira é autorizar a segunda. Em duas, o agente fica com preparar, e enviar pede uma chave que ele não tem.
 
 ## Quanto acesso é acesso demais?
 

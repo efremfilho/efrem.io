@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/how-machines-learn/
 interactive: "draw pixels, train a model, group points, and reward an agent"
 piece: "what the spreadsheet has × what the team knows"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -70,6 +70,8 @@ Grant Sanderson's [visual explanation of neural networks](https://www.youtube.co
 In a neural network, many small operations connect in **layers**. Each receives signals, combines and transforms them, and passes the result along. One way to picture the idea is to combine clues: bits of an image, curves, and combinations that help distinguish one digit from another — even though the network learns internal representations that don't always come with a neat human label.
 
 On the classroom whiteboard, I explain this as an inverted equation. In school, someone gave you the fixed numbers in the function `f(x, y) = 3x + 2y`, you plugged in `x` and `y`, and you calculated the result. In machine training we flip what the unknown is: you already have many examples of `x`, `y`, and the result that happened, and you want to discover what those fixed numbers — the `3` and the `2` — were. Those numbers multiplying each signal are the **weights** (or training parameters). At bottom, a model is a gigantic equation tuned so the math fits the examples better. That same function `f(x, y) = 3x + 2y` will return in [chapter 7](/ai/computational-thinking/) to connect spreadsheets and code.
+
+Lia's spreadsheet helps show what changes hands. In `=IF(C2>=5,"look for","no")`, someone wrote the five. Take the five out of the formula, put it in a cell of its own, and the rule becomes `=IF(C2>=$H$1,"look for","no")`. The five is now a **parameter**: a number that changes the result without anyone touching the rule. Here, people choose the number. In training, the examples do, through repetition: try a value, measure the error, adjust, try again. The quantity changes, from one number to billions. And so does who can argue about it: the five fits in a meeting with Bia; billions of weights don't.
 
 ## What happens on each pass of training?
 

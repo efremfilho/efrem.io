@@ -57,7 +57,7 @@ Guarde a tentativa e uma nota curta: **o que eu esperava, o que aconteceu e qual
 
 O mínimo para começar cabe na própria tentativa. **Usar IA** foi explicar o que queria, ler o que voltou e conferir no uso. Uma explicação convincente ainda precisa bater com o que aconteceu; o [capítulo 5](/ia/por-dentro-do-modelo/) ajuda a investigar por quê.
 
-**Pensar computacionalmente** começa quando você separa o que entra, o que deve acontecer e o que sai. Na página de solicitações: entram solicitações e situações; uma regra separa as que estão paradas; a tela mostra o resultado. Onde a mudança fica guardada? Quem precisa receber essa saída? Funções, condições, repetições, camadas e conexões com outros serviços ganham nome no [capítulo 7](/ia/pensamento-computacional/), a partir de perguntas assim.
+**Pensar computacionalmente** começa quando você separa o que entra, o que deve acontecer e o que sai. Na página de solicitações: entram solicitações e situações; uma regra separa as que estão paradas; a tela mostra o resultado. Onde a mudança fica guardada? Quem precisa receber essa saída? Funções, condições, repetições e conexões com outros serviços aparecem desde o primeiro capítulo, quase sempre numa planilha, e ganham nome no [capítulo 7](/ia/pensamento-computacional/). As camadas vêm no [capítulo 10](/ia/quem-cuida-do-longo-prazo/).
 
 **Replicar** é conseguir executar de novo um procedimento e conferir o resultado nas mesmas condições. No [capítulo 8](/ia/pedir-o-script/), a regra vira script que se pode guardar e revisar. **Operar** começa quando você usa a entrega e observa o que acontece — mesmo que parte do serviço seja manual. O [capítulo 12](/ia/do-pedido-ao-aplicativo/) volta a isso. Você pode ir lá agora.
 

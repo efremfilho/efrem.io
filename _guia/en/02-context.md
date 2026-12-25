@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/context/
 interactive: "build a context window + three prompts"
 piece: "the project's instructions file"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -158,6 +158,16 @@ That order changes as the models change. Giving the model a role ("you are an ex
 A case of missing context. One semester I told the class that the assignments would be graded with AI. The class quickly figured out you could hand in the previous week's assignment and get full marks: the AI only checked whether it was correct. Nobody had told it what week we were in.
 
 And asking is half of it. The other half is reading what came back to decide the next request. Teachers slip up there too. In a training session for colleagues, I set an exercise. The group pasted the instruction the tool generated, without reading it, and was surprised by the format of the answer. Someone summed it up better than I could: we did exactly what we criticize students for.
+
+## What if the request were a function?
+
+In a spreadsheet, `=SUM(2,3)` has a name and, inside the parentheses, whatever it needs to do its work. You can read a request to a model the same way: `prepare_visit(situation, rules, example)`. The name is what I want. The context is what goes inside the parentheses.
+
+Go back to the scene. Three people asked for the same thing. Bia left the parentheses nearly empty. Lia put three hundred pages, three sets of minutes, and the whole spreadsheet in there. Caio got almost everything right and left out one line, the one the team had agreed on that Monday and nobody had written down. The difference between the three results was in what each person passed to the agent.
+
+Putting rule #1 on a page, and having all three requests point to it, has a name too: it's a **variable**. You keep a value in one place, give it a name, and everyone uses the name. Did the rule change? You change the page, not three conversations.
+
+The comparison has a limit, and it matters. Forget a required value, and the spreadsheet returns an error. The model rarely complains: it fills in what was missing with whatever seems likely ([chapter 5](/ai/inside-a-language-model/)).
 
 ## Do I bring the solution or the situation?
 

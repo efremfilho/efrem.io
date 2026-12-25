@@ -9,7 +9,7 @@ part: 3
 permalink: /ia/alem-do-texto/
 interactive: "quatro conversões e o que perguntar a cada uma"
 piece: "a regra do que pode ser gravado e por quanto tempo fica guardado"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -109,6 +109,23 @@ Três coisas, e as três pedem mais cuidado, não menos:
 3. **Custa mais**, em dinheiro e em energia.
 
 Uma pergunta que eu deixo sem resposta de propósito: transcrever tudo é registrar melhor o trabalho, ou é passar a guardar o que antes, por bons motivos, se perdia?
+
+## Em que tipo de campo cabe um "talvez"?
+
+Toda coluna de planilha tem um tipo, mesmo quando ninguém escolheu: data, número, texto, sim ou não. Quem cria a coluna decide o que vai poder ser dito nela. No aplicativo da Lia, o caso estava resolvido ou não estava. A fala da Bia tinha uma dúvida e uma condição. Uma das duas coisas teve de ceder, e foi a fala.
+
+Transcrever, resumir e preencher o campo são três funções, uma depois da outra, e cada uma deixa alguma coisa para trás. Num pedido só, "ouça e atualize o caso", a perda acontece onde ninguém vê. Separadas, dá para conferir cada passagem e guardar de que trecho do áudio veio cada linha.
+
+Vale escrever o formato da saída antes de pedir:
+
+```
+situação:        voltou | não voltou ainda
+próximo passo:   texto curto
+a confirmar:     o que ficou em dúvida (vazio, se nada ficou)
+de onde veio:    minuto do áudio
+```
+
+O terceiro campo não é detalhe de tela. É o que permite ao modelo dizer que não sabe.
 
 ## O que decidir antes de gravar ou fotografar?
 

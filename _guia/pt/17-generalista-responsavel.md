@@ -9,7 +9,7 @@ part: 3
 permalink: /ia/generalista-responsavel/
 interactive: "autoavaliação"
 piece: "o serviço continua; a próxima aposta está em disputa"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -190,10 +190,12 @@ Se você chegou até aqui — seguindo em ordem ou pulando pelo problema que apa
 
 | Etapa do ciclo | O que fazer em Pensamento Computacional | O que fazer em IA Generativa | O que decidir em Produto e Operação |
 |---|---|---|---|
-| **1. Perguntar e descobrir** *(Ato 1)* | Separar entrada, regra escrita e saída; ver o que cabe em coluna e o que ficou de fora | Dar contexto na altitude certa; testar com o modelo mais capaz; desconfiar do plausível sem fonte; usar dados fictícios | Definir que trabalho queremos entregar, quem fica esperando na fila e o que o sistema **não** faz |
-| **2. Fatiar e construir** *(Ato 2)* | Desenhar o fluxo; fatiar por **domínios** e por **camadas** (*frente, regras, dados* e *APIs*); definir **fronteiras** e conferir a **localidade** | Buscar nas fontes vigentes; chamar IA só onde há ambiguidade e usar script determinístico nas contas | Escrever o mini-PRD; guardar código, decisões, invariantes e script de auditoria no repositório; deixar cada regra num lugar só |
-| **3. Operar com rédea** *(Ato 3)* | Garantir que o fluxo essencial não pare se a IA falhar; registrar logs passo a passo | Em voz, imagem e vídeo, separar o que foi capturado do que o modelo deduziu; cercar o acesso dos agentes e isolar chaves e contas | Pôr na mão de quem usa e observar sem explicar; muitos pedem, poucos aprovam ações sem volta; criar caminho para contestar erros |
+| **1. Perguntar e descobrir** *(Ato 1)* | Começar por uma planilha; separar entrada, regra escrita e saída; ver o que cabe em coluna e o que ficou de fora | Dar contexto na altitude certa; testar com o modelo mais capaz; desconfiar do plausível sem fonte; usar dados fictícios | Definir que trabalho queremos entregar, quem fica esperando na fila e o que o sistema **não** faz |
+| **2. Fatiar e construir** *(Ato 2)* | Desenhar o fluxo; dar **um trabalho a cada função**; fatiar por **domínios** e por **camadas** (*frente, regras, dados* e *APIs*); definir **fronteiras** e conferir a **localidade** | Buscar nas fontes vigentes; chamar IA só onde há ambiguidade e usar script determinístico nas contas | Escrever o mini-PRD; guardar código, decisões, invariantes e script de auditoria no repositório; deixar cada regra num lugar só |
+| **3. Operar com rédea** *(Ato 3)* | Garantir que o fluxo essencial não pare se a IA falhar; registrar logs passo a passo; escrever também quando se para e como se sai | Em voz, imagem e vídeo, separar o que foi capturado do que o modelo deduziu; cercar o acesso dos agentes e isolar chaves e contas | Pôr na mão de quem usa e observar sem explicar; muitos pedem, poucos aprovam ações sem volta; criar caminho para contestar erros |
 | **4. Revisar e decidir a próxima volta** | Revalidar scripts e testes (o mais determinísticos possível) quando os dados mudarem; pagar a dívida técnica do que se provou útil | Comparar modelos mais baratos para o que já está provado; revisar planos e saídas ("construir lendo") | Medir se resolveu o problema real (não métrica de vaidade) e escolher entre melhorar, mudar a aposta, contratar suporte ou parar |
+
+Olhe a primeira planilha e a última lista da Lia lado a lado. As duas têm o mesmo `SE`. No meio do caminho, o time deu nome às coisas, separou a regra do dado, escondeu o que ninguém precisava ver, escreveu casos de teste, pôs cada decisão num lugar só e, em novembro, descobriu que faltava uma condição de saída. Isso é engenharia de software, feita por gente que discutia visitas. O código, os agentes escreveram. As perguntas foram do time.
 
 No [capítulo 2](/ia/contexto/) eu disse que, se tivesse de escolher uma única ideia deste guia, seria dar contexto. Chegando ao fim, acrescento uma coisa: o que eu quero também é contexto. Chego dizendo o objetivo, dali desce o resto, e a conversa me ajuda a ver se aquela é mesmo a pergunta. Este guia foi escrito assim, comigo falando e um agente ajudando a definir o que escrever. Vale para cada volta da tabela: leve a situação problemática inteira, não a solução pronta. Depois, leia o que voltou. Problemas humanos não acabam, evoluem; por isso a tabela tem voltas, e não ponto final.
 

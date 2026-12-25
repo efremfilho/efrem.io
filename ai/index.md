@@ -57,7 +57,7 @@ Keep the attempt and a short note: **what I expected, what happened, and which q
 
 The essentials for getting started fit inside the attempt itself. **Using AI** meant explaining what you wanted, reading what came back, and checking it in use. A convincing explanation still needs to match what happened; [chapter 5](/ai/inside-a-language-model/) helps investigate why.
 
-**Computational thinking** starts when you separate what goes in, what should happen, and what comes out. On the requests page: requests and statuses go in; a rule picks out the stalled ones; the screen shows the result. Where is the change stored? Who needs to receive that output? Functions, conditions, repetitions, layers, and connections to other services get names in [chapter 7](/ai/computational-thinking/), starting from questions like these.
+**Computational thinking** starts when you separate what goes in, what should happen, and what comes out. On the requests page: requests and statuses go in; a rule picks out the stalled ones; the screen shows the result. Where is the change stored? Who needs to receive that output? Functions, conditions, repetitions, and connections to other services appear from the first chapter on, almost always in a spreadsheet, and get names in [chapter 7](/ai/computational-thinking/). Layers come in [chapter 10](/ai/who-looks-after-the-long-term/).
 
 **Reproducing** means being able to run a procedure again and check the result under the same conditions. In [chapter 8](/ai/ask-for-the-script/), the rule becomes a script you can keep and review. **Operating** starts when you use the delivery and observe what happens — even if part of the service is manual. [Chapter 12](/ai/from-request-to-app/) returns to this. You can go there now.
 

@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/pedir-o-script/
 interactive: "mesma pergunta, dez vezes"
 piece: "o script de contagem, com dez casos de teste"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -73,6 +73,14 @@ A diferença na prática:
 | **Repetições** | Nova geração a cada vez | Reutilização do procedimento |
 | **Auditoria** | A resposta não mostra, sozinha, como chegou ali | O código permite inspecionar o procedimento |
 | **Custo e energia** | Inclui o uso do modelo | Continua havendo execução, mas pode dispensar novas chamadas ao modelo |
+
+## Como se confere uma função?
+
+Com uma pergunta de resposta conhecida. Na planilha são três colunas: o caso, o que deveria sair e o que saiu. Uma quarta compara: `=SE(B2=C2;"ok";"olhar")`. Isso é um **teste**. Os do time da Lia estão no desenho do fim do capítulo.
+
+A parte menos óbvia é conseguir saber *onde* olhar. Se o script for um bloco só, o "olhar" diz que alguma coisa está errada, e mais nada. Se houver uma função que junta as matrículas da mesma pessoa, outra que conta as faltas e outra que aplica as regras, cada uma ganha a sua tabelinha, e o erro aponta para uma porta. **Uma função, um trabalho** é o "uma caixa, um verbo" do [capítulo 7](/ia/pensamento-computacional/), agora do lado de quem confere.
+
+A tabela de casos fica guardada com o script. Na próxima mudança ela roda de novo, e mostra se o conserto de hoje quebrou o de ontem.
 
 ## O gráfico é a entrega ou a primeira pergunta?
 

@@ -755,6 +755,8 @@ main { animation-fill-mode: backwards; }
 		page-break-inside: avoid;
 		break-inside: avoid-page;
 	}
+	/* tabela comprida pode atravessar a página; as linhas continuam inteiras e o cabeçalho se repete */
+	.g-content table:has(tbody tr:nth-child(7)) { page-break-inside: auto; break-inside: auto; }
 	.g-content pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 	.g-content table, .g-intro table { display: table; width: 100%; overflow: visible; }
 	thead { display: table-header-group; }
@@ -1122,6 +1124,45 @@ main { animation-fill-mode: backwards; }
   .g-act-recap { margin: .32rem 0; font-size: 7.8pt; line-height: 1.18; }
   .g-act-recap th, .g-act-recap td { padding: .18rem .3rem; }
   .g-act-checkpoint { margin: .32rem 0 0; padding-left: .55rem; font-size: 8pt; line-height: 1.2; }
+}
+
+/* ---------- Planilhas desenhadas (.g-sheet): fórmula em cima, células embaixo ---------- */
+.g-sheet { margin: 1.5rem 0; border: 1px solid var(--border-focus); border-radius: .8rem; overflow: hidden; background: var(--bg); }
+.g-sheet-bar { display: flex; align-items: center; gap: .6rem; padding: .5rem .7rem; border-bottom: 1px solid var(--border-focus); background: var(--surface-hover); font: .84rem/1.45 var(--g-mono); }
+.g-sheet-bar span { flex: none; padding: .05rem .45rem; border: 1px solid var(--border-focus); border-radius: .3rem; background: var(--bg); color: var(--muted); font-size: .74rem; }
+.g-sheet-bar code { padding: 0; border: 0; background: none; color: var(--accent-2); font: inherit; font-weight: 650; overflow-wrap: anywhere; }
+.g-sheet-scroll { overflow-x: auto; }
+.g-sheet .g-sheet-scroll table { display: table; width: 100%; margin: 0; border-collapse: collapse; font-size: .84rem; line-height: 1.35; }
+.g-sheet .g-sheet-scroll th, .g-sheet .g-sheet-scroll td { padding: .36rem .6rem; border: 1px solid var(--border); text-align: left; vertical-align: top; }
+.g-sheet .g-sheet-scroll th { width: 2.2rem; background: var(--surface-hover); color: var(--muted); font: 600 .72rem/1.35 var(--g-mono); letter-spacing: 0; text-align: center; text-transform: none; }
+.g-sheet .g-sheet-scroll thead th:not(:first-child) { width: auto; }
+.g-sheet tr > :first-child { border-left: 0; }
+.g-sheet tr > :last-child { border-right: 0; }
+.g-sheet thead th { border-top: 0; }
+.g-sheet tr.h td { font-weight: 700; }
+.g-sheet tr:not(.h) td:not(.out) { white-space: nowrap; }
+.g-sheet tr.hit td { background: var(--g-tint-2); }
+.g-sheet tr.skip td { color: var(--muted); }
+.g-sheet .g-sheet-scroll .out { border-style: dashed; background: none; color: var(--accent); font-style: italic; font-weight: 400; }
+.g-sheet tr.hit .out { color: var(--g-ok); font-weight: 700; }
+.g-sheet tr.skip .out { color: var(--muted); }
+.g-sheet-pair { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
+.g-sheet-pair > div + div { border-left: 1px solid var(--border-focus); }
+.g-sheet .g-sheet-t { margin: 0; padding: .5rem .7rem; border-bottom: 1px solid var(--border-focus); background: var(--surface-hover); color: var(--muted); font-size: .78rem; font-weight: 700; }
+.g-sheet figcaption { margin: 0; padding: .6rem .75rem .7rem; border-top: 1px solid var(--border-focus); color: var(--muted); font-size: .84rem; line-height: 1.45; text-align: left; }
+@media (max-width: 620px) {
+	.g-sheet-pair { grid-template-columns: 1fr; }
+	.g-sheet-pair > div + div { border-left: 0; border-top: 1px solid var(--border-focus); }
+	.g-sheet .g-sheet-scroll th, .g-sheet .g-sheet-scroll td { padding: .32rem .45rem; }
+	.g-sheet .g-sheet-scroll table { font-size: .8rem; }
+}
+@media print {
+	.g-sheet { break-inside: avoid-page; page-break-inside: avoid; margin: .8rem 0; background: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+	.g-sheet-bar { padding: .3rem .5rem; font-size: 8.2pt; }
+	.g-sheet .g-sheet-scroll table { font-size: 8.2pt; }
+	.g-sheet .g-sheet-scroll th, .g-sheet .g-sheet-scroll td { padding: .18rem .4rem; }
+	.g-sheet .g-sheet-t { padding: .28rem .5rem; font-size: 7.6pt; }
+	.g-sheet figcaption { padding: .32rem .5rem .4rem; font-size: 7.9pt; }
 }
 
 /* ---------- Desenhos da jornada da Lia (.g-peca): o que o time fez em cada volta ---------- */

@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/buscar-antes-de-responder/
 interactive: "que trechos você levaria?"
 piece: "as dez perguntas mais repetidas, com a página que responde cada uma"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -57,6 +57,20 @@ O modelo continua sendo o mesmo. O que muda é que, antes de ele completar o tex
 <div data-widget="busca"></div>
 
 A busca do experimento conta palavras em comum. A recuperação pode usar palavras, relações aprendidas ou combinações; o [artigo de referência também compara formas de busca](https://arxiv.org/html/2005.11401v4). O exercício deixa visível uma decisão: se o trecho encontrado fala do mesmo assunto, mas não responde à pergunta, ele deveria entrar como evidência?
+
+## Isso não é um PROCV com outro nome?
+
+Quase. O `PROCV` também vai à estante antes de responder. A diferença está no que cada um aceita como "achei":
+
+| | Busca exata, como o `PROCV` com `FALSO` | Busca por sentido |
+|---|---|---|
+| **O que procura** | O mesmo valor | Trechos próximos da pergunta |
+| **Onde serve** | Código, data, nome de escola | Pergunta escrita em língua de gente |
+| **Quando a resposta não existe** | Devolve `#N/D` | Devolve o trecho mais próximo que tiver |
+
+A última linha é a que mais importa. O `#N/D` é feio e honesto. Sem um limite, a busca por sentido sempre traz alguma coisa, porque algum trecho sempre é o mais próximo, e o modelo pode tratar aquilo como resposta. Quem constrói precisa escrever o `SE` que falta: se nada chegou perto o bastante, ou se dois trechos se contradizem, não responda.
+
+As duas se completam. Para abrir o protocolo pelo número, busca exata; para achar o trecho que fala de "quem volta à casa da família", busca por sentido. Um agente pode usar as duas no mesmo pedido, desde que alguém diga quando.
 
 ## Onde isso quebra?
 

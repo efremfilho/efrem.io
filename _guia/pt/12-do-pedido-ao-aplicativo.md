@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/do-pedido-ao-aplicativo/
 interactive: "o que acontece quando você não diz?"
 piece: "lista do dia e painel agregado, com revisão de quem usa"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -72,6 +72,10 @@ O que aprendi apanhando:
 - **Leia o que ele diz que fez.** Quando algo quebra, a explicação costuma estar ali.
 - **Não chegou depois de algumas voltas? Vale recomeçar?** Leve o que aprendeu para comparar os caminhos: corrigir a versão atual, voltar a uma que funcionava ou fazer um pedido novo. O que se perde em cada um?
 
+Que fatia vem primeiro? A mais fina que atravessa o sistema inteiro e já serve a alguém. Para o time da Lia: uma escola, uma regra, uma dupla, do arquivo que chega até a visita registrada. Fica feia, e fica inteira. Dez telas prontas sem nada por trás ficam bonitas e não ajudam ninguém amanhã cedo.
+
+Ajuda também olhar para a tela como quem olha para uma planilha. A lista é um loop com uma condicional: para cada pessoa, se alguma regra valeu, mostre. O botão é uma função, `registrar_visita(código; o que aconteceu; próximo passo)`. Se ninguém sabe dizer o que vai entre os parênteses, o botão ainda não está pronto para ser pedido.
+
 Isso é treino, não tem outro jeito. Se o sistema do seu trabalho não pode falhar, treine em projeto paralelo: uma ferramenta interna, algo só seu.
 
 Um colega professor acompanhava quase oitenta estudantes, uma planilha por estudante. Mostrei um caminho, e ele construiu o sistema dele, sozinho. Gastou umas cinco vezes mais crédito do que eu tinha gastado — e isso é o preço de aprender, não um defeito. O mérito é todo dele. O que fez diferença ali não foi o pedido perfeito: foi insistir até funcionar. Vontade de fazer pesa mais do que acertar de primeira.
@@ -115,6 +119,20 @@ Depende, e a resposta começa pelo contexto. Eu gosto de testar em produção: p
 Então, em vez de regra, perguntas. Se der errado, quem sente? Dá para desfazer? De quem são os dados? Quanta gente depende disso hoje?
 
 Para o time da Lia, as respostas mudam o plano. Os dados são de adolescentes, e um endereço que vazou não volta: isso o time aprendeu em maio. Dá para pôr uma tela nova na mão de quem visita na mesma semana — é assim que se aprende —, com exemplos fictícios, enquanto a lista de verdade continua onde está protegida. Tirar nomes de registros reais, sozinho, não os torna anônimos. Não precisa ser um processo de manual. Precisa caber no contexto.
+
+## Quão confiante eu estou de que isso funciona?
+
+Quando uma parte do produto é IA, essa é a pergunta que me interessa. Não é quantos testes rodei.
+
+Há pouco tempo precisei avaliar a qualidade do áudio numa funcionalidade de IA. Testei com áudio sintético e gravando eu mesmo. Fiquei muito mais confiante com o que eu gravei. Um [estudo com reconhecimento de fala em turco](https://arxiv.org/abs/2611.30694) dá uma pista do porquê: para estimar os erros do sistema, um conjunto pronto de voz sintética vale só algumas dezenas de gravações reais.
+
+Avaliar isso em bateria tem nome, *evals*: muitos casos, às vezes inventados por um modelo e corrigidos por outro. Ando desconfortável com isso. Gasta muito token e, na maioria das vezes, não me diz nada relevante. E quem corrige também tem manias: [modelos usados como juízes](https://arxiv.org/abs/2306.05685) tendem a preferir a resposta mais longa, ou a que aparece primeiro, embora os melhores concordem com gente em mais de 80% dos casos.
+
+Então eu separo. O que tem regra vai para um teste o mais determinístico possível, como o do [capítulo 8](/ia/pedir-o-script/): uma coluna com o que deveria sair, outra com o que saiu e um `SE` comparando as duas. O que é IA eu testo com caso real, às vezes na mão.
+
+Matt Pocock diz que as avaliações dele [são as pessoas que usam](https://www.youtube.com/watch?v=mU8WKII1gpk&t=4979s). Só que ele tem muita gente usando, e diz que montaria baterias se trabalhasse num laboratório de modelos. Numa [pesquisa com dezenove profissionais](https://doi.org/10.1145/3772318.3791069), doze começavam no olho. Quem pesquisou defende esse olhar e recomenda o passo seguinte: transformar o que você percebeu em critério escrito.
+
+Que evidência deixaria você confiante o bastante para pôr isso na mão de outra pessoa?
 
 ## Se o código não é a parte difícil, qual é?
 
@@ -215,6 +233,8 @@ Uma pessoa de outra dupla recebe o aplicativo e uma tarefa ("cadastre uma visita
 
 Os casos são relatos do autor; nomes de pessoas, clientes e empresas foram omitidos. Os posts da série de construção documentam fases de aprendizagem, identificadas pelas datas nas referências. O pedido de diagnóstico sugerido no capítulo é um exemplo didático, não uma transcrição literal daqueles episódios.
 
+Sobre avaliação: Tuncer *et al.* (2026) trabalham numa empresa de tecnologia e estudaram reconhecimento de fala em turco, não qualidade de voz gerada. No original: "an off-the-shelf synthetic test set is worth only a few dozen real recordings". Zheng *et al.* (2023) descrevem a preferência de modelos usados como juízes por respostas mais longas e pela posição em que a resposta aparece, e concordância acima de 80% com pessoas nos melhores. Van der Maden *et al.* (2026) entrevistaram 19 profissionais; doze começavam pelo que chamam de "vibe checks". Os três foram lidos na versão do arXiv. Matt Pocock vende cursos e ferramentas de programação com IA; o trecho está entre 1:22:59 e 1:23:46 da entrevista. Traduções e paráfrases são minhas.
+
 #### Referências
 
 - MARANHÃO FILHO, Éfrem. **A era dos webmasters do vibe coding**. [*S. l.*]: efrem.io, 27 nov. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/the-webmaster-era-of-vibe-coding/>. Acesso em: 17 nov. 2026.
@@ -225,5 +245,9 @@ Os casos são relatos do autor; nomes de pessoas, clientes e empresas foram omit
 - MARANHÃO FILHO, Éfrem. **O código não é a parte difícil**. [*S. l.*]: efrem.io, 26 mar. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/code-is-not-the-hard-part/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Pessoas não técnicas estão melhor no Lovable do que em ferramenta de dev**. [*S. l.*]: efrem.io, 25 abr. 2025. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/non-technical-people-are-better-off-in-lovable/>. Acesso em: 17 nov. 2026.
 - MARANHÃO FILHO, Éfrem. **Produto e UX nunca foram tão importantes**. [*S. l.*]: efrem.io, 27 out. 2026. Publicado originalmente no LinkedIn. Disponível em: <https://efrem.io/blog/pt/product-and-ux-have-never-mattered-more/>. Acesso em: 17 nov. 2026.
+- POCOCK, Matt. **How to actually code with AI**. Entrevista ao canal NetworkChuck. [*S. l.*], 20 nov. 2026. 1 vídeo (122 min). Disponível em: <https://www.youtube.com/watch?v=mU8WKII1gpk>. Acesso em: 9 dez. 2026.
+- TUNCER, Nur Yağmur *et al.* **Synthetic twins**: closing the gap between TTS test sets and real recordings in Turkish ASR evaluation. [*S. l.*]: arXiv, 2026. Disponível em: <https://arxiv.org/abs/2611.30694>. Acesso em: 24 dez. 2026.
+- VAN DER MADEN, Willem *et al.* Results-actionability gap: understanding how practitioners evaluate LLM products in the wild. *In*: CHI CONFERENCE ON HUMAN FACTORS IN COMPUTING SYSTEMS, 2026. **Anais** [...]. New York: ACM, 2026. DOI: <https://doi.org/10.1145/3772318.3791069>. Acesso em: 24 dez. 2026.
+- ZHENG, Lianmin *et al.* **Judging LLM-as-a-judge with MT-Bench and Chatbot Arena**. [*S. l.*]: arXiv, 2023. Disponível em: <https://arxiv.org/abs/2306.05685>. Acesso em: 24 dez. 2026.
 
 </div>

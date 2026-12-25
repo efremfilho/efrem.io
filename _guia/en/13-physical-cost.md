@@ -11,7 +11,7 @@ interactive: "energy calculator + anatomy of an environment"
 piece: "folders, keys, and accounts separated by project"
 redirect_from:
   - /ai/how-i-organize/
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -85,6 +85,10 @@ It's not the only defensible answer. Someone who runs the same task thousands of
 - **Do I know how to ask in one go?** Ten vague attempts cost more than one request with context.
 - **Is this going to repeat?** If the same task is going to run a thousand times, it's worth asking for a script and running the script ([chapter 8](/ai/ask-for-the-script/)). The script uses almost nothing.
 - **Does it need to be an image or a video?** That's where consumption per request is highest.
+
+The third question hides a loop. `=AI("write this date as month/day/year",B2)` looks like any other formula. Drag it down to row six hundred, and that's six hundred calls to a model. `=TEXT(B2,"mm/dd/yyyy")` does the same thing without calling anyone. It was a swap like this that had Caio spending credits for three weeks without noticing: each call is cheap, and what weighs is the repetition.
+
+Before putting a model inside a repetition, it's worth doing the math with three numbers: how many rows, how many times a month, how much one costs. Often the way out is to take the AI out of the loop. It writes the formula once, and the spreadsheet does the repeating.
 
 So far, the bill that doesn't reach me. From here on, the one that does.
 

@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/como-a-maquina-aprende/
 interactive: "desenhe pixels, treine um modelo, agrupe pontos e recompense um agente"
 piece: "o que a planilha tem × o que a equipe sabe"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -70,6 +70,8 @@ A [explicação visual de redes neurais](https://www.youtube.com/watch?v=aircAru
 Numa rede neural, várias operações pequenas se encadeiam em **camadas**. Cada uma recebe sinais, combina e transforma esses sinais, e passa o resultado adiante. Uma maneira de visualizar a ideia é juntar pistas: trechos de imagem, curvas e combinações que ajudam a distinguir um algarismo de outro — mesmo que a rede aprenda representações internas que nem sempre têm uma etiqueta óbvia para nós.
 
 No quadro da sala eu explico isso como uma equação invertida. Na escola, alguém te dava os números fixos na função `f(x, y) = 3x + 2y`, você colocava o `x` e o `y` e calculava o resultado. No treino de máquina a gente inverte quem era o desconhecido: você já tem vários exemplos do `x`, do `y` e do resultado que aconteceu, e quer descobrir quais eram os números fixos — o `3` e o `2`. Esses números que multiplicam cada sinal são os **pesos** (ou parâmetros de treino). Na essência, o modelo é uma equação gigantônica ajustada para que a conta feche melhor nos exemplos. Essa mesma função `f(x, y) = 3x + 2y` vai voltar no [capítulo 7](/ia/pensamento-computacional/) para ligar planilha e código.
+
+A planilha da Lia ajuda a ver o que muda de mão. Em `=SE(C2>=5;"procurar";"não")`, alguém escreveu o cinco. Tire o cinco da fórmula, ponha numa célula só dele, e a regra vira `=SE(C2>=$H$1;"procurar";"não")`. O cinco passou a ser um **parâmetro**: um número que muda o resultado sem que ninguém mexa na regra. Aqui, quem escolhe o número é gente. No treino, são os exemplos, numa repetição: tenta um valor, mede o erro, ajusta, tenta de novo. Muda a quantidade, de um número para bilhões. E muda quem consegue discutir: o cinco cabe numa reunião com a Bia; bilhões de pesos, não.
 
 ## O que acontece em cada volta do treino?
 

@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/repositorio-e-memoria/
 interactive: "linha do tempo de branches + anatomia do repositório"
 piece: "o repositório com as decisões registradas"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -44,6 +44,8 @@ Eu [já fiz essa gambiarra](/blog/pt/processes-and-guardrails-for-product-builde
 
 Também estava experimentando revisão automática de código. Teve vez em que ajudou muito e vez em que nem respondeu. Eu ainda não tinha uma conclusão. Ter uma ferramenta de revisão não tinha resolvido o processo de revisão. É por isso que o repositório entra aqui: para combinar como o trabalho se encontra, e não só onde o arquivo fica.
 
+Há um pedaço desse combinado que nenhuma ferramenta resolve: como o trabalho foi fatiado. Se a contagem, a ordem da fila e o texto da visita moram no mesmo arquivo, três pessoas vão se trombar nele toda semana. Se cada coisa mora na sua parte, Caio arruma a contagem enquanto Bia mexe no texto, e juntar vira rotina. Com agentes é igual: para trabalhar em paralelo, cada um precisa de uma fatia em que não esbarre nos outros.
+
 ## O que é um repositório, afinal?
 
 **Git** é um sistema que [registra versões dos arquivos que você escolhe acompanhar e salvar no histórico](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository). Nasceu na comunidade do Linux, puxada por Linus Torvalds — [a história é curta e boa (em inglês)](https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git). Sabe o histórico de versões de um documento on-line? É isso, para um projeto inteiro e com muito mais controle.
@@ -57,6 +59,7 @@ O vocabulário mínimo:
 - **Pull request (PR)**: o pedido para juntar o seu galho de volta na linha principal. "Olha o que eu fiz. Pode entrar?"
 - **Review**: alguém olha o PR antes de aprovar. No meu time, eu reviso o que outra pessoa do time faz e ela revisa o que eu faço — e uma IA revisa os dois.
 - **Merge**: o galho aprovado se junta à linha principal.
+- **Conflito**: duas mudanças no mesmo trecho. O Git não escolhe por você: para e pergunta. Numa planilha copiada, vale a última que chegou, e ninguém fica sabendo.
 - **Rollback**: deu errado, recupera uma versão anterior dos arquivos que foram salvos. Não desfaz automaticamente o que aconteceu fora deles.
 
 <div class="g-lia g-lia-missao" markdown="1">

@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/computational-thinking/
 interactive: "assemble the algorithm + loop"
 piece: "the outreach flow and a mini-PRD"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -89,6 +89,33 @@ Two things in this exercise are worth their weight in gold. The first: the numbe
 
 Drawing a flow doesn't depend on a drag-and-drop tool. It's thinking algorithmically, and it's still what I hand to the agents to implement. Two rules of thumb I carry from those days: every flow starts with a **trigger** (someone clicked, a file arrived, the clock struck seven in the morning), and **a flow has to fit on one page**. Didn't fit? That's two flows. When one piece keeps breaking, I swap out just that piece.
 
+## If you map processes, are you already doing software engineering?
+
+For the most part, yes. Anyone who has covered a wall in colored paper to understand how a request moves through an organization has made the same decisions a software team makes. They just gave them other names:
+
+| On the process map | In software engineering | In Lia's list |
+|---|---|---|
+| A box with a verb | **Function**: does one thing and has a name | count the absences |
+| The arrow between two boxes | **Data** passed from one to the other, in an agreed format | code, shift, and the rule that put the person on the list |
+| The diamond | **Conditional** | five in a row? seven non-consecutive? same weekday? |
+| The arrow that goes back | **Loop** | every week, with the new attendance records |
+| Each area's swimlane | **Module**: who looks after what | the school, the team, the pairs |
+| The handoff from one lane to another | **Interface**; if it's another computer, an API | the file the school sends |
+| "It didn't fit on one page" | **Slicing** | the count on one side, the visit log on the other |
+| "Who checks before it goes out?" | **Test and review** | ten cases counted by hand; one person reviews another |
+
+The most useful rule is in the first row: **one box, one verb**. "Count and notify" is two boxes. They change for different reasons and go wrong in different ways: the count gets the math wrong; the notice gets the tone or the timing wrong. Kept apart, you can request, test, and replace one without touching the other. And you can say so to the agent in plain words:
+
+```
+Separate counting from notifying.
+Counting receives the week's attendance and returns codes, each with its rule.
+Notifying receives a code and prepares the text. It doesn't send.
+```
+
+Lia's team has been doing this since the first week, without calling it by name. It separated the rule from the data when it wrote the formula. It took the agreement out of three conversations and put it on a page. It left the names with the school and worked with codes. Each time, someone asked who needs to know what, and the cut went there.
+
+One catch: the map usually gives you good functions, and doesn't always give you good modules. [Chapter 10](/ai/who-looks-after-the-long-term/) shows why.
+
 ## So I don't need to learn to code?
 
 It's the question that always comes up. Writing code, probably not. Reading it, yes — but reading, to me, means knowing how to read, not necessarily reading every line. I often ask AI to explain in natural language what a passage does. And reading code, today, is in large part reading English with patience. The process I ask of any class is this: **ask in natural language, let the agent generate, and then understand what the code is doing.** Didn't understand a passage? There are plenty I don't understand either. I copy it, paste it into an assistant, and ask.
@@ -99,7 +126,7 @@ Matt Pocock, who has been programming for years and sells courses on programming
 
 Karim Lakhani, a Harvard Business School professor who studies work with AI and takes part in the courses the school sells on the subject, tells [a story he heard from Stephen Wolfram](https://www.youtube.com/watch?v=vFOnDsy58NU&t=1031s), who spent decades building languages for computers to do math, integrals included. Do the first integrals by hand, to understand how it works. The next hundred, let the machine do: watching a thousand integrals solved teaches more than doing the next forty by hand. I agree, in the sense of learning: the first times need to be manual, or done the classic way. But you won't get to do much by hand. Outside the classroom, nobody will ask you to compute an integral without a calculator or software.
 
-Five ideas help you start reading. On the classroom board I draw all of them along the bottom, returning to that same equation `f(x, y) = 3x + 2y` from [chapter 4](/ai/how-machines-learn/) — and if you use spreadsheets, you've already encountered several of them:
+Five ideas help you start reading. All of them have already appeared in this guide, almost always in a spreadsheet; here they get names. On the classroom board I draw the five along the bottom, returning to that same equation `f(x, y) = 3x + 2y` from [chapter 4](/ai/how-machines-learn/):
 
 1. **Function**: a name, parentheses and, inside them, whatever it needs to do its work. In math it's `f(x, y) = 3x + 2y`. In a spreadsheet, `=SUM(2,3)` is a ready-made function someone wrote; you can also create your own (`=MADE_BY_ME(2,3)`) or use a function that queries an external service right from the cell — like `=GOOGLEFINANCE("CURRENCY:USDBRL")` to fetch an exchange rate from the internet.
 2. **Variable**: a name for a value that can change. In the function `f(x, y) = 3x + 2y`, an arrow on my board points to `x` and `y`. In a spreadsheet, it's every cell: `A1` is still `A1` when the number inside it changes. In a contract, it's "the seller": defined once at the top, it holds for the rest of the text — and, if the person changes, the whole contract still stands. In code, a simple visual clue: it's almost always the name that comes before the `=` sign (`num_1 = 2`).
@@ -158,6 +185,34 @@ num_2 = 3</code>
 <div data-widget="loop"></div>
 
 With these five, most of the scripts an agent writes stop looking like hieroglyphics. Two small things help with the reading: a line that starts with `#` is a **comment**, a note for people that the computer ignores; and a **library** is a package of functions other people have already written. The tutorials I use in class are open on [my GitHub](https://github.com/efremfilho/python_scripts/tree/master/tutorials), and a good exercise is to open any of them in an assistant and ask: "explain what's happening here, line by line."
+
+## What does VLOOKUP do when nobody is watching?
+
+If a single formula can show what a loop is, it's `VLOOKUP`. You hand over a code and a table, and it returns what sits next to it. It looks like one step. Inside, it behaves like someone running a finger down the column:
+
+<figure class="g-sheet">
+<div class="g-sheet-bar"><span>E2</span><code>=VLOOKUP("E-061",A2:C6,3,FALSE)</code></div>
+<div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th class="out"></th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Code</td><td>School</td><td>Shift</td><td class="out">is this it?</td></tr>
+<tr class="no"><th>2</th><td>E-007</td><td>school 3</td><td>day</td><td class="out">no; next</td></tr>
+<tr class="no"><th>3</th><td>E-014</td><td>school 1</td><td>day</td><td class="out">no; next</td></tr>
+<tr class="hit"><th>4</th><td>E-061</td><td>school 8</td><td>evening</td><td class="out">yes; returns "evening" and stops</td></tr>
+<tr class="skip"><th>5</th><td>E-083</td><td>school 5</td><td>day</td><td class="out">never looked</td></tr>
+<tr class="skip"><th>6</th><td>E-102</td><td>school 3</td><td>evening</td><td class="out">never looked</td></tr>
+</tbody></table></div>
+<figcaption>Five rows or five million, the recipe is the same. The program may take shortcuts to go faster; the result has to be the one you would get by looking at them one by one.</figcaption>
+</figure>
+
+```
+FOR EACH row in the table, from top to bottom:
+    IF the row's code equals the one I'm looking for:
+        return the requested column and stop
+IF the table ended: return "not found"   ← that's the #N/A
+```
+
+All five ideas are in there. The function is `VLOOKUP`. The variables are the values inside the parentheses. The loop goes down the rows, the conditional asks "is this it?" and, if the table lives in another system, the lookup becomes an API. Now drag the formula down tomorrow's visit list, and you have two loops, one inside the other: for each visit, go down the table.
+
+Two of `VLOOKUP`'s quirks apply to any code an agent writes. If two records share the same code, it [keeps the first one](https://support.google.com/docs/answer/3093318?hl=en) and doesn't mention there was another. And if you forget the `FALSE` at the end, it accepts an approximate value and can bring back the wrong row looking perfectly right. In both cases, the spreadsheet shows no error at all. That's why it's worth asking every script that looks something up: what do you do when you find two? And when you find none?
 
 ## How do you ask?
 
@@ -222,7 +277,8 @@ Anyone who wants to change something by building with technology needs two legs:
 
 - **Decompose and abstract:** separate the problem into parts and choose what matters for the task.
 - **Variable and function:** name a value and a piece of work that can be called again.
-- **Conditional and loop:** decide according to a rule and repeat an action. The flow helps reveal both.
+- **Conditional and loop:** decide according to a rule and repeat an action. The flow helps reveal both, and so does `VLOOKUP`.
+- **One box, one verb:** separate functions so you can request, test, and replace them one at a time. A good process map already does this.
 - **API:** a function that lives on another computer; you ask through an agreed entry point.
 - **Limits and checking:** saying what the system does not do, and how someone will check it, is also design.
 
@@ -271,11 +327,14 @@ The rule of seven alternating absences in thirty days comes from the Joinville p
 
 Matt Pocock sells AI programming courses and tools and promotes a course in the interview itself (Pocock, 2026, 1:43–1:44); he is an interested party. Passages used in this chapter: the programming language as the tactical part and reading to see boundaries (1:36); "all of those are just words" (1:39); his drama degree (1:39–1:40). The integrals story is in Lakhani's interview (2026, minutes 17:11 to 18:24); he is also an interested party, as chair of the school's AI institute who promotes its courses. The story is Stephen Wolfram's; Wolfram's original conversation was not consulted.
 
+The behavior of `VLOOKUP` was checked in Google's help pages (Google, n.d.): without the last argument, it uses an approximate match, which assumes a sorted column; with `FALSE`, an exact match; with more than one identical record, it returns the first. The table linking process maps and software engineering is a teaching construction of this guide.
+
 #### References
 
 - Brazil, Ministry of Education, National Council of Education. (2021). *Resolução CNE/CES nº 5, de 14 de outubro de 2021* [National Curriculum Guidelines for undergraduate programs in Administration]. <https://portal.ufrrj.br/wp-content/uploads/2016/10/rces005_21.pdf>
 - Brennan, K., & Resnick, M. (2012). *New frameworks for studying and assessing the development of computational thinking* [Paper presentation]. Annual Meeting of the American Educational Research Association, Vancouver, Canada. <http://scratched.gse.harvard.edu/ct/files/AERA2012.pdf>
 - Denny, P., Prather, J., Becker, B. A., et al. (2023). *Computing education in the era of generative AI*. arXiv. <https://doi.org/10.48550/arXiv.2306.02608>
+- Google. (n.d.). *VLOOKUP*. Google Docs Editors Help. Retrieved December 25, 2026, from <https://support.google.com/docs/answer/3093318?hl=en>
 - Joinville, Secretaria de Educação. (2024). *Protocolo de busca pró-ativa da educação básica de Joinville* [Proactive school outreach protocol]. <https://www.joinville.sc.gov.br/wp-content/uploads/2024/11/Protocolo-de-Busca-Pro-ativa-da-Educacao-Basica-de-Joinville.pdf>
 - Lakhani, K. R. (2026, October 30). *Harvard AI professor: The people most at risk from AI aren't who you think* [Video interview]. Silicon Valley Girl. <https://www.youtube.com/watch?v=vFOnDsy58NU>
 - Maranhão Filho, É. (2020). *mvp.without.dev: How-to for MVPs without a need of developers* [GitHub repository]. <https://github.com/efremfilho/mvp.without.dev>

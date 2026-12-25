@@ -8,7 +8,7 @@ order: 16
 part: 3
 permalink: /ia/casos-reais/
 piece: "a promessa do serviço revista à luz do uso"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -60,6 +60,14 @@ No caso da Lia, Caio consegue refazer a lista nome por nome. Isso responde como 
 O time pode comparar o que esperava com o que aconteceu: quem recebeu contato, quem ficou esperando, quais registros precisaram de correção. Pode observar se o caminho para contestar a lista funciona. Esses sinais ajudam a rever a entrega. Não bastam, sozinhos, para atribuir ao software uma mudança na permanência escolar.
 
 Uma pergunta para o agente poderia ser: "proponha explicações alternativas para esse padrão e diga o que observaríamos em cada uma". Outra pessoa do time revisaria as sugestões e escolheria o que conferir com as escolas. A resposta abre investigação; não vira diagnóstico porque veio acompanhada de um gráfico bonito.
+
+## Quem escreveu como se sai da lista?
+
+Ninguém. O time tinha três regras para entrar e nenhuma para sair. Um caso passa por **estados**: entrou na lista, recebeu visita, está em acompanhamento, voltou. Desenhe cada estado numa caixa e, para cada uma, faça a mesma pergunta: o que tira alguém daqui? Caixa sem seta de saída é uma porta que só abre para dentro.
+
+Vale para todo serviço que acumula gente: fila de espera, cadastro, acesso de quem já saiu da organização. No computador, um loop sem condição de parada trava a tela, e alguém percebe. Num serviço, ele segue rodando, e quem percebe é o Ian, abrindo a porta.
+
+Um agente acha isso depressa, se alguém perguntar: "liste como se entra e como se sai de cada estado, e mostre onde falta saída".
 
 ## Assinar ou construir?
 

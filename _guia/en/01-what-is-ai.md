@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/what-is-ai/
 interactive: "quiz: written or learned rule?"
 piece: "the team's tool list: follows a rule or learns?"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -58,6 +58,24 @@ And none of those capabilities proves consciousness, intention, or will. For som
 ## Is a calculator intelligent?
 
 A pocket calculator executes defined operations. A spreadsheet can apply formulas to thousands of rows without someone pressing a key for each calculation. Automating many steps is therefore not enough to distinguish AI.
+
+I used spreadsheets a lot to explain this. With the attendance records of the twelve schools open, Lia's rule fits on one line:
+
+<figure class="g-sheet">
+<div class="g-sheet-bar"><span>D2</span><code>=IF(C2&gt;=5,"look for","no")</code></div>
+<div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Student</td><td>Shift</td><td>Absences in a row</td><td>Look for?</td></tr>
+<tr><th>2</th><td>student 1</td><td>evening</td><td>9</td><td>look for</td></tr>
+<tr><th>3</th><td>student 2</td><td>day</td><td>2</td><td>no</td></tr>
+<tr><th>4</th><td>student 3</td><td>day</td><td>5</td><td>look for</td></tr>
+<tr class="hit"><th>5</th><td>Ian</td><td>evening</td><td>1</td><td>no</td></tr>
+</tbody></table></div>
+<figcaption>One formula, repeated row by row. Made-up data, like everything in the story.</figcaption>
+</figure>
+
+Caio drags the formula down to the end, and the same question is repeated for every student in the twelve schools. Thirty-seven "look for" come out. On Ian's row, it says "no." The calculation didn't get it wrong: it did what was written. There is already a condition in there (is it five or more?) and a repetition (again, for the next person), two of the ideas all software is made of. They come back in every chapter, and [chapter 7](/ai/computational-thinking/) gives all of them names.
+
+AI can enter that spreadsheet in two ways. It writes the formula, and the spreadsheet works on its own. Or the request goes inside the cell, `=AI("summarize the visit note",E2)`, and a model answers on every row. You check the first by reading the rule; the second, by reading each answer. Which of the two would you let decide who gets a visit?
 
 To begin investigating, compare three ways of building a solution:
 
@@ -239,6 +257,8 @@ The timeline revisits the author's *Intro IA* slides and uses the Built From Not
 
 The citation for the 2024 Nobel Prize in Physics, shared with John Hopfield, is on the prize's official page (Nobel Prize Outreach, 2024). The ACM page about the Turing Award could not be opened; the other facts about Hinton come from the English Wikipedia entry (Geoffrey Hinton, n.d.). The entry says the 1986 paper popularized backpropagation but was not the first to propose the technique, and quotes Hinton attributing the basic idea to Rumelhart. Google's purchase of DNNresearch (2013) and Sutskever's move to OpenAI at the end of 2015 come from his entry (Ilya Sutskever, n.d.); who founded OpenAI, from the organization's entry (OpenAI, n.d.), which also lists Elon Musk among the founders. AlphaGo came from DeepMind; the Transformer paper came from other Google research teams. Introducing its first model, OpenAI (2018) describes the approach as a combination of transformers and unsupervised pre-training.
 
+The spreadsheet function `=AI(...)` is used here as a generic name. Online spreadsheets already include a function that calls a model from inside the cell; in Google's, it is written `=AI()` or `=Gemini()`, depends on the plan, doesn't refresh on its own when the data changes, and doesn't work inside another formula, such as an `IF` (Google, n.d.).
+
 #### References
 
 - Built From Nothing. (2026, November 9). *The ENTIRE history of AI: the 8 researchers who built modern AI (and why they left)* [Video]. YouTube. <https://www.youtube.com/watch?v=YovHdlRN7VM>
@@ -246,6 +266,7 @@ The citation for the 2024 Nobel Prize in Physics, shared with John Hopfield, is 
 - Dean, J., & Shazeer, N.. (2025, February 12). *Jeff Dean & Noam Shazeer — 25 years at Google: from PageRank to AGI* [Interview transcript, interview by D. Patel]. Dwarkesh Podcast. <https://www.dwarkesh.com/p/jeff-dean-and-noam-shazeer>
 - Geoffrey Hinton. (n.d.). In *Wikipedia*. Retrieved December 15, 2026, from <https://en.wikipedia.org/wiki/Geoffrey_Hinton>
 - Google DeepMind. (n.d.). *AlphaGo*. <https://deepmind.google/research/alphago/>
+- Google. (n.d.). *Use the AI function in Google Sheets*. Google Docs Editors Help. Retrieved December 25, 2026, from <https://support.google.com/docs/answer/15877199?hl=en>
 - IBM. (n.d.). *Deep Blue*. <https://www.ibm.com/history/deep-blue>
 - Ilya Sutskever. (n.d.). In *Wikipedia*. Retrieved December 15, 2026, from <https://en.wikipedia.org/wiki/Ilya_Sutskever>
 - Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). ImageNet classification with deep convolutional neural networks. *Advances in Neural Information Processing Systems, 25*. <https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html>

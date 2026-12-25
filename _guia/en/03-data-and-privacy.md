@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/data-and-privacy/
 interactive: "what to blur in the photo + checklist"
 piece: "working spreadsheet with codes, and a fictional copy for testing"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -98,6 +98,32 @@ Builders can add **filters** before the model, for example to block patterns res
 **How I do it:** the memory of the assistant I use stays off. One day I ran the test of asking "what do you know about me?" It's a little scary. I turned it off. And to test an idea, fictional data in the same format as the real thing works almost every time: it takes thirty seconds to ask the AI to generate it.
 </div>
 
+## Is the math done here or somewhere else?
+
+The spreadsheet hides an important difference. `=SUM(C2:C38)` does the math right there. A formula that translates a text, fetches an exchange rate, or calls a model sends the contents of the cell to another computer, waits, and brings back the answer. That request from one system to another goes through an **API**. On the screen, the two look the same.
+
+So the useful question, before using AI in a spreadsheet, is *which columns are leaving here?* Four were enough to schedule a visit. Nine went out. The fix is to split the table in two:
+
+<figure class="g-sheet">
+<div class="g-sheet-pair">
+<div><p class="g-sheet-t">Stays with the team</p><div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Code</td><td>Shift</td><td>Absences in a row</td><td>Next contact</td></tr>
+<tr class="hit"><th>2</th><td>E-014</td><td>day</td><td>6</td><td>visit, Tuesday</td></tr>
+<tr><th>3</th><td>E-027</td><td>evening</td><td>8</td><td>call, Tuesday</td></tr>
+</tbody></table></div></div>
+<div><p class="g-sheet-t">Stays with the school</p><div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Code</td><td>Name</td><td>Address</td></tr>
+<tr class="hit"><th>2</th><td>E-014</td><td>▒▒▒▒▒▒</td><td>▒▒▒▒▒▒▒▒</td></tr>
+<tr><th>3</th><td>E-027</td><td>▒▒▒▒▒▒</td><td>▒▒▒▒▒▒▒▒</td></tr>
+</tbody></table></div></div>
+</div>
+<figcaption>The code is the only thing the two have in common. Someone who has only the first table knows when to go, and doesn't know who it is.</figcaption>
+</figure>
+
+When it's time to go out, the school looks up the code in its own table and gives the address. In a spreadsheet, that's what `VLOOKUP` does: it looks for a value in a table and brings back what sits next to it. It returns in [chapter 7](/ai/computational-thinking/).
+
+In software engineering, this is called **information hiding**: each part knows only what it needs to do its own work and asks for the rest through an agreed entry point. The caution from earlier still holds. As long as someone can undo the swap, the code still points to a person, and the [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), Brazil's data protection law, even has a name for it: pseudonymization.
+
 ## What if the data is already out?
 
 The three moves are for before. Lia found out afterward, at eleven at night, and one of Aída's two questions was what time. In Brazil, the ANPD, the authority that oversees the LGPD, the national data protection law, gives an organization [three business days](https://www.normasbrasil.com.br/norma/resolucao-15-2024_458235.html) to report the incident, both to the authority and to the people affected, when it may bring relevant risk or harm. The count starts when the organization learns that the case involved personal data.
@@ -176,6 +202,8 @@ Ask each person to open their phone's photo gallery, pick a photo taken on the s
 The app mentioned is Ever; the authority is the U.S. Federal Trade Commission. ANPD clarifies that consent has no priority over other legal grounds. The applicable basis depends on the purpose and conditions of processing; sensitive data has specific grounds.
 
 The three-business-day deadline is in articles 6 (notifying ANPD) and 9 (notifying the people affected) of Resolution CD/ANPD No. 15 (2024), counted from the moment the controller learns that the incident affected personal data. Notification is mandatory when the incident may cause relevant risk or harm. The text was read in the copy on the Normas Brasil website. Lia's scene is invented and does not replace legal advice: law is not the author's field.
+
+Pseudonymization is defined in article 13, paragraph 4, of the LGPD, for public health studies: the data can no longer be associated with a person, except by using additional information kept separately, in a controlled and secure environment. Under article 12, only anonymized data falls outside the law, and only if the process cannot be reversed with reasonable efforts.
 
 #### References
 

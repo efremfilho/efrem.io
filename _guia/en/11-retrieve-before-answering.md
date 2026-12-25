@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/retrieve-before-answering/
 interactive: "which excerpts would you bring?"
 piece: "the ten most repeated questions, with the page that answers each one"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -57,6 +57,20 @@ The model is still the same. What changes is that, before it completes the text,
 <div data-widget="busca"></div>
 
 The experiment retrieves by counting shared words. Retrieval can use words, learned relationships, or combinations; the [reference paper also compares retrieval methods](https://arxiv.org/html/2005.11401v4). The exercise exposes a decision: if a retrieved passage concerns the same subject but doesn't answer the question, should it count as evidence?
+
+## Isn't this VLOOKUP by another name?
+
+Almost. `VLOOKUP` also goes to the bookshelf before answering. The difference is what each one accepts as "found it":
+
+| | Exact search, like `VLOOKUP` with `FALSE` | Search by meaning |
+|---|---|---|
+| **What it looks for** | The same value | Passages close to the question |
+| **Where it works** | Code, date, school name | A question written the way people talk |
+| **When there is no answer** | Returns `#N/A` | Returns the closest passage it has |
+
+The last row matters most. `#N/A` is ugly and honest. Without a limit, search by meaning always brings something back, because some passage is always the closest, and the model may treat it as the answer. Whoever builds it has to write the missing `IF`: if nothing came close enough, or if two passages contradict each other, don't answer.
+
+The two complete each other. To open the protocol by its number, exact search; to find the passage about "who goes back to the family's home," search by meaning. An agent can use both in the same request, as long as someone says when.
 
 ## Where does this break?
 

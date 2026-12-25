@@ -9,7 +9,7 @@ part: 2
 permalink: /ai/who-looks-after-the-long-term/
 interactive: "layers: one tap from the screen to the data"
 piece: "the rules in one place"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -136,6 +136,10 @@ The other idea I draw at the top of the board — twice, because it operates at 
 </div>
 </div>
 
+Here comes the catch left over from [chapter 7](/ai/computational-thinking/). The process map helps you find the functions, and the temptation is to turn each step into a module. In a [1972 paper](https://doi.org/10.1145/361598.361623), David Parnas divided the same program in two ways, one following the flowchart and the other not, and concluded that starting from the flowchart is almost always a mistake. His proposal: list the difficult decisions and the ones likely to change, and have each module hide one of them from the others. For a small program, he grants, the flowchart is good enough; the trouble shows up when the system grows.
+
+What is likely to change in Lia's list? The format of the file the school sends, the rules for getting in, the order of the queue, the text that reaches the family. That's four decisions, each with its own module. The rules for getting in, for example, show up in several boxes of the flow: in the count, in the review, in the message. Cut by step, changing a rule touches all of them. Cut by what changes, it touches one place. The flow says in what order things happen; the module says who keeps each decision.
+
 One rule of thumb I use with my team: if you had to draw a box or write a comment saying "this part does X," that part should be a separate function or module — otherwise the code turns into one long sausage that's impossible to maintain. But that rule is for people. AI today can handle a long sausage.
 
 For agents, what matters is something else: where to cut. Every box on that board has a **boundary**: what goes in, what comes out, and what stays hidden inside. The restaurant's API is the boundary between two systems, but every function and every module has its own. The absence count receives the attendance list and returns who to reach out to; the screen doesn't need to know how the count is done, and the count doesn't need to know what color the button is.
@@ -172,11 +176,13 @@ sort()</code>
 	<figcaption><strong>Source for the board:</strong> an example made for this guide, using the concepts of deep module, shallow module, and information hiding from Ousterhout's lecture notes (2018).</figcaption>
 </figure>
 
+This doesn't contradict the "one function, one job" of [chapter 8](/ai/ask-for-the-script/). The five are still there, each with its own test, only on the inside. What changes is who needs to know they exist.
+
 What about size? It "doesn't really matter that much," say the notes: parts between two hundred and two thousand lines are fine. What matters is how much the entry point hides. Not everyone agrees. Robert C. Martin, author of another influential book, *Clean Code*, prefers much smaller functions, and the two of them [debated it in writing](https://github.com/johnousterhout/aposd-vs-clean-code). Both accept that you can chop too much; they disagree on where the excess begins. Ousterhout's warning is useful to anyone working with agents: when two small functions only make sense read together, the cut simplified nothing. It just spread things out.
 
 In a deep module, the test checks through the entry point without looking at the insides, and you can change everything inside without rewriting the test. With a good test at the door, you can even turn off the light in that room: nobody needs to go in to know it works. Agents, says Pocock, have to be pushed toward that side all the time.
 
-One question helps you tell whether the cut is good, and he calls it **locality**: when I change one thing, do the changes stay in the same place? If changing the five-absence threshold forces you to touch the screen, the report, and the message, the rule is scattered, and every request to the agent will cost more and break more.
+One question helps you tell whether the cut is good, and he calls it **locality**: when I change one thing, do the changes stay in the same place? If changing the five-absence threshold forces you to touch the screen, the report, and the message, the rule is scattered, and every request to the agent will cost more and break more. In a spreadsheet, it's the difference between typing the five into four formulas and pointing all four at the same cell.
 
 ## Do I tailor it, or leave it a bit more general?
 
@@ -296,6 +302,8 @@ Matt Pocock's interview with the NetworkChuck channel (Pocock, 2026) is the othe
 
 The workshop example was checked against pages 27–31 and 38 of *Mão na massa com IA: criando apps e automações*. The text describes the proposed exercises without claiming participant outcomes. Tool names from the slides were omitted from the body: the example emphasizes analysis, flow, screen, and review of the parts. The scenes, the table applied to Lia, and the "Shallow or deep?" board are teaching constructions of this guide.
 
+David Parnas's paper (1972) was read in full. The passage used: "it is almost always incorrect to begin the decomposition of a system into modules on the basis of a flowchart. We propose instead that one begins with a list of difficult design decisions or design decisions which are likely to change. Each module is then designed to hide such a decision from the others." (p. 1058). His example is a program that produces an index; the application to Lia's list is mine.
+
 #### References
 
 - Lakhani, K. R. (2026, October 30). *Harvard AI professor: The people most at risk from AI aren't who you think* [Video interview]. Silicon Valley Girl. <https://www.youtube.com/watch?v=vFOnDsy58NU>
@@ -305,6 +313,7 @@ The workshop example was checked against pages 27–31 and 38 of *Mão na massa 
 - Ousterhout, J. (2018). *CS 190: Software design studio* [Lecture notes: Complexity; Working code isn't enough; Modular design]. Stanford University. <https://web.stanford.edu/~ouster/cgi-bin/cs190-winter18/lecture.php?topic=complexity>
 - Ousterhout, J. (2021). *A philosophy of software design* (2nd ed.) [Excerpt made available by the author]. Yaknyam Press. <https://web.stanford.edu/~ouster/cgi-bin/aposd2ndEdExtract.pdf>
 - Ousterhout, J., & Martin, R. C. (2025). *A philosophy of software design vs clean code* [Written debate]. GitHub. <https://github.com/johnousterhout/aposd-vs-clean-code>
+- Parnas, D. L. (1972). On the criteria to be used in decomposing systems into modules. *Communications of the ACM, 15*(12), 1053–1058. <https://doi.org/10.1145/361598.361623>
 - Pocock, M. (2026, November 20). *How to actually code with AI* [Video interview]. NetworkChuck. <https://www.youtube.com/watch?v=mU8WKII1gpk>
 
 </div>

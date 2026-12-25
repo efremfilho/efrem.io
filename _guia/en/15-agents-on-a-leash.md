@@ -9,7 +9,7 @@ part: 3
 permalink: /ai/agents-on-a-leash/
 interactive: "access ladder"
 piece: "the rules for access and for who answers for what"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -52,6 +52,21 @@ The tool's name does not settle the distinction. An agent can assist me while I 
 There are also two separate questions: did AI participate **in building**, or does it participate **in each delivery**? Caio's agent writes the script; counting can then run without a model. Summarizing Bia's notes, however, consults a model for each new report. Both need computational thinking: defined inputs, connected steps, usable outputs, and a way to locate failures.
 
 Assistance is not an inferior phase that must end. Automation can free attention for another problem; it can also create a checking queue larger than the original task. The eleventh message had been reviewed. The situation had already changed. What would the team need to observe between preparation and sending?
+
+## What does an agent do, step by step?
+
+Take away the fashionable name, and an agent is a loop: while the task isn't finished, the model reads the situation, picks a function, sees what came back, and decides again. The functions are the tools someone connected: read the note, look up the list, send the message. The `VLOOKUP` from [chapter 7](/ai/computational-thinking/) is a loop too, but there every step is written down. Here, a model chooses the next one.
+
+The seven a.m. sending didn't need any choosing. Written as a recipe, it shows what was missing:
+
+```
+FOR EACH approved message:
+    IF a new note arrived after the approval:   ← this was missing
+        stop and warn
+    send
+```
+
+The leash is what goes around it: which functions it can call, what makes it stop, and who gets warned. Separating functions helps here too. As long as "prepare and send" is one thing, authorizing the first is authorizing the second. As two, the agent keeps preparing, and sending requires a key it doesn't have.
 
 ## How much access is too much access?
 

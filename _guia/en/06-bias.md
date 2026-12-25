@@ -9,7 +9,7 @@ part: 1
 permalink: /ai/bias/
 interactive: "build the training set and watch bias appear"
 piece: "rule no. 1: no \"risk\" label on any student"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -79,6 +79,18 @@ This analogy interests me more than treating Harari as an authority on everythin
 (A warning: law and journalism are not my field. I'm using the comparison to discuss ethical responsibility and product design. It doesn't prove that the legal rules for a platform and a newspaper are the same.)
 
 Go back to the team's queue. Even without writing "high risk," an ordered list already puts someone on the front page, and the order nobody found unfair almost always left the same thirteen families on the last one. If the goal is more visits with less travel, people who live far away could always end up waiting. If it's to address the most serious situation first, the number of visits might fall. Which goal did the team choose? Who stopped appearing? And who can challenge the order?
+
+Written as a recipe, the queue in those weeks would look like this:
+
+```
+sort the families by absences in a row
+FOR EACH family, from top to bottom:
+    IF it's six in the evening: stop for today
+    visit
+    IF nobody answered: send to the end of the queue
+```
+
+No line says "evening students." Two of them, together, do: the one that stops at six and the one that sends people to the end. Reading rule by rule, nothing looks wrong. It shows up when someone picks one family from evening classes and follows the recipe with a finger, line by line, for three weeks. Programmers call this a **desk check**: running it by hand, with a single case, before trusting the whole. You can ask an agent for the same thing: "follow this rule with this person and tell me on which day they get a visit."
 
 ## What can you do?
 

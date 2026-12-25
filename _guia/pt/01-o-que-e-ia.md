@@ -9,7 +9,7 @@ part: 1
 permalink: /ia/o-que-e-ia/
 interactive: "quiz: regra escrita ou aprendida?"
 piece: "lista de ferramentas da equipe: regra ou aprende?"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -58,6 +58,24 @@ E nenhuma dessas capacidades prova consciência, intenção ou vontade. Para que
 ## Uma calculadora é inteligente?
 
 Uma calculadora de bolso executa operações definidas. Uma planilha pode aplicar fórmulas a milhares de linhas sem que alguém aperte uma tecla para cada conta. Fazer muitos passos automaticamente, portanto, não basta para distinguir IA.
+
+Eu usava muito planilha para explicar isso. Com a frequência das doze escolas aberta, a regra da Lia cabe numa linha:
+
+<figure class="g-sheet">
+<div class="g-sheet-bar"><span>D2</span><code>=SE(C2&gt;=5;"procurar";"não")</code></div>
+<div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Estudante</td><td>Turno</td><td>Faltas seguidas</td><td>Procurar?</td></tr>
+<tr><th>2</th><td>estudante 1</td><td>noturno</td><td>9</td><td>procurar</td></tr>
+<tr><th>3</th><td>estudante 2</td><td>diurno</td><td>2</td><td>não</td></tr>
+<tr><th>4</th><td>estudante 3</td><td>diurno</td><td>5</td><td>procurar</td></tr>
+<tr class="hit"><th>5</th><td>Ian</td><td>noturno</td><td>1</td><td>não</td></tr>
+</tbody></table></div>
+<figcaption>Uma fórmula, repetida linha por linha. Dados inventados, como tudo na história.</figcaption>
+</figure>
+
+Caio puxa a fórmula até o fim, e a mesma pergunta se repete para cada estudante das doze escolas. Saem trinta e sete "procurar". Na linha do Ian, sai "não". A conta não errou: fez o que estava escrito. Já há aí uma condição (é cinco ou mais?) e uma repetição (de novo, para a próxima pessoa), duas das ideias de que todo software é feito. Elas voltam em cada capítulo, e o [capítulo 7](/ia/pensamento-computacional/) dá nome a todas.
+
+A IA pode entrar nessa planilha de dois jeitos. Ela escreve a fórmula, e a planilha trabalha sozinha. Ou o pedido vai dentro da célula, `=IA("resuma a anotação da visita";E2)`, e um modelo responde a cada linha. A primeira se confere lendo a regra; a segunda, lendo cada resposta. Qual das duas você deixaria decidir quem recebe a visita?
 
 Para começar a investigar, compare três maneiras de construir uma solução:
 
@@ -239,6 +257,8 @@ A linha do tempo retoma a apresentação *Intro IA* do autor e usa o vídeo de B
 
 A motivação do Nobel de Física de 2024, dividido com John Hopfield, está na página oficial do prêmio, em tradução livre (Nobel Prize Outreach, 2024). A página da ACM sobre o prêmio Turing não pôde ser aberta; os demais dados sobre Hinton vêm do verbete da Wikipédia em inglês (Geoffrey Hinton, 2026). O verbete diz que o artigo de 1986 popularizou a retropropagação, mas não foi o primeiro a propor a técnica, e cita Hinton atribuindo a ideia básica a Rumelhart. A compra da DNNresearch pelo Google (2013) e a saída de Sutskever para a OpenAI, no fim de 2015, vêm do verbete sobre ele (Ilya Sutskever, 2026); quem fundou a OpenAI, do verbete sobre a organização (OpenAI, 2026), que também lista Elon Musk entre os fundadores. O AlphaGo é do DeepMind; o artigo do Transformer saiu de outras equipes de pesquisa do Google. Na apresentação do primeiro modelo, a OpenAI (2018) descreve a abordagem como a combinação de transformers com pré-treino não supervisionado.
 
+A função `=IA(...)` da planilha é um nome genérico. Planilhas on-line já trazem uma função que chama um modelo de dentro da célula; na do Google, ela se escreve `=AI()` ou `=Gemini()`, depende do plano contratado, não se atualiza sozinha quando o dado muda e não funciona dentro de outra fórmula, como um `SE` (Google, [s. d.]).
+
 #### Referências
 
 - BUILT FROM NOTHING. **The ENTIRE history of AI: the 8 researchers who built modern AI (and why they left)**. [*S. l.*]: YouTube, 9 nov. 2026. 1 vídeo (16 min). Disponível em: <https://www.youtube.com/watch?v=YovHdlRN7VM>. Acesso em: 15 nov. 2026.
@@ -246,6 +266,7 @@ A motivação do Nobel de Física de 2024, dividido com John Hopfield, está na 
 - DEAN, Jeff; SHAZEER, Noam. **Jeff Dean & Noam Shazeer — 25 years at Google: from PageRank to AGI**. [*S. l.*]: Dwarkesh Podcast, 12 fev. 2025. Entrevista a Dwarkesh Patel. Transcrição. Disponível em: <https://www.dwarkesh.com/p/jeff-dean-and-noam-shazeer>. Acesso em: 15 nov. 2026.
 - GEOFFREY Hinton. In: WIKIPEDIA: the free encyclopedia. [San Francisco, CA: Wikimedia Foundation, 2026]. Disponível em: <https://en.wikipedia.org/wiki/Geoffrey_Hinton>. Acesso em: 15 dez. 2026.
 - GOOGLE DEEPMIND. **AlphaGo**. [*S. l.*], [s. d.]. Disponível em: <https://deepmind.google/research/alphago/>. Acesso em: 15 nov. 2026.
+- GOOGLE. **Usar a função de IA no Google Planilhas**. Ajuda do Editores de Arquivos Google, [s. d.]. Disponível em: <https://support.google.com/docs/answer/15877199?hl=pt-BR>. Acesso em: 25 dez. 2026.
 - IBM. **Deep Blue**. [*S. l.*], [s. d.]. Disponível em: <https://www.ibm.com/history/deep-blue>. Acesso em: 15 nov. 2026.
 - ILYA Sutskever. In: WIKIPEDIA: the free encyclopedia. [San Francisco, CA: Wikimedia Foundation, 2026]. Disponível em: <https://en.wikipedia.org/wiki/Ilya_Sutskever>. Acesso em: 15 dez. 2026.
 - KRIZHEVSKY, Alex; SUTSKEVER, Ilya; HINTON, Geoffrey E. ImageNet classification with deep convolutional neural networks. **Advances in Neural Information Processing Systems**, [*s. l.*], v. 25, 2012. Disponível em: <https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html>. Acesso em: 15 nov. 2026.

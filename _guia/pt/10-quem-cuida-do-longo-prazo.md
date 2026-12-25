@@ -9,7 +9,7 @@ part: 2
 permalink: /ia/quem-cuida-do-longo-prazo/
 interactive: "camadas: um toque da tela aos dados"
 piece: "as regras num lugar só"
-last_modified: 2026-12-24
+last_modified: 2026-12-25
 ---
 
 <div class="g-lia" markdown="1">
@@ -136,6 +136,10 @@ A outra ideia que desenho no alto do quadro — duas vezes, porque ela funciona 
 </div>
 </div>
 
+Aqui entra o porém que ficou do [capítulo 7](/ia/pensamento-computacional/). O mapa do processo ajuda a achar as funções, e a tentação é fazer de cada etapa um módulo. Num [artigo de 1972](https://doi.org/10.1145/361598.361623), David Parnas dividiu o mesmo programa de dois jeitos, um seguindo o fluxograma e outro não, e concluiu que começar pelo fluxograma é quase sempre um erro. A proposta dele: liste as decisões difíceis e as que provavelmente vão mudar, e faça cada módulo esconder uma delas dos outros. Para programa pequeno, ele admite, o fluxograma serve; o problema aparece quando o sistema cresce.
+
+O que provavelmente vai mudar na lista da Lia? O formato do arquivo que a escola manda, as regras de entrada, a ordem da fila, o texto que chega à família. São quatro decisões, cada uma com o seu módulo. As regras de entrada, por exemplo, aparecem em várias caixas do fluxo: na contagem, na revisão, na mensagem. Cortando por etapa, mudar uma regra mexe em todas. Cortando pelo que muda, mexe num lugar só. O fluxo diz em que ordem as coisas acontecem; o módulo diz quem guarda cada decisão.
+
 Uma regra de bolso que uso com o meu time: se você precisou desenhar uma caixinha ou escrever um comentário dizendo "este pedaço faz tal coisa", aquilo deveria ser uma função ou módulo separado — senão o código vira uma tripona impossível de manter. Só que essa regra é para gente. A IA, hoje, consegue lidar com tripona.
 
 Para os agentes, o que pesa é outra coisa: onde cortar. Toda caixa desse quadro tem uma **fronteira**: o que entra, o que sai e o que fica escondido lá dentro. A API do restaurante é a fronteira entre dois sistemas, mas toda função e todo módulo têm a sua. A contagem de faltas recebe a lista de frequência e devolve quem procurar; a tela não precisa saber como a conta é feita, e a contagem não precisa saber de que cor é o botão.
@@ -172,11 +176,13 @@ ordenar()</code>
 	<figcaption><strong>Fonte do quadro:</strong> exemplo deste guia, com os conceitos de módulo profundo, módulo raso e informação escondida das notas de aula de Ousterhout (2018).</figcaption>
 </figure>
 
+Isso não desmente o "uma função, um trabalho" do [capítulo 8](/ia/pedir-o-script/). As cinco continuam existindo, cada uma com o seu teste, só que do lado de dentro. O que muda é quem precisa saber que elas existem.
+
 E o tamanho? "Não importa tanto assim", dizem as notas: partes de duzentas a duas mil linhas são aceitáveis. Importa quanto a entrada esconde. Nem todo mundo concorda. Robert C. Martin, autor de outro livro influente, *Clean Code*, prefere funções muito menores, e os dois [debateram isso por escrito](https://github.com/johnousterhout/aposd-vs-clean-code). Ambos aceitam que dá para picar demais; discordam de onde o exagero começa. O alerta de Ousterhout serve para quem trabalha com agentes: quando duas funções pequenas só fazem sentido lidas juntas, o corte não simplificou nada. Só espalhou.
 
 Num módulo profundo, o teste confere pela entrada, sem olhar o miolo, e dá para mudar tudo lá dentro sem reescrever o teste. Com um bom teste na porta, dá até para apagar a luz do cômodo: ninguém precisa entrar lá para saber que funciona. Os agentes, diz Pocock, precisam ser empurrados o tempo todo para esse lado.
 
-Uma pergunta ajuda a saber se o corte está bom, e ele usa para ela o nome **localidade**: quando eu mudo uma coisa, as mudanças ficam no mesmo lugar? Se trocar o limite de cinco faltas obriga a mexer na tela, no relatório e na mensagem, a regra está espalhada, e cada pedido ao agente vai custar mais e quebrar mais.
+Uma pergunta ajuda a saber se o corte está bom, e ele usa para ela o nome **localidade**: quando eu mudo uma coisa, as mudanças ficam no mesmo lugar? Se trocar o limite de cinco faltas obriga a mexer na tela, no relatório e na mensagem, a regra está espalhada, e cada pedido ao agente vai custar mais e quebrar mais. Na planilha, é a diferença entre digitar o cinco em quatro fórmulas e apontar as quatro para a mesma célula.
 
 ## Faço sob medida ou deixo um pouco mais geral?
 
@@ -296,6 +302,8 @@ A entrevista de Matt Pocock ao canal NetworkChuck (Pocock, 2026) é a outra font
 
 O exemplo do workshop foi conferido nas páginas 27–31 e 38 de *Mão na massa com IA: criando apps e automações*. O texto descreve a proposta dos exercícios, sem afirmar resultados da turma. As ferramentas citadas nos slides foram omitidas do corpo: o exemplo enfatiza análise, fluxo, tela e revisão das partes. As cenas, a tabela aplicada à Lia e o quadro "Raso ou profundo?" são construções didáticas deste guia.
 
+De David Parnas (1972), foi lido o artigo inteiro. O trecho usado, no original: "it is almost always incorrect to begin the decomposition of a system into modules on the basis of a flowchart. We propose instead that one begins with a list of difficult design decisions or design decisions which are likely to change. Each module is then designed to hide such a decision from the others." (p. 1058). O exemplo dele é um programa que monta um índice; a aplicação à lista da Lia é minha.
+
 #### Referências
 
 - LAKHANI, Karim R. **Harvard AI professor**: the people most at risk from AI aren't who you think. Entrevista ao canal Silicon Valley Girl. [*S. l.*], 30 out. 2026. 1 vídeo (52 min). Disponível em: <https://www.youtube.com/watch?v=vFOnDsy58NU>. Acesso em: 13 nov. 2026.
@@ -305,6 +313,7 @@ O exemplo do workshop foi conferido nas páginas 27–31 e 38 de *Mão na massa 
 - OUSTERHOUT, John. **A philosophy of software design**. 2. ed. Palo Alto: Yaknyam Press, 2021. ISBN 978-1-7321022-2-4. Trecho aberto pelo autor. Disponível em: <https://web.stanford.edu/~ouster/cgi-bin/aposd2ndEdExtract.pdf>. Acesso em: 24 dez. 2026.
 - OUSTERHOUT, John. **CS 190**: software design studio. Notas de aula: complexity; working code isn't enough; modular design. Stanford: Stanford University, 2018. Disponível em: <https://web.stanford.edu/~ouster/cgi-bin/cs190-winter18/lecture.php?topic=complexity>. Acesso em: 24 dez. 2026.
 - OUSTERHOUT, John; MARTIN, Robert C. **A philosophy of software design vs clean code**. [*S. l.*]: GitHub, 2025. Debate por escrito, set. 2024 a fev. 2025. Disponível em: <https://github.com/johnousterhout/aposd-vs-clean-code>. Acesso em: 24 dez. 2026.
+- PARNAS, David L. On the criteria to be used in decomposing systems into modules. **Communications of the ACM**, New York, v. 15, n. 12, p. 1053-1058, dez. 1972. DOI: <https://doi.org/10.1145/361598.361623>. Acesso em: 25 dez. 2026.
 - POCOCK, Matt. **How to actually code with AI**. Entrevista ao canal NetworkChuck. [*S. l.*], 20 nov. 2026. 1 vídeo (122 min). Disponível em: <https://www.youtube.com/watch?v=mU8WKII1gpk>. Acesso em: 9 dez. 2026.
 
 </div>
