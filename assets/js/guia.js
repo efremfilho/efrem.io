@@ -2442,6 +2442,98 @@
 		const target = id && document.getElementById(id);
 		if (target && target.hasAttribute('data-widget')) requestAnimationFrame(() => target.scrollIntoView());
 	}
+	/* ---------- Tocador: velocidade, partes do capítulo, tela de bloqueio ---------- */
+	const SPEEDS = [0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.5];
+	function player(box) {
+		const audio = box.querySelector('audio');
+		if (!audio) return;
+		const t = L({
+			pt: { play: 'Tocar', pause: 'Pausar', back: 'Voltar 15 segundos', fwd: 'Avançar 30 segundos', pos: 'Posição no áudio', speed: 'Velocidade', parts: (n) => `Partes do capítulo (${n})`, now: 'Agora:', resume: (x) => `Você parou em ${x}. O botão continua dali.`, left: (x) => `faltam ${x}`, artist: 'Éfrem Maranhão Filho', album: 'IA sem mágica', of: 'de' },
+			en: { play: 'Play', pause: 'Pause', back: 'Back 15 seconds', fwd: 'Forward 30 seconds', pos: 'Position in the audio', speed: 'Speed', parts: (n) => `Parts of the chapter (${n})`, now: 'Now:', resume: (x) => `You stopped at ${x}. The button picks up from there.`, left: (x) => `${x} left`, artist: 'Éfrem Maranhão Filho', album: 'AI without magic', of: 'of' }
+		});
+		const data = box.querySelector('script[type="application/json"]');
+		let parts = [];
+		try { parts = JSON.parse(data.textContent) || []; } catch (e) { /* sem partes, o tocador funciona igual */ }
+		const key = 'audio:' + location.pathname;
+		const clock = (x) => { x = Math.max(0, Math.round(x)); const H = Math.floor(x / 3600), m = Math.floor(x / 60) % 60, s2 = String(x % 60).padStart(2, '0'); return H ? `${H}:${String(m).padStart(2, '0')}:${s2}` : `${m}:${s2}`; };
+		const total = () => (isFinite(audio.duration) && audio.duration > 0 ? audio.duration : Number(box.dataset.seconds) || 0);
+		let speed = Number(store.get('audio:speed', 1)); if (!SPEEDS.includes(speed)) speed = 1;
+		// enquanto o arquivo não carrega (preload="none"), a posição escolhida espera aqui
+		let wait = Number(store.get(key, 0)) || 0; if (wait < 5 || wait > total() - 10) wait = 0;
+		const here = () => (audio.readyState ? audio.currentTime : wait);
+		const label = (b, x) => { b.setAttribute('aria-label', x); b.title = x; };
+		const play = h('button', { type: 'button', class: 'g-audio-play', onclick: () => { if (audio.paused) audio.play().catch(() => {}); else audio.pause(); } });
+		const back = h('button', { type: 'button', class: 'g-audio-jump', text: '−15', onclick: () => seek(here() - 15) }); label(back, t.back);
+		const fwd = h('button', { type: 'button', class: 'g-audio-jump', text: '+30', onclick: () => seek(here() + 30) }); label(fwd, t.fwd);
+		const range = h('input', { type: 'range', min: 0, max: Math.round(total()), step: 1, value: 0, 'aria-label': t.pos });
+		const time = h('span', { class: 'g-audio-time' });
+		const speeds = h('div', { class: 'g-audio-speeds', role: 'group', 'aria-label': t.speed }, [h('span', { text: t.speed }), ...SPEEDS.map((v) => h('button', { type: 'button', 'data-speed': v, text: fmt(v, v % 1 ? (v * 10 % 1 ? 2 : 1) : 0) + '×', onclick: () => setSpeed(v) }))]);
+		const now = h('p', { class: 'g-audio-now' });
+		const list = h('ol');
+		function seek(x) {
+			x = Math.min(Math.max(0, x), Math.max(0, total() - 1));
+			if (audio.readyState) audio.currentTime = x; else wait = x;
+			paint();
+		}
+		function setSpeed(v) {
+			speed = v; store.set('audio:speed', v);
+			audio.preservesPitch = audio.webkitPreservesPitch = audio.mozPreservesPitch = true;
+			audio.defaultPlaybackRate = audio.playbackRate = v;
+			paint();
+		}
+		const partAt = (x) => { let k = -1; parts.forEach((p, i) => { if (p[0] <= x + 0.5) k = i; }); return k; };
+		// a parte que está tocando vira um link para o mesmo título no texto
+		const anchor = (title) => { const c = (x) => x.replace(/\s+/g, ' ').trim().replace(/\.$/, ''); const hd = Array.from(document.querySelectorAll('.g-content h2[id]')).find((x) => c(x.textContent) === c(title)); return hd ? '#' + hd.id : null; };
+		let shown = -2;
+		function paint() {
+			const x = here(), T = total(), k = partAt(x);
+			play.textContent = audio.paused ? '▶' : '❚❚'; label(play, audio.paused ? t.play : t.pause);
+			range.max = Math.round(T); range.value = Math.round(x);
+			range.style.setProperty('--p', (T ? 100 * x / T : 0) + '%');
+			range.setAttribute('aria-valuetext', `${clock(x)} ${t.of} ${clock(T)}`);
+			time.textContent = `${clock(x)} / ${clock(T)}` + (speed !== 1 && T ? ` · ${t.left(clock((T - x) / speed))}` : '');
+			speeds.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.speed) === speed)));
+			if (k !== shown) {
+				shown = k;
+				Array.from(list.children).forEach((li, i) => li.classList.toggle('on', i === k));
+				now.textContent = '';
+				if (k >= 0) { const a = anchor(parts[k][1]); now.append(t.now + ' ', a ? h('a', { href: a, text: parts[k][1] }) : parts[k][1]); }
+				session();
+			}
+		}
+		function session() {
+			if (!('mediaSession' in navigator) || typeof window.MediaMetadata !== 'function') return;
+			const k = Math.max(0, shown);
+			navigator.mediaSession.metadata = new window.MediaMetadata({ title: box.dataset.title + (parts[k] ? ' · ' + parts[k][1] : ''), artist: t.artist, album: t.album });
+		}
+		function handlers() {
+			if (!('mediaSession' in navigator)) return;
+			const jump = (d) => { const k = partAt(here()); const p = parts[Math.min(parts.length - 1, Math.max(0, k + d))]; if (p) seek(p[0]); };
+			const set = (a, f) => { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) { /* ação que este navegador não conhece */ } };
+			set('play', () => audio.play()); set('pause', () => audio.pause());
+			set('seekbackward', (d) => seek(here() - (d.seekOffset || 15))); set('seekforward', (d) => seek(here() + (d.seekOffset || 30)));
+			set('seekto', (d) => seek(d.seekTime)); set('previoustrack', () => jump(-1)); set('nexttrack', () => jump(1));
+		}
+		range.addEventListener('input', () => seek(Number(range.value)));
+		audio.addEventListener('loadedmetadata', () => { if (wait) { audio.currentTime = wait; wait = 0; } audio.playbackRate = speed; paint(); });
+		audio.addEventListener('play', () => { document.querySelectorAll('audio').forEach((o) => { if (o !== audio) o.pause(); }); handlers(); session(); hint.remove(); paint(); });
+		audio.addEventListener('pause', () => { store.set(key, Math.round(audio.currentTime)); paint(); });
+		audio.addEventListener('ended', () => { store.set(key, 0); paint(); });
+		let saved = 0;
+		audio.addEventListener('timeupdate', () => { if (Math.abs(audio.currentTime - saved) > 5) { saved = audio.currentTime; store.set(key, Math.round(saved)); } paint(); });
+		audio.addEventListener('error', () => { box.hidden = true; });
+		parts.forEach((p) => list.appendChild(h('li', null, [h('button', { type: 'button', onclick: () => { seek(p[0]); if (audio.paused) audio.play().catch(() => {}); } }, [h('span', { text: clock(p[0]) }), p[1]])])));
+		const hint = h('p', { class: 'g-audio-hint', text: wait ? t.resume(clock(wait)) : '' });
+		audio.controls = false; box.classList.add('on');
+		const foot = box.querySelector('.g-audio-foot');
+		box.insertBefore(h('div', { class: 'g-audio-bar' }, [play, back, fwd, range, time]), foot);
+		box.insertBefore(speeds, foot);
+		if (wait) box.insertBefore(hint, foot);
+		box.insertBefore(now, foot);
+		if (parts.length > 1) foot.appendChild(h('details', { class: 'g-audio-parts' }, [h('summary', { text: t.parts(parts.length) }), list]));
+		setSpeed(speed);
+	}
+
 	function printing() {
 		const openAll = () => document.querySelectorAll('details.g-aula').forEach((d) => { d.open = true; });
 		if (document.querySelector('[data-guia-book]')) openAll();
@@ -2459,6 +2551,7 @@
 			if (!el.id && !el.closest('[data-guia-book]')) el.id = anchor;
 			try { fn(el); if (!STATIC[name] && el.classList.contains('gw')) printNote(el); } catch (e) { if (window.console) console.error('guia widget', name, e); }
 		});
+		document.querySelectorAll('[data-audio]').forEach(player);
 		reading();
 		printing();
 		feedback();

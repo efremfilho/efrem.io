@@ -50,6 +50,8 @@ node _tools/guia/capturar-experimentos.js <url> [nomes]  # imagem de cada experi
 
 **Para quem é.** Para quem quer mudar alguma coisa construindo com tecnologia: pessoas empreendedoras, de produto, builders. O fio é autonomia, por dois letramentos: IA generativa e pensamento computacional.
 
+**Áudio.** Cada capítulo pode ter uma leitura em voz sintética, e a página avisa que é sintética. O tocador só aparece quando o capítulo está em `_data/guia_audio.yml`.
+
 **Voz.** Primeira pessoa do autor: direta, meio irônica, às vezes irritada, sempre explicando. Casos dele no lugar de regra. Ele aceita aparecer errando.
 
 **Só entra em primeira pessoa o que o autor disse ou escreveu.** Não invente rotina, hábito, número ou opinião em nome dele. Na dúvida, pergunte ou deixe de fora.
